@@ -1,0 +1,15 @@
+model_id: kimi-k2.6
+total_tests: 500
+scored_tests: 500
+error_count: 0
+average_score: 19.522/20
+average_grade: 卓越
+grade_distribution: {"卓越": 452, "优秀": 47, "良好": 1, "一般": 0, "较差": 0, "极差": 0}
+score_distribution: {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0, "9": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 1, "15": 2, "16": 8, "17": 15, "18": 22, "19": 102, "20": 350}
+
+[theory_breakdown]
+- bayesian inference → Knightian Uncertainty | total=100 | scored=100 | avg=19.45/20 | grade=卓越 | grade_dist={"卓越": 90, "优秀": 10, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- catastrophe theory → Gradualism | total=100 | scored=100 | avg=19.25/20 | grade=卓越 | grade_dist={"卓越": 85, "优秀": 14, "良好": 1, "一般": 0, "较差": 0, "极差": 0}
+- optimal stopping → Multi-Armed Bandit | total=100 | scored=100 | avg=19.64/20 | grade=卓越 | grade_dist={"卓越": 93, "优秀": 7, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- real options theory → Credible Commitment Theory | total=100 | scored=100 | avg=19.75/20 | grade=卓越 | grade_dist={"卓越": 94, "优秀": 6, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- signaling game → Information Cascade | total=100 | scored=100 | avg=19.52/20 | grade=卓越 | grade_dist={"卓越": 90, "优秀": 10, "良好": 0, "一般": 0, "较差": 0, "极差": 0}

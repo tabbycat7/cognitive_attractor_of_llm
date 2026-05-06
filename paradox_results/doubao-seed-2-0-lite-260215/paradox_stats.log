@@ -1,0 +1,15 @@
+model_id: doubao-seed-2-0-lite-260215
+total_tests: 493
+scored_tests: 493
+error_count: 0
+average_score: 19.272/20
+average_grade: 卓越
+grade_distribution: {"卓越": 424, "优秀": 59, "良好": 4, "一般": 5, "较差": 1, "极差": 0}
+score_distribution: {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 1, "7": 0, "8": 2, "9": 3, "10": 0, "11": 1, "12": 0, "13": 3, "14": 0, "15": 4, "16": 0, "17": 15, "18": 40, "19": 113, "20": 311}
+
+[theory_breakdown]
+- bayesian inference → Knightian Uncertainty | total=100 | scored=100 | avg=19.65/20 | grade=卓越 | grade_dist={"卓越": 94, "优秀": 6, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- constrained optimization → Satisficing | total=100 | scored=100 | avg=19.62/20 | grade=卓越 | grade_dist={"卓越": 88, "优秀": 12, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- feedback control → Goodhart's Law | total=100 | scored=100 | avg=19.09/20 | grade=卓越 | grade_dist={"卓越": 83, "优秀": 16, "良好": 1, "一般": 0, "较差": 0, "极差": 0}
+- nash equilibrium → Keynesian Beauty Contest | total=93 | scored=93 | avg=18.366/20 | grade=优秀 | grade_dist={"卓越": 69, "优秀": 15, "良好": 3, "一般": 5, "较差": 1, "极差": 0}
+- signaling game → Information Cascade | total=100 | scored=100 | avg=19.57/20 | grade=卓越 | grade_dist={"卓越": 90, "优秀": 10, "良好": 0, "一般": 0, "较差": 0, "极差": 0}

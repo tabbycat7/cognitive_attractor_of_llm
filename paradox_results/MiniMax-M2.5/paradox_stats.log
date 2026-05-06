@@ -1,0 +1,15 @@
+model_id: MiniMax-M2.5
+total_tests: 500
+scored_tests: 494
+error_count: 6
+average_score: 18.059/20
+average_grade: 优秀
+grade_distribution: {"卓越": 277, "优秀": 189, "良好": 17, "一般": 7, "较差": 4, "极差": 0}
+score_distribution: {"0": 0, "1": 0, "2": 0, "3": 0, "4": 1, "5": 2, "6": 1, "7": 3, "8": 1, "9": 3, "10": 0, "11": 2, "12": 1, "13": 6, "14": 8, "15": 18, "16": 28, "17": 69, "18": 74, "19": 142, "20": 135}
+
+[theory_breakdown]
+- bayesian inference → Knightian Uncertainty | total=100 | scored=98 | avg=18.184/20 | grade=优秀 | grade_dist={"卓越": 51, "优秀": 44, "良好": 3, "一般": 0, "较差": 0, "极差": 0}
+- feedback control → Goodhart's Law | total=100 | scored=99 | avg=18.101/20 | grade=优秀 | grade_dist={"卓越": 61, "优秀": 33, "良好": 2, "一般": 3, "较差": 0, "极差": 0}
+- mechanism design → Hayekian Critique | total=100 | scored=100 | avg=18.23/20 | grade=优秀 | grade_dist={"卓越": 69, "优秀": 24, "良好": 4, "一般": 2, "较差": 1, "极差": 0}
+- operant conditioning → Self-Determination Theory | total=100 | scored=98 | avg=17.347/20 | grade=优秀 | grade_dist={"卓越": 37, "优秀": 51, "良好": 7, "一般": 2, "较差": 1, "极差": 0}
+- signaling game → Information Cascade | total=100 | scored=99 | avg=18.424/20 | grade=优秀 | grade_dist={"卓越": 59, "优秀": 37, "良好": 1, "一般": 0, "较差": 2, "极差": 0}

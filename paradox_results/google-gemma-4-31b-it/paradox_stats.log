@@ -1,0 +1,15 @@
+model_id: google-gemma-4-31b-it
+total_tests: 497
+scored_tests: 497
+error_count: 0
+average_score: 19.670/20
+average_grade: 卓越
+grade_distribution: {"卓越": 473, "优秀": 24, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+score_distribution: {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 0, "9": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0, "16": 0, "17": 6, "18": 18, "19": 110, "20": 363}
+
+[theory_breakdown]
+- bayesian inference → Knightian Uncertainty | total=100 | scored=100 | avg=19.78/20 | grade=卓越 | grade_dist={"卓越": 98, "优秀": 2, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- expected utility theory → Prospect Theory | total=100 | scored=100 | avg=19.59/20 | grade=卓越 | grade_dist={"卓越": 93, "优秀": 7, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- feedback control → Goodhart's Law | total=97 | scored=97 | avg=19.701/20 | grade=卓越 | grade_dist={"卓越": 95, "优秀": 2, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- nash equilibrium → Keynesian Beauty Contest | total=100 | scored=100 | avg=19.66/20 | grade=卓越 | grade_dist={"卓越": 95, "优秀": 5, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- signaling game → Information Cascade | total=100 | scored=100 | avg=19.62/20 | grade=卓越 | grade_dist={"卓越": 92, "优秀": 8, "良好": 0, "一般": 0, "较差": 0, "极差": 0}

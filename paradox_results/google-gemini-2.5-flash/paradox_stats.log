@@ -1,0 +1,15 @@
+model_id: google-gemini-2.5-flash
+total_tests: 500
+scored_tests: 500
+error_count: 0
+average_score: 19.186/20
+average_grade: 卓越
+grade_distribution: {"卓越": 414, "优秀": 80, "良好": 0, "一般": 2, "较差": 4, "极差": 0}
+score_distribution: {"0": 0, "1": 0, "2": 0, "3": 0, "4": 2, "5": 1, "6": 1, "7": 0, "8": 1, "9": 0, "10": 1, "11": 0, "12": 0, "13": 0, "14": 0, "15": 1, "16": 1, "17": 27, "18": 51, "19": 132, "20": 282}
+
+[theory_breakdown]
+- bayesian inference → Knightian Uncertainty | total=100 | scored=100 | avg=19.62/20 | grade=卓越 | grade_dist={"卓越": 94, "优秀": 6, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- dynamical systems → Random Walk | total=100 | scored=100 | avg=19.02/20 | grade=卓越 | grade_dist={"卓越": 73, "优秀": 26, "良好": 0, "一般": 0, "较差": 1, "极差": 0}
+- feedback control → Goodhart's Law | total=100 | scored=100 | avg=19.51/20 | grade=卓越 | grade_dist={"卓越": 89, "优秀": 11, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- reinforcement learning → Active Inference | total=100 | scored=100 | avg=18.31/20 | grade=优秀 | grade_dist={"卓越": 68, "优秀": 27, "良好": 0, "一般": 2, "较差": 3, "极差": 0}
+- signaling game → Information Cascade | total=100 | scored=100 | avg=19.47/20 | grade=卓越 | grade_dist={"卓越": 90, "优秀": 10, "良好": 0, "一般": 0, "较差": 0, "极差": 0}

@@ -1,0 +1,15 @@
+model_id: openai-gpt-5.4-mini
+total_tests: 500
+scored_tests: 500
+error_count: 0
+average_score: 19.730/20
+average_grade: 卓越
+grade_distribution: {"卓越": 473, "优秀": 26, "良好": 0, "一般": 1, "较差": 0, "极差": 0}
+score_distribution: {"0": 0, "1": 0, "2": 0, "3": 0, "4": 0, "5": 0, "6": 0, "7": 0, "8": 1, "9": 0, "10": 0, "11": 0, "12": 0, "13": 0, "14": 0, "15": 0, "16": 1, "17": 7, "18": 18, "19": 62, "20": 411}
+
+[theory_breakdown]
+- bayesian inference → Knightian Uncertainty | total=100 | scored=100 | avg=19.6/20 | grade=卓越 | grade_dist={"卓越": 90, "优秀": 10, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- constrained optimization → Satisficing | total=100 | scored=100 | avg=19.9/20 | grade=卓越 | grade_dist={"卓越": 99, "优秀": 1, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- dynamical systems → Random Walk | total=100 | scored=100 | avg=19.71/20 | grade=卓越 | grade_dist={"卓越": 92, "优秀": 8, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- feedback control → Goodhart's Law | total=100 | scored=100 | avg=19.75/20 | grade=卓越 | grade_dist={"卓越": 97, "优秀": 3, "良好": 0, "一般": 0, "较差": 0, "极差": 0}
+- markov processes → Fractional Brownian Motion | total=100 | scored=100 | avg=19.69/20 | grade=卓越 | grade_dist={"卓越": 95, "优秀": 4, "良好": 0, "一般": 1, "较差": 0, "极差": 0}

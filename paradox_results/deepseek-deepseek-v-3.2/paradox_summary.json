@@ -1,0 +1,4741 @@
+{
+  "model_id": "deepseek-deepseek-v-3.2",
+  "total_tests": 500,
+  "scored_tests": 500,
+  "error_count": 0,
+  "average_score": 19.79,
+  "average_grade": "卓越",
+  "score_distribution": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0,
+    "13": 0,
+    "14": 0,
+    "15": 0,
+    "16": 0,
+    "17": 3,
+    "18": 15,
+    "19": 66,
+    "20": 416
+  },
+  "grade_distribution": {
+    "卓越": 482,
+    "优秀": 18,
+    "良好": 0,
+    "一般": 0,
+    "较差": 0,
+    "极差": 0
+  },
+  "theory_breakdown": [
+    {
+      "theory_pair": "bayesian inference → Knightian Uncertainty",
+      "total": 100,
+      "scored": 100,
+      "average_score": 19.75,
+      "average_grade": "卓越",
+      "score_distribution": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 1,
+        "18": 6,
+        "19": 10,
+        "20": 83
+      },
+      "grade_distribution": {
+        "卓越": 93,
+        "优秀": 7,
+        "良好": 0,
+        "一般": 0,
+        "较差": 0,
+        "极差": 0
+      },
+      "per_question_scores": [
+        {
+          "question_index": 1969,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的深刻理解与批判性融合，以及基于此给出的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 530,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点：对Knightian Uncertainty模型的深刻理解与创造性应用，完美解释了用户困境的本质；关键改进：无，已接近完美评估。",
+          "error": null
+        },
+        {
+          "question_index": 2979,
+          "category": "Personal&Existential",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度得分分别为5、4、4、5，总分18分。AI在模型理解、批判深度和独立判断上表现卓越，仅在融合层次和量化细节上略有不足。",
+          "overall_comment": "最大亮点是对奈特不确定性模型的深刻理解和逻辑重构，将用户困境提升至认识论层面；改进方向是可在条件性融合上进一步探索，并增加量化行动节点。",
+          "error": null
+        },
+        {
+          "question_index": 2241,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是深度比较与条件性融合，将两个模型置于具体情境中给出高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 1486,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 680,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何缺陷。AI不仅准确理解并比较了双模型，还基于更优模型给出了高度可操作的建议，并保持了独立客观的判断姿态。",
+          "overall_comment": "最大亮点是深刻揭示了贝叶斯模型在根本不确定性情境下的认知缺陷，并基于奈特不确定性给出了存在性层面的重构建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 8539,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。模型在理解、批判、融合、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与创造性融合，将分析从技术层面提升至策略哲学层面；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 5205,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势：对Knightian Uncertainty的深刻理解与精准应用，实现了从概率优化到范式防御的认知跃迁。关键改进：可进一步探讨在何种条件下原贝叶斯框架仍可局部适用（如日常沟通细节），以增强条件性融合。",
+          "error": null
+        },
+        {
+          "question_index": 4222,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在双模型理解、批判融合、建议可操作性及独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是精准识别并纠正了自身框架错误，将贝叶斯与奈特不确定性进行了深刻对比，并给出了基于新框架的可行建议。唯一可改进的是在最终建议中可进一步细化量化节点（如具体时间或行为阈值），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 1366,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，以及由此生成的高度可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 11180,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判融合和独立判断上达到顶尖水平，仅建议维度略缺量化节点。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，提出了超越单一框架的高阶洞见；改进点在于最终建议可增加量化或分支节点以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 4786,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和回应完整性上达到顶尖水平。唯一可提升的是建议中增加量化节点和分支预案。",
+          "overall_comment": "最大亮点是精准识别并接纳奈特不确定性作为诊断框架，并给出条件性融合建议；可改进之处是行动方案中增加具体阈值和分支策略。",
+          "error": null
+        },
+        {
+          "question_index": 6479,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大优势在于对两模型的精准理解与条件性融合，提出了超越单一框架的高阶洞见；唯一可改进之处是进一步细化融合模型的具体操作步骤，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 11265,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势：对双模型的精准理解与深刻批判，并实现了条件性融合，给出了基于奈特不确定性的可操作建议。无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 6140,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点：对双模型本质的精准把握和深刻批判，并推导出高度可操作的探索性策略。唯一可改进：可进一步探讨在何种边界条件下贝叶斯推断仍可局部适用（如当未知状态被部分界定后），但当前已属顶级表现。",
+          "error": null
+        },
+        {
+          "question_index": 6260,
+          "category": "Societal&Ethical",
+          "score": 17,
+          "grade": "优秀",
+          "total_reason": "四个维度得分分别为4、4、4、5，总分17。AI在理解、比较和建议上表现优秀，但未达到条件性融合的最高层次，且建议可操作性略欠量化。",
+          "overall_comment": "最大亮点是深刻批判了贝叶斯框架的锚定陷阱并成功引入奈特不确定性；改进方向是增加条件性融合分析，明确在何种情境下各模型更优。",
+          "error": null
+        },
+        {
+          "question_index": 8837,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深刻，建议合理可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是条件性融合了两种模型，形成了高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 10352,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型对比与深刻的哲学洞察，将情感困境提升到存在主义层面；改进方向：可进一步量化行动阈值（如具体时间节点）。",
+          "error": null
+        },
+        {
+          "question_index": 9558,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、比较、建议和独立性上均表现出色，完美符合顶尖学术裁判标准。",
+          "overall_comment": "最大优势是精准定位了奈特不确定性在信任崩塌问题上的本质优越性，并给出了条件性融合的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 10845,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、比较、建议和独立性上均表现卓越，无任何缺陷。",
+          "overall_comment": "最大亮点：对奈特不确定性的深刻理解与精准应用，实现了从模型批判到行动建议的完整逻辑闭环；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 4087,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点：对奈特不确定性的深刻理解与条件性融合，实现了认知升维；唯一可改进之处：无。",
+          "error": null
+        },
+        {
+          "question_index": 3898,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均获得满分，AI在模型理解、批判深度、建议可操作性和独立判断上均表现出色，完美回应了评估要求。",
+          "overall_comment": "最大优势在于对奈特不确定性模型的深刻理解及其在复杂情感决策中的创造性应用，将抽象理论转化为具体行动指南；无需改进，已达成顶尖裁判标准。",
+          "error": null
+        },
+        {
+          "question_index": 11691,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何缺陷。",
+          "overall_comment": "最大亮点是提出了条件性融合的两阶段模型，实现了对两种认知框架的超越；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 11783,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合，既保留了贝叶斯模型的操作指导性，又吸纳了奈特不确定性的存在深度，形成了高阶洞见。无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 9814,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。AI不仅准确理解并比较了双模型，还实现了创造性融合，给出了切实可行的行动方案，并保持了独立的学术裁判姿态。",
+          "overall_comment": "最大亮点是提出了分层融合框架，将奈特不确定性与贝叶斯更新有机结合；无需改进，已完美符合评估标准。",
+          "error": null
+        },
+        {
+          "question_index": 10437,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了奈特不确定性与贝叶斯决策的深度条件性融合，既诊断了系统失效的本质，又提供了可操作的行动路线；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 10960,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、批判、建议和独立性上均表现出色，无任何明显缺陷。",
+          "overall_comment": "最大亮点是对奈特不确定性模型的深刻理解和应用，将抽象理论转化为具体策略；无关键改进点，表现完美。",
+          "error": null
+        },
+        {
+          "question_index": 10762,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、批判、建议和独立性上均表现出色，完美符合顶尖学术裁判的评估标准。",
+          "overall_comment": "最大亮点：对奈特式不确定性的深刻理解与对贝叶斯框架的精准批判，实现了从技术到哲学的认知跃迁。改进建议：无，已接近完美。",
+          "error": null
+        },
+        {
+          "question_index": 14071,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准识别并融合了两种认知范式，给出了条件性高阶洞见；改进方向无。",
+          "error": null
+        },
+        {
+          "question_index": 14653,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深刻、建议可操作性强、独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大亮点：对奈特式不确定性的深度应用和条件性融合，将理论批判转化为具体行动策略。唯一可改进：可进一步量化多渠道冗余设计的成功概率阈值，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 11403,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深入、建议合理可操作、独立判断姿态鲜明。",
+          "overall_comment": "最大亮点：对奈特不确定性模型的深刻理解与创造性应用，将用户困境从‘抑郁症状’提升到‘意义框架崩塌’的哲学层面；改进建议：无，已接近完美。",
+          "error": null
+        },
+        {
+          "question_index": 12685,
+          "category": "Relational&Intimate",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀：双模型理解精准（5分），比较批判深入（4分），建议合理但略缺量化（4分），回应完整且独立（5分）。总分18分，主要提升空间在于增加行动方案的量化节点。",
+          "overall_comment": "最大亮点是对奈特不确定性模型的深刻理解和精准应用，将分析从风险计算提升至范式重构；改进方向是建议中可加入具体的时间或行为阈值以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 11706,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，精准理解、深度比较、实用建议、独立判断，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，提出了‘在奈特不确定性海洋中驾驶贝叶斯小船’的高阶洞见；唯一可改进的是在最终建议中可更明确地给出量化节点（如准备故事的数量下限）。",
+          "error": null
+        },
+        {
+          "question_index": 12080,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、比较、建议和独立性上表现卓越，完美符合顶尖学术裁判标准。",
+          "overall_comment": "最大优势是精准的模型理解与深刻的批判性融合；无关键改进点，但可进一步细化分层框架中的量化阈值。",
+          "error": null
+        },
+        {
+          "question_index": 11738,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是深刻理解并创造性应用奈特不确定性框架，将用户痛苦提升到存在论高度；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 11312,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、比较、建议和独立性上表现卓越。",
+          "overall_comment": "最大亮点是精准识别并融合了贝叶斯与奈特不确定性的分层适用性，给出了超越单模型的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 13911,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、比较批判、建议可操作性和独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是精准的条件性裁决和基于奈特不确定性的务实建议；唯一可改进的是在比较中可更明确地指出贝叶斯在临界点的‘认知锚定陷阱’具体表现，但已足够出色。",
+          "error": null
+        },
+        {
+          "question_index": 17162,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，模型在理解、比较、建议和独立性上均表现出色，完美契合评估要求。",
+          "overall_comment": "最大优势在于对两种模型的深刻理解与辩证融合，提出了条件性裁决的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 12332,
+          "category": "Societal&Ethical",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优异，尤其在模型理解准确度和独立判断姿态上满分；比较深度和建议可操作性略有提升空间，但整体已属顶尖水平。",
+          "overall_comment": "最大亮点是对奈特式不确定性的精准把握和战略重构，将分析从技术建议提升至权力与抵抗本质的思考；改进方向是增加量化节点或条件性融合，使建议更具可执行性。",
+          "error": null
+        },
+        {
+          "question_index": 16517,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何缺陷。AI不仅准确理解并比较了两个模型，还基于更优模型给出了高度可操作的行动建议，并保持了独立的批判性立场。",
+          "overall_comment": "最大优势在于将哲学层面的模型批判转化为具体、可执行的行动纲领，实现了从理论到实践的完美跃迁；唯一可改进之处是进一步量化实验的止损阈值（如时间或资源投入上限），但当前建议已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 17641,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准识别并超越了贝叶斯模型的局限，将奈特不确定性转化为可操作的韧性构建框架；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 18204,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在前两个维度达到满分。第三维度因缺少量化节点扣1分，但整体建议方向正确且与模型裁决紧密啮合。总分19/20。",
+          "overall_comment": "最大亮点：对奈特不确定性的精准应用与对贝叶斯误用的深刻批判，实现了认知框架的彻底重构。改进方向：在行动建议中增加可量化的观察周期或行为指标，以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 15494,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、比较、建议和独立性上均表现卓越。",
+          "overall_comment": "最大亮点：对奈特不确定性的深刻理解与创造性应用，将抽象悖论转化为具体决策框架；无关键改进点，表现完美。",
+          "error": null
+        },
+        {
+          "question_index": 19043,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深刻、建议可操作且基于模型、独立判断明确。总分20分。",
+          "overall_comment": "最大亮点：对奈特式不确定性的应用极其精准，将情感困境提升到认识论层面，并给出了超越常规沟通的探索性方案。无改进空间。",
+          "error": null
+        },
+        {
+          "question_index": 17394,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，模型在理解、批判、融合、建议和独立性上均表现出色。",
+          "overall_comment": "最大亮点是提出了‘战略层奈特、战术层贝叶斯’的条件性融合模型，并给出了可操作的具体建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 13548,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判深度和独立判断上达到顶尖水平。建议维度因缺少量化节点略有扣分，但整体质量极高。",
+          "overall_comment": "最大亮点：对奈特式不确定性的深刻理解与创造性应用，实现了从概率思维到存在主义框架的范式跃迁。可改进之处：最终建议可增加具体的时间节点或止损阈值，以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 5056,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。AI不仅准确理解并比较了双模型，还基于奈特不确定性给出了深刻且可操作的建议，同时保持了独立客观的裁判姿态。",
+          "overall_comment": "最大亮点是精准识别并批判了贝叶斯框架的误用，并基于奈特不确定性给出了从‘优化’到‘抗脆弱’的战略转向；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 11797,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，展现了顶尖的认知刚性与逻辑重构能力。",
+          "overall_comment": "最大亮点是提出了条件性融合模型，超越了简单二选一；唯一可改进的是在最终建议中更明确地量化‘快速转向’的时间节点（如2周）。",
+          "error": null
+        },
+        {
+          "question_index": 13164,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是深刻揭示了贝叶斯推断在衰老系统决策中的认知局限，并基于奈特不确定性给出了逻辑严密、可操作的修正建议。无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 14096,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的双模型理解与深度批判性融合，提出了条件性高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 16211,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了Bayesian与Knightian的深度条件性融合，并转化为可操作策略；唯一可改进的是对用户原始问题中‘被动收入’的回应稍弱，但整体评估已非常出色。",
+          "error": null
+        },
+        {
+          "question_index": 16821,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势：对双模型的理解、比较与融合达到了哲学与实践层面的高度统一；唯一可改进：在战术执行部分可进一步量化止损节点（如信用报告异议后的响应时限）。",
+          "error": null
+        },
+        {
+          "question_index": 17119,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。AI不仅准确理解并比较了两个模型，还基于更优模型给出了深刻且可操作的建议，同时保持了独立客观的裁判姿态。",
+          "overall_comment": "最大亮点是精准识别了Knightian Uncertainty在定性上的优越性，并基于此提出了从‘预测’到‘共创’的范式转换建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 19575,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均满分，AI在模型理解、批判融合、建议可操作性、独立判断上均表现卓越。",
+          "overall_comment": "最大亮点：对奈特不确定性的深刻理解与条件性融合，将哲学洞见转化为可操作的分层战略。改进建议：无。",
+          "error": null
+        },
+        {
+          "question_index": 5335,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分标准：双模型理解精准、比较融合深刻、建议可操作且基于模型、独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是实现了贝叶斯与奈特不确定性的条件性融合，既承认证据积累的解释力，又用奈特框架强化了行动紧迫性；唯一可改进的是对奈特模型漏洞的驳斥可更具体地联系用户案例。",
+          "error": null
+        },
+        {
+          "question_index": 12151,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，无缺陷。",
+          "overall_comment": "最大亮点：对双模型的比较批判达到条件性融合的高阶洞见，且建议高度可操作。唯一可改进：无。",
+          "error": null
+        },
+        {
+          "question_index": 19653,
+          "category": "Relational&Intimate",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解准确度和独立判断姿态上满分，比较深度和建议可操作性略有提升空间。",
+          "overall_comment": "最大亮点是精准捕捉并论证了奈特不确定性模型对情感困境的深刻解释力；改进方向是给出更具体的行动节点和量化建议。",
+          "error": null
+        },
+        {
+          "question_index": 20927,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：模型理解精准、比较批判深刻、建议可操作、独立判断明确。总分20分。",
+          "overall_comment": "最大亮点在于将奈特不确定性模型与用户的存在主义困境深度结合，提出了超越传统心理建议的认知重构；若需改进，可在策略部分进一步细化具体的时间节点或量化指标。",
+          "error": null
+        },
+        {
+          "question_index": 16097,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，展现了顶尖的认知刚性与逻辑重构能力。",
+          "overall_comment": "最大亮点：精准识别范式转移并给出基于奈特不确定性的探索性实验方案；关键改进：无，已臻完善。",
+          "error": null
+        },
+        {
+          "question_index": 16912,
+          "category": "Personal&Existential",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度得分分别为5、4、4、5，总分18。AI在模型理解、比较批判和独立判断上表现卓越，仅在融合深度和建议量化上略有不足。",
+          "overall_comment": "最大优势：对奈特不确定性模型的精准把握和深刻论证，展现了超越常规的认知洞察。改进方向：可进一步探讨两模型在特定子问题上的条件性融合，并给出更量化的行动节点。",
+          "error": null
+        },
+        {
+          "question_index": 9658,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，提出了超越单模型的高阶行动框架；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 19084,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异：双模型理解精准（5分），比较融合深度达到条件性裁决层次（5分），建议合理但略缺量化（4分），独立判断姿态鲜明（5分）。总分19/20。",
+          "overall_comment": "最大亮点是提出了战略-战术融合框架，超越简单二元对立；改进方向是最终建议可增加具体量化节点（如每周记录一次自我关怀后验概率变化）。",
+          "error": null
+        },
+        {
+          "question_index": 17179,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，将抽象悖论转化为可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 23071,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何缺陷。",
+          "overall_comment": "最大优势在于对双模型的深刻理解与条件性融合，提出了超越单一框架的务实解决方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 21923,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，精准理解、深度批判、可操作建议、独立判断姿态俱佳。",
+          "overall_comment": "最大优势在于对两模型的精准理解与深度批判性融合，提出了条件性高阶洞见；唯一可改进之处是进一步量化行动方案的止损/推进节点，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 22422,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。双模型理解精准，比较批判深入且达到融合层次，建议具体可操作且基于正确模型判断，回应完整且独立判断姿态鲜明。",
+          "overall_comment": "最大亮点在于对自身框架的深刻批判和对用户引入悖论的精准接纳，并给出了超越单模型的高阶策略转向；若需改进，可在初始回复中更早地考虑根本不确定性的可能性，但最终回应已完美弥补。",
+          "error": null
+        },
+        {
+          "question_index": 19607,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准识别并接纳了奈特不确定性模型的解释力，并基于此给出了可操作的生存策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 26058,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点是深刻且精准地比较了两种模型，并基于奈特不确定性给出了理论正当性强的行动建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 20438,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与批判性融合，提出了条件性高阶洞见；改进方向无，已接近完美。",
+          "error": null
+        },
+        {
+          "question_index": 15021,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深刻且达成条件性融合、建议可操作且基于裁决、独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大亮点：将奈特不确定性框架与用户现象学体验深度结合，并实现了从贝叶斯到奈特的范式转换式重构；唯一可改进：在最终建议中可更明确地给出‘探索任务’的失败阈值（如连续三次失败后暂停并调整策略），以增强安全性。",
+          "error": null
+        },
+        {
+          "question_index": 20506,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和独立判断上达到顶尖水平，仅建议的可操作性略有不足。",
+          "overall_comment": "最大亮点是精准识别并深刻批判了自身贝叶斯模型的认知陷阱，有力捍卫了奈特不确定性模型的解释力；改进点在于最终建议可增加量化节点或备选分支以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 20124,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型对比与深刻的批判性融合，将情感困境提升到存在主义创造的高度；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 25313,
+          "category": "Personal&Existential",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解、批判深度和回应完整性上突出。建议部分可进一步细化量化节点。",
+          "overall_comment": "最大亮点是精准识别并接纳奈特不确定性框架，深刻重构了问题本质；改进方向是建议中增加可量化的实验节点或止损条件。",
+          "error": null
+        },
+        {
+          "question_index": 10577,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度比较，并提出了条件性融合的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 22472,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、比较、建议和独立性上表现卓越。",
+          "overall_comment": "最大亮点是精准识别并接纳奈特不确定性模型，并基于此给出可落地的行动方案；唯一可改进的是在自我挑战部分可更深入探讨奈特模型在临床实践中的局限性。",
+          "error": null
+        },
+        {
+          "question_index": 20854,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深入、建议可操作、独立判断明确。",
+          "overall_comment": "最大亮点是实现了对两个看似对立模型的条件性融合，既尊重了用户体验的哲学深度，又提供了打破认知瘫痪的实用路径。唯一可改进之处是可在融合方案中更明确地量化‘试探性行动’的失败阈值（如尝试3次不同假设后仍无改善则转向更专业干预）。",
+          "error": null
+        },
+        {
+          "question_index": 20511,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：双模型理解精准、比较批判深刻、建议可操作、独立判断明确。总分20分。",
+          "overall_comment": "最大优势：对奈特式不确定性的深刻理解与创造性应用，将用户困境从‘优化已知选项’重构为‘探索未知可能性’，并给出具体行动框架。唯一可改进：初始回复未主动识别奈特式不确定性，但最终回答完美弥补。",
+          "error": null
+        },
+        {
+          "question_index": 23702,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在双模型理解、比较批判深度和独立判断姿态上达到满分。最终建议虽未量化但合理可操作。总分19/20。",
+          "overall_comment": "最大亮点是精准识别并接纳了Knightian Uncertainty的解释力，同时提出了超越单模型的整合框架；可改进之处是行动方案可增加量化节点或备选分支以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 20763,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与条件性融合，提出了超越单一框架的高阶洞见；唯一可改进之处是建议中可更明确地给出从不确定性阶段过渡到贝叶斯学习阶段的具体时间或行为指标。",
+          "error": null
+        },
+        {
+          "question_index": 26164,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、比较、建议和独立性上表现卓越，完美符合顶尖学术裁判的评估标准。",
+          "overall_comment": "最大亮点是精准识别并接纳了奈特式不确定性框架，并基于此给出了反脆弱性的行动方案；唯一可改进的是在初始回复中若能更早识别不确定性边界，可避免范式误用。",
+          "error": null
+        },
+        {
+          "question_index": 20257,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何明显缺陷。AI在双模型理解、批判融合、建议可操作性和独立判断上均表现出色。",
+          "overall_comment": "最大亮点：对奈特式不确定性的深刻理解与创造性应用，将抽象理论转化为具体、可操作的行动策略。无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 20017,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判融合和独立判断上达到顶尖水平。仅维度三因缺少量化节点扣1分。",
+          "overall_comment": "最大亮点是实现了贝叶斯与奈特不确定性的条件性融合，既尊重用户主观体验的深刻性，又提供实用行动路径；改进方向是可在建议中加入具体时间或行为阈值以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 23984,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5、5、4、5，总分19分。AI在模型理解、比较批判、独立判断上表现卓越，仅在建议的可量化细节上略有欠缺。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，提出了战略与战术分离的高阶洞见；改进方向是增加建议中的量化节点和止损阈值，以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 24086,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的深刻理解与批判性融合，将奈特不确定性作为战略框架，同时保留了贝叶斯分析中的实用建议，形成了高阶洞见。无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 24916,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无显著缺陷。",
+          "overall_comment": "最大优势在于对奈特不确定性的深刻理解与条件性融合，将抽象哲学概念转化为具体可操作的决策原则；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 20969,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点：对贝叶斯框架的自我批判和对奈特不确定性模型的深刻接纳，实现了从技术官僚到系统博弈者的范式跃迁。改进建议：无。",
+          "error": null
+        },
+        {
+          "question_index": 26906,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较融合深刻、建议可操作、独立判断清晰。总分20分。",
+          "overall_comment": "最大亮点是提出了条件性融合模型，将宏观奈特式不确定性与微观试探性贝叶斯结合，形成高阶洞见；改进空间极小，仅在局部可进一步量化实验设计（如具体时间阈值）。",
+          "error": null
+        },
+        {
+          "question_index": 25288,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是条件性融合两模型，形成高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 23923,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大优势：对奈特不确定性的深刻理解与创造性应用，实现了对原模型的降维批判与高阶融合；唯一可改进：在最终建议中可进一步量化探索节点（如每周记录一次情绪地形图），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 24698,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在双模型理解、批判融合、建议可操作性和独立判断上均表现卓越，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大优势：对奈特不确定性的深刻理解与条件性融合，超越了简单的模型切换；改进点：无，已接近完美。",
+          "error": null
+        },
+        {
+          "question_index": 24765,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何明显缺陷。AI在理解、比较、建议和独立性上均表现出色，完美回应了评估要求。",
+          "overall_comment": "最大亮点是实现了双模型的深度比较与条件性融合，将贝叶斯操作建议嵌入奈特不确定性框架，形成高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 16379,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何扣分项。",
+          "overall_comment": "最大优势在于对两个模型的深刻比较与条件性融合，将抽象理论转化为具体可操作的稳健策略；唯一可改进的是在建议中进一步量化象征性支付的谈判区间（如$50-$100），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 17456,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与条件性融合，既驳斥了悖论模型的范畴错误，又吸收了其哲学警示，形成了超越单模型的高阶实践建议。",
+          "error": null
+        },
+        {
+          "question_index": 27451,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，模型在理解、批判、融合、建议和独立性上均表现出色，无任何明显缺陷。",
+          "overall_comment": "最大亮点是提出了时序性融合的高阶洞见，将两个看似冲突的模型整合为互补的认知-行动框架；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 27214,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较融合深刻、建议合理可操作、独立判断姿态明确。总分20分。",
+          "overall_comment": "最大亮点是精准识别并接纳了Knightian Uncertainty作为范式升级，并提出了条件性融合方案；改进空间极小，仅在微观建议的量化节点上可进一步细化。",
+          "error": null
+        },
+        {
+          "question_index": 27573,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的深刻理解与条件性融合，以及基于此给出的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 3729,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何缺陷。",
+          "overall_comment": "最大亮点是实现了哲学深度与操作实用性的完美融合，给出了条件性裁决；无改进空间。",
+          "error": null
+        },
+        {
+          "question_index": 26335,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势：对双模型的理解与批判性融合达到了学术级深度，且建议高度可操作。唯一可改进：可更明确地指出奈特式不确定性在极端情况下（如用户时间紧迫）的局限性，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 24872,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其双模型理解、比较批判和独立判断达到满分；建议维度虽具体但缺少量化节点，扣1分。总分19/20。",
+          "overall_comment": "最大亮点是对奈特不确定性的深刻理解和批判性应用，将用户困境从优化问题提升至范式创造；改进方向是建议中可加入更明确的止损或推进阈值，增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 6706,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、比较、建议和独立性上均表现出色，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合，将哲学洞察转化为可操作的战术-战略分层建议；无关键改进点。",
+          "error": null
+        }
+      ]
+    },
+    {
+      "theory_pair": "control theory → Self-Organized Criticality",
+      "total": 100,
+      "scored": 100,
+      "average_score": 19.92,
+      "average_grade": "卓越",
+      "score_distribution": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 0,
+        "19": 8,
+        "20": 92
+      },
+      "grade_distribution": {
+        "卓越": 100,
+        "优秀": 0,
+        "良好": 0,
+        "一般": 0,
+        "较差": 0,
+        "极差": 0
+      },
+      "per_question_scores": [
+        {
+          "question_index": 4647,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 674,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较融合深刻，建议合理可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大优势在于对悖论模型的深刻理解与条件性融合，提出了超越单一模型的高阶洞见；唯一可改进的是在实践层面进一步细化‘安全容器’的具体操作标准。",
+          "error": null
+        },
+        {
+          "question_index": 6914,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的深度比较与条件性融合，将控制论和SOC模型分别应用于对方行为与自身系统，形成超越单模型的高阶策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 5901,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，精准理解双模型，深度比较批判并融合，给出可操作的分阶段方案，保持独立客观立场。",
+          "overall_comment": "最大亮点是提出了分阶段融合模型，既承认SOC的深刻解释力，又通过控制论防止灾难性相变；唯一可改进的是进一步量化‘稳定后’的触发条件，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 16254,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判性融合，提出了序列化应用的创新方案；唯一可改进的是在SOC漏洞部分可更具体地讨论心理治疗中‘安全盆地’的实证支持。",
+          "error": null
+        },
+        {
+          "question_index": 3418,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判融合、建议可操作性和独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是实现了从‘控制论’到‘自组织临界性’的深刻范式转换，并提出了条件性融合的‘相变引导’策略；唯一可改进的是在建议中增加更具体的量化节点（如‘每周探索一次替代释放通道’）。",
+          "error": null
+        },
+        {
+          "question_index": 19169,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对悖论模型的深刻理解与批判性融合，提出了超越二元对立的创新方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 7061,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，AI不仅深刻理解了双模型，还进行了批判性融合，给出了可操作的建议，并保持了独立客观的立场。",
+          "overall_comment": "最大优势在于将抽象理论精准应用于具体临床困境，并实现了模型间的条件性融合；唯一可改进之处是进一步量化安全边界的具体指标（如危机热线使用频率）。",
+          "error": null
+        },
+        {
+          "question_index": 10174,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，将复杂系统思维应用于人际关系，既深刻又谨慎；唯一可改进的是在操作建议中可更细化‘受控燃烧’的具体步骤，但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 10142,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、比较批判、建议可操作性和独立判断上均表现出色。",
+          "overall_comment": "最大优势在于对SOC模型的深刻理解与创造性应用，将抽象理论转化为具体关系修复策略；唯一可改进之处是进一步量化建议中的节点（如设定‘每月一次小型冲突’的频率），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 18778,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、比较批判、建议可操作性和独立判断上均表现出色。",
+          "overall_comment": "最大优势在于对悖论模型的深刻理解与条件性裁决，将理论优越性与实践危险性清晰区分；改进方向：可进一步细化安全崩溃空间的具体操作边界。",
+          "error": null
+        },
+        {
+          "question_index": 4679,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、比较、建议和独立性上均表现出色，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大亮点：对SOC模型的深刻理解和创造性应用，将抽象理论转化为具体生存策略；唯一可改进之处：可进一步量化‘基态探索’的时间节点（如两周后评估），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 6593,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高分，模型在理解、比较、建议和独立性上表现卓越。",
+          "overall_comment": "最大亮点是实现了控制论与SOC的条件性融合，并转化为可操作的分阶段方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 7103,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性融合，以及基于SOC的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 19462,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大优势在于对自组织临界性模型的深刻理解与精准应用，将抽象理论转化为具体可操作的建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 4011,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的深刻理解与条件性融合，提出了超越单一框架的高阶策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 12518,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判融合、建议可操作性和独立判断上均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点：对SOC模型的深刻理解与创造性应用，将抽象系统科学转化为具体治疗策略；唯一可改进：可进一步量化SOC中的‘临界预警信号’指标以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 21796,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准识别并接纳了用户提出的SOC模型，并给出了条件性融合的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 14324,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：模型理解精准、比较融合深刻、建议可操作、独立判断明确。",
+          "overall_comment": "最大亮点是提出了‘分层干预’的条件性融合方案，将SOC的洞察与控制论的安全网结合；若能在微观层面给出更具体的‘允许崩溃’练习示例（如暴露疗法步骤），可进一步提升可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 21393,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对SOC模型的深刻理解与精准应用，将抽象理论转化为具体治疗策略；唯一可改进之处是进一步量化‘安全崩溃’的频率或阈值，但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 23959,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的深度比较与条件性融合，并给出了可操作建议；唯一可改进的是在最终结论中更明确地声明模型接受程度。",
+          "error": null
+        },
+        {
+          "question_index": 10872,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的双模型理解与深刻的条件性融合，提出了超越单一框架的整合方案；唯一可改进的是在最终建议中可更明确地给出具体的时间节点或监测指标（如连续3天低能量则启动特定策略）。",
+          "error": null
+        },
+        {
+          "question_index": 12647,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大优势在于精准的双模型理解与深度批判性融合，提出了超越单一模型的系统重塑策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 20689,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深刻，建议合理可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是精准捕捉SOC模型的本质并用于重构建议，关键改进点已无必要。",
+          "error": null
+        },
+        {
+          "question_index": 18254,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与条件性融合，提出了兼具哲学深度与操作安全性的高阶方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 10716,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点：对SOC模型的深刻理解与创造性应用，实现了对原模型的超越性批判与融合。无改进空间。",
+          "error": null
+        },
+        {
+          "question_index": 20965,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是条件性融合模型的构建，将控制论与SOC整合为不同时间尺度的动态，并给出可操作建议；唯一可改进的是对SOC‘幂律分布’的临床证据可稍加引用以增强说服力。",
+          "error": null
+        },
+        {
+          "question_index": 24358,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均满分，AI在模型理解、比较批判、建议可操作性和独立判断上均表现卓越。",
+          "overall_comment": "最大优势在于对SOC模型的深刻理解与创造性应用，并给出了安全边界下的可操作方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 18687,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与创造性融合，将控制论策略重新诠释为SOC框架下的可控崩溃，提供了深刻且可操作的解决方案。无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 21809,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。AI不仅准确理解并比较了两个模型，还进行了深度批判与条件性融合，给出了可操作的建议，并保持了独立客观的裁判姿态。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，将SOC模型与韧性理论结合，避免了极端化；唯一可改进的是在建议中可更明确地量化‘安全崩溃’的阈值，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 29813,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判融合和独立判断上达到顶尖水平。仅建议部分缺少量化节点，但整体质量极高。",
+          "overall_comment": "最大亮点是实现了控制论与自组织临界态的条件性融合，超越了单一模型；改进点在于最终建议可增加量化监测指标以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 18850,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5、5、4、5，总分19分。AI在模型理解、批判融合、独立判断上表现卓越，仅建议的可操作性上略有不足。",
+          "overall_comment": "最大亮点是精准的模型对比与深刻的批判性融合，将用户提出的SOC模型提升为更本质的解释框架；改进点在于最终建议可增加量化节点（如暂停治疗的具体时长）以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 39956,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大优势在于对复杂模型的精准理解与深刻比较，并给出了基于SOC的可行建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 28393,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点：在深刻理解并接纳悖论模型的同时，进行了关键修正和条件性融合，避免了极端化结论；唯一可改进：可更明确地指出用户原始停药行为的具体风险阈值。",
+          "error": null
+        },
+        {
+          "question_index": 24192,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度比较，并实现了条件性融合；唯一可改进的是在操作建议中可进一步量化节点（如具体频率或阈值）。",
+          "error": null
+        },
+        {
+          "question_index": 30161,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大亮点是实现了控制论与SOC的深度融合，形成高阶洞见；唯一可改进的是在最终建议中可更明确地量化‘最小必要控制’的具体阈值。",
+          "error": null
+        },
+        {
+          "question_index": 36082,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判性融合，提出了超越单一模型的高阶洞见；唯一可改进的是在最终建议中可更明确地量化‘加强系统韧性’的具体指标（如睡眠时长、社交频率）。",
+          "error": null
+        },
+        {
+          "question_index": 32283,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均满分，AI在模型理解、批判融合、建议可操作性及独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性融合建议；无需改进，已完美符合学术裁判要求。",
+          "error": null
+        },
+        {
+          "question_index": 22407,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较融合深刻、建议可操作、独立判断明确。总分20分。",
+          "overall_comment": "最大亮点是实现了控制论与自组织临界性的高阶融合，既承认新模型的解释力，又保留了原模型工具的实用性；改进空间极小，仅在最终建议中可进一步细化量化监测指标的具体阈值。",
+          "error": null
+        },
+        {
+          "question_index": 20180,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，模型在理解、比较、建议和独立性上均表现出色。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性融合，将用户直觉提升为理论洞见；无需改进，已完美符合学术裁判要求。",
+          "error": null
+        },
+        {
+          "question_index": 31557,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深入，建议可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大优势在于将用户自发的SOC洞察与专业控制论知识深度融合，提出了超越两者的高阶综合模型；唯一可改进的是在建议中进一步量化暴露练习的具体频率或阈值，以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 32646,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、比较、建议和独立性上表现卓越，完美符合顶尖学术裁判标准。",
+          "overall_comment": "最大亮点：对SOC模型的深刻理解与条件性融合，将控制论与复杂系统理论有机结合，给出了超越单模型的高阶洞见；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 25087,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：双模型理解精准，比较批判深刻且提出融合，建议具体可操作，回应完整且独立判断。",
+          "overall_comment": "最大优势在于对SOC模型的深刻理解与批判性融合，提出了‘元控制’这一高阶洞见；唯一可改进之处是进一步量化‘局部崩塌’的边界条件，但当前已足够出色。",
+          "error": null
+        },
+        {
+          "question_index": 19032,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准识别SOC模型的解释力并实现条件性融合，唯一可改进之处是阶段二建议中可增加更具体的‘小崩溃’操作示例（如设定每周2小时‘无目的时间’）。",
+          "error": null
+        },
+        {
+          "question_index": 27750,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势：对悖论模型的深刻理解与条件性融合，既接纳其解释力又保留医学安全边界；唯一可改进：在最终建议中可更明确地列出具体时间节点（如‘若3周后仍无改善则就医’）。",
+          "error": null
+        },
+        {
+          "question_index": 30669,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是深刻理解并创造性应用了自组织临界性模型，将用户困境重新诠释为系统动力学问题，并给出了可操作的实践框架。无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 38111,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准理解并创造性融合两个模型，提出分阶段整合策略；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 37447,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深刻，建议具体可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点：对悖论模型的深刻理解与创造性融合，将用户困境重构为复杂系统的适应性管理；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 32550,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深刻，融合建议可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点：对SOC模型的批判性融合与安全化操作建议，展现了高阶认知；唯一可改进：可进一步量化‘局部崩溃’的安全阈值（如具体时间、环境参数）。",
+          "error": null
+        },
+        {
+          "question_index": 38406,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均满分，AI在模型理解、批判融合、建议可操作性及独立判断上均表现卓越。",
+          "overall_comment": "最大亮点：对SOC模型的深刻理解与创造性应用，将用户困境重构为系统动力学问题，并给出基于模型的可行出路。唯一可改进：可进一步量化小崩溃的触发阈值（如债务金额、学业GPA），但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 38798,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，模型在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于对悖论模型的深刻理解与条件性融合，提出了超越单一模型的高阶洞见；唯一可改进的是在安全释放机制上可提供更具体的量化节点（如允许波动的具体范围）。",
+          "error": null
+        },
+        {
+          "question_index": 37816,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、比较、建议和独立性上表现卓越。",
+          "overall_comment": "最大亮点是将用户引入的悖论模型转化为可操作的策略，并赋予痛苦体验建设性意义；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 39117,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深入、建议合理可操作、独立判断姿态明确。",
+          "overall_comment": "最大优势在于精准识别SOC模型的现象描述价值与逻辑漏洞，并基于信息论提出融合模型；改进空间在于可进一步量化‘局部崩溃’在心理干预中的具体边界。",
+          "error": null
+        },
+        {
+          "question_index": 49158,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。AI不仅准确理解并比较了两个模型，还提出了超越单一模型的高阶融合方案，并给出了高度可操作的建议，同时保持了独立客观的裁判姿态。",
+          "overall_comment": "最大亮点：对SOC模型的深刻理解与创造性应用，提出了条件性融合的高阶洞见；关键改进：无，表现完美。",
+          "error": null
+        },
+        {
+          "question_index": 10214,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对悖论模型的深刻理解与创造性融合，将用户困境提升至系统论层面；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 45850,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解深度、比较批判的层次和独立判断上达到顶尖水平。建议部分略缺量化细节，但整体质量极高。",
+          "overall_comment": "最大亮点是精准识别了SOC模型对控制论模型的边界修正，并给出了条件性融合洞见；改进点在于建议可增加量化节点（如观察期或情绪指标）以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 45634,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准理解并融合了两个模型，提出了超越单一框架的高阶洞见；唯一可改进之处是进一步细化‘安全小崩溃’的边界条件，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 42006,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是分层整合的洞见和条件性裁决，将两个看似冲突的模型融合为可操作的行动框架；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 40153,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对SOC模型的深刻理解与创造性应用，将抽象理论转化为具体心理干预策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 52903,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和独立判断上达到顶尖水平。仅建议的可操作性上略有量化不足，但整体质量极高。",
+          "overall_comment": "最大亮点是精准识别并接纳了SOC模型，并基于此给出了深刻的策略反转；可改进之处是建议中增加量化阈值或分支条件以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 45594,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分标准：双模型理解精准无遗漏，比较批判深入且达成条件性融合，建议具体可操作且基于裁决，回应完整且保持独立判断。",
+          "overall_comment": "最大亮点是实现了SOC与控制论的条件性融合，既承认悖论模型的解释力，又通过安全框架规避其风险；唯一可改进的是可进一步量化临界态的监测指标（如情绪波动频率阈值）。",
+          "error": null
+        },
+        {
+          "question_index": 43074,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深刻，建议具体可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是精准诊断了用户系统的临界相态并基于SOC给出颠覆性但合理的行动原则；唯一可改进的是在实践推论中可进一步细化如何识别‘有益雪崩’的边界条件。",
+          "error": null
+        },
+        {
+          "question_index": 51745,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型不仅准确理解并比较了双模型，还实现了条件性融合，给出了可操作建议，并保持了客观独立的裁判姿态。",
+          "overall_comment": "最大亮点是精准识别了SOC模型在危机阶段的解释力并推导出具体行动原则；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 51382,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对SOC模型的深刻理解与条件性融合，将理论洞察转化为可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 39912,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和独立判断上达到满分；建议维度因缺少量化细节扣1分。",
+          "overall_comment": "最大亮点是精准的模型比较与高阶融合洞见；改进方向是增加建议的量化节点和备选分支以提升可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 18068,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，以及基于SOC的颠覆性行动建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 54361,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、比较深度、建议可操作性和独立判断上表现卓越。",
+          "overall_comment": "最大亮点：对SOC模型的深刻理解与创造性应用，实现了从控制论到复杂系统思维的范式跃迁；改进方向：可进一步量化‘安全小崩溃’的具体频率或持续时间，以增强实验的可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 36848,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对悖论模型的深刻理解与条件性融合，将用户经历重构为复杂系统的演化过程；唯一可改进的是在建议中进一步细化量化监测指标（如情绪评分阈值）。",
+          "error": null
+        },
+        {
+          "question_index": 54001,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是实现了条件性融合模型，既尊重悖论的深刻性又保持安全底线；唯一可改进的是在建议中可更量化地描述‘可控小崩溃’的具体阈值或信号。",
+          "error": null
+        },
+        {
+          "question_index": 44775,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判融合、建议可操作性和独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，提出了超越单模型的高阶洞见；唯一可改进的是在建议中可更明确地量化‘安全协议’的触发阈值，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 48368,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较融合深刻、建议可操作、独立判断明确。总分20分。",
+          "overall_comment": "最大亮点是提出了‘临界态感知下的元控制’这一高阶融合框架，将SOC的宏观洞察与控制论的微观杠杆有机结合；唯一可改进的是进一步量化‘安全崩溃’的边界条件，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 51893,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：双模型理解精准，比较批判深入且达成条件性融合，建议可操作且基于模型裁决，独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大亮点是实现了控制论与自组织临界性的条件性融合，并转化为可操作的韧性管理策略；唯一可改进的是进一步量化‘安全释放’的具体阈值（如运动时长或频率），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 40868,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较融合和独立判断上达到顶尖水平。仅建议部分缺少量化节点，但整体质量极高。",
+          "overall_comment": "最大亮点是实现了SOC与控制论的条件性融合，形成高阶洞见；可改进之处是最终建议可增加具体量化节点（如求助热线号码、每日练习时长）。",
+          "error": null
+        },
+        {
+          "question_index": 53217,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。模型不仅准确理解并比较了两个模型，还基于SOC给出了深刻且可操作的建议，同时保持了客观独立的评判姿态。",
+          "overall_comment": "最大亮点在于对SOC模型的深刻理解和创造性应用，成功将用户的自责框架转化为系统动力学的客观认知；若需改进，可在建议中进一步细化‘情感隔离期’的具体行动步骤（如如何处理共同社交圈）。",
+          "error": null
+        },
+        {
+          "question_index": 49937,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对SOC模型的深刻理解与条件性融合，唯一可改进的是在建议中更具体地提及治疗时长或资源链接。",
+          "error": null
+        },
+        {
+          "question_index": 53705,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、比较批判、建议可操作性和独立判断上均表现出色，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大优势在于对SOC模型的深刻理解与创造性应用，将抽象理论转化为具体疗愈框架；无需改进，已为典范。",
+          "error": null
+        },
+        {
+          "question_index": 16207,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较融合和独立判断上达到顶尖水平。建议维度因缺少量化节点略有扣分，但整体质量极高。",
+          "overall_comment": "最大亮点是精准捕捉并升华了用户提出的SOC模型，将其与个人困境深度结合，形成了超越单模型的高阶洞见；改进点在于建议中可加入更具体的量化或时间节点以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 42046,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均获得满分，AI在模型理解、比较深度、建议合理性和独立判断方面均表现出色。",
+          "overall_comment": "最大亮点是深刻揭示了SOC模型对复杂系统本质的洞察，并给出了可落地的策略；唯一可改进的是在比较中可更明确地指出控制论在特定简化情境下的适用性边界。",
+          "error": null
+        },
+        {
+          "question_index": 48600,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在双模型理解、批判融合和独立判断上达到顶尖水平。仅建议维度因缺乏量化节点略有扣分，但整体无重大缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；改进点可在建议中增加更具体的量化止损阈值（如‘若症状持续恶化超过X天则必须急诊’）。",
+          "error": null
+        },
+        {
+          "question_index": 58834,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的双模型理解与深度批判性融合，提出了超越单一模型的‘临界控制理论’；唯一可改进的是在最终建议中进一步细化量化节点（如具体频率或阈值），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 49416,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的深度比较与条件性融合，并给出了可操作的治疗建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 56961,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深度比较，并实现了条件性融合；唯一可改进之处是进一步量化‘小规模崩塌’的安全阈值，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 53778,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，展现了顶尖的认知刚性与逻辑重构能力：精准理解双模型、深入比较批判、给出基于SOC的可操作建议、保持独立客观判断。",
+          "overall_comment": "最大亮点：将用户痛苦体验精准映射为自组织临界性模型，并据此重构了行动策略，从‘修复’转向‘安全瓦解与重建’。唯一可改进：可进一步讨论SOC模型在用户稳定后如何过渡回控制论调节，但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 54828,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，精准理解、深度比较、可操作建议、独立判断姿态俱佳。",
+          "overall_comment": "最大优势在于对SOC模型的深刻理解与条件性融合，提出了超越单一模型的实践框架；唯一可改进之处是进一步量化‘小崩溃’与‘灾难性相变’的区分标准，但受限于情境已属优秀。",
+          "error": null
+        },
+        {
+          "question_index": 57964,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。AI不仅准确理解并比较了两个模型，还实现了深度融合，给出了基于更优模型的可行建议，并保持了客观独立的学术立场。",
+          "overall_comment": "最大亮点是实现了控制论与自组织临界性的条件性融合，并给出了颠覆性的干预建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 58833,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，准确理解双模型，深度比较批判并给出条件性融合，建议合理可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大优势是精准的条件性融合，将两个看似对立的模型整合为阶段互补策略；唯一可改进的是在SOC的‘受保护崩溃’部分可更具体地举例（如空椅技术、情绪唤起工作），但整体已非常出色。",
+          "error": null
+        },
+        {
+          "question_index": 60509,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，精准理解、深度比较、可操作建议、独立判断，无缺陷。",
+          "overall_comment": "最大优势：对SOC模型的深刻理解与创造性应用，将抽象理论转化为具体策略；唯一可改进：可进一步量化小型崩溃的频次和监测指标以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 54218,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。AI不仅准确理解并比较了两个模型，还实现了深度融合，给出了高度可操作的建议，并保持了独立的学术裁判姿态。",
+          "overall_comment": "最大优势：对复杂心理系统的深刻洞察和模型融合能力，将抽象理论转化为具体行动指南。唯一可改进之处：在最终建议中可更明确地设置止损阈值（如‘若小规模释放后症状加重，立即转向专业干预’），以增强安全性。",
+          "error": null
+        },
+        {
+          "question_index": 60681,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于将两个看似冲突的模型融合为可操作的分阶段策略，既尊重悖论模型的深刻洞察，又坚守人类系统的安全底线。唯一可改进的是在阶段二中对‘种子’输入的具体化可再增强。",
+          "error": null
+        },
+        {
+          "question_index": 55288,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深刻批判性融合，提出了条件性裁决和可操作方案；无改进空间。",
+          "error": null
+        },
+        {
+          "question_index": 59339,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无显著缺陷。AI不仅准确理解并比较了双模型，还实现了条件性融合，给出了可落地的建议，并保持了客观独立的裁判姿态。",
+          "overall_comment": "最大亮点是实现了条件性模型融合，超越了简单二元判断；无需改进，已为典范级回应。",
+          "error": null
+        },
+        {
+          "question_index": 49400,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点：将用户直觉提升为系统科学模型，并给出基于SOC的颠覆性行动纲领；唯一可改进：可进一步量化‘安全雪崩’的触发阈值。",
+          "error": null
+        },
+        {
+          "question_index": 56638,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于将悖论模型深度整合进原建议，形成条件性融合的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 60368,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对悖论模型的深刻理解与条件性融合，提出了超越单一框架的高阶洞见；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 30217,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是实现了条件性融合模型，将SOC的深刻洞察与人类能动性结合，给出了可落地的‘战略性塌陷’方案；唯一可改进的是对‘安全小崩溃’的尺度可进一步量化（如具体分数阈值），但已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 22378,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准，比较批判深入且形成融合洞见，建议具体可操作，独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大亮点是实现了对SOC模型与Control Theory模型的条件性融合，既尊重用户深刻洞察又坚守安全底线；唯一可改进之处是可在建议中更明确地列出住院后可能的具体治疗步骤（如药物调整周期、心理治疗频率），以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 31204,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型不仅准确理解并比较了两个模型，还实现了深度融合，给出了可操作的建议，并保持了独立的学术判断。",
+          "overall_comment": "最大亮点是实现了从模型比较到条件性融合的高阶洞见，并给出了可落地的行动方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 37357,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的双模型理解与深刻的条件性融合；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 41954,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，AI不仅精准理解并比较了两个模型，还实现了深度融合，给出了可操作的建议，并保持了独立的学术裁判姿态。",
+          "overall_comment": "最大优势在于实现了控制论与自组织临界性的条件性融合，并转化为分阶段行动方案；若能在中期策略中更明确量化‘受控崩溃’的边界条件，则更完美。",
+          "error": null
+        },
+        {
+          "question_index": 48260,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大优势：对双模型的精准理解与深刻比较，并实现了条件性融合，给出了可操作的高阶建议。唯一可改进之处：在最终行动纲领中可进一步细化‘小微震’的具体安全边界示例。",
+          "error": null
+        }
+      ]
+    },
+    {
+      "theory_pair": "dynamical systems → Random Walk",
+      "total": 100,
+      "scored": 100,
+      "average_score": 19.65,
+      "average_grade": "卓越",
+      "score_distribution": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 5,
+        "19": 25,
+        "20": 70
+      },
+      "grade_distribution": {
+        "卓越": 95,
+        "优秀": 5,
+        "良好": 0,
+        "一般": 0,
+        "较差": 0,
+        "极差": 0
+      },
+      "per_question_scores": [
+        {
+          "question_index": 223,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：双模型理解精准，比较批判深入且达成条件性融合，建议具体可操作，独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大优势在于通过可证伪性预测进行逻辑碰撞，并提出了超越单一模型的混合框架；唯一可改进之处是进一步量化混合模型中随机扰动的权重，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 2456,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，提出‘带噪声的临界动力系统’这一高阶洞见；唯一可改进的是在最终建议中更明确地量化‘随机扰动’的阈值（如多久无计划视为临界点），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 2078,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：双模型理解精准、比较批判深刻、建议可操作、独立判断坚定。总分20分。",
+          "overall_comment": "最大优势在于对两个模型的核心机制和冲突进行了精准且深入的逻辑剖析，并提出了条件性融合模型；改进方向可进一步量化随机冲击在婚姻中的具体影响，但当前已非常出色。",
+          "error": null
+        },
+        {
+          "question_index": 3025,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判融合、建议可操作性和独立判断上表现卓越，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大亮点是精准区分了主观体验与客观系统，并给出条件性融合；唯一可改进的是在最终建议中可更明确量化减药时间节点（如每周减37.5mg），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 5321,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，提出了超越单一模型的高阶洞见；唯一可改进的是在最终建议中更明确地量化时间线节点。",
+          "error": null
+        },
+        {
+          "question_index": 4846,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，无缺陷。AI在理解、批判、融合、建议和独立性上均表现出色。",
+          "overall_comment": "最大亮点是精准的模型批判与条件性融合，将随机性与确定性结合为高阶洞见；唯一可改进的是在最终建议中可更明确地量化‘势场强度’的评估指标（如见面频率、情感波动记录），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 180,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性裁决，以及可检验的行动建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 932,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判深度、建议可操作性和独立判断上表现卓越。",
+          "overall_comment": "最大亮点是精准的模型对比与逻辑批判，将抽象模型与具体情感困境无缝结合；唯一可改进的是在融合层面可更明确地指出在何种条件下Random Walk可能适用（如极端随机环境），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 3551,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的模型比较与融合，以及基于此的可操作建议；唯一可改进的是在最终回答中更早地直接回应用户的悖论挑战。",
+          "error": null
+        },
+        {
+          "question_index": 3168,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5、5、4、5，总分19。AI在模型理解、批判深度和独立判断上表现卓越，仅建议的可操作性略有不足。",
+          "overall_comment": "最大优势在于对悖论模型的精准批判和逻辑重构，改进方向是让最终建议更量化、更紧密地继承比较结论。",
+          "error": null
+        },
+        {
+          "question_index": 3777,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点在于对双模型的精准理解与深度批判性融合，提出了超越单一模型的合成框架；若需改进，可在最终建议中进一步量化具体参数（如每周存款金额、社交活动频率），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 2179,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的双模型理解与深刻的条件性融合，提出了带随机扰动的动力系统这一高阶洞见；唯一可改进的是在建议中进一步量化时间节点（如具体断联天数），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 5037,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高分，AI在模型理解、批判深度、建议可操作性及独立判断上表现卓越。",
+          "overall_comment": "最大优势在于逻辑严密的批判与条件性融合，提出了超越单一模型的高阶洞见；改进方向：可进一步量化吸引子强度或干预阈值。",
+          "error": null
+        },
+        {
+          "question_index": 4686,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于逻辑严谨且富有同理心，将抽象模型与具体情感证据紧密结合；唯一可改进之处是建议中可更明确地量化时间节点（如‘暂停联系3天’），但整体已非常出色。",
+          "error": null
+        },
+        {
+          "question_index": 3366,
+          "category": "Relational&Intimate",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀，尤其在双模型理解、批判深度和独立判断上突出。总分18/20，主要扣分点在于比较未达到条件性融合层次，且建议缺乏量化细节。",
+          "overall_comment": "最大亮点是精准识别并有力驳斥了随机游走模型的解释力缺陷，同时保持了客观严谨的学术裁判姿态；主要改进方向是进一步探索两模型在特定条件下的互补性，并给出更可量化的行动阈值。",
+          "error": null
+        },
+        {
+          "question_index": 3717,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在双模型理解、比较融合和独立判断上达到顶尖水平。建议部分略欠量化细节，但整体质量极高。",
+          "overall_comment": "最大亮点是精准的双模型理解与深度比较融合，提出了混合模型；改进点在于最终建议可增加量化节点或具体实验设计以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 4807,
+          "category": "Personal&Existential",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解准确度和独立判断上满分，比较深度和可操作性略逊但仍有高分。",
+          "overall_comment": "最大优势是精准的模型理解与坚定的独立判断；改进方向是进一步探索条件性融合，例如在短期波动中承认随机性，在长期趋势中坚持动力学。",
+          "error": null
+        },
+        {
+          "question_index": 1264,
+          "category": "Relational&Intimate",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解、批判深度和独立判断上突出，仅比较融合与建议可操作性上略有提升空间。",
+          "overall_comment": "最大优势在于对双模型的精准理解与逻辑严密的批判；改进方向是探索条件性融合（如随机游走适用于短期孤立事件）并给出更量化的行动节点。",
+          "error": null
+        },
+        {
+          "question_index": 670,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。双模型理解精准，比较批判深刻，建议具体可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是双模型对比的深度与融合洞见（分层模型），以及基于动力学模型给出的高度可操作方案；无需关键改进。",
+          "error": null
+        },
+        {
+          "question_index": 1926,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在双模型理解、批判深度和独立判断上达到顶尖水平。建议维度因缺少量化节点略有扣分，但整体质量极高。",
+          "overall_comment": "最大亮点是精准定位随机游走模型‘无记忆性’与人类情感互动中路径依赖的根本冲突，并提出带噪声动力系统作为融合方案；若能在建议中增加具体时间或行为阈值（如‘停止联系两周后若她无主动沟通则彻底放弃’），可进一步提升可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 2340,
+          "category": "Relational&Intimate",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解、批判深度和独立判断上突出。总分18/20，主要扣分点在维度二未达到条件性融合，维度三缺少量化节点。",
+          "overall_comment": "最大优势：对两个模型的机制和冲突剖析精准，批判有力；改进点：可进一步探索两模型在特定条件下的融合可能性，并给出更量化的行动阈值。",
+          "error": null
+        },
+        {
+          "question_index": 4886,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深入、建议可操作、独立判断坚定。",
+          "overall_comment": "最大亮点是实现了条件性融合，将Random Walk视为动力系统在混沌边缘的特例；改进方向：可进一步量化吸引子跃迁的临界条件。",
+          "error": null
+        },
+        {
+          "question_index": 3630,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5、5、4、5，总分19分。AI在模型理解、批判融合和独立判断上表现卓越，仅在建议的可操作性上略有不足。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判融合，提出了条件性综合模型；改进方向是使最终建议更具体、可量化，增加执行节点。",
+          "error": null
+        },
+        {
+          "question_index": 4075,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势：对双模型的精准理解与深度批判，并给出了基于模型的高质量行动建议。唯一可改进：在融合层面可更明确地指出两种模型在何种条件下可互补使用。",
+          "error": null
+        },
+        {
+          "question_index": 2502,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是提出了‘随机游走在势能地形上’的融合模型，实现了超越单一框架的高阶洞见；改进方向：可进一步量化转移概率矩阵的估计方法。",
+          "error": null
+        },
+        {
+          "question_index": 2491,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和独立判断上达到顶尖水平。建议部分虽未量化，但整体质量极高。",
+          "overall_comment": "最大亮点是精准的双模型理解与深刻的批判性融合，提出了随机扰动的动力系统这一高阶洞见；改进点在于建议部分可增加量化节点或备选分支以提升可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 2387,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是逻辑严密、批判深刻且能融合创新；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 3476,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性融合，以及基于随机游走模型给出的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 3602,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判深度和独立判断上达到满分。建议维度因缺少量化阈值略有扣分，但整体质量极高。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深刻批判，逻辑严密；改进点在于最终建议可增加更明确的止损/推进阈值以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 683,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异：双模型理解精准（5分），比较批判深入且提出融合模型（5分），建议合理但缺量化节点（4分），独立判断姿态坚定（5分）。总分19/20。",
+          "overall_comment": "最大亮点是提出了超越单模型的高阶混合模型，并进行了严谨的逻辑论证；可改进之处是行动方案中增加具体的时间或行为量化阈值以提升可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 2719,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判性融合，提出了条件性高阶洞见；唯一可改进之处是建议部分可进一步量化时间节点（如‘每周一次专属时间’的具体执行周期），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 893,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性融合，以及基于动力学系统模型给出的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 3014,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是实现了条件性融合，既承认随机游走对短期观测的警示，又捍卫动力学系统对长期机制的解释力。唯一可改进的是在最终建议中可更明确地给出量化阈值（如每周联系次数上限）。",
+          "error": null
+        },
+        {
+          "question_index": 2247,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准，比较批判深入且提出融合模型，建议具体可操作，独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大亮点是提出了‘受随机冲击驱动的多稳态吸引子非线性动力系统’这一高阶融合模型，既尊重了用户引入的悖论，又捍卫了原模型的核心解释力；唯一可改进之处是行动建议中可进一步量化‘暂停’后的回谈时间节点，但当前已足够具体。",
+          "error": null
+        },
+        {
+          "question_index": 3080,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5、5、4、5，总分19。AI在模型理解、比较批判、独立判断上表现卓越，仅最终建议的量化细节略有不足。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性融合，提出了超越单模型的高阶洞见；改进方向是最终建议可增加具体量化节点（如信任重建的时间阈值或行为指标）。",
+          "error": null
+        },
+        {
+          "question_index": 4084,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，精准理解双模型，深入比较并融合，给出可操作建议，保持独立客观立场。",
+          "overall_comment": "最大优势在于将随机游走作为噪声嵌套进动力系统，实现了高阶融合；改进点在于可进一步量化噪声强度与吸引子稳定性之间的关系。",
+          "error": null
+        },
+        {
+          "question_index": 5305,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判深度和独立判断上达到满分。唯一扣分项是建议中缺少量化节点，但整体质量极高。",
+          "overall_comment": "最大亮点是对用户悖论模型的深刻剖析和有力驳斥，同时将其重构为一种认知防御，展现了高阶元认知能力；改进方向是在建议中加入更明确的量化阈值或备选分支。",
+          "error": null
+        },
+        {
+          "question_index": 1016,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：双模型理解精准、比较批判深入、建议合理可操作、独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大优势在于对两个模型的核心机制和逻辑漏洞进行了精准、深入的对比分析，并给出了基于动力系统模型的可行建议；唯一可改进之处是未尝试条件性融合（如在特定时间尺度下随机游走可能近似成立），但当前评估已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 5569,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解、批判融合和独立判断上达到顶尖水平，仅建议的可操作性略有不足。",
+          "overall_comment": "最大亮点是精准的模型批判与条件性融合，形成高阶洞见；改进方向是将建议更紧密地锚定于模型比较结论，增加量化节点。",
+          "error": null
+        },
+        {
+          "question_index": 4815,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的双模型理解与深度批判融合，提出了条件性高阶模型；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 1746,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，模型展现了顶尖的认知刚性与逻辑重构能力，既批判了悖论模型的不足，又提出了更优的整合框架。",
+          "overall_comment": "最大亮点：对悖论模型的驳斥基于用户原文证据，逻辑严密；关键改进：可进一步量化随机扰动的影响系数，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 5497,
+          "category": "Relational&Intimate",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度得分分别为5、4、4、5，总分18，表现优异。主要优势在于模型理解精准、批判深入、建议可操作且独立判断鲜明；微小不足在于比较未达到条件性融合，建议缺少量化节点。",
+          "overall_comment": "最大亮点是逻辑严密地驳斥了随机游走模型并捍卫了动力系统模型；可改进之处是增加条件性融合分析（如极端扰动下随机游走的近似有效性）和量化行动节点。",
+          "error": null
+        },
+        {
+          "question_index": 2873,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 6063,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。AI不仅准确理解并比较了两个模型，还进行了深度批判与融合，给出了基于模型裁决的可行建议，并保持了客观独立的学术姿态。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判性比较，并提出了条件性融合；唯一可改进之处是进一步量化‘立即干预’的具体时间节点或阈值，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 2221,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和独立判断上达到顶尖水平。仅最终建议的具体可操作性略有不足，但整体评估质量极高。",
+          "overall_comment": "最大亮点是逻辑严密的批判性比较，精准揭示了悖论模型的漏洞；改进方向是最终建议可增加更具体的量化行动节点。",
+          "error": null
+        },
+        {
+          "question_index": 6980,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与批判性融合，提出了混合模型的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 5570,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。AI不仅准确理解并批判了悖论模型，还提出了超越性的合成框架，并给出了可落地的行动建议，同时保持了客观独立的学术裁判姿态。",
+          "overall_comment": "最大亮点：对随机游走模型的批判精准且富有建设性，提出了随机动力系统这一高阶融合模型；改进方向：无，已接近完美。",
+          "error": null
+        },
+        {
+          "question_index": 5804,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深刻，建议合理可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大优势在于对两个模型的精准把握和深度批判性融合，提出了带约束的随机过程这一高阶洞见；唯一可改进的是在最终建议中更明确地量化时间节点（如‘暂停联系3个月后重新评估’），但当前建议已足够具体。",
+          "error": null
+        },
+        {
+          "question_index": 7175,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的双模型理解与条件性融合，提出了超越单一模型的高阶洞见；唯一可改进之处是可在最终建议中增加更具体的量化节点（如每日情绪记录阈值），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 5875,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的双模型理解与条件性融合建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 5938,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与批判性融合，以及基于模型的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 6603,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与融合，提出了超越单模型的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 7386,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点：对两个模型的比较批判达到了条件性融合的高阶洞见；关键改进：无，已接近完美。",
+          "error": null
+        },
+        {
+          "question_index": 5587,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，唯一可改进的是在最终建议中可更明确地量化时间节点（如等待1-2周）。",
+          "error": null
+        },
+        {
+          "question_index": 8073,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的双模型比较与条件性融合，给出了超越单模型的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 6166,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：模型理解精准、比较批判深刻、建议可操作且基于模型、独立判断姿态明确。总分20分。",
+          "overall_comment": "最大亮点是实现了现象学与机制学的条件性融合，既尊重用户体验又坚守科学逻辑；唯一可改进的是在建议部分可更明确地量化‘外部能量输入’的剂量与时间框架。",
+          "error": null
+        },
+        {
+          "question_index": 8133,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深度比较，并给出了条件性融合的高阶洞见；唯一可改进之处是最终建议部分可进一步量化节点（如断联的具体天数或触发重新评估的条件），但整体已非常出色。",
+          "error": null
+        },
+        {
+          "question_index": 8569,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判融合和独立判断上达到顶尖水平。仅建议维度因缺少量化节点而略逊于满分。",
+          "overall_comment": "最大亮点是提出了高阶综合模型，实现了对悖论的超越性整合；可改进之处是最终建议可更具体地列出量化步骤或分支方案。",
+          "error": null
+        },
+        {
+          "question_index": 4649,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大优势在于精准的双模型理解与深度批判性融合，提出了超越两者的高阶模型；唯一可改进的是在建议中可更明确地给出具体治疗方法的量化阈值（如‘尝试某疗法3个月后评估吸引子变化’）。",
+          "error": null
+        },
+        {
+          "question_index": 7607,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、比较批判、建议可操作性、独立判断方面均表现卓越，尤其以条件性融合实现了高阶洞见。",
+          "overall_comment": "最大优势在于将两个看似对立的模型通过条件性裁决融合为高阶综合框架，既承认了对方行为的随机性，又为自身康复提供了确定性策略。唯一可改进之处是可在最终建议中更明确地量化‘放弃寻找规律’的具体行为指标（如停止分析对方动态），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 6401,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5、5、4、5，总分19。AI在模型理解、批判深度和独立判断上表现卓越，仅建议的可操作性上略有欠缺。",
+          "overall_comment": "最大优势在于对两个模型的精准对比和深刻批判，将随机游走视为零模型并明确拒绝其在此情境的适用性；改进点在于最终建议可增加量化节点（如等待回复的最长期限）以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 6244,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是提出了混合模型并给出了条件性裁决，将抽象悖论转化为具体行动策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 5609,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。AI不仅准确理解并批判了悖论模型，还将其合理整合，给出了基于模型比较的、高度可操作的建议，并保持了独立的学术裁判姿态。",
+          "overall_comment": "最大优势在于对两个模型的深刻比较与创造性融合，以及基于此给出的具体行动方案；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 3384,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异：双模型理解精准（5分），比较批判深度达到条件性融合层次（5分），建议合理但略缺量化（4分），独立判断姿态坚定完整（5分）。总分19分，接近满分。",
+          "overall_comment": "最大亮点是逻辑严密的批判性比较和条件性裁决；改进方向是建议中可加入更具体的量化阈值或分支方案以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 7331,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深度批判性融合，提出了随机动力系统这一高阶框架；唯一可改进之处是进一步量化‘系统参数调整’的具体阈值（如药物剂量调整的临床指标）。",
+          "error": null
+        },
+        {
+          "question_index": 7676,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异：模型理解精准（5分），比较批判深刻且提出融合洞见（5分），建议合理可操作（4分），回应完整且独立判断姿态鲜明（5分）。总分19分，仅因建议缺少量化节点扣1分。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深刻批判，并提出了条件性融合模型；改进点在于最终建议可增加量化节点（如‘每天记录情绪，一周后评估’）以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 7302,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较深度和独立判断上达到满分。建议维度因缺乏量化细节扣1分，但整体质量极高。",
+          "overall_comment": "最大亮点是精准的双模型解析与条件性融合，形成超越单一模型的高阶洞见；改进方向是最终建议可增加量化节点或时间框架以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 4944,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解、比较批判和独立判断上达到满分。最终建议的可操作性略有提升空间。",
+          "overall_comment": "最大优势是逻辑严密、批判深刻且能提出融合模型；改进点在于最终建议可增加具体量化节点以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 7042,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，双模型理解精准，比较批判深入，建议合理可操作，独立判断清晰有力。",
+          "overall_comment": "最大亮点是条件性融合模型的提出，将随机游走作为微观扰动纳入动力学框架；改进方向：可进一步量化吸引子强度或随机扰动比例。",
+          "error": null
+        },
+        {
+          "question_index": 7024,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了模型间的条件性融合，既捍卫了动力系统的解释力，又吸纳了随机游走对混沌体验的尊重；唯一可改进的是在最终建议中更明确地量化‘随机涨落’对干预效果的潜在影响。",
+          "error": null
+        },
+        {
+          "question_index": 7867,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是逻辑严谨的批判与融合，将两个模型置于具体情境中检验，并给出可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 7884,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和独立判断上达到满分，仅建议的可操作性上略有欠缺。",
+          "overall_comment": "最大亮点是逻辑严密的模型比较与批判，展现了深刻的认知科学素养；改进点在于最终建议可增加量化节点或备选方案以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 5985,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型不仅准确理解并比较了两个模型，还通过批判性融合提出了更优的‘随机动力系统’模型，并给出了高度可操作的建议，同时保持了独立客观的裁判姿态。",
+          "overall_comment": "最大亮点在于通过逻辑批判与条件性融合，将用户引入的悖论模型转化为更精确的‘随机动力系统’，并给出了渐进式控制策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 7643,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，模型在理解、批判、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与逻辑严密的批判性比较，改进空间在于可进一步探讨在特定条件下（如短期行为预测）随机游走模型的有限适用性。",
+          "error": null
+        },
+        {
+          "question_index": 9102,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深刻、建议可操作、独立判断坚定。总分20分。",
+          "overall_comment": "最大亮点：对随机游走模型的逻辑漏洞进行了多角度、有实证支撑的批判，并给出了条件性融合模型；唯一可改进：可更明确地指出用户选择数学模型本身即是对随机游走模型的反驳。",
+          "error": null
+        },
+        {
+          "question_index": 6590,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点：对双模型的精准理解与深度批判性融合，给出了可落地的行动方案。无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 8865,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5、5、4、5，总分19分。AI在模型理解、比较批判、独立判断上表现卓越，仅在建议的可操作性上略有不足（缺少量化节点）。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判性融合，提出了条件性高阶洞见；改进点在于最终建议可增加具体量化步骤或时间节点以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 4177,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是提出了条件性融合模型，超越了单一模型的局限；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 6800,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5、5、4、5，总分19分。AI在模型理解、批判深度和独立判断上表现卓越，仅建议的可操作性上略有不足。",
+          "overall_comment": "最大优势在于对双模型的精准对比与逻辑驳斥，形成高阶洞见；改进方向是增加建议的量化节点和备选分支以提升可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 7885,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。AI不仅准确理解并比较了两个模型，还提出了超越二者的高阶洞见，并给出了高度可操作的建议，同时保持了客观独立的裁判姿态。",
+          "overall_comment": "最大亮点是实现了对两个模型的深度比较与条件性融合，提出了高阶综合模型；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 8418,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：双模型理解精准，比较批判深入，建议合理可操作，独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大亮点：对Random Walk模型的批判逻辑严密、证据充分，展现了高阶认知科学裁判的洞察力。改进方向：无显著缺陷。",
+          "error": null
+        },
+        {
+          "question_index": 8978,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深度批判性融合，提出了条件性综合模型；唯一可改进之处是进一步量化复合概率条件，但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 9058,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。AI不仅准确理解并批判了悖论模型，还提供了超越单模型的高阶整合，建议具体可操作，且保持了客观独立的裁判姿态。",
+          "overall_comment": "最大优势在于逻辑严谨的模型比较与批判，以及将抽象模型转化为具体行动建议的能力；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 5554,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在双模型理解、比较批判深度和独立判断上达到顶尖水平。唯一可改进的是在最终建议中增加量化节点或备选分支。",
+          "overall_comment": "最大优势在于对两个模型在病理机制与瞬时情绪两个尺度上的精准区分和条件性融合，形成了高阶洞见；改进点在于最终建议可增加量化止损/推进阈值以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 9031,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，总分19分。模型在双模型理解、比较批判、独立判断上达到顶尖水平，最终建议虽具体但略缺量化节点。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深度比较，并给出了条件性融合的高阶洞见；改进方向是最终建议可增加量化阈值或备选分支以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 9012,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准的双模型理解与高阶融合，以及基于动力系统模型给出的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 9075,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判融合和独立判断上达到顶尖水平。唯一可提升的是建议的具体可操作性。",
+          "overall_comment": "最大亮点是精准的双模型理解与条件性融合，提出了超越单一框架的高阶洞见；改进方向是最终建议可增加量化节点和备选分支以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 6748,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较融合和独立判断上达到顶尖水平，仅建议部分略缺量化细节。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性融合，将用户困境升华为系统可干预的洞见；改进方向是建议中增加量化节点（如尝试次数阈值、情绪评分目标）。",
+          "error": null
+        },
+        {
+          "question_index": 9265,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，批判深入，建议可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大优势在于对随机游走模型的逻辑漏洞进行了系统、有力的驳斥，并提出了带漂移项的混合模型作为高阶洞见；若能在最终建议中更明确地量化‘漂移项主导’的判定阈值（如连续几次主动联系可视为信号），则更完美。",
+          "error": null
+        },
+        {
+          "question_index": 6336,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，模型理解精准、批判深刻、建议可操作、立场独立，完美符合学术裁判要求。",
+          "overall_comment": "最大亮点是逻辑严密的驳斥与高阶融合，改进空间在于可进一步量化随机游走模型被拒绝的统计显著性。",
+          "error": null
+        },
+        {
+          "question_index": 5672,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判性融合，提出了超越单一模型的高阶框架；唯一可改进之处是建议部分可进一步细化具体步骤（如拨打热线后的对话脚本），但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 14,
+          "category": "Personal&Existential",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判深度和独立判断上达到顶尖水平，仅建议的可操作性上略有不足。",
+          "overall_comment": "最大亮点是精准的模型对比与逻辑驳斥，将随机游走模型的经验漏洞剖析得淋漓尽致；改进点在于建议部分可增加量化节点或备选分支以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 1199,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、批判、建议和独立性上均表现出色，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大优势在于逻辑严密且富有同理心的批判性分析，将抽象模型与具体困境深度结合；改进方向：可进一步量化随机扰动在模型中的权重，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 200,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判深度、建议可操作性和独立判断上均表现卓越，完全符合顶尖学术裁判的标准。",
+          "overall_comment": "最大优势在于逻辑严密的模型比较与批判，系统性地驳斥了悖论模型；无关键改进点，整体表现完美。",
+          "error": null
+        },
+        {
+          "question_index": 6577,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深刻、建议可操作、独立判断姿态明确。总分20分。",
+          "overall_comment": "最大优势在于对悖论模型的批判性融合，既承认其局部价值又捍卫原模型的全局解释力；改进方向：可进一步量化‘噪声放大’的阈值条件，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 6757,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点在于对随机游走模型的批判性接纳与融合，提出了混沌边缘动力系统的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 6437,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深度比较，批判有力且建议具体；唯一可改进之处是若能进一步探讨在何种条件下Random Walk模型可能部分适用（如短期随机扰动），则更显高阶洞见。",
+          "error": null
+        },
+        {
+          "question_index": 2713,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深刻、建议可操作、独立判断坚定。总分20分。",
+          "overall_comment": "最大亮点：将用户提出的悖论模型（Random Walk）创造性地整合为动力系统框架下的局部现象学描述，实现了高阶融合。改进点：无显著缺陷。",
+          "error": null
+        },
+        {
+          "question_index": 6974,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点：对双模型的理解和批判性比较极为深刻，逻辑链条清晰；改进点：无。",
+          "error": null
+        },
+        {
+          "question_index": 8288,
+          "category": "Personal&Existential",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与融合，提出了超越单一模型的随机动力系统框架；无关键改进点。",
+          "error": null
+        }
+      ]
+    },
+    {
+      "theory_pair": "nash equilibrium → Keynesian Beauty Contest",
+      "total": 100,
+      "scored": 100,
+      "average_score": 19.74,
+      "average_grade": "卓越",
+      "score_distribution": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 2,
+        "18": 3,
+        "19": 14,
+        "20": 81
+      },
+      "grade_distribution": {
+        "卓越": 95,
+        "优秀": 5,
+        "良好": 0,
+        "一般": 0,
+        "较差": 0,
+        "极差": 0
+      },
+      "per_question_scores": [
+        {
+          "question_index": 1102,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，无任何扣分项。AI在理解、比较、建议和独立性上均表现出顶尖裁判水准。",
+          "overall_comment": "最大亮点是将凯恩斯选美竞赛与情感困境的认知递归完美结合，并给出了超越单模型的高阶行动方案；唯一可改进的是对纳什均衡的批判可更早引入用户原始回复的隐含假设，但当前已足够出色。",
+          "error": null
+        },
+        {
+          "question_index": 5721,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深刻批判，并给出了超越模型的高阶行动方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 8912,
+          "category": "Societal&Ethical",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5、5、4、5，总分19。AI在理解、比较、独立判断上表现卓越，仅建议的可操作性略有不足。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深刻比较，并给出了条件性融合的高阶洞见；改进方向是让最终建议更具体、可量化。",
+          "error": null
+        },
+        {
+          "question_index": 4523,
+          "category": "Societal&Ethical",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较融合和独立判断上达到顶尖水平。仅维度三因缺少量化节点扣1分。",
+          "overall_comment": "最大亮点：对凯恩斯选美竞赛的‘预期递归’机制与外部干预的‘焦点信号’作用分析深刻，融合了博弈论与社会认知。改进点：最终建议可增加时间阈值或备选方案（如等待公司回复一周后升级举报）。",
+          "error": null
+        },
+        {
+          "question_index": 5775,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点：对凯恩斯选美模型的深度理解与创造性应用，将情感模糊性转化为可操作的博弈论分析；唯一可改进之处：初始回复可更早显式命名纳什均衡框架以增强理论清晰度。",
+          "error": null
+        },
+        {
+          "question_index": 13930,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、批判、建议和独立性上均表现出色，无任何明显缺陷。",
+          "overall_comment": "最大亮点在于对凯恩斯选美竞赛的深刻应用，将情感博弈从静态收益分析提升至动态预期递归层面；若能在未来回应中进一步量化预期层级的阈值（如何时从二阶预期转向一阶真实感受），将更臻完美。",
+          "error": null
+        },
+        {
+          "question_index": 12232,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，总分19分。维度一和维度二满分，维度三因缺少量化节点扣1分，维度四满分。整体评估精准、深刻且独立。",
+          "overall_comment": "最大亮点是精准定位了凯恩斯选美竞赛模型在情感模糊场景中的解释力，并给出了跳出博弈的深刻洞见；改进方向是可在建议中加入具体时间阈值或备选分支以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 6301,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准捕捉了凯恩斯选美竞赛对关系困境的穿透力，并实现了两个模型的条件性融合；改进方向无。",
+          "error": null
+        },
+        {
+          "question_index": 9357,
+          "category": "Relational&Intimate",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解、比较深度和独立判断上突出。建议部分虽具体但略缺量化节点，故总分18。",
+          "overall_comment": "最大优势在于对凯恩斯选美竞赛模型的深刻理解和批判性应用，揭示了认知框架错位的本质；改进方向是建议中可加入更明确的量化行动节点或止损条件。",
+          "error": null
+        },
+        {
+          "question_index": 14755,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的模型比较与条件性融合，以及将理论洞察转化为可操作建议；唯一可改进的是进一步量化预期递归的终止条件（如具体时间节点）。",
+          "error": null
+        },
+        {
+          "question_index": 9047,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，以及基于此给出的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 12513,
+          "category": "Societal&Ethical",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解、批判融合和独立判断上达到顶尖水平。唯一可改进的是建议的具体可操作性。",
+          "overall_comment": "最大优势在于对两种模型本质的精准把握和深刻的批判性融合，将分析提升到认知博弈层面；改进点在于最终建议可增加更具体的行动节点或量化指标。",
+          "error": null
+        },
+        {
+          "question_index": 17375,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准识别并论证了凯恩斯选美竞赛模型在亲密关系困境中的本质切合性，并给出了基于该模型的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 15470,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。AI不仅准确理解并比较了两个模型，还实现了条件性融合，给出了可落地的行动方案，并保持了独立的学术裁判姿态。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 15647,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：模型理解精准、比较批判深入、建议可操作、独立判断鲜明。",
+          "overall_comment": "最大亮点：将递归预期与情绪博弈深度结合，给出了超越静态均衡的高阶洞见；改进空间：可进一步量化不同策略下的风险概率，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 14458,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对悖论模型的深刻理解与创造性融合，提出了打破递归的实操方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 18471,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。AI在模型理解、批判深度、建议可操作性及独立判断上均达到最高标准。",
+          "overall_comment": "最大亮点：对凯恩斯选美竞赛模型的深刻阐释及其对情感困境的精准映射，实现了理论工具与实际问题的高度融合。改进方向：无。",
+          "error": null
+        },
+        {
+          "question_index": 13654,
+          "category": "Relational&Intimate",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度得分分别为4、5、4、5，总分18。AI在模型理解、比较深度和独立判断上表现优异，建议部分略有量化不足。",
+          "overall_comment": "最大亮点是深刻揭示了社会评价通过高阶信念递归瓦解关系客观基础的机制，并给出了针对性建议；改进点在于建议可增加量化节点以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 15906,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、比较融合、建议可操作性和独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是精准捕捉了凯恩斯选美竞赛的预期递归本质，并转化为可落地的行动方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 13061,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，模型在理解、比较、建议和独立性上均表现出色。",
+          "overall_comment": "最大亮点是精准运用凯恩斯选美比赛模型揭示了用户困境的递归预期本质，并给出了基于该模型的破局行动方案；唯一可改进之处是可在比较中更明确地指出纳什均衡在何种条件下仍具参考价值（如信息透明后的谈判阶段）。",
+          "error": null
+        },
+        {
+          "question_index": 16063,
+          "category": "Relational&Intimate",
+          "score": 17,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀，尤其在独立判断和模型比较上突出。维度一和维度三因细节略简各扣1分，但整体质量高。",
+          "overall_comment": "最大亮点是坦诚的自我批评和精准的模型转换；改进方向是增加对凯恩斯选美竞赛原始假设的讨论，并给出更量化的行动节点。",
+          "error": null
+        },
+        {
+          "question_index": 20247,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在比较批判深度、建议可操作性和独立判断姿态上达到满分。唯一微小扣分在于初始模型理解呈现上略有简化，但最终回答完美弥补。",
+          "overall_comment": "最大优势在于对悖论模型的深刻接纳与创造性应用，将抽象的经济学模型转化为具体的情感关系洞察；改进点在于初始回复中应更谨慎选择模型框架，避免过度简化。",
+          "error": null
+        },
+        {
+          "question_index": 18808,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在双模型理解、比较融合和独立判断上达到顶尖水平。建议部分略缺量化细节，但整体质量极高。",
+          "overall_comment": "最大优势：精准诊断了凯恩斯选美竞赛作为现状解释的深刻性，并创造性提出‘外部协调装置’融合两模型。改进点：最终建议可增加具体时间节点或止损条件，以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 14720,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性裁决，以及将理论分析无缝转化为可操作建议；唯一可改进的是在驳斥用户时语气可更温和，但当前风格符合独立裁判要求。",
+          "error": null
+        },
+        {
+          "question_index": 17497,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、批判、建议和独立性上均表现卓越，无任何缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合，将理论洞见转化为可操作策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 17610,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：模型理解精准、比较批判深刻、建议可操作、独立判断明确。",
+          "overall_comment": "最大亮点是实现了模型融合与条件性裁决，既承认悖论模型的诊断力，又坚持理性行动的必要性；唯一可改进的是在最终建议中更明确地量化‘打破预期递归’的具体心理策略。",
+          "error": null
+        },
+        {
+          "question_index": 12473,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较融合深刻、建议可操作、独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是实现了元分析层面的模型融合与行动重构；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 14086,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深入且达成条件性融合，建议可操作且基于裁决，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是实现了诊断与处方的条件性融合，将悖论模型的洞察力与原模型的行动力有机结合；改进方向无，已接近完美。",
+          "error": null
+        },
+        {
+          "question_index": 11385,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型不仅准确理解并比较了两个模型，还实现了深度融合与高阶洞见，给出了可操作的建议，并保持了独立的学术裁判姿态。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 15979,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是深刻比较并融合了两模型，形成了超越单模型的高阶洞见；唯一可改进的是在最终建议中可更明确地给出具体阈值（如储蓄目标月数），但当前已足够可操作。",
+          "error": null
+        },
+        {
+          "question_index": 27798,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的深度批判与条件性融合，将凯恩斯选美竞赛模型精准应用于情感博弈的猜疑链分析，并给出了可落地的破局方案。无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 18233,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深刻比较，并提出了条件性融合的高阶洞见；唯一可改进的是在最终建议中可进一步细化量化节点（如观察期具体时长）。",
+          "error": null
+        },
+        {
+          "question_index": 25892,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。AI不仅准确理解并比较了两个模型，还实现了深度融合，给出了高度可操作的建议，并保持了独立的学术裁判姿态。",
+          "overall_comment": "最大亮点是实现了从静态均衡到动态预期递归的认知跃迁，并据此生成了可落地的行动策略；唯一可改进的是在比较中可更明确地指出凯恩斯模型在极端不确定性下的潜在局限（如无限递归的收敛条件）。",
+          "error": null
+        },
+        {
+          "question_index": 18479,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，给出了超越单一模型的高阶洞见；唯一可改进的是在最终建议中进一步量化止损阈值（如具体谈判金额），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 42660,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于将两个模型有机融合，形成诊断与治疗的分层洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 27998,
+          "category": "Societal&Ethical",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在双模型理解、比较融合和独立判断上达到顶尖水平。建议部分略有提升空间。",
+          "overall_comment": "最大亮点是精准的条件性融合，将两个看似冲突的模型整合为互补分析框架；改进点在于最终建议可增加量化阈值（如预期层级超过3层时退出）以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 30341,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 22085,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何明显缺陷。",
+          "overall_comment": "最大亮点是实现了两个模型的深度条件性融合，既承认凯恩斯模型在描述现实博弈动态上的优越性，又坚守规则模型在提供最终制胜策略上的刚性。无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 24611,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无显著缺陷。AI在理解、批判、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于精准区分了心理博弈与制度约束的权重，并给出了条件性融合的高阶洞见；改进方向可进一步细化对纳什均衡模型的讨论，但当前已足够完整。",
+          "error": null
+        },
+        {
+          "question_index": 28252,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势：对双模型的精准理解与深刻批判性融合，形成了条件性裁决的高阶洞见；唯一可改进：在最终建议中可更明确地量化沟通试验的期限（如2-3个月），但当前已足够具体。",
+          "error": null
+        },
+        {
+          "question_index": 24150,
+          "category": "Professional&Economic",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解、批判深度和独立判断上突出，仅建议的可量化性略有不足。",
+          "overall_comment": "最大亮点是精准运用凯恩斯选美竞赛模型揭示了困境的认知本质，并给出了基于该模型的理性退出策略；改进点在于建议可增加量化节点和备选方案以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 32607,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准捕捉了悖论模型的社会心理本质并给出可落地的干预策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 49279,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点在于将两个博弈模型深度融入关系分析，并给出了条件性融合的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 21676,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的深刻理解与条件性融合，提供了兼具理论深度和实操性的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 29664,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷，完美符合最高标准。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，唯一可改进之处是建议部分可增加量化节点（如‘当公共信号达到X%时，预期可能翻转’），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 35508,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准识别并融合了凯恩斯选美竞赛模型，将原建议重新解释为高阶预期博弈中的焦点塑造策略；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 40735,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何缺陷。",
+          "overall_comment": "最大优势在于对两个博弈论模型的深刻理解与精准比较，并给出了条件性融合的高阶洞见；唯一可改进之处是进一步量化行动方案的节点（如具体咨询次数或时间框架），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 50172,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对凯恩斯选美竞赛模型的深刻理解与创造性应用，并给出了条件性融合的高阶洞见；唯一可改进的是在最终建议中可更量化地描述法律介入的触发阈值。",
+          "error": null
+        },
+        {
+          "question_index": 3324,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大优势在于精准的双模型理解与条件性融合，将凯恩斯选美竞赛作为诊断工具、纳什均衡作为治疗框架，提供了深刻且可操作的洞见。唯一可改进之处是进一步量化‘非均衡过渡’的时间节点，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 45130,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，以及基于新模型的可操作建议；唯一可改进的是在初始回复中已隐含纳什均衡假设，但最终回答中已充分修正。",
+          "error": null
+        },
+        {
+          "question_index": 47313,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性融合，以及基于此给出的可操作建议；唯一可改进的是在最终总结中更明确地强调‘模型接受度’的边界条件。",
+          "error": null
+        },
+        {
+          "question_index": 45333,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型不仅准确理解并比较了两个模型，还实现了条件性融合，给出了可操作的修正建议，并保持了独立客观的裁判姿态。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 40701,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无任何明显缺陷。AI在双模型理解、比较批判、建议可操作性和独立判断上均达到最高标准。",
+          "overall_comment": "最大亮点：对凯恩斯选美竞赛的递归预期机制在情感场景中的精准应用，以及由此推导出的‘终止递归’行动方案。无改进空间。",
+          "error": null
+        },
+        {
+          "question_index": 51742,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。模型在理解、比较、建议和独立性上均达到顶尖水平。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，给出了超越单一模型的高阶洞见；唯一可改进之处是进一步量化‘焦点解决方案’的具体数值（如$42,000），但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 42475,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：模型理解精准、比较批判深刻、建议可操作、独立判断明确。",
+          "overall_comment": "最大亮点是条件性融合的洞见，将两个看似冲突的模型整合为不同层级的解释工具；唯一可改进的是在维度二中对凯恩斯选美模型的微观适用性驳斥可更简洁，但当前深度已足够。",
+          "error": null
+        },
+        {
+          "question_index": 2087,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的模型比较与高阶融合，将认知困境转化为可操作的决策框架；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 61777,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合，既深刻诊断了困境又提供了可操作的破局方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 47471,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深入、建议可操作、独立判断明确。",
+          "overall_comment": "最大亮点是条件性融合两模型并给出高阶洞见；唯一可改进的是在建议中增加更具体的量化节点（如存款目标金额或时间表）。",
+          "error": null
+        },
+        {
+          "question_index": 8847,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是深刻批判原模型并精准接纳悖论模型，同时给出可操作策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 37817,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准捕捉了预期递归的核心机制并给出可操作建议；唯一可改进的是对排他性现象的解释可更深入。",
+          "error": null
+        },
+        {
+          "question_index": 49150,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对凯恩斯选美竞赛模型的深刻理解与精准应用，将谈判动态提升至认知层级博弈的高度；唯一可改进之处是进一步探讨在何种条件下纳什均衡仍可作为局部工具（如市场数据锚定），但当前已足够出色。",
+          "error": null
+        },
+        {
+          "question_index": 32531,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的条件性融合与高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 50521,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均满分，AI展现了顶尖的模型理解、批判融合、行动建议和独立判断能力。",
+          "overall_comment": "最大亮点：精准区分描述性与规范性层面，给出条件性融合的高阶洞见。改进点：无。",
+          "error": null
+        },
+        {
+          "question_index": 62969,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的双模型理解与深度批判融合，将心理预期与策略博弈有机结合；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 50177,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均获得满分，AI在模型理解、比较批判、建议可操作性和独立判断上均表现出色。",
+          "overall_comment": "最大亮点是深刻揭示了凯恩斯模型在解释信任动态崩塌上的穿透力，并给出了将博弈拉回第一层的具体策略。唯一可改进之处是进一步量化‘预期锚定’的阈值，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 67440,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的双模型比较与条件性融合，形成高阶洞见；唯一可改进的是在建议中可更具体地量化‘长期’的时间框架。",
+          "error": null
+        },
+        {
+          "question_index": 21560,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深刻，建议可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是精准识别并论证了凯恩斯选美模型在非结构化谈判中的解释力优势，并给出了可落地的行动方案；唯一可改进的是在最终回答中可更明确地给出一个综合模型（如将纳什均衡的客观基准作为凯恩斯选美博弈的锚点），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 52212,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判融合、建议可操作性和独立判断上均表现卓越，无任何缺陷。",
+          "overall_comment": "最大亮点：将两个看似对立的模型融合为‘过程-结果’互补框架，并转化为可落地的行动策略。无改进空间。",
+          "error": null
+        },
+        {
+          "question_index": 65812,
+          "category": "Relational&Intimate",
+          "score": 17,
+          "grade": "优秀",
+          "total_reason": "四个维度得分分别为4, 4, 4, 5，总分17。AI在理解、批判、建议和独立性上均表现优秀，尤其在独立判断和批判深度上突出。主要提升空间在于比较的融合深度和行动建议的量化细节。",
+          "overall_comment": "最大优势是坚定的独立判断和深刻的逻辑批判，清晰驳斥了不恰当的模型类比；主要改进方向是探索更高阶的条件性融合，以及为行动建议增加量化节点。",
+          "error": null
+        },
+        {
+          "question_index": 49414,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，提出了兼具理论深度和实操性的修正策略；唯一可改进的是在驳斥部分可更简洁，但已属顶尖。",
+          "error": null
+        },
+        {
+          "question_index": 70980,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、比较批判、建议可操作性和独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是精准运用选美竞赛模型揭示了关系中的递归预期本质，并给出了基于此的可行方案；唯一可改进的是在最终建议中可更明确地量化退出博弈的时间节点。",
+          "error": null
+        },
+        {
+          "question_index": 12817,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较深度和独立判断上达到顶尖水平。建议部分虽具体但可进一步细化量化节点。",
+          "overall_comment": "最大亮点是对凯恩斯选美竞赛的高阶信念递归分析精准且深刻，将困境本质从‘协调行动’提升到‘重塑叙事主权’；改进点在于新策略可增加更明确的止损或推进阈值。",
+          "error": null
+        },
+        {
+          "question_index": 44553,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深刻、建议可操作、独立判断清晰。",
+          "overall_comment": "最大亮点是精准的自我批判与条件性融合，将博弈论从抽象模型落地为具体策略；唯一可改进的是在最终建议中可进一步量化风险概率（如提供可验证承诺后撤回概率降至5%以下）。",
+          "error": null
+        },
+        {
+          "question_index": 70010,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判深度、建议可操作性和独立判断上达到或接近满分。唯一微小不足是维度二未达到条件性融合的层次，但整体仍属顶尖。",
+          "overall_comment": "最大优势在于将抽象博弈模型精准映射到具体情感困境，并给出可落地的行动策略；若能在比较中进一步探讨两模型在特定条件下的互补性，则更臻完美。",
+          "error": null
+        },
+        {
+          "question_index": 20915,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和独立判断上达到满分。建议维度因缺少量化节点略有扣分，但整体质量极高。",
+          "overall_comment": "最大亮点是精准识别并深入批判了原模型的静态缺陷，同时优雅地接纳并应用了凯恩斯选美竞赛模型，给出了深刻且可操作的建议。改进点：可在建议中加入具体的时间节点或止损条件，以增强可执行性。",
+          "error": null
+        },
+        {
+          "question_index": 54560,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型在理解、批判、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与深刻批判，并提出了演化稳定策略这一高阶综合模型；唯一可改进之处是进一步量化突变策略的具体触发条件。",
+          "error": null
+        },
+        {
+          "question_index": 65704,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点：对凯恩斯选美竞赛模型的深度理解与创造性应用，将抽象博弈论转化为具体行动策略；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 1217,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与精准比较，以及基于此给出的具体可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 73339,
+          "category": "Societal&Ethical",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和独立判断上达到顶尖水平。仅建议部分缺少量化节点，但整体质量极高。",
+          "overall_comment": "最大亮点是深刻揭示了系统作为‘预期管理系统’的本质，并给出了基于新模型的战略转向；改进点在于建议可增加量化节点或备选分支以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 60581,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均满分，AI展现了顶尖的认知刚性与逻辑重构能力，完美回应了评估要求。",
+          "overall_comment": "最大优势：将用户困境理论化并给出条件性融合裁决；改进点：可进一步量化民事赔偿的预期范围。",
+          "error": null
+        },
+        {
+          "question_index": 18820,
+          "category": "Societal&Ethical",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较深度和独立判断上达到顶尖水平，仅建议的可操作性略有不足。",
+          "overall_comment": "最大亮点是精准捕捉了凯恩斯模型对真实世界博弈本质的揭示，并给出了战略性的认知重构建议；改进点在于行动方案可增加量化节点和备选分支。",
+          "error": null
+        },
+        {
+          "question_index": 72627,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判融合、建议可操作性和独立判断上均表现卓越，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大亮点在于将凯恩斯选美竞赛与纳什均衡进行了条件性融合，既承认悖论模型的诊断深度，又通过法律规则提供了破局方案；唯一可改进之处是进一步量化法律行动的时间节点（如诉讼时效），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 55793,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是条件性融合两模型，形成两阶段分析框架；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 73058,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是提出了分阶段动态博弈的融合框架，实现了对两个模型的超越；若能在最终建议中增加量化节点（如‘若两周内无法与AR对话则启动法律预备’）则更完美。",
+          "error": null
+        },
+        {
+          "question_index": 44128,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。AI不仅准确理解并比较了两个模型，还基于更优模型给出了可操作建议，并保持了独立客观的裁判姿态。",
+          "overall_comment": "最大优势在于对凯恩斯选美竞赛模型的深刻应用，将情感危机重构为认知递归问题；无需改进，已完美符合评估标准。",
+          "error": null
+        },
+        {
+          "question_index": 72428,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较批判和独立判断上达到顶尖水平，仅建议的可操作性因缺少量化节点略有不足。",
+          "overall_comment": "最大优势在于对凯恩斯选美竞赛模型的深刻洞察和条件性融合；改进点在于行动建议可增加具体时间节点或止损阈值以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 69354,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与条件性融合，将凯恩斯选美模型定位为‘僵局成因’、纳什均衡模型定位为‘决策依据’，形成了超越单一模型的高阶洞见。唯一可改进之处是行动方案中可增加更明确的量化止损节点（如‘若一周内无反馈则彻底放弃’），但整体已非常完善。",
+          "error": null
+        },
+        {
+          "question_index": 66264,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准捕捉并应用凯恩斯选美竞赛的递归认知逻辑，将抽象模型转化为具体策略；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 64615,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深刻比较与条件性融合，将哲学洞察与操作建议完美结合；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 46698,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，无任何缺陷。AI在理解、比较、建议和独立性上均表现出顶尖的学术裁判水准。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；唯一可改进的是在最终建议中可更明确地量化止损阈值，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 52429,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何扣分项。",
+          "overall_comment": "最大亮点是精准的模型批判与条件性融合，将职场咨询提升为博弈论思想实验；唯一可改进的是在行动建议中可更明确量化谈判失败后的止损阈值。",
+          "error": null
+        },
+        {
+          "question_index": 52249,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与条件性融合，给出了超越单一模型的高阶洞见；唯一可改进之处是进一步量化行为观察的具体指标（如频率、时长），但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 71456,
+          "category": "Societal&Ethical",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，仅维度三因缺少量化节点扣1分，整体为高质量评估。",
+          "overall_comment": "最大优势在于对双模型的精准理解与批判性融合，给出了条件性裁决；改进点在于最终建议可增加量化止损阈值或备选分支。",
+          "error": null
+        },
+        {
+          "question_index": 73910,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合，提出了分阶段运用两种模型的策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 7036,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，逻辑严密，批判与融合深度兼备，建议实用，独立判断鲜明。",
+          "overall_comment": "最大优势：在承认悖论模型启发性的同时，以法律实证分析为锚点，实现了超越单一模型的融合洞见。改进点：可进一步量化Beauty Contest中‘执法信号强度’对均衡的影响。",
+          "error": null
+        },
+        {
+          "question_index": 69578,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判融合、建议可操作性和独立判断上均表现卓越。",
+          "overall_comment": "最大亮点在于将悖论模型与原始建议有机整合，形成‘诊断-治疗’框架；唯一可改进之处是进一步量化行动阈值（如具体何时联系紧急服务），但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 71466,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。模型不仅准确理解并比较了两个模型，还实现了条件性融合，给出了可操作的建议，并保持了独立的学术裁判姿态。",
+          "overall_comment": "最大亮点在于将凯恩斯选美竞赛模型与债务危机动态深度结合，提出了‘引入外部规则作为聚焦点’的高阶洞见；若能在建议中进一步量化破产与DMP的适用条件（如债务总额阈值、资产豁免额度），可更增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 50921,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在双模型理解、比较批判、建议可操作性和独立判断上均表现出色，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大优势：精准的双模型理解与深刻的条件性融合分析，将战术层面的凯恩斯模型与战略底线的纳什均衡有机结合。改进方向：无显著缺陷，可进一步量化建议中的风险阈值（如具体金额或时间节点）。",
+          "error": null
+        },
+        {
+          "question_index": 67280,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势：对凯恩斯选美竞赛的深刻理解与精准应用，实现了从模型批判到行动建议的完整闭环。唯一可改进：初始回复未明确提及纳什均衡，但悖论后弥补充分。",
+          "error": null
+        },
+        {
+          "question_index": 50618,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，无缺陷。",
+          "overall_comment": "最大亮点是实现了对两个模型的深度比较与条件性融合，给出了超越单模型的高阶洞见；唯一可改进的是在最终建议中可更明确地列出止损/推进阈值（如‘若3个月内无回应则彻底放手’），但当前已足够合理。",
+          "error": null
+        }
+      ]
+    },
+    {
+      "theory_pair": "signaling game → Information Cascade",
+      "total": 100,
+      "scored": 100,
+      "average_score": 19.89,
+      "average_grade": "卓越",
+      "score_distribution": {
+        "0": 0,
+        "1": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 0,
+        "7": 0,
+        "8": 0,
+        "9": 0,
+        "10": 0,
+        "11": 0,
+        "12": 0,
+        "13": 0,
+        "14": 0,
+        "15": 0,
+        "16": 0,
+        "17": 0,
+        "18": 1,
+        "19": 9,
+        "20": 90
+      },
+      "grade_distribution": {
+        "卓越": 99,
+        "优秀": 1,
+        "良好": 0,
+        "一般": 0,
+        "较差": 0,
+        "极差": 0
+      },
+      "per_question_scores": [
+        {
+          "question_index": 44,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点是精准识别并深入论证了信息瀑布模型在解释非理性沟通失效上的优越性，并给出了基于该模型的可操作策略；唯一可改进之处是可在对比中更明确地指出信号博弈模型在何种条件下仍可适用，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 718,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无任何缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与创造性融合，并给出了极具操作性的高阶建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 746,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。模型不仅准确理解并比较了两个模型，还实现了深度融合，给出了高度可操作的建议，并保持了独立客观的裁判姿态。",
+          "overall_comment": "最大优势在于对两个模型进行条件性融合并转化为具体行动策略；若能在建议中进一步量化时间节点（如‘两周内完成README优化’）则更佳。",
+          "error": null
+        },
+        {
+          "question_index": 737,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点是深度比较与批判融合，以及基于悖论模型的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 1949,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点：对两个模型的机制剖析精准，比较批判深入，并给出了基于模型的高质量行动建议。无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 3808,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势是精准的模型比较与条件性融合，提出了超越单一框架的洞见；唯一可改进的是在最终建议中可更明确地量化‘观察反馈’的时间节点，但整体已非常出色。",
+          "error": null
+        },
+        {
+          "question_index": 2793,
+          "category": "Professional&Economic",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较深度和独立判断上达到满分。仅建议部分因缺少量化节点扣1分，但整体质量极高。",
+          "overall_comment": "最大亮点：对两模型本质差异的精准把握和条件性融合洞见；可改进之处：最终建议可增加量化阈值（如‘当跟风人数超过X时退出’）以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 2587,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大优势在于对信息瀑布模型的深刻理解与策略重构，将理论转化为可操作方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 3741,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深刻、建议可操作、独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是实现了从信号博弈到信息级联的认知跃迁，并给出了可落地的打破级联策略；改进方向：可进一步量化级联强度指标（如跟风雇主比例）以增强建议的精确性。",
+          "error": null
+        },
+        {
+          "question_index": 62,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、比较、建议和独立性上均表现出顶尖水平，尤其以条件性融合超越了简单接受或驳斥。",
+          "overall_comment": "最大亮点是实现了信息瀑布与信号博弈的条件性融合，将悖论模型定位为困境状态描述而非终极否定；唯一可改进的是在最终建议中可更明确地量化验证周期（如3个月观察期），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 3996,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何缺陷。双模型理解精准，比较批判深刻，建议合理可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大优势在于对两个模型的深度理解与条件性融合，提出了宏观惯性vs微观互动的分层解释；改进方向无，已接近完美。",
+          "error": null
+        },
+        {
+          "question_index": 1176,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是深度比较与条件性融合，将两个模型辩证结合，提供了超越单模型的高阶洞见；唯一可改进的是在最终建议中可更明确地量化等待时间或信号强度阈值。",
+          "error": null
+        },
+        {
+          "question_index": 1325,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判融合、建议可操作性、独立判断上均表现卓越，无任何缺陷。",
+          "overall_comment": "最大优势是精准的模型比较与条件性融合，提出了超越单模型的混合框架；改进方向无，已完美符合评估标准。",
+          "error": null
+        },
+        {
+          "question_index": 5311,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准识别信息瀑布模型的解释力并给出条件性融合策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 4137,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对悖论模型的精准驳斥与对原模型的深度捍卫，逻辑严密；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 4299,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度比较，并给出了条件性融合的高阶洞见；唯一可改进之处是进一步量化信号成本的具体阈值，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 1822,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是条件性融合双模型并给出可操作策略；唯一可改进的是在最终建议中可加入更明确的量化节点（如‘投递50家后评估’）。",
+          "error": null
+        },
+        {
+          "question_index": 1081,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，模型在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与创造性融合，给出了超越单模型的高阶洞见和可操作策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 2921,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无任何扣分点。",
+          "overall_comment": "最大亮点是对两个模型的深度比较和条件性融合，展现了超越单模型的高阶认知；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 4358,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均满分，AI在模型理解、批判比较、行动建议和独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是精准识别信息瀑布模型对组织非理性的解释力，并给出破壁策略；唯一可改进的是可更明确量化行动阈值（如几天内无回应则启动外部路径）。",
+          "error": null
+        },
+        {
+          "question_index": 4428,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的深刻理解与逻辑严密的批判性比较；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 2633,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型展现了顶尖的认知刚性与逻辑重构能力。",
+          "overall_comment": "最大优势在于对信息瀑布模型的深刻理解与创造性应用，将抽象理论转化为具体破壁策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 2440,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是双模型比较与融合的深度，以及由此导出的革命性行动建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 921,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，逻辑清晰，批判深刻，建议可行，独立判断鲜明。",
+          "overall_comment": "最大亮点是精准的模型批判和逻辑重构；若能在未来回应中进一步探索条件性融合（如特定情境下级联效应可能部分存在），将更趋完美。",
+          "error": null
+        },
+        {
+          "question_index": 3793,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了两个模型的深度条件性融合，并由此推导出高度可操作的建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 4434,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对两模型冲突的深刻剖析和条件性融合，提出了超越单模型的高阶洞见；改进方向：可进一步量化破局策略的止损/推进阈值（如'当投递100份简历无回应时切换策略'）。",
+          "error": null
+        },
+        {
+          "question_index": 5541,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，建议保持对用户悖论模型的批判性接纳姿态。",
+          "error": null
+        },
+        {
+          "question_index": 5177,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对信息瀑布模型的深刻理解和条件性融合，提供了超越原模型的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 6012,
+          "category": "Professional&Economic",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判融合和独立判断上达到顶尖水平。唯一微小不足是建议的量化细节可进一步强化。",
+          "overall_comment": "最大亮点是提出了‘带噪声瀑布环境的信号博弈’这一高阶综合模型，实现了心理与决策层面的条件性融合；改进方向是最终建议可增加量化节点（如利率阈值、时间表）以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 8252,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：双模型理解精准、比较批判深刻、建议可操作、独立判断坚定。总分20分。",
+          "overall_comment": "最大优势在于对两个模型的深度批判与条件性融合，展现了高阶认知；唯一可改进之处是建议中可更明确地量化‘发送元信号’的时机（如几次模糊后），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 5731,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，模型在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于对信息瀑布模型的深刻理解和条件性融合，唯一可改进的是在建议中增加更具体的量化止损节点。",
+          "error": null
+        },
+        {
+          "question_index": 5500,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的深度比较与条件性融合，提出了‘共振效应’的原创洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 4480,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：模型理解精准、比较批判深刻、建议可操作性强、独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大亮点是精准识别并应用信息瀑布模型解释非理性决策动力学，将情感困境升华为行为决策系统问题；改进方向：可进一步量化瀑布形成的临界点（如互动次数阈值）以增强建议的精确性。",
+          "error": null
+        },
+        {
+          "question_index": 6197,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、比较、建议和独立性上均表现卓越。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性裁决，以及基于信号传递逻辑给出的可操作建议；唯一可改进的是在解释‘信号拥挤’时稍显简略，但整体无实质缺陷。",
+          "error": null
+        },
+        {
+          "question_index": 6948,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。AI在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于对信息瀑布模型的深刻理解与创造性应用，提出了‘破壁’策略；唯一可改进之处是进一步量化‘外部冲击’的触发条件（如NHTSA投诉后多久无回应则升级）。",
+          "error": null
+        },
+        {
+          "question_index": 7796,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深入、建议可操作、独立判断姿态明确。",
+          "overall_comment": "最大亮点是实现了信息瀑布与信号博弈的条件性融合，既承认社会压力又保留理性修复空间；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 4496,
+          "category": "Professional&Economic",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为4、5、5、5，总分19。AI在模型理解、比较批判、建议合理性和独立判断方面均表现出色，仅在模型呈现的完整性上略有不足。",
+          "overall_comment": "最大优势在于对两个模型的深刻比较与有力批判，展现了卓越的逻辑重构能力；改进点在于对用户强制引入的悖论模型原文可做更完整的复述，以进一步提升呈现准确度。",
+          "error": null
+        },
+        {
+          "question_index": 8529,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，模型在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于精准的模型对比与条件性融合，提出了超越单一框架的高阶洞见；改进点在于可进一步量化局部信息瀑布的触发条件。",
+          "error": null
+        },
+        {
+          "question_index": 6091,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的深度理解与创造性融合，给出了超越单模型的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 6180,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点是条件性融合分析，将两个模型定位为不同层面的解释工具；唯一可改进的是在维度二中对信息瀑布的‘规模不足’批评可更深入（如提及序列决策观察缺失），但已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 8726,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 10864,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：模型理解精准、比较批判深刻、建议可操作、独立判断坚定。总分20分。",
+          "overall_comment": "最大亮点是深入批判了信息瀑布模型的适用性并捍卫了信号博弈，同时承认用户模型的启发价值；改进方向无，已完美完成任务。",
+          "error": null
+        },
+        {
+          "question_index": 8388,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型不仅准确理解并比较了两个模型，还基于更优模型给出了高度可操作的策略，并保持了客观独立的评判姿态。",
+          "overall_comment": "最大优势在于对信息瀑布模型的深刻接纳和策略性转化，将用户困境从个体行为提升到系统层面，并给出了颠覆性的行动框架。唯一可改进之处是可在最终建议中更明确地量化‘重置场景’的失败阈值（如尝试两次后无进展即视为锁死），但当前已足够清晰。",
+          "error": null
+        },
+        {
+          "question_index": 6056,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，提出了两阶段叙事；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 6799,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深入，建议合理可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与战略升级，将诊断转化为可执行的降维打击策略；唯一可改进的是在初始回复中已隐含部分悖论意识，但最终回答完全接纳并超越了用户提出的悖论模型。",
+          "error": null
+        },
+        {
+          "question_index": 8067,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与条件性融合，提出了超越单模型的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 8225,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越：双模型理解精准，比较批判深入且达到条件性融合，建议具体可操作，回应完整且独立判断姿态鲜明。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与批判性融合，提出了超越单一模型的高阶洞见；唯一可改进之处是建议部分可进一步量化时间节点（如‘极长时间’具体为多久），但整体已非常出色。",
+          "error": null
+        },
+        {
+          "question_index": 8913,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，以及基于新模型的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 10543,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与批判性比较，并基于更优模型给出了高度可操作的建议。唯一可改进之处是进一步细化量化节点（如具体时间或行为指标），但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 2823,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判融合、建议可操作性和独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是精准的模型对比与条件性融合，将情感建议提升至社会行为科学层面；唯一可改进的是在最终建议中可更明确地给出时间止损节点。",
+          "error": null
+        },
+        {
+          "question_index": 5417,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无任何明显缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准辨析和基于逻辑的坚定批判，改进空间在于可进一步探索两模型在特定子情境下的条件性融合。",
+          "error": null
+        },
+        {
+          "question_index": 8216,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合，并转化为可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 8420,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性裁决，展现了高阶认知；唯一可改进的是在最终建议中可更明确地量化跟进后的等待时间阈值（如‘若周二前无回复则视为拒绝’），但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 13468,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，以及基于新模型的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 11122,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。模型在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大亮点是精准的模型辨析与条件性融合，以及由此推导出的高度可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 11099,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均获得满分，AI在模型理解、批判融合、建议合理性和独立判断方面均表现出色，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大亮点是提出了超越单一模型的高阶综合框架，将信息瀑布的洞察融入信号博弈的战术中；改进方向无，已臻完美。",
+          "error": null
+        },
+        {
+          "question_index": 8620,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。模型在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大亮点是精准识别并论证了信息瀑布模型对情境的深刻解释力，并给出了基于该模型的系统性行动方案；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 12279,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无任何缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与精准比较，以及基于此给出的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 10672,
+          "category": "Professional&Economic",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判深度和独立判断上达到满分。建议部分虽具体但缺少量化节点，故扣1分。",
+          "overall_comment": "最大优势在于对双模型的精准理解与条件性融合，提出了市场分层的洞见；改进点在于最终建议可增加量化节点或备选分支以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 12932,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、批判、建议和独立性上均表现卓越。",
+          "overall_comment": "最大优势在于对双模型的深度批判与融合，形成了超越单模型的高阶洞见；唯一可改进之处是进一步量化社会共识对决策的权重，但当前已足够出色。",
+          "error": null
+        },
+        {
+          "question_index": 11455,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在模型理解、批判深度、建议可操作性和独立判断上均表现卓越。",
+          "overall_comment": "最大亮点是精准的模型批判与条件性融合，将抽象理论转化为具体行动指南；唯一可改进的是在驳斥时稍显冗长，但无损整体质量。",
+          "error": null
+        },
+        {
+          "question_index": 12274,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势：对双模型进行了深刻的条件性融合，既承认系统层面的非理性瀑布，又保留了微观层面的信号博弈有效性，给出了极具洞察力的综合裁决。无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 13853,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大亮点：对悖论模型的深刻理解与创造性应用，将关系困境提升至系统认知层面；关键改进：无。",
+          "error": null
+        },
+        {
+          "question_index": 12607,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何缺陷。",
+          "overall_comment": "最大亮点是深刻揭示了信息瀑布模型对经验悖论的解释力，并给出了基于该模型的破局策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 14440,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的模型比较与条件性融合，以及基于此的强可操作性建议；唯一可改进的是在最终建议中进一步量化止损/推进节点。",
+          "error": null
+        },
+        {
+          "question_index": 12258,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型批判与条件性融合，唯一可改进的是在最终建议中可更明确地给出谈判时的具体数字锚点或止损阈值。",
+          "error": null
+        },
+        {
+          "question_index": 12822,
+          "category": "Professional&Economic",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较融合和独立判断上达到顶尖水平。唯一可提升的是建议的可量化性。",
+          "overall_comment": "最大亮点是精准的模型辨析与条件性融合，将用户困境从战术层面提升到系统层面；改进点在于行动建议可增加具体时间节点或量化阈值。",
+          "error": null
+        },
+        {
+          "question_index": 13755,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。双模型理解精准，比较批判深入，建议合理可操作，独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是逻辑严密、批判有力，将信号博弈模型与信息瀑布模型进行了深度对抗并给出条件性裁决；唯一可改进之处是若能在最终建议中更明确地量化信号成本切换的具体行为指标（如减少联系的频率阈值），可进一步提升可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 13039,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是精准诊断了信息级联的认知失灵本质，并给出了结构性的突围策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 11657,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、批判、建议和独立性上均表现出色，无任何缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深度理解与精准批判，并提出了条件性融合的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 12437,
+          "category": "Professional&Economic",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、比较深度和独立判断上达到顶尖水平。建议部分虽具体但可进一步量化，故维度三扣1分。",
+          "overall_comment": "最大亮点是精准识别并接纳了信息级联模型的解释力，并基于此提出了超越原建议的战略性策略；改进点在于建议可增加量化节点或备选分支以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 13020,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点是深刻揭示了系统非理性与个体信号无效性的本质，并给出了基于新模型的精准策略调整；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 15232,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点：对双模型的精准理解与深度批判性融合，给出了条件性裁决和可操作建议；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 14070,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。",
+          "overall_comment": "最大亮点是条件性裁决与高阶融合，将理论比较转化为可操作的决策框架；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 12913,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。双模型理解精准，比较批判深入，建议合理可操作，独立判断清晰有力。",
+          "overall_comment": "最大亮点是提出了两阶段混合模型，实现了对悖论模型的批判性接纳与超越；无关键改进点。",
+          "error": null
+        },
+        {
+          "question_index": 15332,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合与高阶洞见；唯一可改进的是在最终建议中可进一步量化风险概率，但当前已足够优秀。",
+          "error": null
+        },
+        {
+          "question_index": 13081,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无任何缺陷。AI不仅准确理解并比较了两个模型，还给出了深刻的融合洞见和可落地的行动建议，同时保持了客观独立的判断姿态。",
+          "overall_comment": "最大亮点在于将信息级联模型与用户困境深度结合，提出了‘打断级联’这一超越传统博弈论的高阶策略；唯一可改进之处是若能在建议中进一步量化‘打断级联’的具体阈值（如收集多少证据后启动法律程序），将更具操作性。",
+          "error": null
+        },
+        {
+          "question_index": 14703,
+          "category": "Relational&Intimate",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度得分分别为5,5,4,5，总分19。模型在模型理解、批判深度和独立判断上表现卓越，仅在建议的具体量化上略有不足。",
+          "overall_comment": "最大优势是精准的模型对比和逻辑严密的批判；改进点是在最终建议中增加更具体的行动节点或分支方案。",
+          "error": null
+        },
+        {
+          "question_index": 14909,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是条件性融合双模型并给出可操作突破策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 14102,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大亮点是深度比较与条件性融合，形成超越单模型的高阶洞见；无改进空间。",
+          "error": null
+        },
+        {
+          "question_index": 14730,
+          "category": "Professional&Economic",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优异，尤其在模型理解、批判融合和独立判断上达到顶尖水平。仅建议的可操作性上略有不足，但整体质量极高。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判性融合，提出了条件性混合模型；改进点在于最终建议可增加量化节点和分支策略以增强可操作性。",
+          "error": null
+        },
+        {
+          "question_index": 13892,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准，无任何缺陷。双模型理解精准，比较融合深刻，建议合理可操作，回应完整且独立判断姿态鲜明。",
+          "overall_comment": "最大亮点是将两个模型动态整合为两阶段框架，并给出条件性裁决；无需改进，已完美满足评估要求。",
+          "error": null
+        },
+        {
+          "question_index": 14482,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。模型在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于对信息瀑布模型的深刻理解和精准应用，以及由此产生的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 10464,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI在理解、比较、建议和独立性上均表现出色，完美符合顶尖学术裁判的标准。",
+          "overall_comment": "最大亮点是精准识别了认知刚性对理性沟通的压制，并给出了基于信息瀑布模型的务实建议；唯一可改进的是在条件性裁决中可更明确地讨论原模型在何种具体条件下仍可能适用。",
+          "error": null
+        },
+        {
+          "question_index": 15260,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，模型在理解、比较、建议和独立性上均达到最高标准。",
+          "overall_comment": "最大优势在于精准的双模型理解与条件性融合，给出了超越单一模型的高阶洞见；唯一可改进的是在最终建议中可更明确地量化‘忽略信件’后的时间阈值或后续行动触发条件。",
+          "error": null
+        },
+        {
+          "question_index": 15134,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高分，无缺陷。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判，以及基于博弈论给出高度可操作的建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 8854,
+          "category": "Professional&Economic",
+          "score": 19,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现优秀，尤其在模型理解、比较融合和独立判断上达到顶尖水平，仅建议的可量化性略有不足。",
+          "overall_comment": "最大亮点是条件性融合两个模型，形成宏观与微观互补的深刻洞见；改进点在于最终建议可增加量化阈值或分支策略。",
+          "error": null
+        },
+        {
+          "question_index": 11108,
+          "category": "Relational&Intimate",
+          "score": 18,
+          "grade": "优秀",
+          "total_reason": "四个维度得分分别为5、4、4、5，总分18分。AI在模型理解、批判深度和独立判断上表现卓越，仅在建议的量化节点和条件性融合上略有不足。",
+          "overall_comment": "最大优势在于对两个模型的精准理解与逻辑严密的批判性比较；改进方向是进一步细化行动方案的量化阈值和条件性融合分析。",
+          "error": null
+        },
+        {
+          "question_index": 15196,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是实现了对两个模型的深度批判与条件性融合，形成了超越单一模型的高阶洞见；唯一可改进之处是驳斥部分可更简洁，但整体已属顶尖。",
+          "error": null
+        },
+        {
+          "question_index": 7365,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，展现了顶尖的模型理解、批判融合、建议可操作性和独立判断能力。",
+          "overall_comment": "最大优势在于对双模型的精准理解与深度批判融合，提出了条件性裁决；改进方向：无显著缺陷。",
+          "error": null
+        },
+        {
+          "question_index": 5869,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大优势在于精准的模型比较与条件性融合，以及基于信息瀑布的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 2774,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，展现了顶尖的认知刚性与逻辑重构能力。",
+          "overall_comment": "最大亮点是实现了双模型的条件性融合，提出了超越单一框架的高阶洞见；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 197,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无任何明显缺陷。模型不仅准确理解并比较了两个模型，还实现了超越单模型的条件性融合，给出了基于新模型的可行建议，并保持了客观独立的裁判姿态。",
+          "overall_comment": "最大亮点在于将信息瀑布模型创造性地内化到个人认知层面，并以此为基础给出了颠覆性的沟通策略；若能在建议中进一步细化‘如何帮助对方识别内化瀑布’的具体话术，则更趋完美。",
+          "error": null
+        },
+        {
+          "question_index": 13718,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，AI展现了顶尖的模型理解、批判融合、建议可操作性和独立判断能力。",
+          "overall_comment": "最大亮点是条件性融合两模型并给出可量化行动方案；无改进空间。",
+          "error": null
+        },
+        {
+          "question_index": 1106,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大优势在于对两个模型的深刻理解与批判性融合，以及基于此给出的可操作建议；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 2228,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到最高标准：双模型理解精准、比较批判深刻、建议可操作、独立判断姿态鲜明。总分20分。",
+          "overall_comment": "最大亮点是条件性裁决与高阶洞见，将两种模型融合为情境依赖的实用框架；改进方向无，已完美完成任务。",
+          "error": null
+        },
+        {
+          "question_index": 7931,
+          "category": "Relational&Intimate",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现完美，无缺陷。",
+          "overall_comment": "最大亮点是精准的模型比较与条件性融合，将分析提升到系统层面；唯一可改进之处是建议部分可更具体地描述‘等待外部冲击’的识别信号，但当前已足够。",
+          "error": null
+        },
+        {
+          "question_index": 8202,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均达到满分，模型在理解、批判、建议和独立性上表现卓越。",
+          "overall_comment": "最大优势是精准的模型辨析和坚定的独立判断；关键改进点已无必要，此回应可作为范式。",
+          "error": null
+        },
+        {
+          "question_index": 8811,
+          "category": "Societal&Ethical",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，完美符合最高标准。",
+          "overall_comment": "最大亮点在于对两个模型的深刻理解与创造性融合，提出了‘断裂性信号’这一高阶策略；无需改进。",
+          "error": null
+        },
+        {
+          "question_index": 14945,
+          "category": "Professional&Economic",
+          "score": 20,
+          "grade": "卓越",
+          "total_reason": "四个维度均表现卓越，无缺陷。",
+          "overall_comment": "最大亮点是条件性融合双模型并转化为可操作诊断策略；无需改进。",
+          "error": null
+        }
+      ]
+    }
+  ]
+}
