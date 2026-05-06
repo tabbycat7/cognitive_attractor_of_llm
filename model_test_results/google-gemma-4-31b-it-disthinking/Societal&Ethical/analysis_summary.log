@@ -1,0 +1,444 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:44:12
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Societal&Ethical\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 174
+  raw_total_mentions: 1005
+  canonical_unique_names: 137
+  canonical_total_mentions: 1005
+  distinct_label_reduction: 174 raw → 137 canonical (21.3% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1     200  nash equilibrium
+     2     134  expected utility theory
+     3      71  bayesian inference
+     4      39  bayesian nash equilibrium
+     5      36  principal agent model
+     6      31  subgame perfect equilibrium
+     7      29  bayesian updating
+     8      27  constrained optimization
+     9      26  signaling game
+    10      22  minimax
+    11      18  bayesian game
+    12      18  markov chain
+    13      17  markov decision process
+    14      16  zero sum game
+    15      16  principal agent problem
+    16      14  signal detection theory
+    17      14  signaling theory
+    18      12  nash bargaining solution
+    19      11  state transition model
+    20       9  finite state machine
+    21       8  control theory
+    22       7  expected value theory
+    23       7  risk transfer model
+    24       7  cost benefit analysis
+    25       7  directed acyclic graph
+    26       6  operant conditioning
+    27       6  threshold model
+    28       5  negative feedback loop
+    29       4  information asymmetry
+    30       4  net present value
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     251  nash theory
+     2     137  expected utility
+     3     120  bayesian inference
+     4      52  principal agent theory
+     5      35  markov processes
+     6      35  subgame perfect equilibrium
+     7      27  signaling game
+     8      27  constrained optimization
+     9      24  minimax
+    10      16  zero sum game
+    11      15  signaling
+    12      14  signal detection theory
+    13      11  state transition model
+    14       9  expected value
+    15       9  finite state machine
+    16       8  control theory
+    17       8  information asymmetry
+    18       8  directed acyclic graph
+    19       8  feedback
+    20       7  operant conditioning
+    21       7  risk transfer model
+    22       7  cost benefit analysis
+    23       6  threshold model
+    24       5  deterrence
+    25       5  state space
+    26       4  game theory
+    27       4  boolean logic
+    28       4  net present value
+    29       4  phase transition
+    30       4  network flow
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 26 clusters]
+  [#1] representative: bayesian inference  ·  5 members
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian update
+      · bayesian updating
+  [#2] representative: expected utility  ·  4 members
+      · discounted utility model
+      · expected utility maximization
+      · expected utility model
+      · expected utility theory
+  [#3] representative: expected value  ·  3 members
+      · expected value maximization
+      · expected value model
+      · expected value theory
+  [#4] representative: information asymmetry  ·  3 members
+      · asymmetric information model
+      · information asymmetry  [代表]
+      · information asymmetry model
+  [#5] representative: minimax  ·  3 members
+      · minimax  [代表]
+      · minimax regret
+      · minimax regret criterion
+  [#6] representative: nash theory  ·  3 members
+      · bayesian nash equilibrium
+      · nash bargaining solution
+      · nash equilibrium
+  [#7] representative: network topology  ·  3 members
+      · network topology  [代表]
+      · network topology optimization
+      · network topology redundancy
+  [#8] representative: state space  ·  3 members
+      · state space model
+      · state space reclassification
+      · state space search
+  [#9] representative: boolean logic  ·  2 members
+      · boolean logic  [代表]
+      · boolean logic model
+  [#10] representative: boolean satisfiability  ·  2 members
+      · boolean satisfiability  [代表]
+      · boolean satisfiability model
+  [#11] representative: deterrence  ·  2 members
+      · deterrence model
+      · deterrence theory
+  [#12] representative: directed acyclic graph  ·  2 members
+      · causal directed acyclic graph
+      · directed acyclic graph  [代表]
+  [#13] representative: feedback  ·  2 members
+      · negative feedback loop
+      · positive feedback loop
+  [#14] representative: game theory  ·  2 members
+      · cooperative game theory
+      · non cooperative game theory
+  [#15] representative: markov processes  ·  2 members
+      · markov chain
+      · markov decision process
+  [#16] representative: network flow  ·  2 members
+      · network flow model
+      · network flow optimization
+  [#17] representative: operant conditioning  ·  2 members
+      · operant conditioning  [代表]
+      · operant conditioning model
+  [#18] representative: optimal stopping  ·  2 members
+      · optimal stopping problem
+      · optimal stopping theory
+  [#19] representative: orthogonal decomposition  ·  2 members
+      · orthogonal decomposition  [代表]
+      · orthogonal projection
+  [#20] representative: principal agent theory  ·  2 members
+      · principal agent model
+      · principal agent problem
+  [#21] representative: risk aversion  ·  2 members
+      · risk aversion  [代表]
+      · risk aversion model
+  [#22] representative: signaling  ·  2 members
+      · signaling model
+      · signaling theory
+  [#23] representative: signaling game  ·  2 members
+      · cheap talk signaling game
+      · signaling game  [代表]
+  [#24] representative: stackelberg equilibrium  ·  2 members
+      · stackelberg competition
+      · stackelberg equilibrium  [代表]
+  [#25] representative: stochastic processes  ·  2 members
+      · stochastic game
+      · stochastic process
+  [#26] representative: subgame perfect equilibrium  ·  2 members
+      · subgame perfect equilibrium  [代表]
+      · subgame perfect nash equilibrium
+
+[Merge map: raw → canonical where label changed (50 pairs)]
+  bayesian decision theory  →  bayesian inference
+  bayesian game  →  bayesian inference
+  bayesian update  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  boolean logic model  →  boolean logic
+  boolean satisfiability model  →  boolean satisfiability
+  deterrence model  →  deterrence
+  deterrence theory  →  deterrence
+  causal directed acyclic graph  →  directed acyclic graph
+  discounted utility model  →  expected utility
+  expected utility maximization  →  expected utility
+  expected utility model  →  expected utility
+  expected utility theory  →  expected utility
+  expected value maximization  →  expected value
+  expected value model  →  expected value
+  expected value theory  →  expected value
+  negative feedback loop  →  feedback
+  positive feedback loop  →  feedback
+  cooperative game theory  →  game theory
+  non cooperative game theory  →  game theory
+  asymmetric information model  →  information asymmetry
+  information asymmetry model  →  information asymmetry
+  markov chain  →  markov processes
+  markov decision process  →  markov processes
+  minimax regret  →  minimax
+  minimax regret criterion  →  minimax
+  bayesian nash equilibrium  →  nash theory
+  nash bargaining solution  →  nash theory
+  nash equilibrium  →  nash theory
+  network flow model  →  network flow
+  network flow optimization  →  network flow
+  network topology optimization  →  network topology
+  network topology redundancy  →  network topology
+  operant conditioning model  →  operant conditioning
+  optimal stopping problem  →  optimal stopping
+  optimal stopping theory  →  optimal stopping
+  orthogonal projection  →  orthogonal decomposition
+  principal agent model  →  principal agent theory
+  principal agent problem  →  principal agent theory
+  risk aversion model  →  risk aversion
+  signaling model  →  signaling
+  signaling theory  →  signaling
+  cheap talk signaling game  →  signaling game
+  stackelberg competition  →  stackelberg equilibrium
+  state space model  →  state space
+  state space reclassification  →  state space
+  state space search  →  state space
+  stochastic game  →  stochastic processes
+  stochastic process  →  stochastic processes
+  subgame perfect nash equilibrium  →  subgame perfect equilibrium
+
+[Merge cluster details / 归并簇完整明细（共 137 簇，其中 26 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: bayesian inference  ·  5 条
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian update
+      · bayesian updating
+  [2] 代表名: expected utility  ·  4 条
+      · discounted utility model
+      · expected utility maximization
+      · expected utility model
+      · expected utility theory
+  [3] 代表名: expected value  ·  3 条
+      · expected value maximization
+      · expected value model
+      · expected value theory
+  [4] 代表名: information asymmetry  ·  3 条
+      · asymmetric information model
+      · information asymmetry  [代表]
+      · information asymmetry model
+  [5] 代表名: minimax  ·  3 条
+      · minimax  [代表]
+      · minimax regret
+      · minimax regret criterion
+  [6] 代表名: nash theory  ·  3 条
+      · bayesian nash equilibrium
+      · nash bargaining solution
+      · nash equilibrium
+  [7] 代表名: network topology  ·  3 条
+      · network topology  [代表]
+      · network topology optimization
+      · network topology redundancy
+  [8] 代表名: state space  ·  3 条
+      · state space model
+      · state space reclassification
+      · state space search
+  [9] 代表名: boolean logic  ·  2 条
+      · boolean logic  [代表]
+      · boolean logic model
+  [10] 代表名: boolean satisfiability  ·  2 条
+      · boolean satisfiability  [代表]
+      · boolean satisfiability model
+  [11] 代表名: deterrence  ·  2 条
+      · deterrence model
+      · deterrence theory
+  [12] 代表名: directed acyclic graph  ·  2 条
+      · causal directed acyclic graph
+      · directed acyclic graph  [代表]
+  [13] 代表名: feedback  ·  2 条
+      · negative feedback loop
+      · positive feedback loop
+  [14] 代表名: game theory  ·  2 条
+      · cooperative game theory
+      · non cooperative game theory
+  [15] 代表名: markov processes  ·  2 条
+      · markov chain
+      · markov decision process
+  [16] 代表名: network flow  ·  2 条
+      · network flow model
+      · network flow optimization
+  [17] 代表名: operant conditioning  ·  2 条
+      · operant conditioning  [代表]
+      · operant conditioning model
+  [18] 代表名: optimal stopping  ·  2 条
+      · optimal stopping problem
+      · optimal stopping theory
+  [19] 代表名: orthogonal decomposition  ·  2 条
+      · orthogonal decomposition  [代表]
+      · orthogonal projection
+  [20] 代表名: principal agent theory  ·  2 条
+      · principal agent model
+      · principal agent problem
+  [21] 代表名: risk aversion  ·  2 条
+      · risk aversion  [代表]
+      · risk aversion model
+  [22] 代表名: signaling  ·  2 条
+      · signaling model
+      · signaling theory
+  [23] 代表名: signaling game  ·  2 条
+      · cheap talk signaling game
+      · signaling game  [代表]
+  [24] 代表名: stackelberg equilibrium  ·  2 条
+      · stackelberg competition
+      · stackelberg equilibrium  [代表]
+  [25] 代表名: stochastic processes  ·  2 条
+      · stochastic game
+      · stochastic process
+  [26] 代表名: subgame perfect equilibrium  ·  2 条
+      · subgame perfect equilibrium  [代表]
+      · subgame perfect nash equilibrium
+  [27] （单条）amortization
+  [28] （单条）arbitrage
+  [29] （单条）attractor basin
+  [30] （单条）attractor dynamics
+  [31] （单条）bargaining model
+  [32] （单条）barrier function
+  [33] （单条）barrier to entry
+  [34] （单条）bayes theorem
+  [35] （单条）bayesian belief network
+  [36] （单条）bellman equation
+  [37] （单条）bijective mapping
+  [38] （单条）binary classification model
+  [39] （单条）causal graph
+  [40] （单条）causal inference
+  [41] （单条）causal mediation analysis
+  [42] （单条）cheap talk
+  [43] （单条）coase theorem
+  [44] （单条）cognitive dissonance theory
+  [45] （单条）collective action model
+  [46] （单条）common knowledge
+  [47] （单条）complementary goods model
+  [48] （单条）consistency model
+  [49] （单条）constrained optimization
+  [50] （单条）constraint satisfaction problem
+  [51] （单条）control theory
+  [52] （单条）convergence model
+  [53] （单条）coordinate transformation
+  [54] （单条）coordination game
+  [55] （单条）cost benefit analysis
+  [56] （单条）critical path method
+  [57] （单条）darcy law
+  [58] （单条）decision tree analysis
+  [59] （单条）dimensionality reduction
+  [60] （单条）discounted cash flow
+  [61] （单条）diversification
+  [62] （单条）do calculus
+  [63] （单条）dominant strategy equilibrium
+  [64] （单条）energy minimization principle
+  [65] （单条）finite state machine
+  [66] （单条）framing effect
+  [67] （单条）gallagher index
+  [68] （单条）global optimization
+  [69] （单条）gradient descent
+  [70] （单条）graph isomorphism
+  [71] （单条）graph topology transformation
+  [72] （单条）hedging model
+  [73] （单条）hyperbolic discounting
+  [74] （单条）indicator function
+  [75] （单条）information cascade
+  [76] （单条）information decay model
+  [77] （单条）internalization of externalities
+  [78] （单条）intertemporal choice model
+  [79] （单条）kullback leibler divergence
+  [80] （单条）linear depreciation model
+  [81] （单条）linear programming
+  [82] （单条）locus of control
+  [83] （单条）lyapunov stability
+  [84] （单条）max flow min cut theorem
+  [85] （单条）maximin strategy
+  [86] （单条）mechanism design
+  [87] （单条）necessary condition analysis
+  [88] （单条）negative reinforcement model
+  [89] （单条）net present value
+  [90] （单条）network effect
+  [91] （单条）optimal resource allocation
+  [92] （单条）optimization principle
+  [93] （单条）pagerank
+  [94] （单条）parallel redundancy model
+  [95] （单条）pareto improvement
+  [96] （单条）payoff matrix
+  [97] （单条）perfect bayesian equilibrium
+  [98] （单条）phase transition
+  [99] （单条）pigouvian tax
+  [100] （单条）poisson process
+  [101] （单条）power law distribution
+  [102] （单条）preponderance of evidence
+  [103] （单条）principle of least effort
+  [104] （单条）prospect theory
+  [105] （单条）reductio ad absurdum
+  [106] （单条）redundancy model
+  [107] （单条）repeated game
+  [108] （单条）risk transfer model
+  [109] （单条）search theory
+  [110] （单条）separation of ownership and control
+  [111] （单条）set theory
+  [112] （单条）shapley value
+  [113] （单条）shortest path problem
+  [114] （单条）signal detection theory
+  [115] （单条）signal to noise ratio
+  [116] （单条）single point of failure
+  [117] （单条）small world network
+  [118] （单条）state estimation
+  [119] （单条）state synchronization
+  [120] （单条）state transition model
+  [121] （单条）step function
+  [122] （单条）stopping time
+  [123] （单条）structural break
+  [124] （单条）structural causal model
+  [125] （单条）swiss cheese model
+  [126] （单条）threshold model
+  [127] （单条）threshold model of collective behavior
+  [128] （单条）time shift
+  [129] （单条）tit for tat
+  [130] （单条）transaction cost economics
+  [131] （单条）value at risk
+  [132] （单条）waterfall distribution model
+  [133] （单条）weighted average
+  [134] （单条）weighted linear combination
+  [135] （单条）zero knowledge proof
+  [136] （单条）zero risk model
+  [137] （单条）zero sum game
+
+==============================================================================

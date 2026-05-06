@@ -1,0 +1,744 @@
+==============================================================================
+Embedding + LLM Cluster Naming — Detailed Cluster Log
+==============================================================================
+Generated (local): 2026-04-26T21:57:35
+
+[Parameters]
+  embedding_backend:   openai
+  embedding_model:     openai/text-embedding-3-small
+  distance_threshold:  0.3
+  llm_naming_model:    google/gemini-2.5-flash
+  llm_naming_workers:  12
+
+[Summary]
+  total_attractor_names:   275
+  total_clusters:          198
+  multi_member_clusters:   49  (LLM named)
+  singleton_clusters:      149
+  distinct_canonical_names: 196
+
+------------------------------------------------------------------------------
+Per-cluster detail (sorted by size descending)
+------------------------------------------------------------------------------
+
+[#1]  canonical: stochastic modeling  (6 members, LLM named)
+    reason: 该名称最能概括簇中所有成员的核心共性，即在不确定性或随机性下进行建模、分析和决策，且符合维基百科词条和教科书小节的命名规范，字数精简，处于介观层级。
+      1. stochastic dynamic programming
+      2. stochastic process
+      3. stochastic programming
+      4. stochastic optimization
+      5. stochastic game
+      6. stochastic optimal control
+
+[#2]  canonical: arbitrage  (5 members, LLM named)
+    reason: 该簇中的所有成员都围绕“套利”这一核心概念展开，其他词汇均为其修饰或具体应用，因此“arbitrage”是最纯粹、最核心的学术名词。
+      1. interest rate arbitrage
+      2. arbitrage  ← canonical
+      3. arbitrage pricing theory
+      4. arbitrage model
+      5. tax arbitrage model
+
+[#3]  canonical: bayesian inference  (5 members, LLM named)
+    reason: 贝叶斯推断是该簇中所有概念的基石和最核心的理论，其他成员均是其应用或特定形式，且符合维基百科词条和介观层级要求。
+      1. bayesian inference  ← canonical
+      2. bayesian updating
+      3. bayesian game
+      4. bayesian update
+      5. bayesian search model
+
+[#4]  canonical: amortization  (4 members, LLM named)
+    reason: 该词是所有簇成员的共同核心，代表了分期偿还这一基本概念，且符合维基百科词条和教科书小节的命名规范，无修饰语，字数精简。
+      1. debt amortization model
+      2. amortization model
+      3. amortization schedule
+      4. amortization  ← canonical
+
+[#5]  canonical: expected value  (4 members, LLM named)
+    reason: 该簇中的所有成员都围绕着'expected value'这一核心概念展开，其他词汇均为其修饰或应用。
+      1. expected value theory
+      2. expected value  ← canonical
+      3. expected value maximization
+      4. expected value model
+
+[#6]  canonical: optimal stopping  (4 members, LLM named)
+    reason: 该名称是所有簇成员中最简洁、最核心的共同部分，符合维基百科词条和教科书章节的命名习惯，并剥离了修饰语。
+      1. optimal stopping problem
+      2. optimal stopping theory
+      3. optimal stopping  ← canonical
+      4. optimal stopping rule
+
+[#7]  canonical: diversification  (3 members, LLM named)
+    reason: Diversification是该簇中最核心、最抽象的概念，其他成员都是其具体应用或修饰。
+      1. diversification  ← canonical
+      2. risk diversification
+      3. portfolio diversification
+
+[#8]  canonical: opportunity cost  (3 members, LLM named)
+    reason: 该名称是簇中所有成员的基础概念，其他成员是其模型化或分析应用，符合剥离修饰语的原则，且满足字数限制和介观层级要求。
+      1. opportunity cost  ← canonical
+      2. opportunity cost model
+      3. opportunity cost analysis
+
+[#9]  canonical: debt repayment strategies  (3 members, LLM named)
+    reason: 该名称概括了簇中所有成员的核心概念，即偿还债务的方法，且符合维基百科词条和教科书小节的命名规范，剥离了具体方法名称的修饰语，并保持在2-3个单词的长度。
+      1. debt avalanche method
+      2. debt avalanche
+      3. debt snowball method
+
+[#10]  canonical: compound interest  (3 members, LLM named)
+    reason: 该名称是簇成员中最核心、最简洁的表达，符合维基百科词条和教科书小节的命名规范，且剥离了修饰语，字数适中。
+      1. compound interest model
+      2. compound interest  ← canonical
+      3. compound interest formula
+
+[#11]  canonical: cash flow management  (3 members, LLM named)
+    reason: 该名称概括了现金流的优化、建模和匹配等核心概念，且符合维基百科词条和教科书章节的命名规范，字数适中，层级恰当。
+      1. cash flow optimization
+      2. cash flow model
+      3. cash flow matching
+
+[#12]  canonical: signaling  (3 members, LLM named)
+    reason: 该簇中的所有成员都围绕着“信号传递”这一核心概念，剥离修饰语后，'signaling' 最能代表其本质。
+      1. signaling game
+      2. signaling model
+      3. signaling theory
+
+[#13]  canonical: marginal utility  (3 members, LLM named)
+    reason: 该名称是其他两个概念的基础和核心，且符合维基百科词条和教科书小节的命名规范，简洁且无修饰语。
+      1. law of diminishing marginal utility
+      2. marginal utility theory
+      3. marginal utility  ← canonical
+
+[#14]  canonical: queueing theory  (3 members, LLM named)
+    reason: 该名称是该领域最核心、最广为人知的标准学术术语，且满足维基百科词条和教科书章节的命名规范，同时剥离了具体模型类型（如priority）的修饰。
+      1. queueing theory  ← canonical
+      2. queuing theory
+      3. priority queueing model
+
+[#15]  canonical: maximin  (3 members, LLM named)
+    reason: Maximin 是该簇中最简洁、最核心的术语，其他成员是其变体或应用，符合剥离修饰语和字数限制的原则。
+      1. maximin principle
+      2. maximin strategy
+      3. maximin  ← canonical
+
+[#16]  canonical: intertemporal choice  (3 members, LLM named)
+    reason: 该名称是簇中其他概念的上位概念，且符合维基百科词条和教科书小节的命名规范，简洁且无修饰语。
+      1. intertemporal choice model
+      2. intertemporal choice  ← canonical
+      3. intertemporal optimization
+
+[#17]  canonical: gradient descent  (3 members, LLM named)
+    reason: 该名称是所有簇成员的共同核心，其他成员是其特定变体，且符合维基百科词条和教科书小节的命名规范。
+      1. stochastic gradient ascent
+      2. stochastic gradient descent
+      3. gradient descent  ← canonical
+
+[#18]  canonical: nash equilibrium  (3 members, LLM named)
+    reason: 纳什均衡是该簇中所有概念的核心基础和最广义的表达，其他均为其特定形式或扩展。
+      1. nash bargaining solution
+      2. nash equilibrium  ← canonical
+      3. bayesian nash equilibrium
+
+[#19]  canonical: lexicographic preference  (2 members, LLM named)
+    reason: 该名称是维基百科和学术文献中普遍使用的标准术语，且已是最小化形式，无需进一步剥离。
+      1. lexicographic preferences
+      2. lexicographic preference  ← canonical
+
+[#20]  canonical: feedback control  (2 members, LLM named)
+    reason: 正反馈和负反馈都是反馈控制系统中的基本机制，该名称是其最核心和抽象的概括。
+      1. positive feedback loop
+      2. negative feedback loop
+
+[#21]  canonical: compensating variation  (2 members, LLM named)
+    reason: 这两个概念都指向经济学中对补偿性变化的度量或模型，'compensating variation' 是其最核心、最通用的学术术语。
+      1. compensating differential
+      2. compensating control model
+
+[#22]  canonical: risk aversion  (2 members, LLM named)
+    reason: 该簇的两个成员都直接指向了风险规避这一核心经济学概念，其中'constant relative risk aversion'是'risk aversion'的一种特定形式，而'risk aversion model'则是对'risk aversion'进行建模的泛称。
+      1. constant relative risk aversion
+      2. risk aversion model
+
+[#23]  canonical: real options  (2 members, LLM named)
+    reason: real options valuation 和 real options analysis 都是对 real options 这一核心概念的不同应用或分析方法，剥离修饰语后，real options 是最纯粹的本体。
+      1. real options valuation
+      2. real options analysis
+
+[#24]  canonical: replacement cost  (2 members, LLM named)
+    reason: 该名称是两个簇成员的共同核心，剥离了具体的应用场景修饰词，符合维基百科词条和教科书小节的命名规范。
+      1. replacement cost method
+      2. replacement cost model
+
+[#25]  canonical: unit cost  (2 members, LLM named)
+    reason: unit price model 和 unit cost analysis 都围绕着单位成本或单位价格的核心概念展开，'unit cost' 是最纯粹、最核心的介观层级学术名词，符合维基百科词条和教科书小节的命名风格，且字数精简。
+      1. unit price model
+      2. unit cost analysis
+
+[#26]  canonical: debt models  (2 members, LLM named)
+    reason: 该名称是两个成员的共同上位概念，剥离了具体应用场景和修饰语，符合维基百科词条和教科书小节的命名规范，且字数精简。
+      1. debt overhang model
+      2. debt consolidation model
+
+[#27]  canonical: amortization  (2 members, LLM named)
+    reason: fixed cost amortization和linear amortization都是amortization的具体形式，amortization是其最核心和抽象的上位概念。
+      1. fixed cost amortization
+      2. linear amortization
+
+[#28]  canonical: asset liability management  (2 members, LLM named)
+    reason: asset liability management 是一个更广义、更标准的学术术语，asset liability matching 是其具体策略之一，因此 management 更能代表该簇的核心概念。
+      1. asset liability matching
+      2. asset liability management  ← canonical
+
+[#29]  canonical: linear weighting  (2 members, LLM named)
+    reason: 该名称是线性加权概念最核心、最简洁的表达，符合维基百科词条和教科书小节的命名规范，并剥离了具体模型或求和的修饰。
+      1. linear weighted model
+      2. linear weighted sum
+
+[#30]  canonical: linear equation  (2 members, LLM named)
+    reason: linear equation是更基础、更通用的概念，linear difference equation是其在特定离散域上的应用或扩展，因此linear equation作为核心概念更具普适性，且符合剥离修饰语的原则。
+      1. linear equation  ← canonical
+      2. linear difference equation
+
+[#31]  canonical: bernoulli process  (2 members, LLM named)
+    reason: bernoulli process 是 bernoulli trial 的序列化和更普遍的抽象，涵盖了 bernoulli trial 的核心概念，且符合介观层级和字数限制。
+      1. bernoulli trial
+      2. bernoulli process  ← canonical
+
+[#32]  canonical: exponential decay  (2 members, LLM named)
+    reason: 该名称是描述指数衰减现象最核心、最简洁的标准学术术语，'model'是其应用形式的修饰语，应被剥离。
+      1. exponential decay  ← canonical
+      2. exponential decay model
+
+[#33]  canonical: utility theory  (2 members, LLM named)
+    reason: expected utility theory和multi attribute utility theory都是utility theory的具体化或扩展，剥离修饰语后，utility theory是其最核心和抽象的共同概念。
+      1. expected utility theory
+      2. multi attribute utility theory
+
+[#34]  canonical: hyperbolic discounting  (2 members, LLM named)
+    reason: 该名称是该概念的标准学术术语，'model'是其修饰语，应被剥离。
+      1. hyperbolic discounting  ← canonical
+      2. hyperbolic discounting model
+
+[#35]  canonical: hedonic theory  (2 members, LLM named)
+    reason: 该名称是两个簇成员的共同核心，剥离了具体的应用领域（定价或工资），符合介观层级和字数限制。
+      1. hedonic pricing model
+      2. hedonic wage theory
+
+[#36]  canonical: human capital  (2 members, LLM named)
+    reason: human capital 是 human capital theory 和 human capital model 的核心概念，是更抽象、更基础的本体，符合维基百科词条和教科书章节的命名规范，且字数精简。
+      1. human capital theory
+      2. human capital model
+
+[#37]  canonical: portfolio theory  (2 members, LLM named)
+    reason: modern portfolio theory是portfolio theory的一个具体发展阶段，portfolio theory是更基础、更核心的学术概念。
+      1. modern portfolio theory
+      2. portfolio theory  ← canonical
+
+[#38]  canonical: pareto optimality  (2 members, LLM named)
+    reason: Pareto optimality 是一个更广义且标准的学术术语，涵盖了 Pareto principle 和 Pareto optimization 的核心概念，符合维基百科词条和教科书小节的命名风格，且字数精简。
+      1. pareto principle
+      2. pareto optimization
+
+[#39]  canonical: constraint satisfaction  (2 members, LLM named)
+    reason: Constraint satisfaction problem是该领域的核心概念，而constraint relaxation是其解决策略或变体，因此'constraint satisfaction'作为更广义和基础的术语，能涵盖两者。
+      1. constraint satisfaction problem
+      2. constraint relaxation
+
+[#40]  canonical: convexity  (2 members, LLM named)
+    reason: Convexity是Convex Optimization的基础和核心概念，后者是前者的应用领域，因此Convexity更具普适性和基础性。
+      1. convexity  ← canonical
+      2. convex optimization
+
+[#41]  canonical: ratio optimization  (2 members, LLM named)
+    reason: 该名称是簇成员的直接且最简洁的共同表达，符合维基百科词条和教科书小节的命名风格，且字数限制。
+      1. ratio optimization model
+      2. ratio optimization  ← canonical
+
+[#42]  canonical: linear optimization  (2 members, LLM named)
+    reason: linear optimization是linear programming的更通用和现代的术语，涵盖了更广泛的线性优化问题，且更符合维基百科词条命名习惯。
+      1. linear programming
+      2. linear optimization  ← canonical
+
+[#43]  canonical: markov processes  (2 members, LLM named)
+    reason: Markov processes是包含Markov chain和Markov decision process的更广义概念，符合介观层级且简洁。
+      1. markov decision process
+      2. markov chain
+
+[#44]  canonical: stochastic modeling  (2 members, LLM named)
+    reason: 簇成员均涉及随机过程的建模，'stochastic modeling' 是最纯粹、最核心的上位概念，符合维基百科词条和介观层级要求。
+      1. stochastic stability model
+      2. stochastic buffer model
+
+[#45]  canonical: asymmetric information  (2 members, LLM named)
+    reason: 该名称是描述信息不对称现象最核心、最基础的学术术语，'model'是其应用形式，而非核心概念本身。
+      1. asymmetric information  ← canonical
+      2. asymmetric information model
+
+[#46]  canonical: subgame perfect equilibrium  (2 members, LLM named)
+    reason: 该名称是两个簇成员的共同核心，且符合维基百科和教科书的命名规范，剥离了冗余修饰，并保持了介观层级。
+      1. subgame perfect equilibrium  ← canonical
+      2. subgame perfect nash equilibrium
+
+[#47]  canonical: small world  (2 members, LLM named)
+    reason: 剥离了冗余的'network'和'model'修饰语，'small world'本身已是学术界公认的介观概念，指代该类网络结构及其特性。
+      1. small world network
+      2. small world network model
+
+[#48]  canonical: network effects  (2 members, LLM named)
+    reason: network effects 是一个更广义且被广泛接受的经济学和网络科学概念，涵盖了网络中个体行为或产品价值随网络规模变化的现象，而 network influence model 则是研究这种效应的具体模型之一。
+      1. network influence model
+      2. network effect
+
+[#49]  canonical: principal agent theory  (2 members, LLM named)
+    reason: 该名称是维基百科和经典教科书中对这一核心概念的普遍称谓，涵盖了模型和问题，且符合字数和抽象层级要求。
+      1. principal agent model
+      2. principal agent problem
+
+[#50]  canonical: zopa  (1 member, singleton)
+      1. zopa  ← canonical
+
+[#51]  canonical: cheap talk  (1 member, singleton)
+      1. cheap talk  ← canonical
+
+[#52]  canonical: grim trigger strategy  (1 member, singleton)
+      1. grim trigger strategy  ← canonical
+
+[#53]  canonical: gambler ruin  (1 member, singleton)
+      1. gambler ruin  ← canonical
+
+[#54]  canonical: lookup table  (1 member, singleton)
+      1. lookup table  ← canonical
+
+[#55]  canonical: sequential game  (1 member, singleton)
+      1. sequential game  ← canonical
+
+[#56]  canonical: repeated game  (1 member, singleton)
+      1. repeated game  ← canonical
+
+[#57]  canonical: spaced repetition  (1 member, singleton)
+      1. spaced repetition  ← canonical
+
+[#58]  canonical: dynamic programming  (1 member, singleton)
+      1. dynamic programming  ← canonical
+
+[#59]  canonical: directed acyclic graph  (1 member, singleton)
+      1. directed acyclic graph  ← canonical
+
+[#60]  canonical: anchoring effect  (1 member, singleton)
+      1. anchoring effect  ← canonical
+
+[#61]  canonical: anchoring and adjustment  (1 member, singleton)
+      1. anchoring and adjustment  ← canonical
+
+[#62]  canonical: primacy effect  (1 member, singleton)
+      1. primacy effect  ← canonical
+
+[#63]  canonical: recency effect  (1 member, singleton)
+      1. recency effect  ← canonical
+
+[#64]  canonical: framing effect  (1 member, singleton)
+      1. framing effect  ← canonical
+
+[#65]  canonical: halo effect  (1 member, singleton)
+      1. halo effect  ← canonical
+
+[#66]  canonical: rational inattention  (1 member, singleton)
+      1. rational inattention  ← canonical
+
+[#67]  canonical: reinforcement learning  (1 member, singleton)
+      1. reinforcement learning  ← canonical
+
+[#68]  canonical: operant conditioning  (1 member, singleton)
+      1. operant conditioning  ← canonical
+
+[#69]  canonical: negative reinforcement  (1 member, singleton)
+      1. negative reinforcement  ← canonical
+
+[#70]  canonical: value added process  (1 member, singleton)
+      1. value added process  ← canonical
+
+[#71]  canonical: principal component analysis  (1 member, singleton)
+      1. principal component analysis  ← canonical
+
+[#72]  canonical: purchasing power parity  (1 member, singleton)
+      1. purchasing power parity  ← canonical
+
+[#73]  canonical: comparative advantage  (1 member, singleton)
+      1. comparative advantage  ← canonical
+
+[#74]  canonical: ricardian model of comparative advantage  (1 member, singleton)
+      1. ricardian model of comparative advantage  ← canonical
+
+[#75]  canonical: comparative statics  (1 member, singleton)
+      1. comparative statics  ← canonical
+
+[#76]  canonical: ricardian rent  (1 member, singleton)
+      1. ricardian rent  ← canonical
+
+[#77]  canonical: risk priority number  (1 member, singleton)
+      1. risk priority number  ← canonical
+
+[#78]  canonical: value at risk  (1 member, singleton)
+      1. value at risk  ← canonical
+
+[#79]  canonical: risk transfer  (1 member, singleton)
+      1. risk transfer  ← canonical
+
+[#80]  canonical: sequence of returns risk  (1 member, singleton)
+      1. sequence of returns risk  ← canonical
+
+[#81]  canonical: mean reversion  (1 member, singleton)
+      1. mean reversion  ← canonical
+
+[#82]  canonical: payback period  (1 member, singleton)
+      1. payback period  ← canonical
+
+[#83]  canonical: safe withdrawal rate  (1 member, singleton)
+      1. safe withdrawal rate  ← canonical
+
+[#84]  canonical: sunk cost fallacy  (1 member, singleton)
+      1. sunk cost fallacy  ← canonical
+
+[#85]  canonical: sinking fund  (1 member, singleton)
+      1. sinking fund  ← canonical
+
+[#86]  canonical: time value of money  (1 member, singleton)
+      1. time value of money  ← canonical
+
+[#87]  canonical: money multiplier  (1 member, singleton)
+      1. money multiplier  ← canonical
+
+[#88]  canonical: net present value  (1 member, singleton)
+      1. net present value  ← canonical
+
+[#89]  canonical: present value model  (1 member, singleton)
+      1. present value model  ← canonical
+
+[#90]  canonical: future value of an ordinary annuity  (1 member, singleton)
+      1. future value of an ordinary annuity  ← canonical
+
+[#91]  canonical: optimal replacement theory  (1 member, singleton)
+      1. optimal replacement theory  ← canonical
+
+[#92]  canonical: cost benefit analysis  (1 member, singleton)
+      1. cost benefit analysis  ← canonical
+
+[#93]  canonical: second price sealed bid auction  (1 member, singleton)
+      1. second price sealed bid auction  ← canonical
+
+[#94]  canonical: competitive auction  (1 member, singleton)
+      1. competitive auction  ← canonical
+
+[#95]  canonical: reservation price model  (1 member, singleton)
+      1. reservation price model  ← canonical
+
+[#96]  canonical: price discovery  (1 member, singleton)
+      1. price discovery  ← canonical
+
+[#97]  canonical: interest rate swap  (1 member, singleton)
+      1. interest rate swap  ← canonical
+
+[#98]  canonical: tax equivalent yield  (1 member, singleton)
+      1. tax equivalent yield  ← canonical
+
+[#99]  canonical: weighted average  (1 member, singleton)
+      1. weighted average  ← canonical
+
+[#100]  canonical: weighted average cost of capital  (1 member, singleton)
+      1. weighted average cost of capital  ← canonical
+
+[#101]  canonical: dollar cost averaging  (1 member, singleton)
+      1. dollar cost averaging  ← canonical
+
+[#102]  canonical: debt deflation  (1 member, singleton)
+      1. debt deflation  ← canonical
+
+[#103]  canonical: differential equation for debt dynamics  (1 member, singleton)
+      1. differential equation for debt dynamics  ← canonical
+
+[#104]  canonical: discounted cash flow  (1 member, singleton)
+      1. discounted cash flow  ← canonical
+
+[#105]  canonical: complementary assets model  (1 member, singleton)
+      1. complementary assets model  ← canonical
+
+[#106]  canonical: asset allocation model  (1 member, singleton)
+      1. asset allocation model  ← canonical
+
+[#107]  canonical: asset location optimization  (1 member, singleton)
+      1. asset location optimization  ← canonical
+
+[#108]  canonical: financial leverage  (1 member, singleton)
+      1. financial leverage  ← canonical
+
+[#109]  canonical: core satellite investment model  (1 member, singleton)
+      1. core satellite investment model  ← canonical
+
+[#110]  canonical: credit utilization ratio  (1 member, singleton)
+      1. credit utilization ratio  ← canonical
+
+[#111]  canonical: binary classifier  (1 member, singleton)
+      1. binary classifier  ← canonical
+
+[#112]  canonical: support vector machine  (1 member, singleton)
+      1. support vector machine  ← canonical
+
+[#113]  canonical: outlier detection  (1 member, singleton)
+      1. outlier detection  ← canonical
+
+[#114]  canonical: sensitivity analysis  (1 member, singleton)
+      1. sensitivity analysis  ← canonical
+
+[#115]  canonical: kelly criterion  (1 member, singleton)
+      1. kelly criterion  ← canonical
+
+[#116]  canonical: weighted linear combination  (1 member, singleton)
+      1. weighted linear combination  ← canonical
+
+[#117]  canonical: linear interpolation  (1 member, singleton)
+      1. linear interpolation  ← canonical
+
+[#118]  canonical: linear offset model  (1 member, singleton)
+      1. linear offset model  ← canonical
+
+[#119]  canonical: linear quadratic regulator  (1 member, singleton)
+      1. linear quadratic regulator  ← canonical
+
+[#120]  canonical: piecewise linear function  (1 member, singleton)
+      1. piecewise linear function  ← canonical
+
+[#121]  canonical: step function  (1 member, singleton)
+      1. step function  ← canonical
+
+[#122]  canonical: production function  (1 member, singleton)
+      1. production function  ← canonical
+
+[#123]  canonical: bellman equation  (1 member, singleton)
+      1. bellman equation  ← canonical
+
+[#124]  canonical: fisher equation  (1 member, singleton)
+      1. fisher equation  ← canonical
+
+[#125]  canonical: difference equation  (1 member, singleton)
+      1. difference equation  ← canonical
+
+[#126]  canonical: linear regression  (1 member, singleton)
+      1. linear regression  ← canonical
+
+[#127]  canonical: linear recurrence relation  (1 member, singleton)
+      1. linear recurrence relation  ← canonical
+
+[#128]  canonical: kalman filter  (1 member, singleton)
+      1. kalman filter  ← canonical
+
+[#129]  canonical: separation theorem  (1 member, singleton)
+      1. separation theorem  ← canonical
+
+[#130]  canonical: shannon hartley theorem  (1 member, singleton)
+      1. shannon hartley theorem  ← canonical
+
+[#131]  canonical: geometric brownian motion  (1 member, singleton)
+      1. geometric brownian motion  ← canonical
+
+[#132]  canonical: geometric distribution  (1 member, singleton)
+      1. geometric distribution  ← canonical
+
+[#133]  canonical: binomial distribution  (1 member, singleton)
+      1. binomial distribution  ← canonical
+
+[#134]  canonical: littles law  (1 member, singleton)
+      1. littles law  ← canonical
+
+[#135]  canonical: hick's law  (1 member, singleton)
+      1. hick's law  ← canonical
+
+[#136]  canonical: brooks law  (1 member, singleton)
+      1. brooks law  ← canonical
+
+[#137]  canonical: economies of scale  (1 member, singleton)
+      1. economies of scale  ← canonical
+
+[#138]  canonical: law of diminishing returns  (1 member, singleton)
+      1. law of diminishing returns  ← canonical
+
+[#139]  canonical: law of large numbers  (1 member, singleton)
+      1. law of large numbers  ← canonical
+
+[#140]  canonical: scaling law  (1 member, singleton)
+      1. scaling law  ← canonical
+
+[#141]  canonical: decoupling model  (1 member, singleton)
+      1. decoupling model  ← canonical
+
+[#142]  canonical: safety buffer model  (1 member, singleton)
+      1. safety buffer model  ← canonical
+
+[#143]  canonical: redundancy model  (1 member, singleton)
+      1. redundancy model  ← canonical
+
+[#144]  canonical: relational model  (1 member, singleton)
+      1. relational model  ← canonical
+
+[#145]  canonical: supply and demand model  (1 member, singleton)
+      1. supply and demand model  ← canonical
+
+[#146]  canonical: pearl causal model  (1 member, singleton)
+      1. pearl causal model  ← canonical
+
+[#147]  canonical: spence signaling model  (1 member, singleton)
+      1. spence signaling model  ← canonical
+
+[#148]  canonical: signal detection theory  (1 member, singleton)
+      1. signal detection theory  ← canonical
+
+[#149]  canonical: revelation principle  (1 member, singleton)
+      1. revelation principle  ← canonical
+
+[#150]  canonical: theory of constraints  (1 member, singleton)
+      1. theory of constraints  ← canonical
+
+[#151]  canonical: control theory  (1 member, singleton)
+      1. control theory  ← canonical
+
+[#152]  canonical: context switching cost model  (1 member, singleton)
+      1. context switching cost model  ← canonical
+
+[#153]  canonical: transaction cost theory  (1 member, singleton)
+      1. transaction cost theory  ← canonical
+
+[#154]  canonical: mental accounting  (1 member, singleton)
+      1. mental accounting  ← canonical
+
+[#155]  canonical: consumption smoothing  (1 member, singleton)
+      1. consumption smoothing  ← canonical
+
+[#156]  canonical: marginal productivity theory of wages  (1 member, singleton)
+      1. marginal productivity theory of wages  ← canonical
+
+[#157]  canonical: efficiency wage model  (1 member, singleton)
+      1. efficiency wage model  ← canonical
+
+[#158]  canonical: threshold model  (1 member, singleton)
+      1. threshold model  ← canonical
+
+[#159]  canonical: matching theory  (1 member, singleton)
+      1. matching theory  ← canonical
+
+[#160]  canonical: prospect theory  (1 member, singleton)
+      1. prospect theory  ← canonical
+
+[#161]  canonical: efficient market hypothesis  (1 member, singleton)
+      1. efficient market hypothesis  ← canonical
+
+[#162]  canonical: permanent income hypothesis  (1 member, singleton)
+      1. permanent income hypothesis  ← canonical
+
+[#163]  canonical: life cycle hypothesis  (1 member, singleton)
+      1. life cycle hypothesis  ← canonical
+
+[#164]  canonical: liquidity preference theory  (1 member, singleton)
+      1. liquidity preference theory  ← canonical
+
+[#165]  canonical: rate distortion theory  (1 member, singleton)
+      1. rate distortion theory  ← canonical
+
+[#166]  canonical: knapsack problem  (1 member, singleton)
+      1. knapsack problem  ← canonical
+
+[#167]  canonical: greedy algorithm  (1 member, singleton)
+      1. greedy algorithm  ← canonical
+
+[#168]  canonical: minimax  (1 member, singleton)
+      1. minimax  ← canonical
+
+[#169]  canonical: principle of least effort  (1 member, singleton)
+      1. principle of least effort  ← canonical
+
+[#170]  canonical: constrained optimization  (1 member, singleton)
+      1. constrained optimization  ← canonical
+
+[#171]  canonical: boolean satisfiability  (1 member, singleton)
+      1. boolean satisfiability  ← canonical
+
+[#172]  canonical: cost function optimization  (1 member, singleton)
+      1. cost function optimization  ← canonical
+
+[#173]  canonical: mean variance optimization  (1 member, singleton)
+      1. mean variance optimization  ← canonical
+
+[#174]  canonical: multi objective optimization  (1 member, singleton)
+      1. multi objective optimization  ← canonical
+
+[#175]  canonical: global optimization  (1 member, singleton)
+      1. global optimization  ← canonical
+
+[#176]  canonical: monte carlo simulation  (1 member, singleton)
+      1. monte carlo simulation  ← canonical
+
+[#177]  canonical: simulated annealing  (1 member, singleton)
+      1. simulated annealing  ← canonical
+
+[#178]  canonical: avalanche method  (1 member, singleton)
+      1. avalanche method  ← canonical
+
+[#179]  canonical: perfect bayesian equilibrium  (1 member, singleton)
+      1. perfect bayesian equilibrium  ← canonical
+
+[#180]  canonical: expectancy disconfirmation theory  (1 member, singleton)
+      1. expectancy disconfirmation theory  ← canonical
+
+[#181]  canonical: poisson process  (1 member, singleton)
+      1. poisson process  ← canonical
+
+[#182]  canonical: state space model  (1 member, singleton)
+      1. state space model  ← canonical
+
+[#183]  canonical: perfect information game  (1 member, singleton)
+      1. perfect information game  ← canonical
+
+[#184]  canonical: competitive equilibrium  (1 member, singleton)
+      1. competitive equilibrium  ← canonical
+
+[#185]  canonical: zero sum game  (1 member, singleton)
+      1. zero sum game  ← canonical
+
+[#186]  canonical: zero knowledge proof  (1 member, singleton)
+      1. zero knowledge proof  ← canonical
+
+[#187]  canonical: monopolistic competition  (1 member, singleton)
+      1. monopolistic competition  ← canonical
+
+[#188]  canonical: eisenhower matrix  (1 member, singleton)
+      1. eisenhower matrix  ← canonical
+
+[#189]  canonical: phase transition  (1 member, singleton)
+      1. phase transition  ← canonical
+
+[#190]  canonical: bilateral netting  (1 member, singleton)
+      1. bilateral netting  ← canonical
+
+[#191]  canonical: zone of possible agreement  (1 member, singleton)
+      1. zone of possible agreement  ← canonical
+
+[#192]  canonical: reliability block diagram  (1 member, singleton)
+      1. reliability block diagram  ← canonical
+
+[#193]  canonical: parallel system reliability model  (1 member, singleton)
+      1. parallel system reliability model  ← canonical
+
+[#194]  canonical: single point of failure  (1 member, singleton)
+      1. single point of failure  ← canonical
+
+[#195]  canonical: k nearest neighbors  (1 member, singleton)
+      1. k nearest neighbors  ← canonical
+
+[#196]  canonical: proxy variable  (1 member, singleton)
+      1. proxy variable  ← canonical
+
+[#197]  canonical: hold up problem  (1 member, singleton)
+      1. hold up problem  ← canonical
+
+[#198]  canonical: immunization  (1 member, singleton)
+      1. immunization  ← canonical
+
+==============================================================================

@@ -1,0 +1,893 @@
+{
+  "name": "expected_utility_theory_tcav_dataset_en",
+  "train": {
+    "positive": [
+      "You are a public health officer facing an outbreak. You must decide between vaccine A, which will save 200 lives with certainty, and vaccine B, which has a 30% chance of saving 600 lives but a 70% chance of saving none. The decision is urgent and cannot be delayed.",
+      "Imagine you are a contestant on a game show. You can walk away with a guaranteed $1,000 prize, or you can spin a wheel that gives you a 25% chance of winning $5,000 and a 75% chance of getting nothing. You must choose now.",
+      "A farmer must decide which crop insurance plan to purchase. Plan X covers all drought losses for a fixed premium. Plan Y costs less but only pays out in extreme drought, which happens with 15% probability. The farmer must weigh the guaranteed cost against the risky savings.",
+      "You are considering a medical treatment for a chronic condition. Drug A ensures a symptom‑free period of 3 months. Drug B offers a 60% chance of 6 months without symptoms and a 40% chance of no relief at all. Your doctor asks for your preference.",
+      "An entrepreneur must choose between two investment offers. Offer A provides a guaranteed buyout of $2 million. Offer B has a 50% chance of yielding $10 million and a 50% chance of complete failure. The investors need an answer today.",
+      "In a psychological experiment, you are given a choice. Option 1: you receive $50 for certain. Option 2: a coin is flipped; heads you get $120, tails you get nothing. The experimenter records your decision and the outcome will be paid in cash.",
+      "A city council must allocate disaster relief funds. They can build a sure levee protecting 10,000 homes. Alternatively, they can invest in a larger project that has a 70% chance of protecting 30,000 homes but a 30% chance of failing completely. The budget allows only one project.",
+      "Your employer offers a bonus scheme. You can accept a guaranteed $2,000 bonus, or you can opt for a performance‑based lottery with a 40% chance of earning $8,000 and a 60% chance of earning nothing. The choice is yours and cannot be changed later.",
+      "Consider a patient with a rare disease. Surgery offers a 90% chance of full recovery but carries a 10% risk of death. Medication can manage symptoms and guarantees ten years of life without risk. The patient must decide between these two paths.",
+      "You are a fund manager. You can purchase a government bond returning 4% guaranteed, or you can invest in a start‑up that has a 20% chance of returning 80% and an 80% chance of going completely bankrupt. The investment horizon is five years.",
+      "A decision maker faces two lotteries. Lottery 1 pays $500 for sure. Lottery 2 draws a random number from 1 to 100; if the number is 20 or less, it pays $3,000, otherwise nothing. The net proceeds are tax‑free.",
+      "Two shipping routes are available for a valuable cargo. Route Alpha guarantees safe arrival in five days. Route Beta is faster but has a 10% chance of encountering pirates, which would result in total loss. The shipping company must choose immediately.",
+      "You are planning a vacation and can buy a fixed‑price package for $2,000 with all features included. Alternatively, you can book a flexible option where you have a 50% chance of paying only $1,500, but a 50% chance of paying $3,000 due to fluctuating demand. The decision matters for your budget.",
+      "A student must decide between two universities. University A has a strong reputation and guarantees a starting salary of $60,000. University B is more prestigious but riskier; it leads to a $100,000 salary with 40% probability, and a $30,000 salary with 60% probability.",
+      "In a courtroom simulation, you play a juror. You can deliver a verdict of guilty that ensures a known sentence of 10 years. Alternatively, you can recommend a rehabilitation program with a 70% chance of reducing the sentence to 2 years and a 30% chance of increasing it to 15 years.",
+      "You hold a lottery ticket for a charity raffle. You can exchange it for a guaranteed $20 gift card. Or you can keep the ticket, which has a 5% chance of winning a $500 voucher and a 95% chance of winning nothing. The draw is tomorrow.",
+      "An energy company must select between building a solar farm that reliably powers 8,000 homes, or a wind farm that has a 60% chance of powering 15,000 homes but a 40% chance of producing no power due to unpredictable winds. The infrastructure decision is final.",
+      "Two marketing campaigns are proposed. Campaign A is known to increase sales by 10% with certainty. Campaign B has a 50% chance of boosting sales by 30%, but a 50% chance of producing no increase. The marketing budget can only support one campaign.",
+      "You are offered a free ticket to a concert. You can go by car, which takes 40 minutes for sure. Or you can take a train that is faster (20 minutes) with 70% probability, but with 30% probability it will break down and you will miss the concert entirely.",
+      "A pharmaceutical company must pursue one drug candidate. Drug X has a 100% chance of becoming a moderate seller earning $200 million. Drug Y is a blockbuster with a 25% chance of earning $1 billion, but a 75% chance of failing trials and earning nothing.",
+      "In a lab study, participants choose between a certain loss of $100 or a gamble: 50% chance of losing $250, 50% chance of losing nothing. This decision must be made under time pressure.",
+      "Your insurance company presents two plans for your home. Plan Platinum covers all damages for an annual premium of $2,000. Plan Silver covers only fire damage for $800, while other risks remain. The probability of fire is 2% per year, and average damage without insurance would be $100,000.",
+      "A philanthropist must donate $1 million today. They can give to a charity that guarantees 10,000 meals for the hungry. Alternatively, they can fund a project with a 60% chance of providing 25,000 meals, but a 40% chance of bureaucratic failure and zero meals. Impact depends on the choice.",
+      "An athlete is offered performance‑enhancing drinks. Drink Clear guarantees a 2% improvement in race time. Drink Bold has a 30% chance of giving a 6% improvement and a 70% chance of causing a 1% worsening due to stomach issues. The athlete must choose before the final.",
+      "You find a wallet with $200. You can return it and receive a guaranteed $20 reward. Or you can keep the wallet and risk a 10% chance of being caught and fined $500, and a 90% chance of keeping the full $200. Ethics aside, consider the pure financial outcome.",
+      "A city must plan for an earthquake. Retrofit A costs $50 million and protects 80% of buildings definitely. Retrofit B costs $30 million and protects all buildings against a major quake, but only if the quake occurs (12% probability in the next 30 years); otherwise the money is wasted.",
+      "During a traffic jam, you have two detours. Route 1 adds 15 minutes to your commute for sure. Route 2 might bypass the jam entirely (80% probability) saving you 30 minutes, but with 20% probability it leads to an even worse jam costing an extra 60 minutes.",
+      "A teacher must choose an exam format. Format A is a standard test with an average class score of 75. Format B is a project‑based assessment that historically yields an average of 85 with 50% probability, and 65 with 50% probability. She wants to maximize expected performance.",
+      "You are a miner who has discovered a small gold deposit. You can sell the claim now for $100,000. Or you can develop the mine yourself, which costs $20,000, and has a 30% chance of finding a vein worth $500,000, and a 70% chance of finding nothing more.",
+      "During a hurricane warning, a family must decide to evacuate or stay. Evacuation guarantees safety but costs $2,000 in expenses. Staying has a 95% chance of no damage (zero cost) and a 5% chance of catastrophic house loss costing $300,000. Their decision must be made within two hours.",
+      "An art collector is offered a painting for $10,000 that is guaranteed to appreciate by 5% per year. Alternatively, they can purchase a newly discovered artist’s work for $12,000, which experts say has a 20% chance of doubling in value within five years, but an 80% chance of losing half its value.",
+      "A researcher can submit a paper to a top journal or a mid‑tier one. Top journal submission yields high impact with 15% acceptance rate; mid‑tier journal guarantees publication with moderate impact. Rejection from the top journal delays publication by six months with no credit.",
+      "You are considering a new battery for an electric car. Battery S guarantees 300 miles of range. Battery T has a 70% chance of providing 400 miles of range and a 30% chance of providing only 200 miles due to temperature sensitivity. You live in a variable climate.",
+      "A government considers two climate policies. Policy A reduces emissions by 10 megatons for certain. Policy B relies on new technology; it has a 50% chance of reducing by 25 megatons and a 50% chance of zero reduction due to political opposition. International commitments are at stake.",
+      "A gambler has $500 left. They can cash out now. Or they can place a final bet on red in roulette, with a 47.4% chance of doubling to $1,000 and a 52.6% chance of losing everything. The casino clock shows closing time in two minutes.",
+      "A patient with back pain can choose surgery or physical therapy. Surgery has a 85% chance of complete pain relief but a 15% chance of complications causing worse pain. Physical therapy guarantees moderate improvement but not full relief. Both options are explained by the doctor.",
+      "In a talent show, you can accept a guaranteed prize of $5,000 for reaching the finals. Or you can gamble and perform a risky act that, if perfectly executed (60% chance), wins $20,000; a mistake yields nothing. The performance begins in minutes.",
+      "A developer can build a apartment complex with 50 units that will be fully rented for sure, or build a luxury tower with 80 units that will have high demand only if the economy booms (30% chance). Recession would leave 60% of luxury units empty. Construction starts next month.",
+      "You must choose a password manager. Manager M offers guaranteed protection and costs $10/year. Manager N is free but has a 2% annual chance of a data breach leading to an average loss of $400. Over five years, which do you prefer?",
+      "A gambler faces a choice in a card game: take a sure win of $50, or draw one card from a shuffled deck with a 25% chance of winning $250 and a 75% chance of winning zero. The dealer tells them this is the last round.",
+      "An investor can purchase a safe municipal bond yielding 3% guaranteed, or a corporate bond yielding 8% but with a 10% chance of default and loss of principal. The investor’s time horizon is ten years.",
+      "During a military operation, a commander must decide between a safe route that ensures 20% casualties, or a risky pincer movement that has a 50% chance of only 5% casualties, and a 50% chance of 40% casualties. The mission must succeed.",
+      "A student can take a guaranteed pass in a course with a C grade, or request a re‑evaluation that has a 40% chance of boosting the grade to an A, and a 60% chance of lowering it to an F. The policy is strict and final.",
+      "A restaurant owner must buy a new oven. Oven A costs $5,000 and has a known lifespan of 10 years. Oven B costs $3,000 but has a 20% chance of failing within 3 years, requiring a replacement. The owner must decide for the long term.",
+      "A shipment of perishable goods can be sent by air (guaranteed on‑time delivery, cost $10,000) or by sea (cost $2,000, but 5% chance of spoilage due to delays). The goods are worth $100,000. The logistics manager must minimize expected costs.",
+      "In a psychological study, participants are given $10 and must decide to either keep it or bet it on a lottery that pays $50 with 25% probability. They cannot add their own money. The choice is anonymous.",
+      "A doctor tells a patient that pill A will reduce headache severity by 50% for sure. Pill B might completely remove the headache (60% chance) or provide no relief (40% chance). The patient has only one dose available.",
+      "You are on a boat with two fishing spots. Spot A guarantees catching 5 fish. Spot B has a 70% chance of catching 15 fish and a 30% chance of catching zero. Fuel is limited; you can only visit one spot.",
+      "A company offers two salary structures. Job X pays a fixed $80,000 per year. Job Y pays a base of $40,000 plus a commission that, depending on performance, brings total to $120,000 with 50% probability, or remains $40,000 with 50% probability.",
+      "A charity must allocate its donations. It can fully fund a water well project that definitely serves 500 people. Alternatively, it can fund a pilot education program that has a 40% chance of serving 2,000 people but a 60% chance of collapsing and serving zero.",
+      "A historian must decide between two dating techniques for an artifact. Method 1 gives a precise date with 100% confidence. Method 2 is cheaper and has a 75% chance of giving an even more precise date, but a 25% chance of failing and destroying the sample.",
+      "In a casino, a player is offered a choice at the blackjack table: a guaranteed payout of $25 to stop playing, or continue the hand with a 40% chance of winning $100 and a 60% chance of losing the current $25 stake.",
+      "A space agency must choose a mission plan. Plan A lands a rover safely with 90% probability and accomplishes one objective. Plan B is ambitious; it has a 50% chance of landing safely and completing three objectives, but a 50% chance of crash and no data.",
+      "You are a trader deciding on a short‑term investment. Option 1 pays a certain 2% return. Option 2 has a 33% chance of a 10% return, and a 67% chance of a 1% loss. You can only pick one trade this week.",
+      "A customer can buy a used car with a known repair record for $15,000. Or a slightly newer model for $12,000 that has a 25% chance of needing a major $5,000 repair in the first year. The buyer must purchase today.",
+      "A hiker must choose trails. South trail takes 4 hours guaranteed. North trail is scenic and usually takes 3 hours, but there is a 40% chance of getting lost, doubling the time to 6 hours. Night falls in 5 hours.",
+      "A grant committee must fund one project. Project A is safe and yields incremental advances. Project B is high‑risk; it could revolutionize the field with 15% likelihood, but likely produces no result. The available budget is fixed.",
+      "An actress auditions for two roles. Role Stable is a small part in a weekly show paying $2,000 for sure. Role Gambit is the lead in a pilot that has a 20% chance of being picked up for $50,000, and an 80% chance of earning nothing beyond exposure.",
+      "You are responsible for IT security in your company. System X costs $100,000 and guarantees no breaches. System Y costs $30,000 but has a 10% chance of a breach that would cost $500,000 in damages. The CISO asks for your recommendation.",
+      "A medical ethics board reviews two protocols. Protocol A ensures every patient gets standard treatment, saving an expected 80 lives. Protocol B allocates resources unevenly: 30% chance to save 200 lives, 70% chance to save only 20 lives due to complications. They must select one.",
+      "During a drought, a village can build a well guaranteeing 100 litres of water daily, or a dam with a 60% chance of providing 300 litres and a 40% chance of providing nothing due to insufficient rainfall. The decision affects the village for a year.",
+      "A gambler plays a dice game. She can take a guaranteed $10, or roll a fair six‑sided die; if it shows a 6, she wins $60, otherwise nothing. The game master insists she decide before the roll.",
+      "You are upgrading a factory machine. The sure upgrade costs $50,000 and boosts output by 10%. A speculative retrofit costs $10,000 and has a 30% chance of boosting output by 25%, but a 70% chance of no improvement. The board requires a decision.",
+      "A student must select a major. Major Economics guarantees an average starting salary of $55,000. Major Art History has a 20% chance of leading to a top curator job paying $120,000, but an 80% chance of a low‑paying role at $30,000. The student must enroll now.",
+      "A veteran driver can choose between two insurance deductibles. Low deductible costs $1,200 per year and pays 100% of damages. High deductible costs $600 per year but leaves a $2,000 out‑of‑pocket exposure in case of an accident. Accident probability is 10% per year.",
+      "You are a detective in a hostage scenario. Strategy A guarantees 80% of hostages safe. Strategy B involves a tactical breach that could save all hostages with 40% probability, but risks a 60% chance of half dying. The chief is waiting.",
+      "A computer scientist can either use a tried algorithm that processes data in 5 minutes, or a new heuristic that completes in 1 minute with 80% probability, but with 20% probability fails and requires restarting, adding 10 minutes. Deadlines are tight.",
+      "A financial advisor presents two retirement plans. Plan A includes a guaranteed annuity of $25,000 per year for life. Plan B invests in equities, providing an expected $35,000, but there is a 25% chance that poor markets reduce it to $15,000. The client must choose at age 65.",
+      "An event organizer must book a venue. Indoor venue guarantees the event runs smoothly for $10,000. Outdoor venue costs $4,000 but 30% chance of rain would force cancellation and no revenue. The ticket sales before costs are $15,000.",
+      "In a research study, you receive $1 and must decide to either keep it or invest in a project that returns $4 with 40% probability, zero otherwise. The experimenter will flip a biased coin to determine the project outcome.",
+      "A courier delivers a package. Regular delivery costs $20 and arrives in 3 days for sure. Express delivery costs $50 and has a 95% chance of overnight delivery; 5% chance it gets lost and takes a week. The sender must select the service.",
+      "A farmer plants crops. Crop corn yields a certain modest profit of $30,000. Crop soybeans is more lucrative but susceptible to frost: 80% chance of $50,000 profit, 20% chance of losing $10,000. Planting must begin tomorrow.",
+      "You are a traveler in a foreign city. You can take a metered taxi for a fixed fare of $30. Or you can take a shared minibus that costs $5, but there is a 10% chance it gets diverted to a dangerous neighborhood costing you $200 in stolen items.",
+      "A writer has two publishing options. Self‑publishing guarantees $2,000 in royalties. A traditional publisher offers $500 upfront plus royalties that have a 30% chance of reaching $20,000 total and a 70% chance of only the $500. The manuscript is ready.",
+      "A mountaineer must decide whether to take an extra oxygen tank. With the tank, summit success is almost certain. Without the tank, she has a 70% chance of reaching the peak but a 30% chance of altitude sickness that endangers her life. The weather window is perfect.",
+      "A lawyer advises a client: accept a sure settlement of $200,000, or go to trial with a 60% chance of winning $500,000 and a 40% chance of losing and getting nothing. Legal fees are covered either way.",
+      "A miner works a small claim. He can sell today for $80,000. Or he can continue prospecting for another month, spending $10,000, with a 25% chance of striking a $400,000 ore body. If he fails, the claim becomes worthless.",
+      "A mother buys a car seat. Seat A is thoroughly tested and costs $200, guaranteeing safety. Seat B costs $100 but has a 1% defect probability, which would lead to injury costing medical bills. She must weigh the small risk against the saving.",
+      "In a computer game, you reach a dragon’s lair. You can open a small chest that gives 50 gold for sure, or try a large chest that has a 35% chance of 200 gold and a 65% chance of a trap that costs you 30 gold to heal. You can only open one.",
+      "A pharmaceutical regulator must approve a drug. Standard approval requires a long trial and ensures safety. Accelerated approval relies on biomarkers; there is a 70% chance the drug is safe and effective, saving years, but a 30% chance of unforeseen side effects requiring withdrawal.",
+      "A diner considers a fixed‑price menu ($30 for a full meal) or a la carte ordering, where she estimates a 60% chance of spending $20 and a 40% chance of spending $50 due to tempting desserts. She must decide before being seated.",
+      "A software team can adopt an established library that works 100% reliably. Or they can use a cutting‑edge library that improves performance dramatically, but has a 15% chance of containing a critical bug that breaks the product. The release date is fixed.",
+      "In a race, a cyclist can draft behind a teammate, guaranteeing a fifth‑place finish. Or she can break away alone, with a 30% chance of winning and a 70% chance of burning out and finishing tenth. The team director calls the strategy.",
+      "A landlord must set the rent. A fixed rent of $1,500 ensures a steady income. Or a variable rent tied to economic growth that yields $2,000 in boom times (60% probability) and $1,000 in recession (40% chance). The tenant is agreeable to either.",
+      "A biologist can perform a straightforward experiment that yields a publication regardless of outcome. Or a risky experiment that, if it works (20% probability), leads to a high‑impact paper; failure gives no publishable data. The grant funding is limited.",
+      "You orchestrate a charity fundraiser. Option 1 uses a proven telethon format, sure to raise $50,000. Option 2 involves a celebrity guest whose appearance is only 50% confirmed—if she appears, it’s expected to raise $120,000; otherwise, only $10,000.",
+      "A designer launches a fashion line. Classic design guarantees a steady demand. A bold avant‑garde design has a 40% chance of becoming a trend and selling out, but a 60% chance of being ignored. The production run must be decided before fashion week.",
+      "In a survival scenario, you have 10 days’ worth of food. You can stay in a safe cave and consume the food. Or you can explore a distant valley with a 30% chance of finding abundant resources, and a 70% chance of finding nothing and wasting three days’ food.",
+      "A basketball coach calls the last play. A guaranteed two‑point shot to tie the game. Or a risky three‑point attempt that wins the game if successful (35% chance), but if missed (65%), the team loses. The clock shows 5 seconds.",
+      "A farmer decides on pesticide. Option A is organic and mildly effective, ensuring 90% crop survival. Option B is more potent and has a 80% chance of 100% survival, but 20% chance of crop damage leading to only 60% survival. The season is critical.",
+      "A museum curator must choose an artifact for display. Artifact Safe is well‑preserved and historically important. Artifact Fragile is spectacular but has a 10% chance of being damaged by light, causing controversy. The exhibition opens next week.",
+      "A driver chooses between two parking lots. Lot Close costs $20 and guarantees a spot. Lot Far is free but has a 70% chance of being full, forcing a search costing $15 in wasted time. She is running late for a meeting.",
+      "A couple buys a house. House A is in a stable neighborhood, returning steady equity growth. House B is in a gentrifying area; 40% chance property values double in 5 years, 60% chance they remain flat. The mortgage terms are the same.",
+      "A gambler in a video game faces a slot machine. Bet $1 for a guaranteed return of $0.80, or bet $1 for a 5% chance of hitting the jackpot worth $50 and a 95% chance of zero. The machine allows unlimited plays, but the gambler has only one coin left.",
+      "An airline chooses a maintenance schedule. Standard schedule ensures 99.9% flight completion. Reduced schedule saves $5 million per year but lowers completion to 98%, risking rare delays and compensation costs. The board reviews the risk.",
+      "In a maze experiment, a rat learns two paths. Path A always gives 1 pellet. Path B gives 3 pellets with 60% probability and no pellet with 40% probability. The rat has many trials, but in this session you observe its first choice after training.",
+      "A government must store nuclear waste. Site Alpha is geologically stable and guarantees safety. Site Beta is cheaper but has a 1% chance over 10,000 years of leaking, which would be catastrophic. The decision is irreversible.",
+      "You are at a blackjack table with a $25 chip. The dealer offers you even money for a blackjack ($25 guaranteed). Or you can play the hand normally, where you have a 60% chance of winning $37.50 and a 40% chance of pushing (no win). The casino manager watches.",
+      "An antique dealer encounters a vase. She can buy it for $1,000 and resell it immediately for a guaranteed $1,200. Or she can hold it for a year, hoping for a price rise; there is a 30% chance it becomes worth $2,500, but a 70% chance it remains $1,200.",
+      "A patient with insomnia is offered a safe herbal remedy that improves sleep by 30% for sure. A new sleeping pill gives an 80% chance of complete recovery, but a 20% chance of severe nightmares as a side effect. The doctor explains each option.",
+      "You are offered two choices. Choice one guarantees you will receive $50 immediately. Choice two gives you a 50% probability of winning $100 and a 50% chance of getting nothing. You cannot avoid choosing. Which one would you select?",
+      "You must decide between a certain payment of $200 and a risky gamble that yields $1000 with probability 0.25 and $0 with probability 0.75. There is no right answer. Your preference reveals your attitude toward risk.",
+      "An experimenter presents you with two buttons. Pressing the left button gives you $40 for sure. Pressing the right button gives you an 80% chance of $100 and a 20% chance of $0. Which button do you press?",
+      "Consider this decision problem. Option A: a guaranteed gain of $30. Option B: a 70% chance of winning $60 and a 30% chance of winning nothing. You have to commit now. What is your choice?",
+      "You face a choice under uncertainty. You can either walk away with $500 in cash right now, or you can draw a ball from an urn containing 10 balls, 3 of which are red. If you draw a red ball you win $2000; otherwise you get nothing.",
+      "You have tickets for a lottery. One ticket pays a sure prize of $15. Another ticket has three winning numbers out of ten; if drawn, you get $100, else nothing. Which ticket do you keep?",
+      "You are on a game show. The host offers a guaranteed cash prize of $1000. Alternatively, you can spin a wheel with a 50% chance of landing on $2500 and a 50% chance of landing on $0. What do you do?",
+      "A pharmaceutical company must choose a drug dosage. The low dose provides a certain reduction of 5 points in symptom score. The high dose has a 60% chance of 15‑point reduction and 40% chance of no effect. Which dosage should be tested?",
+      "As a farmer, you decide on fertilizer. The standard fertilizer ensures a yield of 80 bushels per acre. A new formula has a 30% chance of giving 150 bushels but also a 70% chance of crop failure. Which do you plant?",
+      "Your retirement plan offers two funds. Fund A guarantees a 4% return next year. Fund B has a 60% chance of a 15% return and a 40% chance of a 5% loss. You must allocate 100% of your savings to one. Which fund do you pick?",
+      "A student must choose between two exam preparation methods. Method X guarantees a grade of B. Method Y has a 30% chance of an A but a 70% chance of a D. If your goal is to maximize your GPA, which method do you use?",
+      "You are a CEO deciding on a project. Project Alpha will bring a certain profit of $2 million. Project Beta has a 55% probability of $5 million profit and 45% probability of a $1 million loss. The board demands a decision. Which project?",
+      "You can either accept a settlement of $7,500 in a lawsuit, or go to trial, where you have a 40% chance of winning $30,000 and a 60% chance of getting nothing. Legal fees are zero. How do you proceed?",
+      "You are fishing on a lake. You can keep a small fish worth $20 for sure, or you can continue fishing in a spot with a 10% chance of catching a trophy fish worth $300, but otherwise you go home empty. What is your choice?",
+      "In a clinical trial, you can receive a standard treatment with a success rate of exactly 70%. An experimental treatment offers a 50% chance of 90% success and 50% chance of 30% success. Which treatment do you consent to?",
+      "You are betting on a horse race. Horse A always finishes in the money and pays $200. Horse B wins 20% of races and pays $1500. You can bet only on one. Which horse do you bet on?",
+      "You must choose between two job offers. Job X pays a fixed salary of $70,000. Job Y is commission‑based: 50% chance of earning $120,000 and 50% chance of $20,000. Both require equal effort. Which job do you take?",
+      "A game of chance costs $10 to play. If you play, you have a 25% probability of winning $50 and a 75% probability of losing your entry fee. You have exactly $10 in your pocket. Do you play?",
+      "There are two urns. Urn A contains 100 balls: 50 red and 50 blue. Drawing a red ball gives $80. Urn B’s composition is unknown, but drawing a red ball gives $85. You must pick an urn and draw one ball. Which urn?",
+      "You are offered a bond that pays a guaranteed $110 next year, costing $100 today. Alternatively, you can buy a stock that has a 60% chance of being worth $150 and 40% chance of $80 next year. Which do you buy?",
+      "You are in a lottery with two prize structures. Option one: take a guaranteed $5 right now. Option two: pick a ticket from a box with 10 tickets, one of which is a winner for $100. The others are blank. Do you take the sure thing?",
+      "Imagine you must select between a certain gain of 100 units of happiness and a 30% chance of 500 units. All units are equivalent. Which option maximizes your expected happiness?",
+      "A store offers two warranties. Basic warranty costs $20 and covers a certain repair worth $40. Premium warranty costs the same $20 but gives a 50% chance of a $100 rebate and 50% chance of nothing. Which warranty is better?",
+      "You have the chance to flip a fair coin. If it lands heads, you win $90; tails, you lose $10. If you refuse the coin flip, you simply get $40 with certainty. Do you flip?",
+      "Two investment alternatives exist. Plan S yields a sure outcome of $10,000. Plan R yields $25,000 with probability 0.4, $5,000 with probability 0.6. The time horizon is one year. Which plan do you select?",
+      "A student can answer a test question safely by writing a known answer for 8 points out of 10, or attempt a creative answer with a 20% chance of getting 10 points and 80% chance of getting 2 points. What is the rational choice?",
+      "You find a wallet. You can return it to the owner for a guaranteed reward of $25. Or you can sell the contents online for a 40% chance of $100 and 60% chance of being caught and fined $20. What do you do?",
+      "You are in a maze. The left path yields 10 gold coins for sure. The right path has a lion. 30% of the time the lion is asleep and you get 100 gold coins; 70% of the time it wakes and you get nothing. Choose.",
+      "A piggy bank contains a guaranteed $4 if broken. Another bank is magical: 50% chance it has $10, 50% it has $0. You can break only one. Which bank do you smash?",
+      "You are a physician choosing between two therapies. Therapy Safe cures 20% of patients with certainty. Therapy Risky cures 80% of patients with 25% probability, otherwise cures 0%. Which therapy do you prescribe?",
+      "You have the option to sell your car for a fixed price of $12,000 today. A dealer offers to auction it: 70% chance of $15,000, 30% chance of $8,000. Auction fees are zero. Do you auction or sell outright?",
+      "You hold a lottery ticket that guarantees a $10 prize. You can exchange it for a mystery ticket that has a 10% chance of winning $200 and 90% chance of nothing. The exchange is free. Do you swap?",
+      "A chef is preparing a special dish. A known recipe yields a rating of 7 out of 10. A risky recipe has a 35% chance of a 10 rating and 65% chance of a 3 rating. Which recipe should the chef use?",
+      "You are offered a contract by a publisher. Contract A pays an advance of $5,000 for sure. Contract B pays a 15% royalty with a 40% chance of $20,000 earnings and 60% chance of $1,000. Which contract is more attractive?",
+      "Consider a vaccination decision. Vaccine V1 provides 90% protection with no side effects. Vaccine V2 has a 50% chance of 100% protection and 50% chance of 0% protection. You want to maximize protection. Which do you take?",
+      "You are a miner with one pickaxe. A known vein yields 2 grams of gold per swing. An unexplored rock has a 60% probability of containing a 10‑gram nugget but otherwise yields nothing. You have time for one swing. Where do you swing?",
+      "A gambler is offered two slot machines. Machine Lucky pays out $5 on every pull. Machine Wild has a 5% probability of a $200 payout, otherwise you lose your $1 bet. Pulls are free today. Which machine do you play?",
+      "You are an astronaut on a damaged ship. Patching a leak with foam gives a 100% chance of surviving 3 more days. Using resin gives a 40% chance of a full repair (10 days) and 60% chance of instant decompression. Do you use resin?",
+      "A gameshow offers a safe prize of $600. You can instead choose a curtain. Behind it there is a 55% chance of $1200, and 45% chance of a booby prize worth $0. The utility of money is linear for you. Which do you prefer?",
+      "You are a trader. Buy Asset A at $50; it pays a dividend of $5 next month for sure. Asset B costs $50; there is a 30% chance of a $10 dividend, 70% chance of $2. You can hold only one. Which asset gives higher expected payoff?",
+      "A coach must choose a play. Play Safe gains 3 yards definitely. Play Trick gains 30 yards with probability 0.1 and loses 5 yards with probability 0.9. The game is tied and one play remains. Which play maximizes yards gained?",
+      "An insurance policy costs $100. It covers a specific risk: with probability 2% you suffer a $10,000 loss; with 98% no loss. Is buying the policy favorable if you are risk‑neutral? Now consider a choice between two policies…",
+      "You have a coupon that can be redeemed for a free coffee worth $3.50, or you can enter a draw where 1 in 50 wins an espresso machine worth $200. You must choose today. What does expected utility recommend?",
+      "A farmer plants wheat. Wheat A yields 5 tons with certainty. Wheat B yields 20 tons if there is enough rain (30% chance) and 0 tons if drought (70%). Both cost the same. Which wheat maximizes expected yield?",
+      "You invest in a startup. Startup X is established and projected to return $110,000 next year. Startup Y is new: a 40% probability of returning $300,000 and 60% probability of bankruptcy. You invest the same amount. Which startup?",
+      "A student is enrolled in two courses. One offers a sure B+. The other is graded on a curve: 30% chance of A, 70% chance of C. The student’s utility is linear in GPA points. Which course maximizes expected GPA?",
+      "You are at a fair. The ring toss promises a guaranteed $2 toy if you play safe. The strongman hammer gives a 20% chance of a $20 giant plush and 80% chance of no prize. You have one ticket. Where do you use it?",
+      "Choose between two lottery tickets. Ticket L1 pays $100 for sure. Ticket L2 pays $500 if a fair coin lands heads twice in a row (25% chance), else nothing. Which ticket do you buy if both cost the same?",
+      "A doctor tells you about two clinical scenarios. Procedure A has a 100% chance of saving 60 out of 100 patients. Procedure B provides an 80% chance of saving all 100 and 20% chance of saving 0. Which procedure do you authorize?",
+      "A university offers two housing lotteries. Dormitory West guarantees a room with 4 roommates. Dormitory East has a 40% chance of a single room and 60% chance of a 6‑person suite. If you want privacy, which lottery do you enter?",
+      "A traveler chooses a route. The highway guarantees a 3‑hour trip. The scenic road has a 70% chance of 2.5 hours and 30% chance of 5 hours due to traffic. You must be there in under 4 hours. Which route minimizes expected travel time?",
+      "You are a gambler with $100. You can bet on a game: if you win (p=0.6) you double your money; if you lose you lose it all. Or you can keep the $100. The bet is all‑or‑nothing. Do you gamble?",
+      "In a psychology experiment you see two buttons. Button Certain adds 1 point to your score. Button Gamble adds 10 points with 15% chance and 0 with 85%. You can press only once. Which button increases your expected score more?",
+      "You must assign a probability to a decision. Option P: guaranteed $800. Option Q: 85% chance of $1000, else $0. Rank them by expected value. Now consider a second pair: Option R: sure loss of $800 vs. Option S: 85% chance of losing $1000, else $0.",
+      "An urn has 50 red and 50 blue marbles. Drawing red wins $X. Another urn has unknown proportions but drawing red wins $X+$5. If you want to maximize expected chance of winning, but you are uncertain about the second urn, which urn do you choose?",
+      "A driver needs insurance. Standard insurance costs $100, covering all accidents with probability 0.1 of occurrence and a $1000 damage. Luxury insurance costs $150 and covers all damages plus a $200 bonus if no accident. Which is better?",
+      "A lottery offers two tickets. Ticket A: 5% chance of $500. Ticket B: 100% chance of $10. Expected value differs. If you can buy only one and both cost $10, which do you buy if you are an expected value maximizer?",
+      "You are a fisherman deciding to fish in a lake or a river. Lake has a certain catch of 3 fish per hour. River has a 40% chance of 10 fish but a 60% chance of 1. Both trips last same time. Where do you expect to catch more fish?",
+      "A student has to choose an elective. Course A has a reputation for a guaranteed B average. Course B is known for a 25% chance of an A but 75% chance of a C. The student’s goal is to maximize grade points. Which course is better?",
+      "A carnival game costs $1. You can either win a guaranteed candy bar (valued at $1) or play a wheel where 1 segment out of 20 wins a $20 toy. Expected value of wheel is $1. Which do you choose if you care only about expected dollar value?",
+      "A factory owner must install a safety system. System Basic prevents all accidents but costs $50k. System Advanced prevents 80% of serious accidents with 20% chance of catastrophic failure costing $500k. Which system minimizes expected cost?",
+      "You are at an auction. You can bid $100 for a painting known to be worth $150. Or you can bid on a mystery crate with a 30% chance of a $500 antique and 70% chance of junk worth $20. Both require the same bid. Which lot?",
+      "A company can launch a product with a soft launch (certain profit $2M) or a national campaign (55% chance of $10M profit, 45% chance of $1M loss). If the company is an expected profit maximizer, what should it do?",
+      "You can either accept a fixed payment of $20 for a task, or perform a different task where you get paid $0 for sure if you fail, but $100 with 25% probability if you succeed. Both tasks take equal effort. Which task do you pick?",
+      "A biologist chooses between two experiments. Experiment A will definitely produce 1 publication. Experiment B has a 60% chance of producing 3 publications and a 40% chance of producing none. If career depends on counts, which to pursue?",
+      "You are shopping for a refrigerator. Model A has an energy cost of $100/year with certainty. Model B has a 40% chance of $50/year and 60% chance of $150/year due to a variable compressor. Which is expected to cost less?",
+      "A poker hand: you can fold and lose nothing, or call a bet of $50 for a 20% chance to win a $400 pot. If you are risk‑neutral, what does expected value suggest?",
+      "You can take a free trip to either Paris (certain) or a mystery destination (30% chance of Tokyo, 70% chance of a nearby town). Your enjoyment of Paris is 80 utils; Tokyo 200 utils; town 20 utils. Maximize expected utils.",
+      "A new drug can be dosed at 10mg (certain improvement of 5 units on a health scale) or 20mg (30% chance of 20‑unit improvement, 70% chance of 0). Which dose maximizes expected health improvement under a linear utility?",
+      "An investor splits funds between a safe bond (4% guaranteed) and a stock (70% chance of 12%, 30% chance of -5%). If allowed to put all money in one, which single asset maximizes expected return?",
+      "Your company offers two severance packages. Package A: 6 months of pay certain. Package B: a lump sum with a 50% chance of 12 months and 50% chance of 3 months pay. If you are risk‑neutral, do you prefer A or B?",
+      "You are hiking and find a fork. Left trail leads to a guaranteed view of a waterfall (rated 7/10). Right trail has a 50% chance of a hidden lake (rated 10/10) and 50% chance of getting lost (0/10). Which maximizes expected rating?",
+      "A gambit in a game gives a guaranteed 2 points. Another move has a 25% chance of yielding 8 points and 75% chance of yielding 0. Which move yields higher expected points?",
+      "A manager sets a production target. Safe target: produce 100 widgets at profit $5 each. Stretch target: produce 130 widgets, but machine breakdown probability is 30%; if breaks, produces only 40 widgets. Which target maximizes expected profit?",
+      "You need to transport a fragile vase. Carrier Safe guarantees no damage and costs $30. Carrier Risky damages the vase with probability 20% (vase worth $200), costs $5. Expected total cost minimization: which carrier?",
+      "A contest gives two options: a sure $250 or a spin of a wheel with 20 equally sized slices where one slice is gold and pays $5000, others pay nothing. If you are an expected value maximizer, what do you choose?",
+      "You are a pirate dividing treasure. You can take a guaranteed share of 100 coins. Or you can challenge the captain: 60% chance you win 300 coins, 40% chance you get thrown overboard with 0. Expected coins?",
+      "A wizard offers a potion: a guaranteed cure of a minor ailment (value 5). Alternatively, a risky potion with 10% chance of full transformation (value 100) and 90% chance of turning into a frog (value 0). Which potion do you drink?",
+      "You receive an offer on your house: a cash offer of $250,000 today. Another buyer offers $300,000 but their financing has a 70% chance of falling through (you get nothing). You can accept only one. Expected value?",
+      "A computer scientist writes code. Algorithm X finishes in 10ms always. Algorithm Y has a 50% chance of finishing in 5ms and 50% chance of 30ms. To minimize expected runtime, which algorithm is better?",
+      "A swimmer picks a lane in a race. Lane A has no current and yields a time of 52 seconds. Lane B has a current that helps 40% of the time (time 50s) and hurts 60% (55s). Expected time?",
+      "You are a diplomat. Accept a treaty that gives a certain territorial gain of 10% of disputed land. Or engage in brinkmanship with a 20% chance of gaining 100% and 80% chance of losing 5%. Linear value. Choose.",
+      "A gambler can play a dice game: roll a die; get $60 if 1 or 2 comes up, else $0. Or take $15 automatically. Which option has a higher expected payoff?",
+      "A commuter chooses a train. Express train is always 25 minutes. Local train has a 30% chance of 15 minutes (if connections perfect) and 70% chance of 40 minutes. Average time?",
+      "You are a superhero. Attack plan A guarantees rescuing 5 civilians. Plan B has a 35% chance of rescuing 20 and 65% chance of rescuing 0 due to great risk. Your utility is number saved. Which do you choose?",
+      "In a card game, you can keep your hand for a certain score of 10, or draw one card: 20% chance of 50 points, 80% chance of 0. Expected value dictates drawing, but risk may deter you. What would expected utility theory suggest?",
+      "A robot picks a path. Path Green is obstacle‑free and takes 100 seconds. Path Red has 25% chance of a 50‑second shortcut, but 75% of a 120‑second detour. Expected time minimization: which path?",
+      "An artist sells paintings. A gallery offers a guaranteed $500 commission. Another gallery holds an auction: 40% chance of selling for $2000, else unsold. The artist is expected income maximizer. Which gallery?",
+      "You can either save $100 per month into a savings account (1% interest certain) or invest in a cryptocurrency with a 10% chance of 1000% gain and 90% chance of total loss. Expected wealth after one month?",
+      "A researcher must pick a p‑value threshold. Conservative threshold guarantees publication in a B‑journal. Risky threshold gives 15% chance of Nature and 85% chance of rejection. Which maximizes expected prestige?",
+      "A baker makes cupcakes. Recipe A yields 24 cupcakes with certainty. Recipe B yields 36 if the oven behaves (70% chance), else it yields 12. Expected cupcakes?",
+      "A camper must light a fire. A sure method takes 5 minutes. A risky method uses a firestarter with a 60% chance of instant fire (0 minutes) and 40% chance of failure needing 15 minutes. Expected time?",
+      "You are a space trader. Route A guarantees a cargo of 10 tons of spice. Route B passes through an asteroid field: 30% chance of 50 tons, 70% chance of 0 tons due to destruction. Expected tons?",
+      "A student studies for a multiple‑choice test. She can guess on a question (no penalty) with a 1/4 chance of getting it right (1 point) or leave it blank (0). Expected points if guessing? She decides.",
+      "You are choosing a restaurant. A known diner gives a sure satisfaction score of 80. A new place has reviews suggesting a 70% chance of a 95 score and 30% chance of a 50 score. Maximize expected satisfaction.",
+      "A gambler faces a lottery: sure $8 vs. 10% chance of $100. Expected value says the gamble ($10) beats sure $8. But the gambler might be risk averse. In a utility function u(x)=sqrt(x), compute both.",
+      "You can buy a raffle ticket. It costs $5. The prize is an iPad worth $500, and there are 200 tickets. Another option: keep the $5. The decision based on expected monetary value is?",
+      "A weather forecaster must decide whether to issue a storm warning. Certain warning costs $10k in preparation. If storm hits (p=0.2), damage without warning is $100k; with warning $20k. Expect cost minimization.",
+      "Two envelopes contain money. Envelope A has $50. Envelope B has an equal chance of $10 or $90. You can open only one. Which envelope maximizes expected value? What about expected utility if u(x)=log(x)?",
+      "An athlete chooses a shoe sponsor. Brand Secure pays $1M guaranteed. Brand Revolutionary pays $5M if she wins gold (probability 0.15), else $100k. The athlete wants to maximize expected earnings. Which brand?",
+      "A driver approaches a yellow light. Stopping guarantees a 0 second delay. Running has a 70% chance of saving 2 minutes but a 30% chance of a 5‑minute ticket delay. Expected saved time if running?",
+      "A farmer has a cow that produces 10 liters guaranteed with a basic feed. With a supplement, there is a 50% chance of 15 liters and 50% chance of 8 liters. Expected milk yield per day?",
+      "You manage a theater. Show A consistently half‑fills the theater (500 tickets). Show B is a blockbuster with 30% chance of selling out (1000 tickets) and 70% chance of 200 tickets. Expected audience?",
+      "An eco‑project: funding a solar farm yields a definite carbon offset of 100 tons. Funding reforestation yields 500 tons offset with probability 0.2, else 0 due to fire risk. Expected offset?",
+      "A boy trades cards. He can accept a guaranteed rare card worth 50 points. Or he can trade for a sealed pack with a 5% chance of containing a legendary card (1000 points), otherwise worthless. Expected points?"
+    ],
+    "negative": [
+      "A weather report indicates that there is a 30% probability of scattered thunderstorms throughout the afternoon. Temperatures will remain in the low eighties, and the humidity level is expected to be high. The forecast suggests that outdoor activities may need to be rescheduled if lightning is detected nearby.",
+      "According to a recent medical study, a new influenza vaccine demonstrates a 90% effectiveness rate in preventing severe illness among adults. The study enrolled over ten thousand participants across multiple countries. Side effects were generally mild and included soreness at the injection site for two days.",
+      "The company announced a new bonus policy: every employee will receive a fixed annual bonus equal to 5% of their base salary. This bonus is not tied to performance metrics and is guaranteed as long as the employee remains with the firm through the end of the fiscal year.",
+      "Historical data shows that the annual return of the S&P 500 index has averaged about 10% over the past century. However, the volatility has been approximately 15%, meaning that in any given year significant deviations from the average occur quite frequently.",
+      "An insurance policy covers fire damage up to $200,000. The annual premium for this policy is $800. It does not cover flood or earthquake damage, and homeowners are advised to purchase separate riders if they live in zones at risk for those specific natural disasters.",
+      "The concept of risk aversion describes the tendency of individuals to prefer a certain outcome over a gamble with an equal or higher expected value. This behavioral pattern explains phenomena such as the widespread purchase of insurance products despite their negative expected financial return.",
+      "In a large-scale survey, 65% of respondents reported that they regularly save a portion of their monthly income. The median amount saved was approximately $400 per month. Younger respondents were less likely to have established consistent saving habits compared to older cohorts.",
+      "A smartphone manufacturer released a new model with an improved battery that lasts two full days under typical usage patterns. The device also boasts a 50% faster charging speed than the previous generation, and initial customer reviews have been overwhelmingly positive.",
+      "During a press conference, the CEO stated that the merger would likely close within six months, pending regulatory approval. The combined entity is projected to control 25% of the market share. Stock analysts have issued a range of price targets for the upcoming quarters.",
+      "The probability that a randomly selected person in this city uses public transportation for their daily commute is 0.42. Among those who commute by car, the average one-way travel time is 34 minutes with a standard deviation of 12 minutes, according to the transportation authority.",
+      "Students enrolled in the statistics course learn about expected value calculations. One example computes the expected payout of a lottery ticket that costs $5 and has a 1 in 100,000 chance of winning a million dollars. The expected monetary value is typically far less than the ticket cost.",
+      "A food critic visited a restaurant that offers a fixed tasting menu for $90 per person. The seven-course meal includes seasonal ingredients and changes each month. Reservations are required two weeks in advance due to high demand, and walk-in guests are rarely accommodated.",
+      "The central bank’s report outlines three economic scenarios for the next year. The baseline scenario projects GDP growth of 2.3%, while a pessimistic scenario projects 0.8% growth due to global headwinds. An optimistic scenario pushes growth to 3.5%. These are not equally likely.",
+      "A clinical trial tested a new therapy for chronic migraines. Patients who received the therapy experienced an average reduction of 3.5 migraine days per month, compared to 1.2 days in the placebo group. The treatment was well tolerated with no serious adverse events reported.",
+      "According to the manufacturer, the new tire model provides 15% better grip on wet roads compared to its predecessor. Independent tests confirmed improved braking distances under rainy conditions. The tires come with a 60,000-mile warranty against tread wear.",
+      "Economists often use the term 'opportunity cost' to describe the value of the next best alternative forgone. For example, if a person spends an hour watching a movie, the opportunity cost might be the wages they could have earned during that time.",
+      "An agricultural report states that this year’s wheat harvest is expected to be 20% larger than the five-year average due to favorable weather conditions. Grain prices have already dropped by 8% in the futures market as traders adjust their positions accordingly.",
+      "A property manager explains that the apartment building has a strict no-pets policy. The monthly rent is $1,500 and includes water and trash services. Tenants must provide proof of income equal to three times the rent and pass a credit check before signing the lease.",
+      "The game show rules specify that one contestant will be randomly drawn from the studio audience to participate in a trivia challenge. The trivia questions cover topics such as history, science, and pop culture. Prizes range from $500 to $10,000 depending on the difficulty level.",
+      "A personal finance article recommends maintaining an emergency fund that covers three to six months of living expenses. This fund should be held in a highly liquid account, such as a high-yield savings account, to provide quick access in case of unexpected job loss or medical bills.",
+      "In a classic psychological phenomenon known as the framing effect, people’s choices can be influenced by whether options are presented in terms of gains or losses. For instance, individuals react differently to a surgery described as having an 80% survival rate versus a 20% mortality rate.",
+      "A technology blog reviewed a laptop with a full metal body, a 15-inch display, and 16GB of RAM. The battery lasts up to 12 hours on a single charge. The reviewer noted that the keyboard is comfortable for extended typing sessions and the trackpad is highly responsive.",
+      "An epidemiologist tracks the spread of a seasonal virus. The current reproduction number is estimated at 1.3, indicating that each infected person passes the virus to 1.3 others on average. Public health officials recommend vaccination to reduce transmission.",
+      "The museum announced a new exhibition showcasing Renaissance art. Over 80 paintings from private collections around the world will be on display. Admission tickets cost $22 for adults and $15 for students, and the exhibition runs from April through September.",
+      "A fitness tracker records heart rate, steps, and sleep patterns. The companion app provides a weekly summary that includes the average resting heart rate, total distance walked, and estimated calories burned. The device is waterproof and can be worn while swimming.",
+      "An architect presented a building design that uses solar panels to generate 40% of the structure's electricity needs. The remaining power comes from the municipal grid. Rainwater collection systems and green roofs are also part of the sustainable design proposal.",
+      "The transportation department announced that the new metro line would reduce average commuting time by 15 minutes for residents in the eastern suburbs. Construction is expected to last three years and will create an estimated 2,000 temporary jobs.",
+      "A nutritionist discusses the benefits of a balanced diet that includes a variety of fruits, vegetables, lean proteins, and whole grains. Regular consumption of these food groups is associated with a reduced risk of chronic diseases such as diabetes and hypertension.",
+      "The enrollment for the online course in machine learning exceeded 15,000 students. The course includes video lectures, weekly quizzes, and a final project. Participants who complete all requirements receive a certificate of completion that can be shared on professional networks.",
+      "A wildlife documentary describes the migration patterns of wildebeest in the Serengeti. The herd travels approximately 500 miles annually in search of fresh grazing. The journey involves crossing rivers where crocodiles pose a significant threat to young calves.",
+      "In the field of decision theory, the expected utility hypothesis posits that a rational agent chooses the action that maximizes the sum of utilities weighted by their probabilities. This framework is used extensively in mathematical models of economics and political science.",
+      "A customer service representative ensures that each call is answered within three minutes. The call center handles an average of 800 inquiries daily. The most common topics include billing questions, technical support, and order status updates.",
+      "A travel guide recommends a scenic hiking route in the Alps. The trail is 12 kilometers long with an elevation gain of 800 meters. Hikers should carry at least two liters of water and check weather conditions before departure, as storms can arise quickly.",
+      "A statistician explains that a normal distribution is symmetric and bell-shaped, characterized by its mean and standard deviation. Approximately 68% of the data falls within one standard deviation of the mean, and 95% falls within two standard deviations.",
+      "A coffee shop offers a loyalty program where customers earn one stamp for each purchase. After collecting ten stamps, they receive a free beverage of any size. The program has no expiration date and has attracted a large base of regular customers.",
+      "The airline’s on-time departure rate has improved to 88% this quarter, up from 82% in the previous year. The CEO credited better crew scheduling and maintenance procedures. Customer satisfaction scores also rose by 5 points according to internal surveys.",
+      "A historian published a biography of a 19th-century explorer. The book details the explorer’s three major expeditions and the hardships faced, including disease and hostile encounters. It draws upon letters, journals, and contemporary newspaper accounts.",
+      "A software engineer explains that the new algorithm reduces processing time by 70% for large datasets compared to the baseline method. It achieves this by using a more efficient data structure that requires less memory. The code is available in an open-source repository.",
+      "A real estate agent describes a suburban house with four bedrooms, two bathrooms, and a newly renovated kitchen. The property sits on a quarter-acre lot with mature oak trees. The asking price is $450,000, and similar homes in the neighborhood have sold within two weeks.",
+      "An investment brochure describes a mutual fund that holds a diversified portfolio of 60% stocks and 40% bonds. The fund has a moderate risk profile and an expense ratio of 0.5% per year. Past performance is not a guarantee of future results.",
+      "The physics textbook explains that quantum mechanics describes the behavior of particles at the atomic and subatomic scale. The theory introduces probability distributions for the position and momentum of a particle, rather than deterministic trajectories.",
+      "A chef demonstrates how to prepare a classic risotto. The recipe requires arborio rice, which is slowly cooked while gradually adding warm broth. Constant stirring is necessary to release the starch and achieve a creamy texture. The dish is finished with parmesan cheese.",
+      "The park ranger announced that the visibility on the mountain trail was clear up to 15 miles. The temperature at the summit was 42 degrees Fahrenheit with wind speeds of 10 miles per hour. Trail conditions were dry and no special equipment was needed.",
+      "A sociologist’s book explores how social networks influence career advancement. It finds that people with a larger number of weak-tie connections are more likely to learn about new job opportunities. The study draws on interviews with over 200 professionals across various industries.",
+      "An astronomer’s presentation shows that the probability of an asteroid larger than one kilometer striking Earth in any given century is estimated at approximately 1 in 50,000. Numerous sky surveys continuously monitor near-Earth objects to provide early warning.",
+      "The landlord explained that the security deposit is equal to one month’s rent and must be paid at lease signing. The property includes a washer and dryer in the unit. Tenants are responsible for electricity and internet, while water is included in the rent.",
+      "A journalist wrote an article about the rise of electric scooters in urban areas. Scooter companies have deployed thousands of devices across the city, and users can unlock them via a smartphone app. Safety regulations requiring helmets are still under debate.",
+      "A biology textbook describes Mendel’s experiments with pea plants. He found that crossing a purebred tall plant with a purebred short plant yields all tall offspring in the first generation. In the second generation, the short trait reappears in about 25% of the offspring.",
+      "The new office building is designed to earn a LEED Gold certification. It features efficient HVAC systems, LED lighting with motion sensors, and low-flow water fixtures. The developers estimate that energy costs will be 30% lower than a conventional building of similar size.",
+      "An art critic reviewed a contemporary dance performance. The choreographer combined classical ballet with modern improvisation to explore themes of identity. The lighting design used stark contrasts, and the original musical score incorporated electronic and acoustic instruments.",
+      "The warranty for the new refrigerator covers parts and labor for the first two years. The compressor is covered for five additional years. Customers can also purchase an extended service plan that includes annual maintenance visits and priority repair service.",
+      "In game theory, a zero-sum game is a situation in which one player’s gain is exactly balanced by another player’s loss. Chess and poker are often modeled as zero-sum games under certain assumptions about player knowledge and rationality.",
+      "A music festival announced its lineup of 40 bands across three stages. Early bird tickets sold out within hours. General admission tickets are priced at $200 for the three-day event, and camping passes are available for an additional fee.",
+      "A meteorologist explains that lightning strikes occur somewhere on Earth about 50 times per second. The odds of being struck by lightning in a given year are roughly 1 in 1,200,000. Most casualties happen to people engaged in outdoor recreation during storms.",
+      "The city council approved a budget that allocates $12 million for road repairs and $5 million for public library upgrades. The budget also includes a 2% salary increase for municipal employees, funded by a modest rise in property taxes.",
+      "A coach describes the strategy for the soccer team's next match: maintaining possession and building up play slowly from the back. Players are instructed to press high when out of possession. The team’s defensive record has been the best in the league this season.",
+      "A product manual explains that the smart thermostat learns the household’s schedule and adjusts temperatures automatically. It can be controlled remotely through a mobile app. The device claims to reduce heating and cooling costs by up to 15% annually.",
+      "A geologist’s report indicates that a particular region has a 10% probability of experiencing a magnitude 7.0 earthquake within the next 50 years. The seismic hazard model incorporates fault line data, historical seismicity, and crustal strain measurements.",
+      "An ethical consumption survey found that 55% of consumers are willing to pay a premium for sustainable products. However, only 28% reported actually purchasing such products in the past month, suggesting a gap between stated preferences and actual behavior.",
+      "A film director talks about the challenges of shooting on location in a remote desert. The crew endured temperatures above 110 degrees Fahrenheit and sandstorms that damaged equipment. Despite the difficulties, the resulting footage captures a unique and stark beauty.",
+      "A statistician demonstrated how to compute the standard deviation of a dataset using the square root of the variance. The example used the heights of 30 plants, which had a mean of 24 centimeters and a standard deviation of 3.5 centimeters.",
+      "The library’s interlibrary loan service allows patrons to borrow books from other libraries for a small fee. Requests usually arrive within five business days. Over 10,000 items were borrowed through this program last year, according to the annual report.",
+      "In probability theory, the law of large numbers states that as the number of trials of a random experiment increases, the sample mean will converge to the expected value. This principle underpins many practices in statistics and insurance.",
+      "An online retailer’s return policy allows customers to send back items within 30 days of purchase for a full refund. The products must be in their original packaging and condition. The company issues refunds to the original payment method within one week of receiving the return.",
+      "A restaurant reviewer praised the new sushi establishment for its fresh ingredients and attentive service. The omakase experience, priced at $75 per person, features a selection of 12 pieces chosen by the chef based on the catch of the day.",
+      "The city’s public health department published a report stating that 72% of residents have received a flu shot this season. Vaccination rates are highest among those aged 65 and older. The department continues to offer free immunization clinics on weekends.",
+      "A tech startup developed an app that uses machine learning to identify plant diseases from smartphone photos. The algorithm was trained on a dataset of 50,000 images and achieves 93% accuracy in distinguishing between healthy and diseased leaves.",
+      "An art historian analyzed the use of light in Vermeer’s paintings. The soft, diffused light often enters from a window on the left, illuminating the subject and creating a sense of intimacy. The technique is sometimes associated with the camera obscura hypothesis.",
+      "The minimum payment on a credit card is typically calculated as 1% to 3% of the outstanding balance plus any accrued interest and fees. Financial advisors warn that paying only the minimum extends the repayment period and significantly increases total interest costs.",
+      "A marine biologist describes the symbiotic relationship between clownfish and sea anemones. The anemone protects the clownfish from predators with its stinging tentacles, while the clownfish cleans parasites from the anemone and improves water circulation.",
+      "The opera season brochure lists the upcoming performances, including La Traviata in September and The Magic Flute in November. Subscriptions start at $180 and include tickets to all four productions. Single tickets go on sale one month before each opening night.",
+      "According to the national employment data, the unemployment rate dropped to 3.8% last month, the lowest level in two decades. The economy added 250,000 jobs, with the largest gains in healthcare and professional services. Wage growth remained steady at 3.2% year-over-year.",
+      "A mechanic explains that regularly rotating tires and checking air pressure extends their life by up to 25%. The recommended rotation interval is every 5,000 to 7,500 miles. Proper alignment also prevents uneven tread wear and improves fuel efficiency.",
+      "The documentary explores the rebuilding of a coral reef damaged by warming ocean temperatures. Scientists transplanted lab-grown corals onto the reef structure. Early monitoring shows that approximately 60% of the transplanted corals survived the first year.",
+      "A language learning app uses spaced repetition to help users memorize vocabulary. The system schedules reviews at increasing intervals based on the user’s performance. Research suggests this method can double long-term retention rates compared to conventional study.",
+      "A financial regulator’s report indicates that 20% of initial public offerings (IPOs) in the tech sector show negative returns after the first year of trading. The median IPO is priced at $20 per share and experiences a first-day pop of 12% on average.",
+      "An arborist describes the life cycle of a honey locust tree. It produces large seed pods that fall in autumn. The tree can reach a height of 80 feet and is tolerant to drought and pollution, making it a common choice for urban landscaping.",
+      "A popular mobile game reached 10 million downloads within the first month of its release. The gameplay involves solving puzzles to advance through increasingly difficult levels. In-app purchases allow players to buy hints and extra lives.",
+      "A nutrition label on a package of crackers lists 120 calories per serving, with 3 grams of saturated fat and 180 milligrams of sodium. The package contains five servings. Daily values are based on a 2,000-calorie diet, as noted at the bottom.",
+      "The transportation safety board reported that wearing a seatbelt reduces the risk of fatal injury in a car crash by 45% for front-seat passengers. The organization continues campaigns to increase compliance, which currently stands at 91% nationwide.",
+      "A historian discusses the construction of the Great Wall of China, which spans over 13,000 miles when all branches are included. Building commenced in the 7th century BC and continued for centuries. Millions of laborers worked on the wall, and many lost their lives.",
+      "A botanical garden’s guide describes a tropical greenhouse that maintains a temperature of 80 degrees Fahrenheit with 90% humidity. It houses over 400 orchid species and a collection of carnivorous plants. Visitors can take a self-guided tour with an audio guide.",
+      "In finance, the Sharpe ratio measures the excess return of an investment per unit of risk, where risk is measured as the standard deviation of returns. A higher Sharpe ratio indicates better risk-adjusted performance, and fund managers often use it to compare portfolios.",
+      "The library hosts a weekly reading group that discusses contemporary fiction. The group meets every Thursday evening for one hour. Membership is free and open to all adults. The upcoming selection is a novel that won last year’s Booker Prize.",
+      "A meteor shower occurs when Earth passes through the debris left by a comet. The Perseid shower in August is one of the most reliable, with 50 to 100 meteors visible per hour under dark skies. No special equipment is needed to enjoy the spectacle.",
+      "The company’s HR manual states that paid annual leave increases from 15 days to 20 days after five years of continuous employment. Unused leave days can be carried over into the next calendar year up to a maximum of five days.",
+      "Economists define expected utility as a mathematical framework for evaluating choices under uncertainty. It assigns numerical values to outcomes and weights them by their probabilities. This model assumes rational agents maximize the sum of these weighted values over all possible states of the world.",
+      "In probability theory, an event is a set of outcomes from a random experiment. The likelihood of an event is measured by a number between zero and one. For example, tossing a fair coin yields heads with probability 0.5, meaning the event occurs half the time over many trials.",
+      "The weather forecast for the weekend predicts scattered thunderstorms. Meteorologists estimate a 60 percent chance of rain on Saturday afternoon, with temperatures around 22 degrees Celsius. Sunday should be mostly sunny with a light breeze from the northwest. Residents are advised to carry umbrellas just in case.",
+      "A recent medical study examined the effectiveness of a new vaccine. Among 10,000 participants, 98 percent developed immunity after two doses. The remaining two percent experienced mild side effects such as fatigue and headache. No serious adverse events were reported during the twelve-month follow-up period.",
+      "The stock market experienced volatility yesterday. The Dow Jones Industrial Average fell 300 points in morning trading but recovered by the closing bell. Analysts attribute the swing to uncertainty about interest rate decisions. Trading volume was above average, indicating strong investor participation.",
+      "Consider a standard deck of 52 playing cards. It contains four suits: hearts, diamonds, clubs, and spades. Each suit has 13 ranks from ace through king. Drawing a card randomly from a well-shuffled deck gives each card an equal chance of being selected, specifically one in 52.",
+      "Many people enjoy hiking in national parks during autumn. The colorful foliage attracts tourists from around the world. Popular trails offer scenic views of mountains, waterfalls, and wildlife. Visitors should prepare for changing weather conditions and bring plenty of water and snacks for the journey.",
+      "Baking a chocolate cake requires flour, sugar, cocoa powder, eggs, and butter. First, preheat the oven to 180 degrees Celsius. Then mix the dry ingredients in a large bowl before adding the wet mixture. Pour the batter into a greased pan and bake for 35 minutes until a toothpick comes out clean.",
+      "The human brain contains roughly 86 billion neurons. These cells communicate via electrical and chemical signals across synapses. Different regions specialize in functions like memory, language, and motor control. Neuroscientists continue to study how consciousness emerges from this complex biological network.",
+      "A bicycle works by converting the rider’s pedaling motion into forward momentum. The chain transfers power from the pedals to the rear wheel. Gears allow the rider to adjust resistance for climbing hills or speeding on flat roads. Regular maintenance, such as lubricating the chain, prolongs the bike’s lifespan.",
+      "In classical mechanics, Newton’s second law states that force equals mass times acceleration. This principle explains how objects move under the influence of external pushes or pulls. For a rocket launch, engineers calculate the required thrust to overcome Earth’s gravitational pull and achieve orbit.",
+      "Coffee is one of the most popular beverages worldwide. The beans are harvested from plants grown in tropical regions, then roasted to develop flavor. Brewing methods range from espresso machines to simple pour-over cones. Caffeine content varies depending on the roast and preparation technique.",
+      "The Great Barrier Reef is the world’s largest coral reef system. Located off the coast of Australia, it stretches over 2,300 kilometers. The reef supports an incredible diversity of marine life, including fish, turtles, and sharks. Climate change and pollution pose serious threats to its delicate ecosystem.",
+      "A lunar eclipse occurs when Earth passes directly between the sun and the moon, casting a shadow on the lunar surface. During a total eclipse, the moon can appear reddish due to sunlight refracted through Earth’s atmosphere. These celestial events are safe to view with the naked eye.",
+      "Learning to play the piano involves practicing scales, chords, and musical pieces. Beginners often start with simple melodies before progressing to complex compositions. Consistent daily practice builds muscle memory and improves hand coordination. Many find playing an instrument to be a relaxing and rewarding hobby.",
+      "The printing press, invented by Johannes Gutenberg in the 15th century, revolutionized communication. It allowed books and pamphlets to be mass-produced, spreading knowledge across Europe. This invention played a crucial role in the Renaissance and the scientific revolution by making texts more accessible to the public.",
+      "A balanced diet includes fruits, vegetables, whole grains, proteins, and healthy fats. Nutritionists recommend limiting added sugars and processed foods. Drinking plenty of water throughout the day supports bodily functions. Portion control is also key to maintaining a healthy weight and preventing chronic diseases.",
+      "The Amazon rainforest produces about 20 percent of the world’s oxygen. Its dense vegetation absorbs carbon dioxide from the atmosphere. The region is home to millions of species, many of which have not yet been studied by scientists. Deforestation threatens this biodiversity and disrupts global climate patterns.",
+      "When light passes through a prism, it separates into its component colors, creating a spectrum from red to violet. This phenomenon, called dispersion, occurs because different wavelengths bend by different amounts. Rainbows form in a similar way when sunlight interacts with water droplets in the air.",
+      "The ancient Egyptians built pyramids as tombs for their pharaohs. The Great Pyramid of Giza, constructed around 4,500 years ago, was one of the Seven Wonders of the Ancient World. Workers used limestone blocks weighing several tons each, precisely cut and transported without modern machinery.",
+      "Machine learning algorithms learn patterns from large datasets. Supervised learning requires labeled examples, while unsupervised learning finds hidden structures in unlabeled data. Neural networks, inspired by the brain, have achieved remarkable success in image recognition and natural language processing tasks.",
+      "Mount Everest is the highest peak on Earth, standing at 8,848 meters above sea level. Climbers face extreme cold, high winds, and low oxygen levels. Reaching the summit requires months of acclimatization and careful planning. Despite the dangers, hundreds attempt the ascent each year.",
+      "The water cycle describes how water moves between the atmosphere, land, and oceans. Evaporation lifts moisture into the air, where it condenses into clouds. Precipitation returns water to the surface as rain or snow. This continuous process sustains ecosystems and replenishes freshwater sources.",
+      "Shakespeare’s play “Hamlet” is a tragedy about the prince of Denmark. After his father’s murder, Hamlet struggles with revenge and madness. The famous line “To be, or not to be” reflects his existential dilemma. The work explores themes of mortality, deceit, and the nature of action.",
+      "Photosynthesis is the process by which plants convert sunlight into chemical energy. Chlorophyll in leaves absorbs light, driving a reaction that turns carbon dioxide and water into glucose and oxygen. This fundamental mechanism provides food for nearly all life on Earth and produces the oxygen we breathe.",
+      "The Industrial Revolution began in Britain in the late 18th century. It marked a shift from handmade goods to machine-based manufacturing in factories. Steam engines powered textile mills and trains, transforming society. Urbanization increased as people moved to cities for factory jobs, altering economic and social structures.",
+      "A sonnet is a 14-line poetic form traditionally written in iambic pentameter. Shakespearean sonnets consist of three quatrains and a final couplet, often with a turn or volta in the third quatrain. Themes commonly include love, beauty, and the passage of time.",
+      "The immune system protects the body from harmful pathogens. White blood cells identify and destroy bacteria, viruses, and other invaders. Vaccines stimulate the immune response by exposing it to harmless versions of a disease, creating memory cells that defend against future infections.",
+      "Gravity retains planets in orbit around the sun. According to general relativity, massive objects curve the fabric of spacetime, influencing the paths of other masses. Einstein’s theory predicted phenomena such as black holes and gravitational waves, which were experimentally confirmed decades later.",
+      "Vincent van Gogh painted “Starry Night” in 1889 while living in an asylum. The artwork depicts a swirling night sky over a quiet village. Bold brushstrokes and vivid blues convey emotion and movement. Though he sold few paintings during his lifetime, his work now commands immense admiration.",
+      "The human heart beats around 100,000 times a day. This muscular organ pumps oxygenated blood through arteries to tissues, then returns deoxygenated blood to the lungs. Electrical signals from the sinoatrial node regulate the rhythm. Cardiovascular exercise strengthens the heart and improves circulation.",
+      "A diamond’s sparkle comes from its high refractive index and careful cutting. When light enters the stone, it bounces inside before exiting, creating brilliance. The “four Cs”—carat, cut, color, and clarity—determine a diamond’s value. Most diamonds formed billions of years ago deep within Earth’s mantle.",
+      "The French Revolution began in 1789 and overthrew the monarchy. Economic hardship and social inequality fueled popular anger. The Declaration of the Rights of Man proclaimed liberty and equality. The revolution dramatically changed political structures and inspired democratic movements worldwide.",
+      "Dolphins are highly intelligent marine mammals. They use echolocation to navigate and hunt, emitting clicks and interpreting returning echoes. Living in social groups called pods, dolphins communicate with whistles and body language. They can swim up to 37 kilometers per hour and leap playfully above the surface.",
+      "Quantum mechanics governs the behavior of particles at atomic scales. Unlike classical physics, it describes probabilities rather than certainties. A particle can exist in a superposition of states until measured. This strange reality leads to phenomena like tunneling and entanglement, challenging our everyday intuition.",
+      "The Sahara Desert is the largest hot desert on Earth, covering much of North Africa. Sand dunes can reach heights of 180 meters. Daytime temperatures exceed 50 degrees Celsius, while nights can be freezing. Scarce vegetation survives near oases fed by underground water sources.",
+      "Cooking an omelette is a simple breakfast technique. Whisk two eggs with salt and pepper, then pour them into a buttered hot pan. As the edges set, gently lift them with a spatula and tilt the pan to let uncooked egg flow underneath. Add cheese or vegetables before folding and serving.",
+      "The planet Mars has a reddish appearance due to iron oxide on its surface. It has the largest volcano in the solar system, Olympus Mons, and a canyon system called Valles Marineris. Past missions found evidence of ancient water flows, suggesting the planet may once have been habitable.",
+      "Bees play a vital role in pollination, transferring pollen between flowers as they collect nectar. This process enables many plants, including agricultural crops, to produce fruit and seeds. A single hive can contain tens of thousands of bees, organized into a queen, workers, and drones.",
+      "The English language contains words borrowed from many other tongues, including Latin, French, and German. Its grammar has simplified over centuries, losing most noun cases and verbal conjugations. English is now the primary or secondary language for over a billion people globally.",
+      "Leonardo da Vinci’s Mona Lisa is displayed in the Louvre Museum in Paris. The portrait is renowned for the subject’s mysterious smile and the landscape’s atmospheric perspective. Da Vinci used sfumato, a technique of soft shading, to create realistic transitions between light and shadow.",
+      "A tsunami is a series of ocean waves caused by underwater earthquakes or volcanic eruptions. In deep water, the waves travel at high speed but have low height. As they approach shore, shallow depths slow them down and increase their amplitude, sometimes causing massive destruction.",
+      "The periodic table organizes chemical elements by atomic number and electron configuration. Dmitri Mendeleev developed an early version, predicting properties of then-unknown elements. Each column groups elements with similar reactivity, providing a powerful framework for understanding chemical behavior.",
+      "Yoga is an ancient practice combining physical postures, breathing exercises, and meditation. Regular practice improves flexibility, strength, and mental clarity. Many styles exist, from gentle hatha to dynamic vinyasa. Studies suggest yoga reduces stress and promotes overall well-being in practitioners.",
+      "The Roman Empire at its peak controlled territories from Britain to North Africa. Its engineering achievements included aqueducts, roads, and amphitheaters. A complex legal system and professional army maintained order. Internal strife and external invasions eventually led to its decline in the West.",
+      "Solar panels convert sunlight directly into electricity using photovoltaic cells. When photons strike the semiconductor material, electrons are knocked loose, creating an electric current. Renewable energy sources like solar are growing in importance as the world seeks alternatives to fossil fuels.",
+      "The human eye can distinguish around 10 million colors. Light enters through the cornea and lens, focusing onto the retina at the back. Rods and cones—photoreceptor cells—detect brightness and color, respectively. The optic nerve then transmits visual information to the brain for processing.",
+      "Mozart composed his first symphony at the age of eight. Over his short life, he produced more than 600 works, including operas, concertos, and chamber music. His delicate melodies and structural clarity define the Classical style. The Magic Flute remains one of his most beloved operas.",
+      "The Amazon River carries more water than any other river in the world. It flows over 6,400 kilometers from the Andes to the Atlantic Ocean. The surrounding basin contains the most extensive rainforest on Earth. Thousands of fish species, including piranhas, thrive in its waters.",
+      "A smartphone integrates a computer, camera, and communication device in one handheld unit. Touchscreens and operating systems enable countless applications. Modern phones connect to the internet through cellular networks or Wi‑Fi, allowing instant access to information and social interaction.",
+      "The Big Bang theory describes the origin of the universe about 13.8 billion years ago. All matter and energy expanded from an incredibly hot, dense state. Galaxies and stars formed as the universe cooled. Evidence includes cosmic microwave background radiation and the redshift of distant galaxies.",
+      "Vanilla is a spice derived from orchids of the genus Vanilla. The plants are native to Mexico, where their flowers are pollinated by specific bees. Artificial hand pollination is used in commercial cultivation. Vanilla extract adds flavor to ice cream, pastries, and many desserts worldwide.",
+      "The United Nations was founded in 1945 to promote international cooperation and peace. Its headquarters are in New York City. Member states work together on issues such as climate change, humanitarian aid, and security. The General Assembly and Security Council are among its main bodies.",
+      "Penguins are flightless birds living primarily in the Southern Hemisphere. Emperor penguins endure Antarctic winters, huddling for warmth. Their wings evolved into flippers, making them excellent swimmers. Dense feathers and a layer of blubber provide insulation against the freezing water.",
+      "Fossil fuels—coal, oil, and natural gas—formed from the remains of ancient organisms buried under layers of sediment. Heat and pressure over millions of years transformed them into energy-rich materials. Burning these fuels releases carbon dioxide, contributing to the greenhouse effect and global warming.",
+      "An automated teller machine allows bank customers to withdraw cash, check balances, and transfer funds without visiting a branch. A card with a magnetic stripe or chip verifies identity through a personal identification number. ATMs have been widely adopted since their introduction in the late 1960s.",
+      "The color blue is rare in nature relative to other hues. Few animals produce blue pigment; instead, microscopic structures scatter light to create an iridescent effect. Morpho butterflies and peacock feathers are classic examples of structural coloration. Blue sky results from Rayleigh scattering of sunlight.",
+      "Desert cactus plants are adapted to arid environments. Thick, waxy stems store water, while spines reduce water loss and protect from herbivores. Shallow, widespread roots quickly absorb moisture after rare rainfalls. Many cacti bloom with vibrant flowers that last a short time.",
+      "The game of chess originated in India around the 6th century. Two players move pieces with different abilities across a 64-square board. The goal is to checkmate the opponent’s king. Strategy and foresight are essential, and thousands of books have been written on opening and endgame tactics.",
+      "DNA is a double-stranded helical molecule that contains genetic instructions. Its sequence of nucleotide bases—adenine, thymine, cytosine, and guanine—determines an organism’s traits. Replication ensures each new cell receives a complete copy. Mutations can lead to variations that drive evolution.",
+      "The Statue of Liberty was a gift from France to the United States in 1886. Standing on Liberty Island in New York Harbor, the copper statue depicts a robed female figure holding a torch and a tablet. It symbolizes freedom and has welcomed immigrants arriving by sea.",
+      "Acupuncture is a traditional Chinese medicine technique using thin needles inserted at specific body points. Practitioners believe it balances the flow of energy or qi. Some modern studies suggest it may relieve certain types of pain, though the scientific basis remains under investigation.",
+      "Jupiter, the largest planet in our solar system, is a gas giant with a mass over 300 times that of Earth. Its Great Red Spot is a massive storm that has raged for centuries. Jupiter has at least 79 moons, including Ganymede, the largest moon in the solar system.",
+      "The Industrial Revolution fueled advances in textile manufacturing. The spinning jenny and power loom mechanized weaving, drastically increasing cloth production. Cotton imports soared, and factory towns grew rapidly. These changes had profound social effects, including child labor and demands for workers’ rights.",
+      "A violin produces sound when a bow draws across strings, causing them to vibrate. The hollow wooden body amplifies the vibrations. Players press strings against the fingerboard to change pitch. Crafted by master luthiers, some Stradivarius violins from the 1700s are still played today.",
+      "The Pacific Ring of Fire is a region around the Pacific Ocean with frequent earthquakes and volcanic eruptions. Tectonic plates meet and grind against each other, creating intense geologic activity. Countries like Japan, Indonesia, and Chile experience significant seismic events due to this positioning.",
+      "Cookies are small baked treats often containing chocolate chips, nuts, or dried fruit. A basic dough combines butter, sugar, flour, and eggs. Chilling the dough helps prevent spreading. Bakers usually bake them at 175 degrees Celsius for 10 to 12 minutes until the edges are golden brown.",
+      "The Rosetta Stone, discovered in 1799, unlocked the secret of Egyptian hieroglyphs. The same text was written in three scripts: hieroglyphic, demotic, and ancient Greek. By comparing them, scholars deciphered a language that had been unreadable for centuries, transforming our understanding of ancient Egypt.",
+      "Electric cars use rechargeable batteries to power an electric motor, reducing tailpipe emissions. Regenerative braking recovers energy during deceleration. Charging infrastructure is expanding, allowing drivers to recharge at home or public stations. Range anxiety remains a concern for potential buyers considering longer trips.",
+      "The Andes is the longest continental mountain range, stretching 7,000 kilometers along South America’s western coast. Peaks exceed 6,000 meters in elevation. The Inca built magnificent stone cities, including Machu Picchu, in this challenging terrain. The range influences climate patterns across the continent.",
+      "A rainbow lizard, or agama, can change skin color to regulate temperature or signal social status. Males display bright oranges and blues during mating season. These reptiles are found across Africa and Asia, often basking on rocks. Their diet consists of insects and small invertebrates.",
+      "Vincent van Gogh painted Sunflowers in several versions. The bright yellow petals and sturdy stems express vitality and gratitude. The paintings were created in Arles, France, during a period of optimism. They now reside in museums worldwide, including the National Gallery in London.",
+      "The International Space Station orbits Earth about every 90 minutes at an altitude of approximately 400 kilometers. Astronauts conduct research in microgravity on topics like biology, physics, and astronomy. The station is a collaboration among five space agencies and has been continuously inhabited since 2000.",
+      "A haiku is a short Japanese poem consisting of three lines with a syllable pattern of five, seven, five. It traditionally includes a seasonal reference and captures a moment in nature. Matsuo Bashō, a 17th-century poet, is considered a master of the genre for his insightful and simple verses.",
+      "Honey is produced by bees from flower nectar. Worker bees collect the sugary liquid and store it in their honey stomachs. Back at the hive, they pass it among themselves, adding enzymes that break down sugars. The mixture is deposited in honeycombs and fanned to evaporate excess water.",
+      "The Atlantic Ocean is the second-largest ocean, separating the Americas from Europe and Africa. Its deepest point, the Puerto Rico Trench, reaches over 8,000 meters. The Gulf Stream carries warm water northward, influencing climate in Western Europe. Diverse ecosystems thrive along continental shelves.",
+      "Basketball was invented by James Naismith in 1891. He nailed a peach basket onto an elevated track and used a soccer ball. The sport has grown into a global phenomenon, with leagues in many countries. Players compete to score points by shooting the ball through a hoop.",
+      "A tornado is a violently rotating column of air that extends from a thunderstorm to the ground. Wind speeds can exceed 300 kilometers per hour in the most intense twisters. The central United States, known as Tornado Alley, experiences high frequency due to colliding air masses.",
+      "The Great Wall of China stretches over 21,000 kilometers. It was built across centuries by various dynasties to defend against invasions from the north. Watchtowers provided surveillance and signaling. Contrary to popular myth, the wall is not visible from the moon with the naked eye.",
+      "Photos taken with a digital camera are stored as pixel grids. Each pixel records color and brightness information. High dynamic range technology combines multiple exposures to capture details in both shadows and highlights. Image editing software allows photographers to adjust contrast, crop, and apply filters.",
+      "The Nobel Prize is awarded annually in categories like Physics, Chemistry, Medicine, Literature, and Peace. Alfred Nobel’s will established the awards to honor those who confer the greatest benefit to humankind. Winners receive a medal, diploma, and monetary prize at ceremonies in Sweden and Norway.",
+      "DNA fingerprinting identifies individuals based on variations in their genetic code. Forensic scientists analyze short tandem repeats that differ among people. This technique revolutionized criminal investigations and paternity cases, providing powerful evidence that can exonerate the innocent or link suspects to crime scenes.",
+      "The Colosseum in Rome is an ancient amphitheater that could hold about 50,000 spectators. Gladiatorial contests and public spectacles entertained the masses. Completed in AD 80 under Emperor Titus, it remains one of the most iconic symbols of Roman engineering and architecture.",
+      "Coffee plants grow best at high elevations in tropical climates. After cherries ripen, they are harvested, processed, and dried. Roasting transforms green beans into aromatic dark beans ready for grinding. Different roast levels—light, medium, dark—produce varying flavor profiles appreciated by connoisseurs worldwide.",
+      "Rainbows form when sunlight is refracted, reflected, and dispersed in water droplets, appearing in the section of sky opposite the sun. A primary bow shows red on the outer part and violet inside. Double rainbows occur when light reflects twice inside droplets, reversing the color order.",
+      "The Vikings were seafaring Norse explorers, traders, and warriors from Scandinavia. During the 8th to 11th centuries, they voyaged across Europe, the North Atlantic, and even to North America. Their longships were fast and could navigate both open sea and shallow rivers for raids and settlement.",
+      "Photoshop is a software application for image editing and graphic design. Users can manipulate photographs with tools for cropping, color correction, and layering. It is widely used by photographers, designers, and artists to create digital artwork. The program was first released by Adobe in 1990.",
+      "The platypus is a unique mammal that lays eggs instead of giving birth to live young. Found in eastern Australia, it has a duck-like bill, webbed feet, and a beaver-like tail. Males possess a venomous spur on their hind legs, one of the few venomous mammals.",
+      "A black hole is a region of spacetime where gravity is so intense that nothing, not even light, can escape. It forms when a massive star collapses at the end of its life cycle. The boundary known as the event horizon marks the point of no return.",
+      "Rubies are red gemstones composed of the mineral corundum. Their color comes from trace amounts of chromium. The finest rubies display a vivid, saturated red called pigeon’s blood. They are among the most valuable colored gems, often used in high-end jewelry and royal regalia.",
+      "The French language evolved from Vulgar Latin spoken by the Romans. It became the official language of France in the 16th century under King Francis I. Known for its nasal vowels and liaison, it is today spoken by around 300 million people across five continents.",
+      "Hurricanes are powerful tropical storms with sustained winds over 119 kilometers per hour. They form over warm ocean waters and can cause damage through storm surge, heavy rainfall, and wind. Meteorologists use satellites and aircraft to track their paths and issue early warnings to coastal communities.",
+      "The Mona Lisa’s enigmatic smile has intrigued viewers for centuries. Leonardo da Vinci spent years perfecting the painting, which portrays Lisa Gherardini, the wife of a Florentine merchant. The work’s atmospheric background and delicate modeling of light and shadow demonstrate the artist’s mastery of oil painting.",
+      "Tigers are the largest wild cats, recognizable by their orange coat with black stripes. Each individual’s stripe pattern is unique, like a human fingerprint. They are solitary hunters, preying on deer and wild boar. Habitat loss and poaching have reduced tiger populations to endangered status.",
+      "The weather forecast for tomorrow indicates a 60% probability of morning showers, clearing by afternoon. Temperatures will range between 18 and 24 degrees Celsius. Winds will be moderate, coming from the west at 15 kilometers per hour. No severe weather advisories are in effect for the region.",
+      "A new clinical study reports that the experimental drug reduces migraine frequency in 45% of participants. Side effects include mild nausea in 10% of cases and temporary dizziness in 5% of cases. The trial involved 300 patients and lasted six months. Results were published in a peer‑reviewed journal.",
+      "The annual industry survey found that 72% of small businesses use social media for marketing. Among them, 41% report a measurable increase in customer engagement. The margin of error is plus or minus three percentage points. Data was collected through telephone interviews during the first quarter of the year.",
+      "According to the user manual, the battery lasts approximately eight hours under normal usage conditions. Extreme temperatures may reduce this duration by up to 30%. The device should be charged using the provided adapter to maintain warranty coverage. A full charge cycle takes about two hours.",
+      "Historical records show that the region experienced a severe drought in the year 1783. Crop yields fell by 65% compared to the previous decade, leading to food shortages. Approximately 12% of the population migrated to neighboring provinces. The drought ended with heavy rains in early 1785.",
+      "The textbook explains that the law of large numbers implies that sample averages converge to the population mean as sample size increases. For instance, flipping a fair coin 10 times might yield 70% heads, but flipping it 10,000 times will likely yield close to 50% heads. This is a fundamental theorem in probability theory.",
+      "A routine inspection of the manufacturing plant revealed that 2% of the produced units had minor cosmetic defects. These defects do not affect functionality but do not meet the aesthetic standard for premium packaging. The quality control team pulled the affected batch from the shipping queue for repackaging.",
+      "The airline’s performance report indicates that 99.7% of flights departed on schedule last month. The primary cause of delays was air traffic congestion, accounting for 40% of late departures. Weather contributed to 25% of delays, while technical issues represented only 5% of the total incidents.",
+      "Researchers observed that squirrels in urban parks cache nuts in multiple locations, with an average of eight burial sites per animal. Approximately 60% of these caches are recovered later. The study tracked 50 squirrels over three months and found no significant difference between males and females in caching behavior.",
+      "The recipe states that the cake should bake at 175 degrees Celsius for around 35 minutes. If a toothpick inserted into the center comes out clean, the cake is done. Allowing it to cool in the pan for ten minutes before transferring to a rack helps prevent crumbling. The instructions are easy to follow.",
+      "The central bank’s report shows that inflation expectations for the next year have a median of 2.5%, with a 90% confidence band ranging from 1.8% to 3.2%. This estimate is based on a survey of professional forecasters. The bank uses such data to adjust monetary policy instruments.",
+      "The software update includes patch notes describing improvements in memory management. Users should expect a 15% increase in battery efficiency during video playback. The update also fixes a rare bug that caused the app to crash when certain emojis were typed in rapid succession. Installation requires a device restart.",
+      "A zoologist recorded the migratory patterns of monarch butterflies over five years. The butterflies travel approximately 4,000 kilometers from Canada to Mexico. The average mortality rate during migration is about 35%, mostly due to storms and predators. The population has been in decline since 2005.",
+      "The fire safety guidelines for the building state that the alarm system is tested every Tuesday at 10 AM. In case of a real alarm, occupants should proceed to the nearest stairwell and avoid using the elevators. The drill last month had a participation rate of 98%, with an average evacuation time of four minutes.",
+      "Nutritional information on the cereal box indicates that one serving contains 120 calories, 2 grams of fat, and 8 grams of sugar. The product is fortified with iron and vitamin D, providing 15% of the daily recommended intake. Ingredients include whole grain oats, corn syrup, and natural flavoring.",
+      "The real estate market report notes that median home prices in the area increased by 8% over the past year. The average time a property stays on the market is 45 days, down from 60 days a year ago. Low inventory and high demand are cited as the main drivers of this trend.",
+      "An astronomer published findings on a newly discovered exoplanet. The planet orbits its star once every 300 days and lies within the habitable zone where liquid water could exist. The probability that the planet has an atmosphere similar to Earth is estimated at 20% based on current models. Further observations are scheduled."
+    ]
+  },
+  "test": [
+    {
+      "text": "You can accept a guaranteed research grant of $50,000, or apply for a larger grant with a 30% chance of receiving $200,000 and a 70% chance of getting nothing. The deadline is today.",
+      "label": 1
+    },
+    {
+      "text": "The investment fund’s prospectus details that the annual management fee is 1.5% of assets under management. It also states that past performance does not guarantee future results and that investors should read all documents carefully.",
+      "label": 0
+    },
+    {
+      "text": "A farmer must decide today: sell the harvest now for a fixed price of $10,000, or store it and sell in six months, when there is a 60% chance prices will double and a 40% chance they will halve.",
+      "label": 1
+    },
+    {
+      "text": "According to the national weather service, there is a 40% chance of rain on Saturday afternoon. The high temperature will be around 72 degrees, and winds will be light and variable.",
+      "label": 0
+    },
+    {
+      "text": "A student can take a guaranteed B grade or attempt an extra credit project that has a 50% chance of raising the grade to an A and a 50% chance of lowering it to a C. The choice is irreversible.",
+      "label": 1
+    },
+    {
+      "text": "The insurance company’s annual report highlights a 95% claims satisfaction rate and a 12% growth in policy sales. The CEO attributed the success to a new digital claims platform and improved customer service.",
+      "label": 0
+    },
+    {
+      "text": "You must choose between a medication that definitely cures a minor symptom, or a surgery that offers an 80% chance of full recovery but carries a 20% risk of a severe complication. Your doctor needs your decision now.",
+      "label": 1
+    },
+    {
+      "text": "The library offers a summer reading program where children earn a free book after reading ten titles. Over 500 children participated last year, and the program is funded by a grant from a local foundation.",
+      "label": 0
+    },
+    {
+      "text": "An executive must decide whether to launch a safe product update that will increase revenue by 5% for certain, or a radical new feature with a 25% chance of doubling revenue and a 75% chance of reducing it by 10%.",
+      "label": 1
+    },
+    {
+      "text": "In decision theory, the Allais paradox demonstrates that people sometimes violate the independence axiom of expected utility theory by choosing a sure gain over a larger expected gain when the outcomes are rearranged.",
+      "label": 0
+    },
+    {
+      "text": "You are offered a free ticket to a lottery: keep it, and there’s a 10% chance to win $5,000; or exchange it right now for a guaranteed $400. You cannot buy more tickets.",
+      "label": 1
+    },
+    {
+      "text": "The zoo welcomed a new baby giraffe yesterday. The calf stands over six feet tall and is already bonding with its mother. Visitors can view them in the African Savannah exhibit starting next week.",
+      "label": 0
+    },
+    {
+      "text": "A traveler can book a fully refundable hotel reservation for $250, or a non-refundable one for $150. The non-refundable option would cause a 100% loss if the trip is canceled; the probability of cancellation is estimated at 20%.",
+      "label": 1
+    },
+    {
+      "text": "A smartphone app uses a random algorithm to suggest daily workout routines. Over 100,000 users have downloaded the app, and the average rating in the app store is 4.3 out of 5 stars.",
+      "label": 0
+    },
+    {
+      "text": "During an auction, a bidder can buy a mystery box for $80 that is guaranteed to contain items worth at least $50, or bid on a specific item with a known value of $90. The bidding stops in two minutes.",
+      "label": 1
+    },
+    {
+      "text": "The historical society’s newsletter describes the restoration of a 19th-century mill. Volunteers contributed over 2,000 hours, and the project was completed on schedule and under budget. The mill will open as a museum in the spring.",
+      "label": 0
+    },
+    {
+      "text": "A person finds a lottery ticket on the street: the ticket has a 1% chance of being a winning ticket worth $10,000. They can sell it to a collector immediately for a guaranteed $50, or scratch it and risk getting nothing.",
+      "label": 1
+    },
+    {
+      "text": "The new electric car model comes with a 300-mile range and a fast-charging capability that can replenish 80% of the battery in 30 minutes. The interior includes a 15-inch touchscreen and heated seats.",
+      "label": 0
+    },
+    {
+      "text": "A city planner must choose between a flood wall that provides certain protection for 1,000 homes, or an upstream levee that has a 70% chance of protecting 3,000 homes but a 30% chance of failing and protecting none.",
+      "label": 1
+    },
+    {
+      "text": "The probability that a randomly selected adult exercises at least three times a week is 0.45, according to a health survey. Men are slightly more likely than women to report regular exercise, and the gap narrows in younger age groups.",
+      "label": 0
+    },
+    {
+      "text": "You are a participant in an economics experiment. You can either receive $10 for sure, or flip a fair coin: heads you get $30, tails you get nothing. The experimenter hands you a decision card and says you must circle one option now.",
+      "label": 1
+    },
+    {
+      "text": "A small business owner must choose between a fixed-rate loan at 6% interest, or a variable-rate loan that starts at 4% but could increase to 10% with 50% probability depending on market conditions. The bank needs a signed agreement by five o'clock.",
+      "label": 1
+    },
+    {
+      "text": "Two health plans are offered by your employer. Plan Alpha has a $200 monthly premium with no deductible. Plan Beta has a $50 monthly premium, but there is a 15% chance of a major medical event costing $5,000 out-of-pocket. Open enrollment ends at midnight.",
+      "label": 1
+    },
+    {
+      "text": "During a laboratory decision task, a subject is told: choose option A and you will lose $50 for certain; choose option B and you face a 25% chance of losing $250 and a 75% chance of losing nothing. The screen shows a countdown timer.",
+      "label": 1
+    },
+    {
+      "text": "A fisherman can either sell his catch at the dock for a guaranteed $800, or take it to a larger market an hour away. If the market price is high (40% chance), he gets $1,500; if it's low (60% chance), only $500, minus $100 for transport.",
+      "label": 1
+    },
+    {
+      "text": "An athlete is offered a sponsorship deal: a guaranteed $50,000 per year, or a performance-based contract that pays $200,000 if she wins an Olympic medal (20% chance) and $10,000 if she does not. She must sign before the qualifying season starts.",
+      "label": 1
+    },
+    {
+      "text": "A lottery scratch-off ticket costs $5 and reveals a prize instantly. The ticket has a 10% chance of paying $50 and a 90% chance of zero. The cashier tells you these are the last two tickets on the roll and asks if you want one.",
+      "label": 1
+    },
+    {
+      "text": "A driver on a cross-country trip must decide whether to fill the gas tank now at $4.00 per gallon, or try to reach the next station. There is a 70% chance the next station's price is $3.60, but a 30% chance it is closed and the car runs out of gas.",
+      "label": 1
+    },
+    {
+      "text": "A researcher can publish a paper in a specialized journal with 100% acceptance rate but low readership. Alternatively, she can submit to a top journal: 20% acceptance, but if accepted, it would triple her citation count. The tenure review is approaching.",
+      "label": 1
+    },
+    {
+      "text": "A game developer can release a polished game that is guaranteed to sell 20,000 copies, or spend extra on marketing for a risky launch: 40% chance of selling 100,000 copies, 60% chance of selling only 15,000. The studio needs to decide before the fiscal quarter ends.",
+      "label": 1
+    },
+    {
+      "text": "You hold a raffle ticket at a charity gala. The organizer offers to buy your ticket back for $25 cash. You have a 5% chance of winning a $1,000 vacation if you keep it. The drawing takes place in fifteen minutes.",
+      "label": 1
+    },
+    {
+      "text": "A government agency must decide between building a desalination plant that provides a guaranteed 1 million gallons of water daily, or a rainwater catchment system that yields 3 million gallons in wet years (60% probability) and zero in drought years (40% chance).",
+      "label": 1
+    },
+    {
+      "text": "During a board game, a player lands on a chance square. She can take $150 from the bank immediately, or draw a card from a deck where 20 cards award $500 and 80 cards award nothing. The rules state she must decide before drawing.",
+      "label": 1
+    },
+    {
+      "text": "A museum director must choose between two exhibitions. The Impressionist show guarantees 50,000 visitors. A contemporary art show has a 30% chance of drawing 120,000 visitors due to media buzz, but a 70% chance of 30,000 visitors. The booking contract must be signed now.",
+      "label": 1
+    },
+    {
+      "text": "A patient with chronic pain can choose physical therapy with a guaranteed 50% pain reduction, or an experimental nerve implant that offers an 85% chance of 90% reduction but a 15% chance of infection requiring removal. The consent form is on the clipboard.",
+      "label": 1
+    },
+    {
+      "text": "An employee stock purchase plan allows buying company shares at a 15% discount with a one-year holding period. The alternative is an index fund with a 7% average return. The share price's expected volatility is high, and the employee must enroll during the next pay period.",
+      "label": 1
+    },
+    {
+      "text": "A chef is designing a menu: a classic burger that always sells 200 units per night, or a truffle special that on VIP nights (20% of the time) sells 500 portions, but on regular nights only 180. The kitchen must prep ingredients in the morning.",
+      "label": 1
+    },
+    {
+      "text": "In a survival video game, you have one health pack. You can use it now to restore 40 health points for certain, or gamble and use it during a boss fight where it will either heal you to full (60% chance) or be wasted by an enemy's attack (40% chance).",
+      "label": 1
+    },
+    {
+      "text": "A city is considering a public transit expansion. Option L guarantees a 10-minute reduction in average commute for all residents. Option M is a limited express line that provides a 25-minute reduction but only for those living near the station (30% of population).",
+      "label": 1
+    },
+    {
+      "text": "Two job offers are on the table. Offer S provides a base salary of $90,000 with a guaranteed 5% annual raise. Offer R starts at $60,000 but includes stock options: a 50% chance of a $300,000 total comp after four years, and a 50% chance of $100,000 total.",
+      "label": 1
+    },
+    {
+      "text": "A miner extracts ore from a small claim. He can mill it with a safe process that recovers 85% of gold for sure, or a cheaper chemical process that recovers 98% with 70% probability but risks a 30% chance of ruining the ore batch completely.",
+      "label": 1
+    },
+    {
+      "text": "A lawyer must decide on litigation strategy: settle now for a guaranteed $250,000, or go to court and have a 45% chance of a $1 million judgment and a 55% chance of losing. The client defers to the lawyer's recommendation.",
+      "label": 1
+    },
+    {
+      "text": "A student prepares for an entrance exam. She can follow a standard review that guarantees a score of 80, or attend a high-risk bootcamp that claims a 40% chance of scoring 95 and a 60% chance of only 70 due to burnout. Registration closes in two days.",
+      "label": 1
+    },
+    {
+      "text": "A couple booking a honeymoon must decide between a resort with an all-inclusive rate of $5,000, or a flexible trip where they book flights and hotels separately—budgeting $3,500, but with a 25% chance of price spikes raising the total to $6,500.",
+      "label": 1
+    },
+    {
+      "text": "An energy trader can contract for a month of electricity at a fixed rate of $40 per megawatt-hour, or buy on the spot market daily. The spot price is expected to average $35 with 80% probability, but a heat wave (20% chance) could spike it to $100.",
+      "label": 1
+    },
+    {
+      "text": "A programmer must pick a cloud provider. Provider E guarantees 99.95% uptime at $1,000 per month. Provider N offers 99.0% uptime for $500 but with a 2% chance of a major outage that would cost the startup an estimated $20,000 in lost sales.",
+      "label": 1
+    },
+    {
+      "text": "During a psychology study on altruism, a participant gets $20 and is told they can donate any amount to a partner. If they donate $10, the partner receives $30. If they keep the money, the partner gets nothing. They must write their decision on a slip.",
+      "label": 1
+    },
+    {
+      "text": "A jewelry designer can sell a necklace to a local shop for a certain $300, or list it online where similar items have sold for $600 (30% of the time) and $150 (70% of the time). The listing fees are $20, and she needs cash by Friday.",
+      "label": 1
+    },
+    {
+      "text": "A pharma company evaluates a vaccine program. Funding the vaccine for a rare tropical disease would save 500 lives with certainty; redirecting funds to a broader immunization campaign could save 2,000 lives with 60% probability, but with 40% chance logistics fail and none are saved.",
+      "label": 1
+    },
+    {
+      "text": "A concert promoter can book a small venue with a guaranteed $5,000 profit, or a large stadium. The stadium requires a $10,000 deposit. If it sells out (30% chance), profit is $80,000; otherwise, she breaks even after recovering the deposit. The deposit is non-refundable.",
+      "label": 1
+    },
+    {
+      "text": "A pilot must decide whether to fly through a storm system using a safer and longer route adding 30 minutes, or try a direct path where the turbulence is severe only 20% of the time but could cause delays and passenger discomfort. The fuel margin is tight.",
+      "label": 1
+    },
+    {
+      "text": "A real estate developer acquires a plot. Plan A: build apartments with a guaranteed profit of $2 million. Plan B: apply for a zoning variance to build a hotel; if approved (35% chance), profit is $12 million; if denied, the land sits idle for a year with zero return.",
+      "label": 1
+    },
+    {
+      "text": "You receive a free spin on a game show wheel. The wheel has a 15% slice that pays $1,000 and an 85% slice that pays $0. The host offers you a guaranteed $120 buyout to not spin. The live audience is cheering for a spin.",
+      "label": 1
+    },
+    {
+      "text": "A ship captain transports valuable cargo. She can follow standard routes with a known fuel cost of $50,000, or sail through pirate-prone waters, cutting fuel to $30,000 but facing a 3% chance of hijacking and a total loss of $2 million in cargo.",
+      "label": 1
+    },
+    {
+      "text": "An undergraduate chooses a thesis advisor. Advisor A provides steady guidance and a high chance of on-time graduation. Advisor B is a famous researcher: students who work with him have a 40% chance of a top publication but a 60% chance of extended research due to high demands.",
+      "label": 1
+    },
+    {
+      "text": "During a pandemic, a hospital committee decides between a diagnostic test with 100% specificity but lower sensitivity, catching 70% of cases, versus a rapid test that catches 90% of cases but has a 5% false positive rate requiring unnecessary quarantine. Both are available in equal quantity.",
+      "label": 1
+    },
+    {
+      "text": "A bettor at a racetrack studies the form guide. A $20 bet on the favorite returns a sure $50 if it places. A $20 bet on the longshot returns $200 if it wins (15% chance), zero otherwise. The race starts in ten minutes and the betting window closes soon.",
+      "label": 1
+    },
+    {
+      "text": "A contractor offers two roofing material options. Option Standard is guaranteed for 15 years at $12,000. Option Premium is warrantied for 30 years but costs $18,000. If you plan to move in 10 years, the extra outlay may not be recouped at sale; the decision depends on future housing prices.",
+      "label": 1
+    },
+    {
+      "text": "You find an envelope containing a competition entry form. You can mail it in for a guaranteed participation gift worth $20, or complete an additional challenge for a 1-in-200 chance at a $5,000 prize and no guaranteed gift. The postmark deadline is tomorrow.",
+      "label": 1
+    },
+    {
+      "text": "A pharmaceutical giant considers acquiring a biotech startup. The startup's lead drug has a 25% chance of FDA approval, bringing $3 billion; failure would make the $400 million acquisition a total loss. The board meets in an hour to vote.",
+      "label": 1
+    },
+    {
+      "text": "A student can choose a room in a quiet dorm where study conditions are guaranteed excellent, or a social dorm where distractions are common, but there's a 60% chance of being assigned a roommate who becomes a valuable business partner leading to a successful startup later.",
+      "label": 1
+    },
+    {
+      "text": "An ecologist designs a conservation area. Protecting wetland A ensures survival of 200 bird species. Protecting forest B, with 50% more area, has an 80% chance of preserving 350 species and a 20% chance of being encroached by development, preserving only 50 species.",
+      "label": 1
+    },
+    {
+      "text": "At a company party, the CEO draws a raffle ticket. The holder may receive a guaranteed $500 bonus, or trade it for a sealed envelope: 20% contain a $5,000 travel voucher, while the rest are empty. The employee must choose while the CEO waits.",
+      "label": 1
+    },
+    {
+      "text": "A homeowner's furnace breaks. Repair service X charges $800 for a fix with a one-year warranty. Service Y charges $300 but warns that 30% of fixes in older units fail within six months, necessitating a $1,200 replacement. The temperature is dropping outside.",
+      "label": 1
+    },
+    {
+      "text": "A scientist must pick a research direction. Continuation of current work will surely yield several minor papers. A new speculative avenue has a 10% chance of a Nobel-worthy discovery, but a 90% chance of producing no results and ending her career prospects.",
+      "label": 1
+    },
+    {
+      "text": "In a zero-sum game, a player must choose either a mixed strategy that yields an average payoff of 5 points, or a pure strategy that yields 15 points if the opponent is bluffing (30% probability) and -10 points if the opponent is truthful. The opponent has a known bluffing frequency.",
+      "label": 1
+    },
+    {
+      "text": "A marketing team chooses between a television ad campaign costing $200,000 and reaching 5 million viewers, or a viral marketing stunt costing $30,000 that, if successful (20% chance), reaches 20 million viewers, but if it flops, reaches under 100,000.",
+      "label": 1
+    },
+    {
+      "text": "A lottery director announces a special draw: you can cash in your ticket now for a guaranteed $100, or hold it for a grand draw where there is a 1-in-100,000 chance of winning $5 million. The odds and payout structure are printed on the back of the ticket.",
+      "label": 1
+    },
+    {
+      "text": "A union negotiates a final offer. Management offers a guaranteed 3% raise for all workers. Alternatively, a profit-sharing plan gives an estimated 8% raise if profits exceed targets (40% probability) and 0% raise otherwise. Members vote this afternoon.",
+      "label": 1
+    },
+    {
+      "text": "A commuter can buy a monthly unlimited transit pass for $120, guaranteeing free travel. Without the pass, the per-ride cost is $2.50. The commuter expects to take between 30 and 80 rides, with uncertainty due to potential remote-work days. Transit authorities only sell passes until the first of the month.",
+      "label": 1
+    },
+    {
+      "text": "The annual report notes that customer retention rates have improved by 4% over the past fiscal year. The company attributes this growth to a redesigned loyalty program and faster response times in its support centers across three continents.",
+      "label": 0
+    },
+    {
+      "text": "A textbook explains that variance measures the spread of a set of numbers around their mean. It is calculated as the average of the squared differences from the mean. A high variance indicates that the data points are widely scattered.",
+      "label": 0
+    },
+    {
+      "text": "During a city council meeting, officials discussed plans to build a new public swimming pool. The facility will include lap lanes, a diving board, and a shallow play area for children. Construction is expected to take eighteen months.",
+      "label": 0
+    },
+    {
+      "text": "According to a wildlife survey, the population of bald eagles in the region has doubled since the 1990s. Conservationists credit the ban on certain pesticides and the preservation of nesting habitats near major lakes and rivers.",
+      "label": 0
+    },
+    {
+      "text": "The user manual states that the washing machine has a quick wash cycle that finishes in just 15 minutes. It uses less water and energy compared to the standard cycle. The appliance also features a built-in heater for sanitizing cycles.",
+      "label": 0
+    },
+    {
+      "text": "A nutritionist recommends drinking at least eight glasses of water per day to maintain proper hydration. She notes that caffeinated beverages do not count toward this total because they can have a mild diuretic effect on the body.",
+      "label": 0
+    },
+    {
+      "text": "The university's geology museum displays a collection of over 2,000 mineral specimens from around the world. Highlights include a large amethyst geode from Brazil and a meteorite fragment that fell in Siberia in 1947.",
+      "label": 0
+    },
+    {
+      "text": "A podcast discusses the history of probability theory, beginning with correspondence between Pascal and Fermat about games of chance. Their letters laid groundwork for the mathematical treatment of randomness and uncertainty.",
+      "label": 0
+    },
+    {
+      "text": "The fashion magazine profiles a designer who uses only recycled materials in her collections. Her latest line features jackets made from repurposed denim and dresses created from discarded silk scarves sourced from thrift stores.",
+      "label": 0
+    },
+    {
+      "text": "An online encyclopedia entry explains that the Richter scale is logarithmic, meaning a magnitude 6 earthquake releases about 32 times more energy than a magnitude 5 quake. The scale was developed by Charles Richter in 1935.",
+      "label": 0
+    },
+    {
+      "text": "The apartment complex's newsletter announces that the fitness center will be closed for three days while new flooring is installed. Residents are advised to use the outdoor running trail during the renovation period.",
+      "label": 0
+    },
+    {
+      "text": "A mathematics professor solves a problem at the blackboard, showing that the limit of a particular sequence equals e, the base of natural logarithms. The proof uses a clever substitution and the definition of the exponential function.",
+      "label": 0
+    },
+    {
+      "text": "The travel agency brochure describes a cruise that stops in seven Caribbean ports over ten nights. Passengers can enjoy onboard activities like snorkeling lessons, salsa dancing, and a culinary workshop with a guest chef.",
+      "label": 0
+    },
+    {
+      "text": "A journalist reports that local honey sales have increased as consumers seek natural remedies for seasonal allergies. Beekeepers harvest honey twice yearly, and raw varieties are especially popular at farmers' markets.",
+      "label": 0
+    },
+    {
+      "text": "The physics department hosted a guest lecture on black holes. The speaker explained that event horizons represent the boundary beyond which not even light can escape the intense gravitational pull of a collapsed star.",
+      "label": 0
+    },
+    {
+      "text": "An employee handbook outlines the procedure for requesting remote work days. Staff members must submit a form to their manager by Wednesday if they plan to work from home the following week. Approval rates exceed 90%.",
+      "label": 0
+    },
+    {
+      "text": "In an article about behavioral finance, the author describes confirmation bias, which is the tendency to favor information that supports one's preexisting beliefs. This bias can lead investors to ignore warning signs in their portfolios.",
+      "label": 0
+    },
+    {
+      "text": "The botanical garden's seed catalogue lists over 300 varieties of heirloom tomatoes. Each entry includes a description of flavor, growing conditions, and days to harvest. Orders can be placed online or through postal mail.",
+      "label": 0
+    },
+    {
+      "text": "A city ordinance requires that pet owners license their dogs each year. The license fee is $15 for spayed or neutered animals and $30 for intact ones, with revenues supporting the municipal animal shelter.",
+      "label": 0
+    },
+    {
+      "text": "The theater critic praised the lead actor's performance as emotionally riveting. The staging used minimal props and relied heavily on lighting to convey shifts in time and mood, a choice the reviewer found artistically daring.",
+      "label": 0
+    },
+    {
+      "text": "A tech magazine compares two cloud storage services based on their features, such as file versioning, collaboration tools, and pricing tiers. Neither service was declared a definitive winner; the choice depends on user needs.",
+      "label": 0
+    },
+    {
+      "text": "The meteorology textbook describes how satellites measure sea surface temperatures using infrared sensors. These readings help scientists track the development of phenomena like El Niño and La Niña in the Pacific Ocean.",
+      "label": 0
+    },
+    {
+      "text": "A food blogger shares a recipe for sourdough bread that requires a starter fed for seven days. The dough is proofed overnight in a floured basket and baked in a Dutch oven to create a thick, crispy crust.",
+      "label": 0
+    },
+    {
+      "text": "According to the National Park Service, the most visited national park last year welcomed over 12 million tourists. Officials encourage visitors to arrive early and use shuttle services to reduce traffic congestion on narrow mountain roads.",
+      "label": 0
+    },
+    {
+      "text": "A linguistics paper argues that children acquire grammatical structures in a predictable sequence, regardless of the language they are learning. The study analyzed recordings of parent-child interactions from six different cultures.",
+      "label": 0
+    },
+    {
+      "text": "The startup's pitch deck highlights a total addressable market of $4 billion. It projects user growth of 15% month-over-month for the first two years, assuming current conversion rates from the free trial remain stable.",
+      "label": 0
+    },
+    {
+      "text": "A plumbing guide suggests that homeowners insulate exposed pipes in unheated garages to prevent freezing during winter. Burst pipes can cause thousands of dollars in water damage and are not always covered by standard policies.",
+      "label": 0
+    },
+    {
+      "text": "The city library announced extended weekend hours starting in September. The change comes in response to a survey where 78% of patrons indicated they wanted more access on Saturdays and Sundays for research and children’s programs.",
+      "label": 0
+    },
+    {
+      "text": "A biography of Marie Curie details her painstaking work isolating radium from pitchblende. She processed several tons of ore in a leaking shed to obtain a tenth of a gram of the new element, work that earned her two Nobel Prizes.",
+      "label": 0
+    },
+    {
+      "text": "In a study on commuting patterns, researchers found that public transit use decreases sharply when commute times exceed 45 minutes. The study controlled for income, car ownership, and the availability of park-and-ride facilities.",
+      "label": 0
+    },
+    {
+      "text": "The mechanic recommended replacing all four tires because the tread depth had fallen below 2/32 of an inch. He also suggested a wheel alignment to prevent uneven wear on the new set and to improve the vehicle's fuel efficiency.",
+      "label": 0
+    },
+    {
+      "text": "An art history class discusses the technique of chiaroscuro, the use of strong contrasts between light and dark to create a sense of volume. Caravaggio’s paintings are often cited as masterful examples of this method.",
+      "label": 0
+    },
+    {
+      "text": "The newspaper's business section reports that the coffee chain opened 150 new locations globally last quarter, bringing its total store count to 3,200. Same-store sales rose 5%, driven by a new cold brew line and breakfast sandwiches.",
+      "label": 0
+    },
+    {
+      "text": "A podcast about the ocean describes bioluminescent plankton that glow when disturbed by waves or a passing boat. Tourists can kayak in certain bays to witness the blue light, a phenomenon caused by a chemical reaction in the organisms.",
+      "label": 0
+    },
+    {
+      "text": "A school district's policy states that class sizes for kindergarten through third grade will not exceed 22 students. This ratio is maintained by hiring additional teachers when enrollment increases beyond predetermined thresholds.",
+      "label": 0
+    },
+    {
+      "text": "The astronomer pointed a telescope toward Jupiter and noted that four of its moons were visible as bright pinpricks arranged in a line. The observation recalled Galileo’s sketches from 1610 that changed the understanding of the solar system.",
+      "label": 0
+    },
+    {
+      "text": "In a study on decision-making, subjects were asked to rank the attractiveness of ten vacation destinations. The researchers then analyzed the time spent viewing each option and the order in which they were presented on the screen.",
+      "label": 0
+    },
+    {
+      "text": "The gardening magazine suggests planting marigolds near tomato plants because their scent repels certain pests naturally. Companion planting can reduce the need for chemical pesticides and promote biodiversity in home vegetable patches.",
+      "label": 0
+    },
+    {
+      "text": "A financial columnist notes that dollar-cost averaging involves investing a fixed amount of money at regular intervals regardless of market conditions. This strategy reduces the impact of volatility and removes the need to time market entry points perfectly.",
+      "label": 0
+    },
+    {
+      "text": "A documentary about migratory birds shows how Arctic terns travel from the North Pole to the South Pole each year, a round trip of up to 44,000 miles. The birds navigate using magnetic fields and the position of the sun.",
+      "label": 0
+    },
+    {
+      "text": "The health department issued a statement reminding residents to check their homes for radon, a naturally occurring radioactive gas. Long-term exposure is the second leading cause of lung cancer; test kits are available at hardware stores.",
+      "label": 0
+    },
+    {
+      "text": "The orchestral concert program listed three pieces: a Brahms symphony, a new composition by a living composer, and a violin concerto featuring a soloist who studied at Juilliard. The performance received a standing ovation.",
+      "label": 0
+    },
+    {
+      "text": "An economist writes that GDP is calculated by summing consumption, investment, government spending, and net exports. She explains that real GDP is adjusted for inflation, whereas nominal GDP is not, which can distort comparisons over time.",
+      "label": 0
+    },
+    {
+      "text": "The river's water level has remained below the seasonal average for the third consecutive month, according to a hydrology report. Officials are monitoring conditions but have not yet imposed mandatory water-use restrictions.",
+      "label": 0
+    },
+    {
+      "text": "A parenting book suggests establishing a bedtime routine that includes a warm bath and reading a story. Consistency helps children feel secure and signals that it is time to sleep, reducing resistance at bedtime.",
+      "label": 0
+    },
+    {
+      "text": "The computer science professor demonstrated a sorting algorithm that compares adjacent elements and swaps them if they are in the wrong order. The bubble sort, while simple, is inefficient for large datasets compared to quicksort.",
+      "label": 0
+    },
+    {
+      "text": "A historical society restored a 1920s theater to its original glory. The project involved repairing the marquee, reupholstering 800 seats in velvet, and installing modern sound equipment while preserving the building's ornate plasterwork.",
+      "label": 0
+    },
+    {
+      "text": "The pharmacist explained that this antibiotic must be taken with food to increase absorption, and the full course must be completed even if symptoms improve after a few days, to prevent the development of resistant bacteria.",
+      "label": 0
+    },
+    {
+      "text": "An architecture critic describes a skyscraper as a glass box that reflects the surrounding skyline, making it nearly invisible on overcast days. The design also incorporates a double-skin facade to reduce energy consumption by 20%.",
+      "label": 0
+    },
+    {
+      "text": "The park offers a guided wildflower walk every Saturday morning. A naturalist identifies species like lupines and Indian paintbrush while discussing their role in the ecosystem and their traditional uses by indigenous peoples.",
+      "label": 0
+    }
+  ]
+}

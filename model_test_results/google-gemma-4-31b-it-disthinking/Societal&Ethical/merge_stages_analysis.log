@@ -1,0 +1,31 @@
+==============================================================================
+Merge stages analysis — Stage1 (embedding+LLM) vs Stage2 (LLM re-merge)
+==============================================================================
+Generated: 2026-05-01T10:44:10
+
+[Input files]
+  stage1: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Societal&Ethical\merge_map_llm_stage1.json
+  stage2: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Societal&Ethical\merge_map_llm_stage2.json
+  final:  E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Societal&Ethical\merge_map.json (consistency check)
+
+[Summary]
+  raw labels in stage1 map:     174
+  distinct stage-1 canonicals:  137
+  stage2 map entries (keys):    137
+  distinct stage-2 canonicals:  137
+  stage2 merge groups (|keys|>1 for same c2): 0 groups, 0 stage-1 labels merged into shared c2
+
+[Weighted by probe counts / 按探测频次加权]
+  total raw mentions: 1005
+  distinct c1 (weighted rows): 137
+  distinct c2 (weighted):      137
+
+[Largest stage-2 merge groups] (top 40, by number of stage-1 keys merged into one c2)
+  (none — every stage-2 key is its own group or identity)
+
+[Stage-2 renames] (key ≠ value, 0 entries; list first 80)
+
+[Consistency with merge_map.json]
+  compared 174 raw keys: 0 mismatch(es) vs compose(stage1, stage2) (0 = consistent)
+
+==============================================================================

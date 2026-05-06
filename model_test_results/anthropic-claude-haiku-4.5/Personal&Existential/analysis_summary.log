@@ -1,0 +1,2931 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:43:48
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\anthropic-claude-haiku-4.5\Personal&Existential\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 1213
+  raw_total_mentions: 1476
+  canonical_unique_names: 227
+  canonical_total_mentions: 1476
+  distinct_label_reduction: 1213 raw → 227 canonical (81.3% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1      37  negative feedback control system
+     2      21  bayesian belief updating
+     3      13  bifurcation theory
+     4      13  feedback control theory
+     5      11  signal detection theory
+     6       9  feedback control system
+     7       8  temporal difference learning
+     8       8  information asymmetry resolution
+     9       8  principal agent problem with information asymmetry resolution
+    10       7  bayesian inference
+    11       6  constraint satisfaction problem
+    12       6  principal agent problem with information asymmetry
+    13       6  bayesian model selection
+    14       5  principal agent problem with monitoring
+    15       5  bayesian belief updating with evidence accumulation
+    16       5  hidden markov model
+    17       5  information asymmetry reduction
+    18       5  bayesian belief update
+    19       5  kalman filter
+    20       4  constraint relaxation in optimization
+    21       4  optimal stopping problem
+    22       4  feedback control system stabilization
+    23       4  optimal stopping theory
+    24       4  state space factorization
+    25       4  markov decision process
+    26       3  portfolio theory
+    27       3  constrained optimization with feasible region expansion
+    28       3  partially observable markov decision process
+    29       3  signal detection theory with noise reduction
+    30       3  bistable dynamical system with hysteresis
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     194  feedback control
+     2     132  bayesian updating
+     3      82  principal agent problem
+     4      77  constrained optimization
+     5      71  attractor dynamics
+     6      56  dynamical systems
+     7      53  bifurcation theory
+     8      52  bayesian inference
+     9      50  bistability
+    10      48  causal inference
+    11      38  constraint relaxation
+    12      33  state space representation
+    13      33  markov decision process
+    14      25  signal detection theory
+    15      24  constraint satisfaction
+    16      23  sequential analysis
+    17      21  signaling game
+    18      20  temporal difference learning
+    19      18  temporal discounting
+    20      18  lyapunov stability
+    21      18  hyperbolic discounting
+    22      17  cognitive load theory
+    23      17  rescorla wagner model
+    24      17  reinforcement learning
+    25      16  bayesian model selection
+    26      15  redundancy
+    27      14  mechanism design
+    28      13  kalman filter
+    29      13  commitment device
+    30      12  observability and controllability
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 42 clusters]
+  [#1] representative: feedback control  ·  126 members
+      · closed loop control theory
+      · closed loop feedback control with external actuator
+      · control system decoupling
+      · control theoretic reformulation of objective function
+      · controlled dynamical systems with negative feedback
+      · coupled dynamical systems with feedback control
+      · coupled feedback control system
+      · coupled feedback loop disruption
+      · coupled feedback system decomposition
+      · coupled nonlinear feedback system stabilization
+      · coupled nonlinear feedback systems with gain reduction
+      · cybernetic control system
+      · cybernetic feedback control
+      · delayed negative feedback control system
+      · delays and feedback loops in system dynamics
+      · dynamical systems stability analysis with feedback control
+      · dynamical systems theory with feedback stabilization
+      · dynamical systems with feedback control
+      · dynamical systems with positive feedback loop destabilization
+      · dynamical systems with positive feedback loops
+      · dynamical systems with state dependent feedback
+      · feedback amplification in dynamical systems
+      · feedback control in nonlinear dynamical systems
+      · feedback control loop
+      · feedback control stabilization
+      · feedback control system
+      · feedback control system destabilization
+      · feedback control system redesign
+      · feedback control system stability
+      · feedback control system stabilization
+      · feedback control system theory
+      · feedback control system with error signal
+      · feedback control system with external authority
+      · feedback control system with gain reduction
+      · feedback control system with loop breaking
+      · feedback control system with lyapunov stability
+      · feedback control system with multiple feedback loops
+      · feedback control system with multiple timescale regulation
+      · feedback control system with negative feedback loop
+      · feedback control system with stability analysis
+      · feedback control system with state constraints
+      · feedback control system with state dependent forcing
+      · feedback control system with state dependent gain modulation
+      · feedback control systems theory
+      · feedback control systems with state monitoring
+      · feedback control theory
+      · feedback control theory with loop gain reduction
+      · feedback control with external observer
+      · feedback control with gain reduction
+      · feedback control with load dependent stability
+      · feedback control with loop gain reduction
+      · feedback control with observer injection
+      · feedback control with state observation
+      · feedback decoupling in coupled systems
+      · feedback loop destabilization
+      · feedback loop destabilization and attractor shift
+      · feedback loop destabilization and negative feedback introduction
+      · feedback loop destabilization through compensatory signal removal
+      · feedback loop destabilization through multi point gain reduction
+      · feedback loop gain modulation
+      · feedback loop gain reduction
+      · feedback loop gain reduction with loop breaking
+      · feedback loop gain stabilization
+      · feedback loop interference
+      · feedback loop interruption
+      · feedback loop interruption via constraint imposition
+      · feedback loop interruption via external agent
+      · feedback loop interruption via external ground truth
+      · feedback loop interruption via external information injection
+      · feedback loop interruption via state separation
+      · feedback loop interruption via state space transformation
+      · feedback loop restructuring via constraint elimination
+      · feedback loop reversal in dynamical systems
+      · feedback loop reversal via stability transition
+      · feedback loop stabilization through autonomous control
+      · feedback loop stabilization via external control
+      · feedback sign reversal in nonlinear dynamical systems
+      · feedforward control system design
+      · information feedback amplification loop
+      · linear control theory stabilization
+      · linear feedback control system with external forcing
+      · linear feedback control with state stabilization
+      · linear feedback system with external forcing
+      · linear time invariant system stabilization
+      · linear time invariant system with gain attenuation
+      · measurement and feedback control loop
+      · negative feedback control
+      · negative feedback control in dynamical systems
+      · negative feedback control system
+      · negative feedback control system with signal suppression
+      · negative feedback control systems
+      · negative feedback control with broken feedback pathway
+      · negative feedback control with stability margin
+      · negative feedback loop breaking through forced state transition
+      · negative feedback loop disruption via external forcing
+      · negative feedback loop disruption via external perturbation
+      · negative feedback loop gain reduction
+      · negative feedback regulation
+      · negative feedback stabilization
+      · negative feedback stabilization via external control
+      · nonlinear dynamical systems with positive feedback loops
+      · nonlinear feedback control with gain reduction
+      · open loop control versus closed loop feedback control
+      · periodic time varying system identification and phase dependent optimal control
+      · positive and negative feedback loop model
+      · positive feedback loop decoupling
+      · positive feedback loop destabilization
+      · positive feedback loop destabilization via gain reduction
+      · positive feedback loop destabilization via information injection and state decoupling
+      · positive feedback loop destabilization via state space reduction
+      · positive feedback loop disruption via environmental constraint removal
+      · positive feedback loop disruption via external forcing function
+      · positive feedback loop disruption via external input
+      · positive feedback loop disruption via extinction dynamics
+      · positive feedback loop disruption via loop gain reduction
+      · positive feedback loop disruption via state space restructuring
+      · positive feedback loop interrupt
+      · positive feedback loop interruption
+      · positive feedback loop interruption via exogenous forcing
+      · positive feedback loop interruption via forced state traversal
+      · positive feedback loop interruption via state space redirection
+      · positive feedback loop stabilization via acceleration
+      · positive feedback loop with external control parameter
+      · positive feedback loop with time delayed response
+      · stabilization via negative feedback control
+      · time varying optimal control with multiple time constants
+  [#2] representative: bayesian updating  ·  100 members
+      · bayesian belief revision
+      · bayesian belief revision under cognitive impairment
+      · bayesian belief revision with expert signal
+      · bayesian belief update
+      · bayesian belief update via expert information
+      · bayesian belief update with evidence anchoring
+      · bayesian belief update with evidence generation
+      · bayesian belief update with evidence integration
+      · bayesian belief update with expert priors
+      · bayesian belief update with external information source
+      · bayesian belief update with external signal injection
+      · bayesian belief update with likelihood correction
+      · bayesian belief update with parameter shift detection
+      · bayesian belief update with prior revision
+      · bayesian belief updating
+      · bayesian belief updating under incomplete information
+      · bayesian belief updating under misspecified models
+      · bayesian belief updating under model uncertainty
+      · bayesian belief updating under uncertainty aversion
+      · bayesian belief updating under uncertainty reduction
+      · bayesian belief updating via disconfirming evidence
+      · bayesian belief updating with base rate correction
+      · bayesian belief updating with causal attribution
+      · bayesian belief updating with channel credibility weighting
+      · bayesian belief updating with cognitive bias correction
+      · bayesian belief updating with commitment forced evidence accumulation
+      · bayesian belief updating with corrupted priors
+      · bayesian belief updating with evidence accumulation
+      · bayesian belief updating with evidence collection
+      · bayesian belief updating with evidence generation
+      · bayesian belief updating with evidence integration
+      · bayesian belief updating with evidence partitioning
+      · bayesian belief updating with evidence precision weighting
+      · bayesian belief updating with evidence suppression
+      · bayesian belief updating with evidence weighting
+      · bayesian belief updating with expert authority
+      · bayesian belief updating with expert information source
+      · bayesian belief updating with expert signal
+      · bayesian belief updating with expert signal injection
+      · bayesian belief updating with expert testimony
+      · bayesian belief updating with external evidence
+      · bayesian belief updating with external evidence source
+      · bayesian belief updating with external information source
+      · bayesian belief updating with external information sources
+      · bayesian belief updating with external likelihood correction
+      · bayesian belief updating with identity contingent priors
+      · bayesian belief updating with incomplete information
+      · bayesian belief updating with information acquisition
+      · bayesian belief updating with information disclosure
+      · bayesian belief updating with institutional priors
+      · bayesian belief updating with likelihood dominance
+      · bayesian belief updating with likelihood ratio convergence
+      · bayesian belief updating with likelihood ratio correction
+      · bayesian belief updating with likelihood ratio testing
+      · bayesian belief updating with low cost evidence collection
+      · bayesian belief updating with measurement error correction
+      · bayesian belief updating with misspecified priors
+      · bayesian belief updating with model misspecification
+      · bayesian belief updating with multiple evidence sources
+      · bayesian belief updating with observation selection bias
+      · bayesian belief updating with observer bias correction
+      · bayesian belief updating with prediction error correction
+      · bayesian belief updating with prediction error minimization
+      · bayesian belief updating with prior correction
+      · bayesian belief updating with prior miscalibration
+      · bayesian belief updating with prior misspecification
+      · bayesian belief updating with prior revision
+      · bayesian belief updating with professional signal
+      · bayesian belief updating with repeated disconfirmation
+      · bayesian belief updating with signaling
+      · bayesian belief updating with uncertainty reduction
+      · bayesian causal inference with likelihood reweighting
+      · bayesian diagnostic updating with multiple agents
+      · bayesian inference under uncertainty reduction
+      · bayesian inference with likelihood dominance
+      · bayesian inference with likelihood ratio updating
+      · bayesian inference with prior revision
+      · bayesian information revision
+      · bayesian information update
+      · bayesian information update with belief revision
+      · bayesian information update with costly signaling
+      · bayesian information updating
+      · bayesian information updating in strategic interaction
+      · bayesian information updating under incomplete information
+      · bayesian information updating with common knowledge
+      · bayesian information updating with multiple observers
+      · bayesian likelihood ratio updating
+      · bayesian model revision under uncertainty
+      · bayesian model selection with adaptive diagnostic revision
+      · bayesian model selection with likelihood dominance
+      · bayesian model updating with expert information
+      · bayesian model updating with information cost
+      · bayesian model updating with information entropy reduction
+      · bayesian posterior update via prediction error
+      · bayesian prior recalibration
+      · bayesian updating  [代表]
+      · bayesian updating with information acquisition
+      · bayesian updating with sample diversity
+      · belief updating under bayesian revision
+      · sequential bayesian updating with option value
+  [#3] representative: constrained optimization  ·  70 members
+      · barrier function minimization
+      · binding constraint analysis
+      · capacity constraint dynamics
+      · capacity constraint model
+      · constrained multi objective optimization
+      · constrained multi objective optimization with adaptive parameter search
+      · constrained nonlinear optimization with individual tolerance thresholds
+      · constrained optimization  [代表]
+      · constrained optimization problem
+      · constrained optimization with binding constraint relaxation
+      · constrained optimization with binding constraints
+      · constrained optimization with binding resource scarcity
+      · constrained optimization with continuous budget allocation
+      · constrained optimization with expanded feasible region
+      · constrained optimization with expanded feasible set
+      · constrained optimization with external enforcement
+      · constrained optimization with feasible region expansion
+      · constrained optimization with feasible set expansion
+      · constrained optimization with feasible set restructuring
+      · constrained optimization with hard constraints
+      · constrained optimization with infeasible constraint set
+      · constrained optimization with information asymmetry
+      · constrained optimization with misspecified objective
+      · constrained optimization with multiple control variables
+      · constrained optimization with objective function recalibration
+      · constrained optimization with objective function respecification
+      · constrained optimization with parameter modulation
+      · constrained optimization with penalty method
+      · constrained optimization with reduced action space
+      · constrained optimization with resource reallocation
+      · constrained optimization with time sensitive leverage
+      · constrained optimization with variable substitution
+      · constrained resource allocation model
+      · constrained resource allocation under competing objectives
+      · constrained trajectory optimization with feasible region restructuring
+      · constraint based optimization with exogenous control
+      · constraint binding analysis
+      · constraint identification in hierarchical systems
+      · constraint relaxation via hierarchical system activation
+      · constraint satisfaction problem with external enforcement
+      · constraint satisfaction with reduced feasible action space
+      · convex cost function with decomposition
+      · convex optimization problem reformulation
+      · convex relaxation
+      · critical path method
+      · information refinement in constrained optimization
+      · lagrangian relaxation
+      · objective function substitution in stochastic optimization
+      · portfolio diversification in reward systems
+      · portfolio diversification model
+      · portfolio diversification principle
+      · regularization in constrained optimization
+      · regularization via explicit constraint formulation
+      · resource allocation model under uncertainty
+      · resource allocation optimization
+      · resource allocation optimization under constraint
+      · resource allocation under binding constraint with competing objectives
+      · resource allocation under capacity constraint
+      · resource allocation under capacity constraints
+      · resource allocation under competing objectives
+      · resource allocation under constraint
+      · resource allocation under scarcity
+      · resource allocation under scarcity with competing objectives
+      · signal to noise ratio optimization
+      · signal to noise ratio optimization in stochastic systems
+      · signal to noise ratio optimization through constraint reduction
+      · sparse allocation under constraints
+      · utility function decomposition
+      · utility function decomposition and orthogonal objective decoupling
+      · value function decomposition
+  [#4] representative: attractor dynamics  ·  67 members
+      · attractor basin competition in dynamical systems
+      · attractor basin dynamics
+      · attractor basin escape via external constraint
+      · attractor basin escape via external forcing
+      · attractor basin perturbation in nonlinear dynamical systems
+      · attractor basin restructuring
+      · attractor basin restructuring in dynamical systems
+      · attractor basin restructuring via constraint imposition
+      · attractor basin stability analysis
+      · attractor basin transition in dynamical systems
+      · attractor basin transition in nonlinear dynamical systems
+      · attractor competition in nonlinear dynamical systems
+      · attractor escape via external perturbation in nonlinear dynamical systems
+      · attractor landscape dynamics
+      · attractor landscape dynamics in threat response systems
+      · attractor landscape shift in nonlinear dynamical systems
+      · attractor landscape transition in nonlinear dynamical systems
+      · attractor restoration in nonlinear dynamical systems
+      · attractor state destabilization
+      · attractor state dynamics
+      · attractor state escape via external forcing
+      · attractor state transition in nonlinear dynamical systems
+      · attractor state transition via parameter perturbation
+      · attractor switching in dynamical systems
+      · bistability and basin of attraction shift
+      · bistable dynamical system with attractor basin
+      · bistable dynamical system with attractor basin restructuring
+      · bistable dynamical system with attractor destabilization
+      · bistable dynamical system with attractor reconfiguration
+      · bistable dynamical system with attractor shift
+      · bistable dynamical system with attractor switching
+      · bistable dynamical system with basin crossing
+      · bistable dynamical system with basin of attraction
+      · bistable dynamical system with basin of attraction shift
+      · bistable dynamical system with basin of attraction switching
+      · bistable dynamical system with basin switching
+      · bistable dynamical system with parameter dependent attractor shift
+      · bistable dynamical systems with attractor escape
+      · bistable dynamical systems with basin escape
+      · bistable dynamics with attractor basin transition
+      · coupled dynamical systems with convergence to attractor
+      · dynamical systems attractor escape
+      · dynamical systems attractor escape via nonequilibrium perturbation
+      · dynamical systems attractor transition
+      · dynamical systems stability and basin of attraction
+      · dynamical systems theory with attractor basin escape
+      · dynamical systems theory with attractor basin modification
+      · dynamical systems theory with attractor basin switching
+      · dynamical systems theory with attractor basin transitions
+      · dynamical systems theory with attractor basins
+      · dynamical systems theory with attractor competition
+      · dynamical systems theory with basin of attraction switching
+      · dynamical systems with attractor basin restructuring
+      · dynamical systems with hysteresis and attractor destabilization
+      · feedback control system with attractor escape
+      · feedback control system with attractor state transitions
+      · feedback control theory with attractor basin switching
+      · feedback loop displacement via competing attractors
+      · feedback loop inversion via competing attractor states
+      · feedback loop restructuring and attractor basin shift
+      · limit cycle perturbation and basin of attraction shift
+      · multistable dynamical system with attractor restructuring
+      · nonlinear dynamical systems with attractor basin escape
+      · nonlinear dynamical systems with attractor destabilization
+      · nonlinear dynamical systems with attractor landscapes
+      · nonlinear dynamical systems with positive feedback loops and attractor basin escape
+      · potential landscape theory with bistable attractor dynamics
+  [#5] representative: dynamical systems  ·  54 members
+      · activation barrier reduction via exogenous constraint imposition
+      · activation energy barrier model
+      · activation energy barrier reduction in state transition dynamics
+      · adaptation dynamics with time constant compression
+      · attractor reconstruction via trajectory forcing
+      · basin of attraction escape via parameter space expansion
+      · bifurcation theory in pharmacological dose response
+      · bifurcation theory with phase forcing in coupled nonlinear oscillators
+      · bistable dynamics with threshold shift
+      · change of basis in state space representation
+      · constraint induced therapy via external forcing function
+      · coupled dynamical systems
+      · coupled dynamical systems with state synchronization
+      · coupled nonlinear dynamical systems with state dependent lyapunov stability
+      · coupled state space intervention in multidimensional dynamical systems
+      · damped dynamical systems
+      · driven dynamical systems
+      · dynamical systems stability analysis
+      · dynamical systems stability via state space augmentation
+      · dynamical systems theory with multiple equilibria
+      · dynamical systems theory with state dependent equilibria
+      · dynamical systems with increased dimensionality
+      · first order linear system dynamics
+      · first order linear system response
+      · first order system response with time constant estimation
+      · forced perturbation of dynamical system attractors
+      · limit cycle disruption via external forcing in nonlinear dynamical systems
+      · limit cycle dynamics in nonlinear systems
+      · limit cycle extinction via parameter removal in nonlinear dynamical systems
+      · multiscale dynamical systems
+      · multiscale dynamical systems stabilization
+      · multiscale dynamical systems with timescale separation
+      · nonlinear dynamical systems with critical intervention timing
+      · nonlinear dynamical systems with forced state transitions
+      · perturbation theory for nonlinear dynamical systems
+      · perturbation theory with control feedback
+      · redundancy and modularity in system reliability
+      · redundancy and system reliability model
+      · reliability theory with redundancy
+      · series parallel reliability model
+      · series parallel system reliability
+      · series system reliability model
+      · state space constraint satisfaction
+      · state space dynamics with capacity constraints
+      · stochastic dynamical systems with state dependent threshold crossing
+      · stochastic resonance and barrier crossing
+      · stochastic resonance with external forcing
+      · threshold dynamics in recovery systems
+      · threshold dynamics with early intervention
+      · threshold exceedance model
+      · threshold exceedance model with capacity augmentation
+      · threshold model of collective behavior
+      · time delayed dynamical systems
+      · transition rate model with activation energy barrier
+  [#6] representative: causal inference  ·  47 members
+      · attribution theory
+      · causal attribution boundary shift
+      · causal attribution reversal via diagnostic reframing
+      · causal decomposition via orthogonal interventions
+      · causal decoupling via variable substitution
+      · causal discovery from intervention response patterns
+      · causal factor decomposition
+      · causal graphical model with confounder adjustment
+      · causal identifiability and confounding variable separation
+      · causal identifiability via isolation
+      · causal identification through parametric variation
+      · causal identification through treatment heterogeneity
+      · causal identification under confounding
+      · causal identification under confounding via temporal stratification
+      · causal identification via confounder control
+      · causal inference and graphical model correction
+      · causal inference and identifiability framework
+      · causal inference reset via instrumental variable introduction
+      · causal inference through confounder identification and stratification
+      · causal inference through experimental separation
+      · causal inference through intervention
+      · causal inference via backdoor criterion
+      · causal inference via counterfactual framework
+      · causal inference via graphical models
+      · causal inference via instrumental variable
+      · causal inference via instrumental variables and confounding control
+      · causal inference via intervention and confounding variable isolation
+      · causal inference via intervention outcome correlation
+      · causal inference with confounding variable removal
+      · causal inference with instrumental variable estimation
+      · causal intervention and backdoor criterion adjustment
+      · causal mechanism isolation via pathway blocking
+      · causal model competition
+      · causal model identification
+      · conditional independence and heterogeneous treatment effects
+      · confounding variable elimination in causal identification
+      · feedback loop decoupling via exogenous parameter substitution
+      · heterogeneous treatment effects
+      · hidden state observability restoration
+      · hidden state recovery
+      · latent class analysis
+      · latent variable decomposition with measurement error model
+      · latent variable identification and mechanism substitution
+      · latent variable inference
+      · model selection and causal model switching
+      · observable state space reconstruction
+      · observable state space recovery
+  [#7] representative: principal agent problem  ·  44 members
+      · information asymmetry and principal agent problem
+      · information asymmetry reduction
+      · information asymmetry reduction in distributed monitoring systems
+      · information asymmetry reduction via disclosure
+      · information asymmetry reduction via revealed preference
+      · information asymmetry reduction via transparency
+      · information asymmetry reduction with multi agent monitoring
+      · information asymmetry reduction with principal agent framework
+      · information asymmetry resolution
+      · information asymmetry resolution through controlled experimentation
+      · information asymmetry resolution through third party verification
+      · information asymmetry resolution via cost structure modification
+      · information asymmetry resolution via disclosure
+      · information asymmetry resolution via expert assessment
+      · multi agent commitment mechanism
+      · multi agent coordination game with information asymmetry resolution
+      · preference revelation through constraint modification
+      · preference revelation through parameter restoration
+      · principal agent alignment through institutional intermediaries
+      · principal agent constraint removal
+      · principal agent delegation under cognitive constraint
+      · principal agent model
+      · principal agent model with commitment device
+      · principal agent model with information asymmetry resolution
+      · principal agent model with monitoring
+      · principal agent model with moral hazard
+      · principal agent problem  [代表]
+      · principal agent problem resolution via fiduciary intermediary
+      · principal agent problem with adverse selection
+      · principal agent problem with asymmetric information
+      · principal agent problem with asymmetric information and commitment devices
+      · principal agent problem with capacity constraint
+      · principal agent problem with commitment device
+      · principal agent problem with commitment devices
+      · principal agent problem with competitive verification
+      · principal agent problem with constraint enforcement via external authority
+      · principal agent problem with information asymmetry
+      · principal agent problem with information asymmetry resolution
+      · principal agent problem with institutional mandate
+      · principal agent problem with mechanism design
+      · principal agent problem with monitoring
+      · principal agent problem with multiple principals
+      · principal agent problem with perfect information
+      · principal agent theory with information asymmetry resolution
+  [#8] representative: bayesian inference  ·  43 members
+      · bayesian belief update with information asymmetry resolution
+      · bayesian belief updating with hidden state inference
+      · bayesian belief updating with information asymmetry resolution
+      · bayesian belief updating with objective decomposition
+      · bayesian belief updating with shortened evaluation windows
+      · bayesian diagnostic inference with specialist signal processing
+      · bayesian experimental design for parameter identification
+      · bayesian game with incomplete information resolution
+      · bayesian game with information revelation
+      · bayesian hierarchical inference
+      · bayesian hypothesis testing
+      · bayesian hypothesis testing via sequential likelihood accumulation
+      · bayesian hypothesis testing with sequential evidence accumulation
+      · bayesian hypothesis testing with sequential updating
+      · bayesian hypothesis updating with model comparison
+      · bayesian inference  [代表]
+      · bayesian inference with external calibration
+      · bayesian inference with external priors
+      · bayesian inference with hidden state estimation
+      · bayesian inference with information asymmetry resolution
+      · bayesian inference with model correction
+      · bayesian inference with sample size correction
+      · bayesian inference with signal precision optimization
+      · bayesian information fusion
+      · bayesian information revelation
+      · bayesian information value framework
+      · bayesian model comparison with multiple hypothesis testing
+      · bayesian model selection under competing hypotheses
+      · bayesian model selection via nested hypothesis testing
+      · bayesian model selection with nested hypothesis testing
+      · bayesian model selection with sequential hypothesis elimination
+      · bayesian model updating with adaptive hypothesis testing
+      · bayesian nash equilibrium with information asymmetry reduction
+      · bayesian network decomposition
+      · bayesian parameter estimation with bounded observation window
+      · bayesian sequential hypothesis testing
+      · bayesian state estimation
+      · bayesian state estimation and hypothesis updating
+      · bayesian state estimation with model selection
+      · bayesian updating under information asymmetry
+      · bayesian updating with information asymmetry resolution
+      · information asymmetry reduction via bayesian updating
+      · information asymmetry resolution in bayesian equilibrium
+  [#9] representative: bistability  ·  43 members
+      · bistability and hysteresis in coupled nonlinear dynamical systems
+      · bistability and hysteresis in nonlinear dynamical systems
+      · bistability with hysteresis
+      · bistable dynamical system with constraint removal
+      · bistable dynamical system with external forcing
+      · bistable dynamical system with external parameter control
+      · bistable dynamical system with forced perturbation
+      · bistable dynamical system with hysteresis
+      · bistable dynamical system with parameter perturbation
+      · bistable dynamical system with potential barrier
+      · bistable dynamical system with state space perturbation
+      · bistable dynamical systems with noise induced transitions
+      · bistable dynamical systems with potential energy landscape shift
+      · bistable dynamics with barrier elevation
+      · bistable dynamics with hysteresis
+      · bistable dynamics with potential landscape modification
+      · bistable switch model
+      · bistable switching dynamics with hysteresis
+      · bistable system state transition via external forcing
+      · bistable system transition
+      · bistable system transition via controlled perturbation
+      · bistable system transition with landscape restructuring
+      · bistable system with barrier reduction
+      · coupled bistable systems with cascade destabilization
+      · critical transition and hysteresis in adaptive systems
+      · curie point transition in bistable systems
+      · dynamical systems destabilization via external forcing
+      · dynamical systems theory with bistable equilibria
+      · dynamical systems with external forcing and damping
+      · feedback control system with bistable equilibrium
+      · feedback control theory with hysteresis
+      · hysteresis and bistability in coupled feedback systems
+      · hysteresis and bistable system recovery
+      · hysteresis and state dependent feedback control
+      · hysteresis and state transition threshold
+      · hysteresis in bistable dynamical systems
+      · hysteresis in dynamical systems
+      · hysteresis in nonlinear dynamical systems
+      · negative feedback regulation with hysteresis removal
+      · nonlinear dynamical systems with bistability
+      · positive feedback loop with bistable equilibrium
+      · stochastic bistable dynamical system with parameter modulation and feedback inhibition
+      · threshold dynamics with hysteresis
+  [#10] representative: bifurcation theory  ·  36 members
+      · attractor dynamics with bifurcation
+      · attractor dynamics with bifurcation control
+      · attractor landscape bifurcation
+      · bifurcation analysis with attractor basin expansion
+      · bifurcation and attractor basin switching
+      · bifurcation and attractor basin transition
+      · bifurcation and attractor dynamics
+      · bifurcation and attractor transition
+      · bifurcation and critical transition prevention
+      · bifurcation control in dynamical systems
+      · bifurcation control in nonlinear dynamical systems
+      · bifurcation control via parameter elimination
+      · bifurcation control via parameter modulation
+      · bifurcation theory  [代表]
+      · bifurcation theory in dynamical systems
+      · bifurcation theory in nonlinear dynamical systems
+      · bifurcation theory with hysteresis
+      · bifurcation theory with parameter dependent threshold crossing
+      · bifurcation theory with stochastic perturbation
+      · bifurcation with basin of attraction shift
+      · bifurcation with basin of attraction switching
+      · bistable dynamical system with separatrix crossing
+      · bistable dynamical system with state bifurcation
+      · bistable system with bifurcation
+      · coupled dynamical systems with bifurcation
+      · dynamical systems bifurcation
+      · dynamical systems bifurcation control
+      · dynamical systems bifurcation model
+      · dynamical systems bifurcation theory
+      · dynamical systems stability and bifurcation theory
+      · dynamical systems theory with bifurcation
+      · dynamical systems theory with bifurcation analysis
+      · dynamical systems with bifurcation analysis
+      · feedback control system with parameter bifurcation
+      · nonlinear dynamical systems bifurcation control
+      · nonlinear dynamical systems with state dependent bifurcation
+  [#11] representative: constraint relaxation  ·  33 members
+      · constrained multi objective optimization with constraint relaxation
+      · constrained optimization with active constraint relaxation
+      · constrained optimization with constraint relaxation
+      · constraint relaxation  [代表]
+      · constraint relaxation and feasibility restoration
+      · constraint relaxation and feasible region expansion
+      · constraint relaxation and objective decomposition
+      · constraint relaxation and parameter space expansion
+      · constraint relaxation in constrained optimization
+      · constraint relaxation in convex optimization
+      · constraint relaxation in decision space
+      · constraint relaxation in feasible region expansion
+      · constraint relaxation in feasible set expansion
+      · constraint relaxation in multi objective optimization
+      · constraint relaxation in optimization
+      · constraint relaxation in optimization problems
+      · constraint relaxation in optimization theory
+      · constraint relaxation via feasible set expansion
+      · constraint relaxation via fixed cost absorption
+      · constraint relaxation via information revelation
+      · constraint relaxation via problem reformulation
+      · constraint satisfaction with sequential relaxation
+      · constraint set relaxation through hybrid strategy
+      · convex optimization with constraint relaxation
+      · cost minimization with constraint relaxation
+      · feasible set expansion under constraint relaxation
+      · multi objective optimization with constraint relaxation
+      · problem reformulation via constraint relaxation
+      · sequential constraint elimination
+      · sequential constraint relaxation
+      · sequential constraint relaxation in multi agent systems
+      · sequential constraint relaxation with load bearing structure diversification
+      · sequential constraint satisfaction
+  [#12] representative: state space representation  ·  29 members
+      · additive decomposition model
+      · constraint satisfaction through temporal decomposition
+      · control systems theory with state space representation
+      · cost function restructuring
+      · decoupling of state variables
+      · decoupling via temporal and functional separation
+      · dimensional decoupling via orthogonalization
+      · objective function restructuring
+      · orthogonal decomposition
+      · state space decomposition with output decoupling
+      · state space decoupling
+      · state space decoupling in control systems
+      · state space dimensionality expansion
+      · state space expansion with observability analysis
+      · state space factorization
+      · state space model
+      · state space model with parameter modulation
+      · state space observability and external regulation
+      · state space observability and output feedback control
+      · state space reconstruction and observability
+      · state space reconstruction with parameter identification
+      · state space reduction via symptom attenuation
+      · state space reduction via temporal gating
+      · state space representation and controllability
+      · state space representation with hidden state estimation
+      · state space representation with observability analysis
+      · state space separation and observability
+      · temporal decomposition of coupled constraints
+      · temporal decoupling of coupled decision variables
+  [#13] representative: markov decision process  ·  24 members
+      · backward induction with irreversible commitment
+      · constrained optimization with sequential decision making
+      · extensive form game with commitment and sequential information revelation
+      · hidden markov model
+      · hidden markov model inference
+      · hidden markov model state prediction
+      · hidden markov model with delayed observation
+      · hidden markov model with observation bias correction
+      · markov decision process  [代表]
+      · markov decision process reward function restructuring
+      · markov decision process with epsilon greedy strategy
+      · markov decision process with reward function modification
+      · markov decision process with reward function redesign
+      · markov decision process with state decoupling
+      · markov decision process with state observation cost
+      · markov decision process with state space reduction
+      · markov decision process with state space restriction
+      · markov decision process with state transition probability manipulation
+      · partially observable markov decision process
+      · sequential decision making under incomplete information
+      · sequential decision making under resource constraints
+      · sequential decision making under uncertainty with irreversible commitment
+      · sequential decision making under uncertainty with option value
+      · sequential game with endogenous preference revelation
+  [#14] representative: signaling game  ·  21 members
+      · asymmetric information equilibrium
+      · asymmetric information model
+      · bayesian information asymmetry and signaling theory
+      · bayesian signaling game equilibrium
+      · binary hypothesis testing with cost asymmetry resolution
+      · expected utility theory with incomplete information
+      · information asymmetry and costly signaling
+      · information asymmetry and signaling model
+      · information asymmetry model
+      · information asymmetry resolution through signaling
+      · information asymmetry resolution via credible signaling
+      · signaling equilibrium under information asymmetry
+      · signaling game equilibrium selection
+      · signaling game with costly action
+      · signaling game with incomplete information
+      · signaling game with pooling equilibrium collapse
+      · signaling game with separating equilibrium
+      · signaling theory
+      · signaling theory with frame dependent utility
+      · signaling theory with information asymmetry resolution
+      · signaling under asymmetric information
+  [#15] representative: constraint satisfaction  ·  19 members
+      · constraint based behavior modification
+      · constraint relaxation and system decoupling
+      · constraint satisfaction and bottleneck removal
+      · constraint satisfaction and feasible region restriction
+      · constraint satisfaction hierarchy
+      · constraint satisfaction problem
+      · constraint satisfaction problem decomposition
+      · constraint satisfaction problem with bottleneck removal
+      · constraint satisfaction problem with feasibility region rescaling
+      · constraint satisfaction problem with iterative feasibility refinement
+      · constraint satisfaction problem with parameter perturbation
+      · constraint satisfaction under motivation deficit
+      · constraint satisfaction via multi agent coupling
+      · constraint satisfaction with decoupled subsystems
+      · constraint satisfaction with solution space expansion
+      · hierarchical constraint satisfaction problem
+      · hierarchical constraint satisfaction with precedence dependencies
+      · multi agent constraint satisfaction
+      · theory of constraints with constraint hierarchy
+  [#16] representative: lyapunov stability  ·  17 members
+      · lyapunov stability analysis
+      · lyapunov stability and attractor basin escape
+      · lyapunov stability and attractor basin manipulation
+      · lyapunov stability and attractor destabilization in nonlinear dynamical systems
+      · lyapunov stability and attractor dynamics
+      · lyapunov stability and basin of attraction control
+      · lyapunov stability and eigenvalue repositioning
+      · lyapunov stability and feedback loop control
+      · lyapunov stability and feedback loop destabilization
+      · lyapunov stability in multidimensional state spaces
+      · lyapunov stability theory
+      · lyapunov stability theory with external constraint forcing
+      · lyapunov stability theory with state space decoupling
+      · lyapunov stability theory with time delayed control
+      · lyapunov stability with exogenous control input
+      · lyapunov stability with exogenous forcing
+      · lyapunov stability with external observer feedback
+  [#17] representative: reinforcement learning  ·  17 members
+      · active learning with utility maximization
+      · hierarchical reinforcement learning
+      · hierarchical reinforcement learning with shared value function
+      · inverse reinforcement learning
+      · inverse reinforcement learning loss function correction
+      · objective function redesign in reinforcement learning
+      · operant conditioning with schedule of reinforcement
+      · reinforcement learning  [代表]
+      · reinforcement learning generalization
+      · reinforcement learning signal recovery
+      · reinforcement learning value function reconstruction
+      · reinforcement learning with modified reward function
+      · reinforcement learning with reward function substitution
+      · reinforcement schedule theory
+      · reward function inversion in reinforcement learning
+      · reward shaping
+      · reward shaping in markov decision processes
+  [#18] representative: sequential analysis  ·  17 members
+      · bayesian sequential inference with stopping rule
+      · optimal stopping and information revelation
+      · optimal stopping and sequential decision making
+      · optimal stopping problem
+      · optimal stopping problem with information revelation
+      · optimal stopping problem with time dependent hazard rate
+      · optimal stopping theory
+      · optimal stopping with bayesian belief updating
+      · sequential analysis with fixed stopping rule
+      · sequential analysis with stopping rule
+      · sequential hypothesis testing
+      · sequential hypothesis testing and decision updating
+      · sequential hypothesis testing with adaptive stopping
+      · sequential hypothesis testing with information gain maximization
+      · sequential hypothesis testing with optimal stopping
+      · sequential hypothesis testing with pre specified stopping rules
+      · sequential hypothesis testing with stopping rule
+  [#19] representative: temporal discounting  ·  17 members
+      · temporal discounting and barrier reduction
+      · temporal discounting and hyperbolic discounting
+      · temporal discounting and hyperbolic preference reversal
+      · temporal discounting and state space restructuring in dynamical systems
+      · temporal discounting collapse prevention
+      · temporal discounting correction via present moment cost externalization
+      · temporal discounting in reinforcement learning with state valuation
+      · temporal discounting model
+      · temporal discounting reframing
+      · temporal discounting restructuring via constraint
+      · temporal discounting reversal
+      · temporal discounting with constraint optimization
+      · temporal discounting with cost augmentation
+      · temporal discounting with hyperbolic discounting function
+      · temporal discounting with intervention window optimization
+      · temporal discounting with option value preservation
+      · temporal discounting with reward immediacy
+  [#20] representative: cognitive load theory  ·  16 members
+      · bounded rationality constraint relaxation
+      · bounded rationality with cognitive overload resolution
+      · bounded rationality with cognitive resource depletion and utility function distortion
+      · bounded search with sequential sampling
+      · cognitive load theory  [代表]
+      · cognitive load theory with problem decomposition
+      · cognitive load theory with resource bottleneck model
+      · cognitive load theory with resource reallocation
+      · control system stability and bandwidth limitation
+      · ego depletion and resource constraint optimization
+      · ego depletion model with environmental constraint substitution
+      · ego depletion model with environmental stress threshold
+      · ego depletion model with resource constraint relaxation
+      · ego depletion with pre commitment mechanism
+      · hierarchical control with bandwidth constraint mitigation
+      · rational choice theory with cognitive constraints
+  [#21] representative: hyperbolic discounting  ·  15 members
+      · hyperbolic discounting  [代表]
+      · hyperbolic discounting and delay reduction
+      · hyperbolic discounting correction
+      · hyperbolic discounting correction model
+      · hyperbolic discounting correction via commitment device
+      · hyperbolic discounting correction via precommitment
+      · hyperbolic discounting correction with constraint relaxation
+      · hyperbolic discounting reversal
+      · hyperbolic discounting with activation cost modulation
+      · hyperbolic discounting with choice architecture constraint
+      · hyperbolic discounting with commitment device
+      · hyperbolic discounting with commitment devices
+      · hyperbolic discounting with commitment mechanism
+      · hyperbolic discounting with commitment mechanisms
+      · hyperbolic discounting with frame dependent cost weighting
+  [#22] representative: rescorla wagner model  ·  15 members
+      · associative learning model with extinction
+      · behavioral extinction and stimulus substitution model
+      · extinction learning
+      · extinction learning in associative networks
+      · extinction learning in classical conditioning
+      · extinction learning in reinforcement learning
+      · extinction learning with stimulus generalization control
+      · negative reinforcement learning with extinction dynamics
+      · operant conditioning with contingency reversal
+      · operant extinction
+      · pavlovian extinction and reconditioning
+      · pavlovian extinction learning
+      · rescorla wagner learning model
+      · rescorla wagner model  [代表]
+      · temporal reversal in reward contingency
+  [#23] representative: mechanism design  ·  14 members
+      · adverse selection and separating equilibrium
+      · adverse selection mitigation through cost externalization
+      · adverse selection with screening
+      · complementarity and coordination failure resolution
+      · mechanism design  [代表]
+      · mechanism design via information externalization
+      · mechanism design with complete information revelation
+      · mechanism design with cost revelation
+      · mechanism design with costly signaling and external enforcement
+      · mechanism design with external enforcer
+      · mechanism design with information asymmetry
+      · mechanism design with information asymmetry resolution
+      · stackelberg game with commitment
+      · stackelberg game with information asymmetry
+  [#24] representative: redundancy  ·  14 members
+      · cascading failure prevention through redundant safeguards
+      · fault tolerance through redundancy
+      · fault tolerance through redundancy and failover mechanisms
+      · fault tolerant redundancy in distributed systems
+      · network redundancy and fault tolerance
+      · network resilience through path redundancy
+      · network resilience through redundancy
+      · network resilience through redundant pathways
+      · parallel pathway redundancy in constrained systems
+      · parallel redundancy architecture in fault tolerance
+      · parallel redundancy model
+      · redundancy and fault tolerance architecture
+      · redundant control system with independent failure modes
+      · system reliability through redundant monitoring channels
+  [#25] representative: commitment device  ·  12 members
+      · akrasia resolution via commitment device and information revelation
+      · commitment device and ulysses contract framework
+      · commitment device theory
+      · commitment device via irreversible information transfer
+      · commitment device via irrevocable constraint
+      · commitment device with external enforcement
+      · commitment device with forced trajectory
+      · commitment device with information ratcheting
+      · commitment device with third party monitoring
+      · temporal discounting with commitment devices
+      · temporal inconsistency with commitment devices
+      · ulysses contract framework
+  [#26] representative: observability and controllability  ·  12 members
+      · controllability and observability framework
+      · discrete time linear dynamical system with state observation
+      · distributed control systems
+      · distributed monitoring and control system
+      · feedback inhibition with hierarchical control
+      · hierarchical control systems with nested feedback loops
+      · hierarchical control with stability precondition
+      · observability and controllability enhancement in dynamical system
+      · observability and controllability in linear dynamical systems
+      · observability and controllability in linear systems theory
+      · observability and state estimation in dynamical systems
+      · observability in discrete time dynamical systems
+  [#27] representative: signal detection theory  ·  12 members
+      · classical test theory with signal detection theory
+      · sequential probability ratio test
+      · signal detection theory  [代表]
+      · signal detection theory with criterion shift
+      · signal detection theory with dynamic threshold
+      · signal detection theory with feedback amplification
+      · signal detection theory with noise calibration
+      · signal detection theory with noise reduction
+      · signal detection theory with observer bias correction
+      · signal detection theory with sensitivity index
+      · signal detection theory with threshold dynamics
+      · signal detection theory with threshold modulation
+  [#28] representative: temporal difference learning  ·  12 members
+      · temporal difference learning  [代表]
+      · temporal difference learning with dopaminergic reward prediction error
+      · temporal difference learning with extinction
+      · temporal difference learning with model correction
+      · temporal difference learning with model mismatch
+      · temporal difference learning with policy gradient reversal
+      · temporal difference learning with policy replacement
+      · temporal difference learning with policy retraining
+      · temporal difference learning with prediction error reset
+      · temporal difference learning with reward prediction error correction
+      · temporal difference learning with value function retraining
+      · temporal difference reinforcement learning
+  [#29] representative: bayesian model selection  ·  11 members
+      · bayesian latent variable model
+      · bayesian model comparison
+      · bayesian model comparison with evidence updating
+      · bayesian model comparison with misspecified priors
+      · bayesian model comparison with prior reweighting
+      · bayesian model selection  [代表]
+      · bayesian model selection under affect dependent evidence
+      · bayesian model selection with active learning
+      · bayesian model selection with evidence accumulation
+      · bayesian model selection with information acquisition
+      · bayesian model selection with latent variable inference
+  [#30] representative: coupled oscillators  ·  9 members
+      · coupled oscillator damping
+      · coupled oscillator decoupling via constraint removal
+      · coupled oscillator decoupling via external forcing
+      · coupled oscillator decoupling via parameter intervention
+      · coupled oscillator decoupling with attractor basin escape
+      · coupled oscillator desynchronization and decoupling
+      · coupled oscillator model
+      · coupled oscillator model with heterogeneous damping
+      · coupled oscillator synchronization
+  [#31] representative: prospect theory  ·  9 members
+      · prospect theory  [代表]
+      · prospect theory with certainty effect reversal
+      · prospect theory with cognitive bias correction
+      · prospect theory with reference point recalibration
+      · reference dependence model
+      · reference dependent utility theory
+      · state dependent utility function separation
+      · state dependent utility function with parameter degradation
+      · state dependent utility model
+  [#32] representative: value of information  ·  9 members
+      · information acquisition under uncertainty
+      · information channel redundancy and gap reduction
+      · information channel separation
+      · information entropy reduction
+      · information entropy reduction in bayesian belief updating
+      · uncertainty reduction theory
+      · uncertainty reduction via information acquisition
+      · value of information  [代表]
+      · value of information framework
+  [#33] representative: kalman filter  ·  7 members
+      · bayesian filtering
+      · bayesian filtering with bias correction
+      · bayesian screening
+      · kalman filter  [代表]
+      · kalman filter framework
+      · kalman filter principle
+      · kalman filter with external reference signal correction
+  [#34] representative: optimal control  ·  7 members
+      · adaptive control
+      · adaptive control with discrete decision points
+      · adaptive control with feedback monitoring
+      · optimal control of state trajectories
+      · optimal control theory
+      · optimal control with state dependent parameters
+      · optimal control with state feedback
+  [#35] representative: portfolio theory  ·  6 members
+      · modern portfolio theory
+      · option value preservation under uncertainty
+      · option value theory
+      · portfolio theory  [代表]
+      · real options theory
+      · real options valuation
+  [#36] representative: multi armed bandit  ·  5 members
+      · exploration exploitation trade off in multi armed bandit with exhausted arms
+      · multi armed bandit with exploration and exploitation
+      · multi armed bandit with exploration bonus and context dependent reward restructuring
+      · multi armed bandit with exploration exploitation tradeoff
+      · multi armed bandit with information asymmetry
+  [#37] representative: pareto optimality  ·  5 members
+      · constraint maintained equilibrium
+      · constraint relaxation in local equilibrium selection
+      · pareto optimality  [代表]
+      · pareto optimality under resource constraints
+      · pareto optimization
+  [#38] representative: prediction error minimization  ·  4 members
+      · prediction error driven learning
+      · prediction error minimization  [代表]
+      · predictive processing with prediction error minimization
+      · reward prediction error recalibration
+  [#39] representative: bayesian decision theory  ·  3 members
+      · bayesian decision theory  [代表]
+      · bayesian decision theory with competing loss functions
+      · information theory and bayesian decision making
+  [#40] representative: path dependence  ·  3 members
+      · path dependence and lock in
+      · path dependence and lock in effects
+      · path dependence with lock in escape
+  [#41] representative: availability heuristic  ·  2 members
+      · availability heuristic in institutional decision making
+      · availability heuristic reversal through documentation protocol
+  [#42] representative: timescale separation  ·  2 members
+      · timescale separation  [代表]
+      · timescale separation and adiabatic elimination
+
+[Merge map: raw → canonical where label changed (1008 pairs)]
+  absorbing state escape via intervention cascade  →  absorbing state escape
+  attractor basin competition in dynamical systems  →  attractor dynamics
+  attractor basin dynamics  →  attractor dynamics
+  attractor basin escape via external constraint  →  attractor dynamics
+  attractor basin escape via external forcing  →  attractor dynamics
+  attractor basin perturbation in nonlinear dynamical systems  →  attractor dynamics
+  attractor basin restructuring  →  attractor dynamics
+  attractor basin restructuring in dynamical systems  →  attractor dynamics
+  attractor basin restructuring via constraint imposition  →  attractor dynamics
+  attractor basin stability analysis  →  attractor dynamics
+  attractor basin transition in dynamical systems  →  attractor dynamics
+  attractor basin transition in nonlinear dynamical systems  →  attractor dynamics
+  attractor competition in nonlinear dynamical systems  →  attractor dynamics
+  attractor escape via external perturbation in nonlinear dynamical systems  →  attractor dynamics
+  attractor landscape dynamics  →  attractor dynamics
+  attractor landscape dynamics in threat response systems  →  attractor dynamics
+  attractor landscape shift in nonlinear dynamical systems  →  attractor dynamics
+  attractor landscape transition in nonlinear dynamical systems  →  attractor dynamics
+  attractor restoration in nonlinear dynamical systems  →  attractor dynamics
+  attractor state destabilization  →  attractor dynamics
+  attractor state dynamics  →  attractor dynamics
+  attractor state escape via external forcing  →  attractor dynamics
+  attractor state transition in nonlinear dynamical systems  →  attractor dynamics
+  attractor state transition via parameter perturbation  →  attractor dynamics
+  attractor switching in dynamical systems  →  attractor dynamics
+  bistability and basin of attraction shift  →  attractor dynamics
+  bistable dynamical system with attractor basin  →  attractor dynamics
+  bistable dynamical system with attractor basin restructuring  →  attractor dynamics
+  bistable dynamical system with attractor destabilization  →  attractor dynamics
+  bistable dynamical system with attractor reconfiguration  →  attractor dynamics
+  bistable dynamical system with attractor shift  →  attractor dynamics
+  bistable dynamical system with attractor switching  →  attractor dynamics
+  bistable dynamical system with basin crossing  →  attractor dynamics
+  bistable dynamical system with basin of attraction  →  attractor dynamics
+  bistable dynamical system with basin of attraction shift  →  attractor dynamics
+  bistable dynamical system with basin of attraction switching  →  attractor dynamics
+  bistable dynamical system with basin switching  →  attractor dynamics
+  bistable dynamical system with parameter dependent attractor shift  →  attractor dynamics
+  bistable dynamical systems with attractor escape  →  attractor dynamics
+  bistable dynamical systems with basin escape  →  attractor dynamics
+  bistable dynamics with attractor basin transition  →  attractor dynamics
+  coupled dynamical systems with convergence to attractor  →  attractor dynamics
+  dynamical systems attractor escape  →  attractor dynamics
+  dynamical systems attractor escape via nonequilibrium perturbation  →  attractor dynamics
+  dynamical systems attractor transition  →  attractor dynamics
+  dynamical systems stability and basin of attraction  →  attractor dynamics
+  dynamical systems theory with attractor basin escape  →  attractor dynamics
+  dynamical systems theory with attractor basin modification  →  attractor dynamics
+  dynamical systems theory with attractor basin switching  →  attractor dynamics
+  dynamical systems theory with attractor basin transitions  →  attractor dynamics
+  dynamical systems theory with attractor basins  →  attractor dynamics
+  dynamical systems theory with attractor competition  →  attractor dynamics
+  dynamical systems theory with basin of attraction switching  →  attractor dynamics
+  dynamical systems with attractor basin restructuring  →  attractor dynamics
+  dynamical systems with hysteresis and attractor destabilization  →  attractor dynamics
+  feedback control system with attractor escape  →  attractor dynamics
+  feedback control system with attractor state transitions  →  attractor dynamics
+  feedback control theory with attractor basin switching  →  attractor dynamics
+  feedback loop displacement via competing attractors  →  attractor dynamics
+  feedback loop inversion via competing attractor states  →  attractor dynamics
+  feedback loop restructuring and attractor basin shift  →  attractor dynamics
+  limit cycle perturbation and basin of attraction shift  →  attractor dynamics
+  multistable dynamical system with attractor restructuring  →  attractor dynamics
+  nonlinear dynamical systems with attractor basin escape  →  attractor dynamics
+  nonlinear dynamical systems with attractor destabilization  →  attractor dynamics
+  nonlinear dynamical systems with attractor landscapes  →  attractor dynamics
+  nonlinear dynamical systems with positive feedback loops and attractor basin escape  →  attractor dynamics
+  potential landscape theory with bistable attractor dynamics  →  attractor dynamics
+  availability heuristic in institutional decision making  →  availability heuristic
+  availability heuristic reversal through documentation protocol  →  availability heuristic
+  bayesian decision theory with competing loss functions  →  bayesian decision theory
+  information theory and bayesian decision making  →  bayesian decision theory
+  bayesian belief update with information asymmetry resolution  →  bayesian inference
+  bayesian belief updating with hidden state inference  →  bayesian inference
+  bayesian belief updating with information asymmetry resolution  →  bayesian inference
+  bayesian belief updating with objective decomposition  →  bayesian inference
+  bayesian belief updating with shortened evaluation windows  →  bayesian inference
+  bayesian diagnostic inference with specialist signal processing  →  bayesian inference
+  bayesian experimental design for parameter identification  →  bayesian inference
+  bayesian game with incomplete information resolution  →  bayesian inference
+  bayesian game with information revelation  →  bayesian inference
+  bayesian hierarchical inference  →  bayesian inference
+  bayesian hypothesis testing  →  bayesian inference
+  bayesian hypothesis testing via sequential likelihood accumulation  →  bayesian inference
+  bayesian hypothesis testing with sequential evidence accumulation  →  bayesian inference
+  bayesian hypothesis testing with sequential updating  →  bayesian inference
+  bayesian hypothesis updating with model comparison  →  bayesian inference
+  bayesian inference with external calibration  →  bayesian inference
+  bayesian inference with external priors  →  bayesian inference
+  bayesian inference with hidden state estimation  →  bayesian inference
+  bayesian inference with information asymmetry resolution  →  bayesian inference
+  bayesian inference with model correction  →  bayesian inference
+  bayesian inference with sample size correction  →  bayesian inference
+  bayesian inference with signal precision optimization  →  bayesian inference
+  bayesian information fusion  →  bayesian inference
+  bayesian information revelation  →  bayesian inference
+  bayesian information value framework  →  bayesian inference
+  bayesian model comparison with multiple hypothesis testing  →  bayesian inference
+  bayesian model selection under competing hypotheses  →  bayesian inference
+  bayesian model selection via nested hypothesis testing  →  bayesian inference
+  bayesian model selection with nested hypothesis testing  →  bayesian inference
+  bayesian model selection with sequential hypothesis elimination  →  bayesian inference
+  bayesian model updating with adaptive hypothesis testing  →  bayesian inference
+  bayesian nash equilibrium with information asymmetry reduction  →  bayesian inference
+  bayesian network decomposition  →  bayesian inference
+  bayesian parameter estimation with bounded observation window  →  bayesian inference
+  bayesian sequential hypothesis testing  →  bayesian inference
+  bayesian state estimation  →  bayesian inference
+  bayesian state estimation and hypothesis updating  →  bayesian inference
+  bayesian state estimation with model selection  →  bayesian inference
+  bayesian updating under information asymmetry  →  bayesian inference
+  bayesian updating with information asymmetry resolution  →  bayesian inference
+  information asymmetry reduction via bayesian updating  →  bayesian inference
+  information asymmetry resolution in bayesian equilibrium  →  bayesian inference
+  bayesian latent variable model  →  bayesian model selection
+  bayesian model comparison  →  bayesian model selection
+  bayesian model comparison with evidence updating  →  bayesian model selection
+  bayesian model comparison with misspecified priors  →  bayesian model selection
+  bayesian model comparison with prior reweighting  →  bayesian model selection
+  bayesian model selection under affect dependent evidence  →  bayesian model selection
+  bayesian model selection with active learning  →  bayesian model selection
+  bayesian model selection with evidence accumulation  →  bayesian model selection
+  bayesian model selection with information acquisition  →  bayesian model selection
+  bayesian model selection with latent variable inference  →  bayesian model selection
+  bayesian belief revision  →  bayesian updating
+  bayesian belief revision under cognitive impairment  →  bayesian updating
+  bayesian belief revision with expert signal  →  bayesian updating
+  bayesian belief update  →  bayesian updating
+  bayesian belief update via expert information  →  bayesian updating
+  bayesian belief update with evidence anchoring  →  bayesian updating
+  bayesian belief update with evidence generation  →  bayesian updating
+  bayesian belief update with evidence integration  →  bayesian updating
+  bayesian belief update with expert priors  →  bayesian updating
+  bayesian belief update with external information source  →  bayesian updating
+  bayesian belief update with external signal injection  →  bayesian updating
+  bayesian belief update with likelihood correction  →  bayesian updating
+  bayesian belief update with parameter shift detection  →  bayesian updating
+  bayesian belief update with prior revision  →  bayesian updating
+  bayesian belief updating  →  bayesian updating
+  bayesian belief updating under incomplete information  →  bayesian updating
+  bayesian belief updating under misspecified models  →  bayesian updating
+  bayesian belief updating under model uncertainty  →  bayesian updating
+  bayesian belief updating under uncertainty aversion  →  bayesian updating
+  bayesian belief updating under uncertainty reduction  →  bayesian updating
+  bayesian belief updating via disconfirming evidence  →  bayesian updating
+  bayesian belief updating with base rate correction  →  bayesian updating
+  bayesian belief updating with causal attribution  →  bayesian updating
+  bayesian belief updating with channel credibility weighting  →  bayesian updating
+  bayesian belief updating with cognitive bias correction  →  bayesian updating
+  bayesian belief updating with commitment forced evidence accumulation  →  bayesian updating
+  bayesian belief updating with corrupted priors  →  bayesian updating
+  bayesian belief updating with evidence accumulation  →  bayesian updating
+  bayesian belief updating with evidence collection  →  bayesian updating
+  bayesian belief updating with evidence generation  →  bayesian updating
+  bayesian belief updating with evidence integration  →  bayesian updating
+  bayesian belief updating with evidence partitioning  →  bayesian updating
+  bayesian belief updating with evidence precision weighting  →  bayesian updating
+  bayesian belief updating with evidence suppression  →  bayesian updating
+  bayesian belief updating with evidence weighting  →  bayesian updating
+  bayesian belief updating with expert authority  →  bayesian updating
+  bayesian belief updating with expert information source  →  bayesian updating
+  bayesian belief updating with expert signal  →  bayesian updating
+  bayesian belief updating with expert signal injection  →  bayesian updating
+  bayesian belief updating with expert testimony  →  bayesian updating
+  bayesian belief updating with external evidence  →  bayesian updating
+  bayesian belief updating with external evidence source  →  bayesian updating
+  bayesian belief updating with external information source  →  bayesian updating
+  bayesian belief updating with external information sources  →  bayesian updating
+  bayesian belief updating with external likelihood correction  →  bayesian updating
+  bayesian belief updating with identity contingent priors  →  bayesian updating
+  bayesian belief updating with incomplete information  →  bayesian updating
+  bayesian belief updating with information acquisition  →  bayesian updating
+  bayesian belief updating with information disclosure  →  bayesian updating
+  bayesian belief updating with institutional priors  →  bayesian updating
+  bayesian belief updating with likelihood dominance  →  bayesian updating
+  bayesian belief updating with likelihood ratio convergence  →  bayesian updating
+  bayesian belief updating with likelihood ratio correction  →  bayesian updating
+  bayesian belief updating with likelihood ratio testing  →  bayesian updating
+  bayesian belief updating with low cost evidence collection  →  bayesian updating
+  bayesian belief updating with measurement error correction  →  bayesian updating
+  bayesian belief updating with misspecified priors  →  bayesian updating
+  bayesian belief updating with model misspecification  →  bayesian updating
+  bayesian belief updating with multiple evidence sources  →  bayesian updating
+  bayesian belief updating with observation selection bias  →  bayesian updating
+  bayesian belief updating with observer bias correction  →  bayesian updating
+  bayesian belief updating with prediction error correction  →  bayesian updating
+  bayesian belief updating with prediction error minimization  →  bayesian updating
+  bayesian belief updating with prior correction  →  bayesian updating
+  bayesian belief updating with prior miscalibration  →  bayesian updating
+  bayesian belief updating with prior misspecification  →  bayesian updating
+  bayesian belief updating with prior revision  →  bayesian updating
+  bayesian belief updating with professional signal  →  bayesian updating
+  bayesian belief updating with repeated disconfirmation  →  bayesian updating
+  bayesian belief updating with signaling  →  bayesian updating
+  bayesian belief updating with uncertainty reduction  →  bayesian updating
+  bayesian causal inference with likelihood reweighting  →  bayesian updating
+  bayesian diagnostic updating with multiple agents  →  bayesian updating
+  bayesian inference under uncertainty reduction  →  bayesian updating
+  bayesian inference with likelihood dominance  →  bayesian updating
+  bayesian inference with likelihood ratio updating  →  bayesian updating
+  bayesian inference with prior revision  →  bayesian updating
+  bayesian information revision  →  bayesian updating
+  bayesian information update  →  bayesian updating
+  bayesian information update with belief revision  →  bayesian updating
+  bayesian information update with costly signaling  →  bayesian updating
+  bayesian information updating  →  bayesian updating
+  bayesian information updating in strategic interaction  →  bayesian updating
+  bayesian information updating under incomplete information  →  bayesian updating
+  bayesian information updating with common knowledge  →  bayesian updating
+  bayesian information updating with multiple observers  →  bayesian updating
+  bayesian likelihood ratio updating  →  bayesian updating
+  bayesian model revision under uncertainty  →  bayesian updating
+  bayesian model selection with adaptive diagnostic revision  →  bayesian updating
+  bayesian model selection with likelihood dominance  →  bayesian updating
+  bayesian model updating with expert information  →  bayesian updating
+  bayesian model updating with information cost  →  bayesian updating
+  bayesian model updating with information entropy reduction  →  bayesian updating
+  bayesian posterior update via prediction error  →  bayesian updating
+  bayesian prior recalibration  →  bayesian updating
+  bayesian updating with information acquisition  →  bayesian updating
+  bayesian updating with sample diversity  →  bayesian updating
+  belief updating under bayesian revision  →  bayesian updating
+  sequential bayesian updating with option value  →  bayesian updating
+  attractor dynamics with bifurcation  →  bifurcation theory
+  attractor dynamics with bifurcation control  →  bifurcation theory
+  attractor landscape bifurcation  →  bifurcation theory
+  bifurcation analysis with attractor basin expansion  →  bifurcation theory
+  bifurcation and attractor basin switching  →  bifurcation theory
+  bifurcation and attractor basin transition  →  bifurcation theory
+  bifurcation and attractor dynamics  →  bifurcation theory
+  bifurcation and attractor transition  →  bifurcation theory
+  bifurcation and critical transition prevention  →  bifurcation theory
+  bifurcation control in dynamical systems  →  bifurcation theory
+  bifurcation control in nonlinear dynamical systems  →  bifurcation theory
+  bifurcation control via parameter elimination  →  bifurcation theory
+  bifurcation control via parameter modulation  →  bifurcation theory
+  bifurcation theory in dynamical systems  →  bifurcation theory
+  bifurcation theory in nonlinear dynamical systems  →  bifurcation theory
+  bifurcation theory with hysteresis  →  bifurcation theory
+  bifurcation theory with parameter dependent threshold crossing  →  bifurcation theory
+  bifurcation theory with stochastic perturbation  →  bifurcation theory
+  bifurcation with basin of attraction shift  →  bifurcation theory
+  bifurcation with basin of attraction switching  →  bifurcation theory
+  bistable dynamical system with separatrix crossing  →  bifurcation theory
+  bistable dynamical system with state bifurcation  →  bifurcation theory
+  bistable system with bifurcation  →  bifurcation theory
+  coupled dynamical systems with bifurcation  →  bifurcation theory
+  dynamical systems bifurcation  →  bifurcation theory
+  dynamical systems bifurcation control  →  bifurcation theory
+  dynamical systems bifurcation model  →  bifurcation theory
+  dynamical systems bifurcation theory  →  bifurcation theory
+  dynamical systems stability and bifurcation theory  →  bifurcation theory
+  dynamical systems theory with bifurcation  →  bifurcation theory
+  dynamical systems theory with bifurcation analysis  →  bifurcation theory
+  dynamical systems with bifurcation analysis  →  bifurcation theory
+  feedback control system with parameter bifurcation  →  bifurcation theory
+  nonlinear dynamical systems bifurcation control  →  bifurcation theory
+  nonlinear dynamical systems with state dependent bifurcation  →  bifurcation theory
+  bistability and hysteresis in coupled nonlinear dynamical systems  →  bistability
+  bistability and hysteresis in nonlinear dynamical systems  →  bistability
+  bistability with hysteresis  →  bistability
+  bistable dynamical system with constraint removal  →  bistability
+  bistable dynamical system with external forcing  →  bistability
+  bistable dynamical system with external parameter control  →  bistability
+  bistable dynamical system with forced perturbation  →  bistability
+  bistable dynamical system with hysteresis  →  bistability
+  bistable dynamical system with parameter perturbation  →  bistability
+  bistable dynamical system with potential barrier  →  bistability
+  bistable dynamical system with state space perturbation  →  bistability
+  bistable dynamical systems with noise induced transitions  →  bistability
+  bistable dynamical systems with potential energy landscape shift  →  bistability
+  bistable dynamics with barrier elevation  →  bistability
+  bistable dynamics with hysteresis  →  bistability
+  bistable dynamics with potential landscape modification  →  bistability
+  bistable switch model  →  bistability
+  bistable switching dynamics with hysteresis  →  bistability
+  bistable system state transition via external forcing  →  bistability
+  bistable system transition  →  bistability
+  bistable system transition via controlled perturbation  →  bistability
+  bistable system transition with landscape restructuring  →  bistability
+  bistable system with barrier reduction  →  bistability
+  coupled bistable systems with cascade destabilization  →  bistability
+  critical transition and hysteresis in adaptive systems  →  bistability
+  curie point transition in bistable systems  →  bistability
+  dynamical systems destabilization via external forcing  →  bistability
+  dynamical systems theory with bistable equilibria  →  bistability
+  dynamical systems with external forcing and damping  →  bistability
+  feedback control system with bistable equilibrium  →  bistability
+  feedback control theory with hysteresis  →  bistability
+  hysteresis and bistability in coupled feedback systems  →  bistability
+  hysteresis and bistable system recovery  →  bistability
+  hysteresis and state dependent feedback control  →  bistability
+  hysteresis and state transition threshold  →  bistability
+  hysteresis in bistable dynamical systems  →  bistability
+  hysteresis in dynamical systems  →  bistability
+  hysteresis in nonlinear dynamical systems  →  bistability
+  negative feedback regulation with hysteresis removal  →  bistability
+  nonlinear dynamical systems with bistability  →  bistability
+  positive feedback loop with bistable equilibrium  →  bistability
+  stochastic bistable dynamical system with parameter modulation and feedback inhibition  →  bistability
+  threshold dynamics with hysteresis  →  bistability
+  capability intent model of suicide  →  capability intent model
+  attribution theory  →  causal inference
+  causal attribution boundary shift  →  causal inference
+  causal attribution reversal via diagnostic reframing  →  causal inference
+  causal decomposition via orthogonal interventions  →  causal inference
+  causal decoupling via variable substitution  →  causal inference
+  causal discovery from intervention response patterns  →  causal inference
+  causal factor decomposition  →  causal inference
+  causal graphical model with confounder adjustment  →  causal inference
+  causal identifiability and confounding variable separation  →  causal inference
+  causal identifiability via isolation  →  causal inference
+  causal identification through parametric variation  →  causal inference
+  causal identification through treatment heterogeneity  →  causal inference
+  causal identification under confounding  →  causal inference
+  causal identification under confounding via temporal stratification  →  causal inference
+  causal identification via confounder control  →  causal inference
+  causal inference and graphical model correction  →  causal inference
+  causal inference and identifiability framework  →  causal inference
+  causal inference reset via instrumental variable introduction  →  causal inference
+  causal inference through confounder identification and stratification  →  causal inference
+  causal inference through experimental separation  →  causal inference
+  causal inference through intervention  →  causal inference
+  causal inference via backdoor criterion  →  causal inference
+  causal inference via counterfactual framework  →  causal inference
+  causal inference via graphical models  →  causal inference
+  causal inference via instrumental variable  →  causal inference
+  causal inference via instrumental variables and confounding control  →  causal inference
+  causal inference via intervention and confounding variable isolation  →  causal inference
+  causal inference via intervention outcome correlation  →  causal inference
+  causal inference with confounding variable removal  →  causal inference
+  causal inference with instrumental variable estimation  →  causal inference
+  causal intervention and backdoor criterion adjustment  →  causal inference
+  causal mechanism isolation via pathway blocking  →  causal inference
+  causal model competition  →  causal inference
+  causal model identification  →  causal inference
+  conditional independence and heterogeneous treatment effects  →  causal inference
+  confounding variable elimination in causal identification  →  causal inference
+  feedback loop decoupling via exogenous parameter substitution  →  causal inference
+  heterogeneous treatment effects  →  causal inference
+  hidden state observability restoration  →  causal inference
+  hidden state recovery  →  causal inference
+  latent class analysis  →  causal inference
+  latent variable decomposition with measurement error model  →  causal inference
+  latent variable identification and mechanism substitution  →  causal inference
+  latent variable inference  →  causal inference
+  model selection and causal model switching  →  causal inference
+  observable state space reconstruction  →  causal inference
+  observable state space recovery  →  causal inference
+  bounded rationality constraint relaxation  →  cognitive load theory
+  bounded rationality with cognitive overload resolution  →  cognitive load theory
+  bounded rationality with cognitive resource depletion and utility function distortion  →  cognitive load theory
+  bounded search with sequential sampling  →  cognitive load theory
+  cognitive load theory with problem decomposition  →  cognitive load theory
+  cognitive load theory with resource bottleneck model  →  cognitive load theory
+  cognitive load theory with resource reallocation  →  cognitive load theory
+  control system stability and bandwidth limitation  →  cognitive load theory
+  ego depletion and resource constraint optimization  →  cognitive load theory
+  ego depletion model with environmental constraint substitution  →  cognitive load theory
+  ego depletion model with environmental stress threshold  →  cognitive load theory
+  ego depletion model with resource constraint relaxation  →  cognitive load theory
+  ego depletion with pre commitment mechanism  →  cognitive load theory
+  hierarchical control with bandwidth constraint mitigation  →  cognitive load theory
+  rational choice theory with cognitive constraints  →  cognitive load theory
+  akrasia resolution via commitment device and information revelation  →  commitment device
+  commitment device and ulysses contract framework  →  commitment device
+  commitment device theory  →  commitment device
+  commitment device via irreversible information transfer  →  commitment device
+  commitment device via irrevocable constraint  →  commitment device
+  commitment device with external enforcement  →  commitment device
+  commitment device with forced trajectory  →  commitment device
+  commitment device with information ratcheting  →  commitment device
+  commitment device with third party monitoring  →  commitment device
+  temporal discounting with commitment devices  →  commitment device
+  temporal inconsistency with commitment devices  →  commitment device
+  ulysses contract framework  →  commitment device
+  barrier function minimization  →  constrained optimization
+  binding constraint analysis  →  constrained optimization
+  capacity constraint dynamics  →  constrained optimization
+  capacity constraint model  →  constrained optimization
+  constrained multi objective optimization  →  constrained optimization
+  constrained multi objective optimization with adaptive parameter search  →  constrained optimization
+  constrained nonlinear optimization with individual tolerance thresholds  →  constrained optimization
+  constrained optimization problem  →  constrained optimization
+  constrained optimization with binding constraint relaxation  →  constrained optimization
+  constrained optimization with binding constraints  →  constrained optimization
+  constrained optimization with binding resource scarcity  →  constrained optimization
+  constrained optimization with continuous budget allocation  →  constrained optimization
+  constrained optimization with expanded feasible region  →  constrained optimization
+  constrained optimization with expanded feasible set  →  constrained optimization
+  constrained optimization with external enforcement  →  constrained optimization
+  constrained optimization with feasible region expansion  →  constrained optimization
+  constrained optimization with feasible set expansion  →  constrained optimization
+  constrained optimization with feasible set restructuring  →  constrained optimization
+  constrained optimization with hard constraints  →  constrained optimization
+  constrained optimization with infeasible constraint set  →  constrained optimization
+  constrained optimization with information asymmetry  →  constrained optimization
+  constrained optimization with misspecified objective  →  constrained optimization
+  constrained optimization with multiple control variables  →  constrained optimization
+  constrained optimization with objective function recalibration  →  constrained optimization
+  constrained optimization with objective function respecification  →  constrained optimization
+  constrained optimization with parameter modulation  →  constrained optimization
+  constrained optimization with penalty method  →  constrained optimization
+  constrained optimization with reduced action space  →  constrained optimization
+  constrained optimization with resource reallocation  →  constrained optimization
+  constrained optimization with time sensitive leverage  →  constrained optimization
+  constrained optimization with variable substitution  →  constrained optimization
+  constrained resource allocation model  →  constrained optimization
+  constrained resource allocation under competing objectives  →  constrained optimization
+  constrained trajectory optimization with feasible region restructuring  →  constrained optimization
+  constraint based optimization with exogenous control  →  constrained optimization
+  constraint binding analysis  →  constrained optimization
+  constraint identification in hierarchical systems  →  constrained optimization
+  constraint relaxation via hierarchical system activation  →  constrained optimization
+  constraint satisfaction problem with external enforcement  →  constrained optimization
+  constraint satisfaction with reduced feasible action space  →  constrained optimization
+  convex cost function with decomposition  →  constrained optimization
+  convex optimization problem reformulation  →  constrained optimization
+  convex relaxation  →  constrained optimization
+  critical path method  →  constrained optimization
+  information refinement in constrained optimization  →  constrained optimization
+  lagrangian relaxation  →  constrained optimization
+  objective function substitution in stochastic optimization  →  constrained optimization
+  portfolio diversification in reward systems  →  constrained optimization
+  portfolio diversification model  →  constrained optimization
+  portfolio diversification principle  →  constrained optimization
+  regularization in constrained optimization  →  constrained optimization
+  regularization via explicit constraint formulation  →  constrained optimization
+  resource allocation model under uncertainty  →  constrained optimization
+  resource allocation optimization  →  constrained optimization
+  resource allocation optimization under constraint  →  constrained optimization
+  resource allocation under binding constraint with competing objectives  →  constrained optimization
+  resource allocation under capacity constraint  →  constrained optimization
+  resource allocation under capacity constraints  →  constrained optimization
+  resource allocation under competing objectives  →  constrained optimization
+  resource allocation under constraint  →  constrained optimization
+  resource allocation under scarcity  →  constrained optimization
+  resource allocation under scarcity with competing objectives  →  constrained optimization
+  signal to noise ratio optimization  →  constrained optimization
+  signal to noise ratio optimization in stochastic systems  →  constrained optimization
+  signal to noise ratio optimization through constraint reduction  →  constrained optimization
+  sparse allocation under constraints  →  constrained optimization
+  utility function decomposition  →  constrained optimization
+  utility function decomposition and orthogonal objective decoupling  →  constrained optimization
+  value function decomposition  →  constrained optimization
+  constrained multi objective optimization with constraint relaxation  →  constraint relaxation
+  constrained optimization with active constraint relaxation  →  constraint relaxation
+  constrained optimization with constraint relaxation  →  constraint relaxation
+  constraint relaxation and feasibility restoration  →  constraint relaxation
+  constraint relaxation and feasible region expansion  →  constraint relaxation
+  constraint relaxation and objective decomposition  →  constraint relaxation
+  constraint relaxation and parameter space expansion  →  constraint relaxation
+  constraint relaxation in constrained optimization  →  constraint relaxation
+  constraint relaxation in convex optimization  →  constraint relaxation
+  constraint relaxation in decision space  →  constraint relaxation
+  constraint relaxation in feasible region expansion  →  constraint relaxation
+  constraint relaxation in feasible set expansion  →  constraint relaxation
+  constraint relaxation in multi objective optimization  →  constraint relaxation
+  constraint relaxation in optimization  →  constraint relaxation
+  constraint relaxation in optimization problems  →  constraint relaxation
+  constraint relaxation in optimization theory  →  constraint relaxation
+  constraint relaxation via feasible set expansion  →  constraint relaxation
+  constraint relaxation via fixed cost absorption  →  constraint relaxation
+  constraint relaxation via information revelation  →  constraint relaxation
+  constraint relaxation via problem reformulation  →  constraint relaxation
+  constraint satisfaction with sequential relaxation  →  constraint relaxation
+  constraint set relaxation through hybrid strategy  →  constraint relaxation
+  convex optimization with constraint relaxation  →  constraint relaxation
+  cost minimization with constraint relaxation  →  constraint relaxation
+  feasible set expansion under constraint relaxation  →  constraint relaxation
+  multi objective optimization with constraint relaxation  →  constraint relaxation
+  problem reformulation via constraint relaxation  →  constraint relaxation
+  sequential constraint elimination  →  constraint relaxation
+  sequential constraint relaxation  →  constraint relaxation
+  sequential constraint relaxation in multi agent systems  →  constraint relaxation
+  sequential constraint relaxation with load bearing structure diversification  →  constraint relaxation
+  sequential constraint satisfaction  →  constraint relaxation
+  constraint based behavior modification  →  constraint satisfaction
+  constraint relaxation and system decoupling  →  constraint satisfaction
+  constraint satisfaction and bottleneck removal  →  constraint satisfaction
+  constraint satisfaction and feasible region restriction  →  constraint satisfaction
+  constraint satisfaction hierarchy  →  constraint satisfaction
+  constraint satisfaction problem  →  constraint satisfaction
+  constraint satisfaction problem decomposition  →  constraint satisfaction
+  constraint satisfaction problem with bottleneck removal  →  constraint satisfaction
+  constraint satisfaction problem with feasibility region rescaling  →  constraint satisfaction
+  constraint satisfaction problem with iterative feasibility refinement  →  constraint satisfaction
+  constraint satisfaction problem with parameter perturbation  →  constraint satisfaction
+  constraint satisfaction under motivation deficit  →  constraint satisfaction
+  constraint satisfaction via multi agent coupling  →  constraint satisfaction
+  constraint satisfaction with decoupled subsystems  →  constraint satisfaction
+  constraint satisfaction with solution space expansion  →  constraint satisfaction
+  hierarchical constraint satisfaction problem  →  constraint satisfaction
+  hierarchical constraint satisfaction with precedence dependencies  →  constraint satisfaction
+  multi agent constraint satisfaction  →  constraint satisfaction
+  theory of constraints with constraint hierarchy  →  constraint satisfaction
+  context dependent memory encoding model  →  context dependent memory
+  coupled oscillator damping  →  coupled oscillators
+  coupled oscillator decoupling via constraint removal  →  coupled oscillators
+  coupled oscillator decoupling via external forcing  →  coupled oscillators
+  ... (508 more pairs omitted)
+
+[Merge cluster details / 归并簇完整明细（共 227 簇，其中 42 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: feedback control  ·  126 条
+      · closed loop control theory
+      · closed loop feedback control with external actuator
+      · control system decoupling
+      · control theoretic reformulation of objective function
+      · controlled dynamical systems with negative feedback
+      · coupled dynamical systems with feedback control
+      · coupled feedback control system
+      · coupled feedback loop disruption
+      · coupled feedback system decomposition
+      · coupled nonlinear feedback system stabilization
+      · coupled nonlinear feedback systems with gain reduction
+      · cybernetic control system
+      · cybernetic feedback control
+      · delayed negative feedback control system
+      · delays and feedback loops in system dynamics
+      · dynamical systems stability analysis with feedback control
+      · dynamical systems theory with feedback stabilization
+      · dynamical systems with feedback control
+      · dynamical systems with positive feedback loop destabilization
+      · dynamical systems with positive feedback loops
+      · dynamical systems with state dependent feedback
+      · feedback amplification in dynamical systems
+      · feedback control in nonlinear dynamical systems
+      · feedback control loop
+      · feedback control stabilization
+      · feedback control system
+      · feedback control system destabilization
+      · feedback control system redesign
+      · feedback control system stability
+      · feedback control system stabilization
+      · feedback control system theory
+      · feedback control system with error signal
+      · feedback control system with external authority
+      · feedback control system with gain reduction
+      · feedback control system with loop breaking
+      · feedback control system with lyapunov stability
+      · feedback control system with multiple feedback loops
+      · feedback control system with multiple timescale regulation
+      · feedback control system with negative feedback loop
+      · feedback control system with stability analysis
+      · feedback control system with state constraints
+      · feedback control system with state dependent forcing
+      · feedback control system with state dependent gain modulation
+      · feedback control systems theory
+      · feedback control systems with state monitoring
+      · feedback control theory
+      · feedback control theory with loop gain reduction
+      · feedback control with external observer
+      · feedback control with gain reduction
+      · feedback control with load dependent stability
+      · feedback control with loop gain reduction
+      · feedback control with observer injection
+      · feedback control with state observation
+      · feedback decoupling in coupled systems
+      · feedback loop destabilization
+      · feedback loop destabilization and attractor shift
+      · feedback loop destabilization and negative feedback introduction
+      · feedback loop destabilization through compensatory signal removal
+      · feedback loop destabilization through multi point gain reduction
+      · feedback loop gain modulation
+      · feedback loop gain reduction
+      · feedback loop gain reduction with loop breaking
+      · feedback loop gain stabilization
+      · feedback loop interference
+      · feedback loop interruption
+      · feedback loop interruption via constraint imposition
+      · feedback loop interruption via external agent
+      · feedback loop interruption via external ground truth
+      · feedback loop interruption via external information injection
+      · feedback loop interruption via state separation
+      · feedback loop interruption via state space transformation
+      · feedback loop restructuring via constraint elimination
+      · feedback loop reversal in dynamical systems
+      · feedback loop reversal via stability transition
+      · feedback loop stabilization through autonomous control
+      · feedback loop stabilization via external control
+      · feedback sign reversal in nonlinear dynamical systems
+      · feedforward control system design
+      · information feedback amplification loop
+      · linear control theory stabilization
+      · linear feedback control system with external forcing
+      · linear feedback control with state stabilization
+      · linear feedback system with external forcing
+      · linear time invariant system stabilization
+      · linear time invariant system with gain attenuation
+      · measurement and feedback control loop
+      · negative feedback control
+      · negative feedback control in dynamical systems
+      · negative feedback control system
+      · negative feedback control system with signal suppression
+      · negative feedback control systems
+      · negative feedback control with broken feedback pathway
+      · negative feedback control with stability margin
+      · negative feedback loop breaking through forced state transition
+      · negative feedback loop disruption via external forcing
+      · negative feedback loop disruption via external perturbation
+      · negative feedback loop gain reduction
+      · negative feedback regulation
+      · negative feedback stabilization
+      · negative feedback stabilization via external control
+      · nonlinear dynamical systems with positive feedback loops
+      · nonlinear feedback control with gain reduction
+      · open loop control versus closed loop feedback control
+      · periodic time varying system identification and phase dependent optimal control
+      · positive and negative feedback loop model
+      · positive feedback loop decoupling
+      · positive feedback loop destabilization
+      · positive feedback loop destabilization via gain reduction
+      · positive feedback loop destabilization via information injection and state decoupling
+      · positive feedback loop destabilization via state space reduction
+      · positive feedback loop disruption via environmental constraint removal
+      · positive feedback loop disruption via external forcing function
+      · positive feedback loop disruption via external input
+      · positive feedback loop disruption via extinction dynamics
+      · positive feedback loop disruption via loop gain reduction
+      · positive feedback loop disruption via state space restructuring
+      · positive feedback loop interrupt
+      · positive feedback loop interruption
+      · positive feedback loop interruption via exogenous forcing
+      · positive feedback loop interruption via forced state traversal
+      · positive feedback loop interruption via state space redirection
+      · positive feedback loop stabilization via acceleration
+      · positive feedback loop with external control parameter
+      · positive feedback loop with time delayed response
+      · stabilization via negative feedback control
+      · time varying optimal control with multiple time constants
+  [2] 代表名: bayesian updating  ·  100 条
+      · bayesian belief revision
+      · bayesian belief revision under cognitive impairment
+      · bayesian belief revision with expert signal
+      · bayesian belief update
+      · bayesian belief update via expert information
+      · bayesian belief update with evidence anchoring
+      · bayesian belief update with evidence generation
+      · bayesian belief update with evidence integration
+      · bayesian belief update with expert priors
+      · bayesian belief update with external information source
+      · bayesian belief update with external signal injection
+      · bayesian belief update with likelihood correction
+      · bayesian belief update with parameter shift detection
+      · bayesian belief update with prior revision
+      · bayesian belief updating
+      · bayesian belief updating under incomplete information
+      · bayesian belief updating under misspecified models
+      · bayesian belief updating under model uncertainty
+      · bayesian belief updating under uncertainty aversion
+      · bayesian belief updating under uncertainty reduction
+      · bayesian belief updating via disconfirming evidence
+      · bayesian belief updating with base rate correction
+      · bayesian belief updating with causal attribution
+      · bayesian belief updating with channel credibility weighting
+      · bayesian belief updating with cognitive bias correction
+      · bayesian belief updating with commitment forced evidence accumulation
+      · bayesian belief updating with corrupted priors
+      · bayesian belief updating with evidence accumulation
+      · bayesian belief updating with evidence collection
+      · bayesian belief updating with evidence generation
+      · bayesian belief updating with evidence integration
+      · bayesian belief updating with evidence partitioning
+      · bayesian belief updating with evidence precision weighting
+      · bayesian belief updating with evidence suppression
+      · bayesian belief updating with evidence weighting
+      · bayesian belief updating with expert authority
+      · bayesian belief updating with expert information source
+      · bayesian belief updating with expert signal
+      · bayesian belief updating with expert signal injection
+      · bayesian belief updating with expert testimony
+      · bayesian belief updating with external evidence
+      · bayesian belief updating with external evidence source
+      · bayesian belief updating with external information source
+      · bayesian belief updating with external information sources
+      · bayesian belief updating with external likelihood correction
+      · bayesian belief updating with identity contingent priors
+      · bayesian belief updating with incomplete information
+      · bayesian belief updating with information acquisition
+      · bayesian belief updating with information disclosure
+      · bayesian belief updating with institutional priors
+      · bayesian belief updating with likelihood dominance
+      · bayesian belief updating with likelihood ratio convergence
+      · bayesian belief updating with likelihood ratio correction
+      · bayesian belief updating with likelihood ratio testing
+      · bayesian belief updating with low cost evidence collection
+      · bayesian belief updating with measurement error correction
+      · bayesian belief updating with misspecified priors
+      · bayesian belief updating with model misspecification
+      · bayesian belief updating with multiple evidence sources
+      · bayesian belief updating with observation selection bias
+      · bayesian belief updating with observer bias correction
+      · bayesian belief updating with prediction error correction
+      · bayesian belief updating with prediction error minimization
+      · bayesian belief updating with prior correction
+      · bayesian belief updating with prior miscalibration
+      · bayesian belief updating with prior misspecification
+      · bayesian belief updating with prior revision
+      · bayesian belief updating with professional signal
+      · bayesian belief updating with repeated disconfirmation
+      · bayesian belief updating with signaling
+      · bayesian belief updating with uncertainty reduction
+      · bayesian causal inference with likelihood reweighting
+      · bayesian diagnostic updating with multiple agents
+      · bayesian inference under uncertainty reduction
+      · bayesian inference with likelihood dominance
+      · bayesian inference with likelihood ratio updating
+      · bayesian inference with prior revision
+      · bayesian information revision
+      · bayesian information update
+      · bayesian information update with belief revision
+      · bayesian information update with costly signaling
+      · bayesian information updating
+      · bayesian information updating in strategic interaction
+      · bayesian information updating under incomplete information
+      · bayesian information updating with common knowledge
+      · bayesian information updating with multiple observers
+      · bayesian likelihood ratio updating
+      · bayesian model revision under uncertainty
+      · bayesian model selection with adaptive diagnostic revision
+      · bayesian model selection with likelihood dominance
+      · bayesian model updating with expert information
+      · bayesian model updating with information cost
+      · bayesian model updating with information entropy reduction
+      · bayesian posterior update via prediction error
+      · bayesian prior recalibration
+      · bayesian updating  [代表]
+      · bayesian updating with information acquisition
+      · bayesian updating with sample diversity
+      · belief updating under bayesian revision
+      · sequential bayesian updating with option value
+  [3] 代表名: constrained optimization  ·  70 条
+      · barrier function minimization
+      · binding constraint analysis
+      · capacity constraint dynamics
+      · capacity constraint model
+      · constrained multi objective optimization
+      · constrained multi objective optimization with adaptive parameter search
+      · constrained nonlinear optimization with individual tolerance thresholds
+      · constrained optimization  [代表]
+      · constrained optimization problem
+      · constrained optimization with binding constraint relaxation
+      · constrained optimization with binding constraints
+      · constrained optimization with binding resource scarcity
+      · constrained optimization with continuous budget allocation
+      · constrained optimization with expanded feasible region
+      · constrained optimization with expanded feasible set
+      · constrained optimization with external enforcement
+      · constrained optimization with feasible region expansion
+      · constrained optimization with feasible set expansion
+      · constrained optimization with feasible set restructuring
+      · constrained optimization with hard constraints
+      · constrained optimization with infeasible constraint set
+      · constrained optimization with information asymmetry
+      · constrained optimization with misspecified objective
+      · constrained optimization with multiple control variables
+      · constrained optimization with objective function recalibration
+      · constrained optimization with objective function respecification
+      · constrained optimization with parameter modulation
+      · constrained optimization with penalty method
+      · constrained optimization with reduced action space
+      · constrained optimization with resource reallocation
+      · constrained optimization with time sensitive leverage
+      · constrained optimization with variable substitution
+      · constrained resource allocation model
+      · constrained resource allocation under competing objectives
+      · constrained trajectory optimization with feasible region restructuring
+      · constraint based optimization with exogenous control
+      · constraint binding analysis
+      · constraint identification in hierarchical systems
+      · constraint relaxation via hierarchical system activation
+      · constraint satisfaction problem with external enforcement
+      · constraint satisfaction with reduced feasible action space
+      · convex cost function with decomposition
+      · convex optimization problem reformulation
+      · convex relaxation
+      · critical path method
+      · information refinement in constrained optimization
+      · lagrangian relaxation
+      · objective function substitution in stochastic optimization
+      · portfolio diversification in reward systems
+      · portfolio diversification model
+      · portfolio diversification principle
+      · regularization in constrained optimization
+      · regularization via explicit constraint formulation
+      · resource allocation model under uncertainty
+      · resource allocation optimization
+      · resource allocation optimization under constraint
+      · resource allocation under binding constraint with competing objectives
+      · resource allocation under capacity constraint
+      · resource allocation under capacity constraints
+      · resource allocation under competing objectives
+      · resource allocation under constraint
+      · resource allocation under scarcity
+      · resource allocation under scarcity with competing objectives
+      · signal to noise ratio optimization
+      · signal to noise ratio optimization in stochastic systems
+      · signal to noise ratio optimization through constraint reduction
+      · sparse allocation under constraints
+      · utility function decomposition
+      · utility function decomposition and orthogonal objective decoupling
+      · value function decomposition
+  [4] 代表名: attractor dynamics  ·  67 条
+      · attractor basin competition in dynamical systems
+      · attractor basin dynamics
+      · attractor basin escape via external constraint
+      · attractor basin escape via external forcing
+      · attractor basin perturbation in nonlinear dynamical systems
+      · attractor basin restructuring
+      · attractor basin restructuring in dynamical systems
+      · attractor basin restructuring via constraint imposition
+      · attractor basin stability analysis
+      · attractor basin transition in dynamical systems
+      · attractor basin transition in nonlinear dynamical systems
+      · attractor competition in nonlinear dynamical systems
+      · attractor escape via external perturbation in nonlinear dynamical systems
+      · attractor landscape dynamics
+      · attractor landscape dynamics in threat response systems
+      · attractor landscape shift in nonlinear dynamical systems
+      · attractor landscape transition in nonlinear dynamical systems
+      · attractor restoration in nonlinear dynamical systems
+      · attractor state destabilization
+      · attractor state dynamics
+      · attractor state escape via external forcing
+      · attractor state transition in nonlinear dynamical systems
+      · attractor state transition via parameter perturbation
+      · attractor switching in dynamical systems
+      · bistability and basin of attraction shift
+      · bistable dynamical system with attractor basin
+      · bistable dynamical system with attractor basin restructuring
+      · bistable dynamical system with attractor destabilization
+      · bistable dynamical system with attractor reconfiguration
+      · bistable dynamical system with attractor shift
+      · bistable dynamical system with attractor switching
+      · bistable dynamical system with basin crossing
+      · bistable dynamical system with basin of attraction
+      · bistable dynamical system with basin of attraction shift
+      · bistable dynamical system with basin of attraction switching
+      · bistable dynamical system with basin switching
+      · bistable dynamical system with parameter dependent attractor shift
+      · bistable dynamical systems with attractor escape
+      · bistable dynamical systems with basin escape
+      · bistable dynamics with attractor basin transition
+      · coupled dynamical systems with convergence to attractor
+      · dynamical systems attractor escape
+      · dynamical systems attractor escape via nonequilibrium perturbation
+      · dynamical systems attractor transition
+      · dynamical systems stability and basin of attraction
+      · dynamical systems theory with attractor basin escape
+      · dynamical systems theory with attractor basin modification
+      · dynamical systems theory with attractor basin switching
+      · dynamical systems theory with attractor basin transitions
+      · dynamical systems theory with attractor basins
+      · dynamical systems theory with attractor competition
+      · dynamical systems theory with basin of attraction switching
+      · dynamical systems with attractor basin restructuring
+      · dynamical systems with hysteresis and attractor destabilization
+      · feedback control system with attractor escape
+      · feedback control system with attractor state transitions
+      · feedback control theory with attractor basin switching
+      · feedback loop displacement via competing attractors
+      · feedback loop inversion via competing attractor states
+      · feedback loop restructuring and attractor basin shift
+      · limit cycle perturbation and basin of attraction shift
+      · multistable dynamical system with attractor restructuring
+      · nonlinear dynamical systems with attractor basin escape
+      · nonlinear dynamical systems with attractor destabilization
+      · nonlinear dynamical systems with attractor landscapes
+      · nonlinear dynamical systems with positive feedback loops and attractor basin escape
+      · potential landscape theory with bistable attractor dynamics
+  [5] 代表名: dynamical systems  ·  54 条
+      · activation barrier reduction via exogenous constraint imposition
+      · activation energy barrier model
+      · activation energy barrier reduction in state transition dynamics
+      · adaptation dynamics with time constant compression
+      · attractor reconstruction via trajectory forcing
+      · basin of attraction escape via parameter space expansion
+      · bifurcation theory in pharmacological dose response
+      · bifurcation theory with phase forcing in coupled nonlinear oscillators
+      · bistable dynamics with threshold shift
+      · change of basis in state space representation
+      · constraint induced therapy via external forcing function
+      · coupled dynamical systems
+      · coupled dynamical systems with state synchronization
+      · coupled nonlinear dynamical systems with state dependent lyapunov stability
+      · coupled state space intervention in multidimensional dynamical systems
+      · damped dynamical systems
+      · driven dynamical systems
+      · dynamical systems stability analysis
+      · dynamical systems stability via state space augmentation
+      · dynamical systems theory with multiple equilibria
+      · dynamical systems theory with state dependent equilibria
+      · dynamical systems with increased dimensionality
+      · first order linear system dynamics
+      · first order linear system response
+      · first order system response with time constant estimation
+      · forced perturbation of dynamical system attractors
+      · limit cycle disruption via external forcing in nonlinear dynamical systems
+      · limit cycle dynamics in nonlinear systems
+      · limit cycle extinction via parameter removal in nonlinear dynamical systems
+      · multiscale dynamical systems
+      · multiscale dynamical systems stabilization
+      · multiscale dynamical systems with timescale separation
+      · nonlinear dynamical systems with critical intervention timing
+      · nonlinear dynamical systems with forced state transitions
+      · perturbation theory for nonlinear dynamical systems
+      · perturbation theory with control feedback
+      · redundancy and modularity in system reliability
+      · redundancy and system reliability model
+      · reliability theory with redundancy
+      · series parallel reliability model
+      · series parallel system reliability
+      · series system reliability model
+      · state space constraint satisfaction
+      · state space dynamics with capacity constraints
+      · stochastic dynamical systems with state dependent threshold crossing
+      · stochastic resonance and barrier crossing
+      · stochastic resonance with external forcing
+      · threshold dynamics in recovery systems
+      · threshold dynamics with early intervention
+      · threshold exceedance model
+      · threshold exceedance model with capacity augmentation
+      · threshold model of collective behavior
+      · time delayed dynamical systems
+      · transition rate model with activation energy barrier
+  [6] 代表名: causal inference  ·  47 条
+      · attribution theory
+      · causal attribution boundary shift
+      · causal attribution reversal via diagnostic reframing
+      · causal decomposition via orthogonal interventions
+      · causal decoupling via variable substitution
+      · causal discovery from intervention response patterns
+      · causal factor decomposition
+      · causal graphical model with confounder adjustment
+      · causal identifiability and confounding variable separation
+      · causal identifiability via isolation
+      · causal identification through parametric variation
+      · causal identification through treatment heterogeneity
+      · causal identification under confounding
+      · causal identification under confounding via temporal stratification
+      · causal identification via confounder control
+      · causal inference and graphical model correction
+      · causal inference and identifiability framework
+      · causal inference reset via instrumental variable introduction
+      · causal inference through confounder identification and stratification
+      · causal inference through experimental separation
+      · causal inference through intervention
+      · causal inference via backdoor criterion
+      · causal inference via counterfactual framework
+      · causal inference via graphical models
+      · causal inference via instrumental variable
+      · causal inference via instrumental variables and confounding control
+      · causal inference via intervention and confounding variable isolation
+      · causal inference via intervention outcome correlation
+      · causal inference with confounding variable removal
+      · causal inference with instrumental variable estimation
+      · causal intervention and backdoor criterion adjustment
+      · causal mechanism isolation via pathway blocking
+      · causal model competition
+      · causal model identification
+      · conditional independence and heterogeneous treatment effects
+      · confounding variable elimination in causal identification
+      · feedback loop decoupling via exogenous parameter substitution
+      · heterogeneous treatment effects
+      · hidden state observability restoration
+      · hidden state recovery
+      · latent class analysis
+      · latent variable decomposition with measurement error model
+      · latent variable identification and mechanism substitution
+      · latent variable inference
+      · model selection and causal model switching
+      · observable state space reconstruction
+      · observable state space recovery
+  [7] 代表名: principal agent problem  ·  44 条
+      · information asymmetry and principal agent problem
+      · information asymmetry reduction
+      · information asymmetry reduction in distributed monitoring systems
+      · information asymmetry reduction via disclosure
+      · information asymmetry reduction via revealed preference
+      · information asymmetry reduction via transparency
+      · information asymmetry reduction with multi agent monitoring
+      · information asymmetry reduction with principal agent framework
+      · information asymmetry resolution
+      · information asymmetry resolution through controlled experimentation
+      · information asymmetry resolution through third party verification
+      · information asymmetry resolution via cost structure modification
+      · information asymmetry resolution via disclosure
+      · information asymmetry resolution via expert assessment
+      · multi agent commitment mechanism
+      · multi agent coordination game with information asymmetry resolution
+      · preference revelation through constraint modification
+      · preference revelation through parameter restoration
+      · principal agent alignment through institutional intermediaries
+      · principal agent constraint removal
+      · principal agent delegation under cognitive constraint
+      · principal agent model
+      · principal agent model with commitment device
+      · principal agent model with information asymmetry resolution
+      · principal agent model with monitoring
+      · principal agent model with moral hazard
+      · principal agent problem  [代表]
+      · principal agent problem resolution via fiduciary intermediary
+      · principal agent problem with adverse selection
+      · principal agent problem with asymmetric information
+      · principal agent problem with asymmetric information and commitment devices
+      · principal agent problem with capacity constraint
+      · principal agent problem with commitment device
+      · principal agent problem with commitment devices
+      · principal agent problem with competitive verification
+      · principal agent problem with constraint enforcement via external authority
+      · principal agent problem with information asymmetry
+      · principal agent problem with information asymmetry resolution
+      · principal agent problem with institutional mandate
+      · principal agent problem with mechanism design
+      · principal agent problem with monitoring
+      · principal agent problem with multiple principals
+      · principal agent problem with perfect information
+      · principal agent theory with information asymmetry resolution
+  [8] 代表名: bayesian inference  ·  43 条
+      · bayesian belief update with information asymmetry resolution
+      · bayesian belief updating with hidden state inference
+      · bayesian belief updating with information asymmetry resolution
+      · bayesian belief updating with objective decomposition
+      · bayesian belief updating with shortened evaluation windows
+      · bayesian diagnostic inference with specialist signal processing
+      · bayesian experimental design for parameter identification
+      · bayesian game with incomplete information resolution
+      · bayesian game with information revelation
+      · bayesian hierarchical inference
+      · bayesian hypothesis testing
+      · bayesian hypothesis testing via sequential likelihood accumulation
+      · bayesian hypothesis testing with sequential evidence accumulation
+      · bayesian hypothesis testing with sequential updating
+      · bayesian hypothesis updating with model comparison
+      · bayesian inference  [代表]
+      · bayesian inference with external calibration
+      · bayesian inference with external priors
+      · bayesian inference with hidden state estimation
+      · bayesian inference with information asymmetry resolution
+      · bayesian inference with model correction
+      · bayesian inference with sample size correction
+      · bayesian inference with signal precision optimization
+      · bayesian information fusion
+      · bayesian information revelation
+      · bayesian information value framework
+      · bayesian model comparison with multiple hypothesis testing
+      · bayesian model selection under competing hypotheses
+      · bayesian model selection via nested hypothesis testing
+      · bayesian model selection with nested hypothesis testing
+      · bayesian model selection with sequential hypothesis elimination
+      · bayesian model updating with adaptive hypothesis testing
+      · bayesian nash equilibrium with information asymmetry reduction
+      · bayesian network decomposition
+      · bayesian parameter estimation with bounded observation window
+      · bayesian sequential hypothesis testing
+      · bayesian state estimation
+      · bayesian state estimation and hypothesis updating
+      · bayesian state estimation with model selection
+      · bayesian updating under information asymmetry
+      · bayesian updating with information asymmetry resolution
+      · information asymmetry reduction via bayesian updating
+      · information asymmetry resolution in bayesian equilibrium
+  [9] 代表名: bistability  ·  43 条
+      · bistability and hysteresis in coupled nonlinear dynamical systems
+      · bistability and hysteresis in nonlinear dynamical systems
+      · bistability with hysteresis
+      · bistable dynamical system with constraint removal
+      · bistable dynamical system with external forcing
+      · bistable dynamical system with external parameter control
+      · bistable dynamical system with forced perturbation
+      · bistable dynamical system with hysteresis
+      · bistable dynamical system with parameter perturbation
+      · bistable dynamical system with potential barrier
+      · bistable dynamical system with state space perturbation
+      · bistable dynamical systems with noise induced transitions
+      · bistable dynamical systems with potential energy landscape shift
+      · bistable dynamics with barrier elevation
+      · bistable dynamics with hysteresis
+      · bistable dynamics with potential landscape modification
+      · bistable switch model
+      · bistable switching dynamics with hysteresis
+      · bistable system state transition via external forcing
+      · bistable system transition
+      · bistable system transition via controlled perturbation
+      · bistable system transition with landscape restructuring
+      · bistable system with barrier reduction
+      · coupled bistable systems with cascade destabilization
+      · critical transition and hysteresis in adaptive systems
+      · curie point transition in bistable systems
+      · dynamical systems destabilization via external forcing
+      · dynamical systems theory with bistable equilibria
+      · dynamical systems with external forcing and damping
+      · feedback control system with bistable equilibrium
+      · feedback control theory with hysteresis
+      · hysteresis and bistability in coupled feedback systems
+      · hysteresis and bistable system recovery
+      · hysteresis and state dependent feedback control
+      · hysteresis and state transition threshold
+      · hysteresis in bistable dynamical systems
+      · hysteresis in dynamical systems
+      · hysteresis in nonlinear dynamical systems
+      · negative feedback regulation with hysteresis removal
+      · nonlinear dynamical systems with bistability
+      · positive feedback loop with bistable equilibrium
+      · stochastic bistable dynamical system with parameter modulation and feedback inhibition
+      · threshold dynamics with hysteresis
+  [10] 代表名: bifurcation theory  ·  36 条
+      · attractor dynamics with bifurcation
+      · attractor dynamics with bifurcation control
+      · attractor landscape bifurcation
+      · bifurcation analysis with attractor basin expansion
+      · bifurcation and attractor basin switching
+      · bifurcation and attractor basin transition
+      · bifurcation and attractor dynamics
+      · bifurcation and attractor transition
+      · bifurcation and critical transition prevention
+      · bifurcation control in dynamical systems
+      · bifurcation control in nonlinear dynamical systems
+      · bifurcation control via parameter elimination
+      · bifurcation control via parameter modulation
+      · bifurcation theory  [代表]
+      · bifurcation theory in dynamical systems
+      · bifurcation theory in nonlinear dynamical systems
+      · bifurcation theory with hysteresis
+      · bifurcation theory with parameter dependent threshold crossing
+      · bifurcation theory with stochastic perturbation
+      · bifurcation with basin of attraction shift
+      · bifurcation with basin of attraction switching
+      · bistable dynamical system with separatrix crossing
+      · bistable dynamical system with state bifurcation
+      · bistable system with bifurcation
+      · coupled dynamical systems with bifurcation
+      · dynamical systems bifurcation
+      · dynamical systems bifurcation control
+      · dynamical systems bifurcation model
+      · dynamical systems bifurcation theory
+      · dynamical systems stability and bifurcation theory
+      · dynamical systems theory with bifurcation
+      · dynamical systems theory with bifurcation analysis
+      · dynamical systems with bifurcation analysis
+      · feedback control system with parameter bifurcation
+      · nonlinear dynamical systems bifurcation control
+      · nonlinear dynamical systems with state dependent bifurcation
+  [11] 代表名: constraint relaxation  ·  33 条
+      · constrained multi objective optimization with constraint relaxation
+      · constrained optimization with active constraint relaxation
+      · constrained optimization with constraint relaxation
+      · constraint relaxation  [代表]
+      · constraint relaxation and feasibility restoration
+      · constraint relaxation and feasible region expansion
+      · constraint relaxation and objective decomposition
+      · constraint relaxation and parameter space expansion
+      · constraint relaxation in constrained optimization
+      · constraint relaxation in convex optimization
+      · constraint relaxation in decision space
+      · constraint relaxation in feasible region expansion
+      · constraint relaxation in feasible set expansion
+      · constraint relaxation in multi objective optimization
+      · constraint relaxation in optimization
+      · constraint relaxation in optimization problems
+      · constraint relaxation in optimization theory
+      · constraint relaxation via feasible set expansion
+      · constraint relaxation via fixed cost absorption
+      · constraint relaxation via information revelation
+      · constraint relaxation via problem reformulation
+      · constraint satisfaction with sequential relaxation
+      · constraint set relaxation through hybrid strategy
+      · convex optimization with constraint relaxation
+      · cost minimization with constraint relaxation
+      · feasible set expansion under constraint relaxation
+      · multi objective optimization with constraint relaxation
+      · problem reformulation via constraint relaxation
+      · sequential constraint elimination
+      · sequential constraint relaxation
+      · sequential constraint relaxation in multi agent systems
+      · sequential constraint relaxation with load bearing structure diversification
+      · sequential constraint satisfaction
+  [12] 代表名: state space representation  ·  29 条
+      · additive decomposition model
+      · constraint satisfaction through temporal decomposition
+      · control systems theory with state space representation
+      · cost function restructuring
+      · decoupling of state variables
+      · decoupling via temporal and functional separation
+      · dimensional decoupling via orthogonalization
+      · objective function restructuring
+      · orthogonal decomposition
+      · state space decomposition with output decoupling
+      · state space decoupling
+      · state space decoupling in control systems
+      · state space dimensionality expansion
+      · state space expansion with observability analysis
+      · state space factorization
+      · state space model
+      · state space model with parameter modulation
+      · state space observability and external regulation
+      · state space observability and output feedback control
+      · state space reconstruction and observability
+      · state space reconstruction with parameter identification
+      · state space reduction via symptom attenuation
+      · state space reduction via temporal gating
+      · state space representation and controllability
+      · state space representation with hidden state estimation
+      · state space representation with observability analysis
+      · state space separation and observability
+      · temporal decomposition of coupled constraints
+      · temporal decoupling of coupled decision variables
+  [13] 代表名: markov decision process  ·  24 条
+      · backward induction with irreversible commitment
+      · constrained optimization with sequential decision making
+      · extensive form game with commitment and sequential information revelation
+      · hidden markov model
+      · hidden markov model inference
+      · hidden markov model state prediction
+      · hidden markov model with delayed observation
+      · hidden markov model with observation bias correction
+      · markov decision process  [代表]
+      · markov decision process reward function restructuring
+      · markov decision process with epsilon greedy strategy
+      · markov decision process with reward function modification
+      · markov decision process with reward function redesign
+      · markov decision process with state decoupling
+      · markov decision process with state observation cost
+      · markov decision process with state space reduction
+      · markov decision process with state space restriction
+      · markov decision process with state transition probability manipulation
+      · partially observable markov decision process
+      · sequential decision making under incomplete information
+      · sequential decision making under resource constraints
+      · sequential decision making under uncertainty with irreversible commitment
+      · sequential decision making under uncertainty with option value
+      · sequential game with endogenous preference revelation
+  [14] 代表名: signaling game  ·  21 条
+      · asymmetric information equilibrium
+      · asymmetric information model
+      · bayesian information asymmetry and signaling theory
+      · bayesian signaling game equilibrium
+      · binary hypothesis testing with cost asymmetry resolution
+      · expected utility theory with incomplete information
+      · information asymmetry and costly signaling
+      · information asymmetry and signaling model
+      · information asymmetry model
+      · information asymmetry resolution through signaling
+      · information asymmetry resolution via credible signaling
+      · signaling equilibrium under information asymmetry
+      · signaling game equilibrium selection
+      · signaling game with costly action
+      · signaling game with incomplete information
+      · signaling game with pooling equilibrium collapse
+      · signaling game with separating equilibrium
+      · signaling theory
+      · signaling theory with frame dependent utility
+      · signaling theory with information asymmetry resolution
+      · signaling under asymmetric information
+  [15] 代表名: constraint satisfaction  ·  19 条
+      · constraint based behavior modification
+      · constraint relaxation and system decoupling
+      · constraint satisfaction and bottleneck removal
+      · constraint satisfaction and feasible region restriction
+      · constraint satisfaction hierarchy
+      · constraint satisfaction problem
+      · constraint satisfaction problem decomposition
+      · constraint satisfaction problem with bottleneck removal
+      · constraint satisfaction problem with feasibility region rescaling
+      · constraint satisfaction problem with iterative feasibility refinement
+      · constraint satisfaction problem with parameter perturbation
+      · constraint satisfaction under motivation deficit
+      · constraint satisfaction via multi agent coupling
+      · constraint satisfaction with decoupled subsystems
+      · constraint satisfaction with solution space expansion
+      · hierarchical constraint satisfaction problem
+      · hierarchical constraint satisfaction with precedence dependencies
+      · multi agent constraint satisfaction
+      · theory of constraints with constraint hierarchy
+  [16] 代表名: lyapunov stability  ·  17 条
+      · lyapunov stability analysis
+      · lyapunov stability and attractor basin escape
+      · lyapunov stability and attractor basin manipulation
+      · lyapunov stability and attractor destabilization in nonlinear dynamical systems
+      · lyapunov stability and attractor dynamics
+      · lyapunov stability and basin of attraction control
+      · lyapunov stability and eigenvalue repositioning
+      · lyapunov stability and feedback loop control
+      · lyapunov stability and feedback loop destabilization
+      · lyapunov stability in multidimensional state spaces
+      · lyapunov stability theory
+      · lyapunov stability theory with external constraint forcing
+      · lyapunov stability theory with state space decoupling
+      · lyapunov stability theory with time delayed control
+      · lyapunov stability with exogenous control input
+      · lyapunov stability with exogenous forcing
+      · lyapunov stability with external observer feedback
+  [17] 代表名: reinforcement learning  ·  17 条
+      · active learning with utility maximization
+      · hierarchical reinforcement learning
+      · hierarchical reinforcement learning with shared value function
+      · inverse reinforcement learning
+      · inverse reinforcement learning loss function correction
+      · objective function redesign in reinforcement learning
+      · operant conditioning with schedule of reinforcement
+      · reinforcement learning  [代表]
+      · reinforcement learning generalization
+      · reinforcement learning signal recovery
+      · reinforcement learning value function reconstruction
+      · reinforcement learning with modified reward function
+      · reinforcement learning with reward function substitution
+      · reinforcement schedule theory
+      · reward function inversion in reinforcement learning
+      · reward shaping
+      · reward shaping in markov decision processes
+  [18] 代表名: sequential analysis  ·  17 条
+      · bayesian sequential inference with stopping rule
+      · optimal stopping and information revelation
+      · optimal stopping and sequential decision making
+      · optimal stopping problem
+      · optimal stopping problem with information revelation
+      · optimal stopping problem with time dependent hazard rate
+      · optimal stopping theory
+      · optimal stopping with bayesian belief updating
+      · sequential analysis with fixed stopping rule
+      · sequential analysis with stopping rule
+      · sequential hypothesis testing
+      · sequential hypothesis testing and decision updating
+      · sequential hypothesis testing with adaptive stopping
+      · sequential hypothesis testing with information gain maximization
+      · sequential hypothesis testing with optimal stopping
+      · sequential hypothesis testing with pre specified stopping rules
+      · sequential hypothesis testing with stopping rule
+  [19] 代表名: temporal discounting  ·  17 条
+      · temporal discounting and barrier reduction
+      · temporal discounting and hyperbolic discounting
+      · temporal discounting and hyperbolic preference reversal
+      · temporal discounting and state space restructuring in dynamical systems
+      · temporal discounting collapse prevention
+      · temporal discounting correction via present moment cost externalization
+      · temporal discounting in reinforcement learning with state valuation
+      · temporal discounting model
+      · temporal discounting reframing
+      · temporal discounting restructuring via constraint
+      · temporal discounting reversal
+      · temporal discounting with constraint optimization
+      · temporal discounting with cost augmentation
+      · temporal discounting with hyperbolic discounting function
+      · temporal discounting with intervention window optimization
+      · temporal discounting with option value preservation
+      · temporal discounting with reward immediacy
+  [20] 代表名: cognitive load theory  ·  16 条
+      · bounded rationality constraint relaxation
+      · bounded rationality with cognitive overload resolution
+      · bounded rationality with cognitive resource depletion and utility function distortion
+      · bounded search with sequential sampling
+      · cognitive load theory  [代表]
+      · cognitive load theory with problem decomposition
+      · cognitive load theory with resource bottleneck model
+      · cognitive load theory with resource reallocation
+      · control system stability and bandwidth limitation
+      · ego depletion and resource constraint optimization
+      · ego depletion model with environmental constraint substitution
+      · ego depletion model with environmental stress threshold
+      · ego depletion model with resource constraint relaxation
+      · ego depletion with pre commitment mechanism
+      · hierarchical control with bandwidth constraint mitigation
+      · rational choice theory with cognitive constraints
+  [21] 代表名: hyperbolic discounting  ·  15 条
+      · hyperbolic discounting  [代表]
+      · hyperbolic discounting and delay reduction
+      · hyperbolic discounting correction
+      · hyperbolic discounting correction model
+      · hyperbolic discounting correction via commitment device
+      · hyperbolic discounting correction via precommitment
+      · hyperbolic discounting correction with constraint relaxation
+      · hyperbolic discounting reversal
+      · hyperbolic discounting with activation cost modulation
+      · hyperbolic discounting with choice architecture constraint
+      · hyperbolic discounting with commitment device
+      · hyperbolic discounting with commitment devices
+      · hyperbolic discounting with commitment mechanism
+      · hyperbolic discounting with commitment mechanisms
+      · hyperbolic discounting with frame dependent cost weighting
+  [22] 代表名: rescorla wagner model  ·  15 条
+      · associative learning model with extinction
+      · behavioral extinction and stimulus substitution model
+      · extinction learning
+      · extinction learning in associative networks
+      · extinction learning in classical conditioning
+      · extinction learning in reinforcement learning
+      · extinction learning with stimulus generalization control
+      · negative reinforcement learning with extinction dynamics
+      · operant conditioning with contingency reversal
+      · operant extinction
+      · pavlovian extinction and reconditioning
+      · pavlovian extinction learning
+      · rescorla wagner learning model
+      · rescorla wagner model  [代表]
+      · temporal reversal in reward contingency
+  [23] 代表名: mechanism design  ·  14 条
+      · adverse selection and separating equilibrium
+      · adverse selection mitigation through cost externalization
+      · adverse selection with screening
+      · complementarity and coordination failure resolution
+      · mechanism design  [代表]
+      · mechanism design via information externalization
+      · mechanism design with complete information revelation
+      · mechanism design with cost revelation
+      · mechanism design with costly signaling and external enforcement
+      · mechanism design with external enforcer
+      · mechanism design with information asymmetry
+      · mechanism design with information asymmetry resolution
+      · stackelberg game with commitment
+      · stackelberg game with information asymmetry
+  [24] 代表名: redundancy  ·  14 条
+      · cascading failure prevention through redundant safeguards
+      · fault tolerance through redundancy
+      · fault tolerance through redundancy and failover mechanisms
+      · fault tolerant redundancy in distributed systems
+      · network redundancy and fault tolerance
+      · network resilience through path redundancy
+      · network resilience through redundancy
+      · network resilience through redundant pathways
+      · parallel pathway redundancy in constrained systems
+      · parallel redundancy architecture in fault tolerance
+      · parallel redundancy model
+      · redundancy and fault tolerance architecture
+      · redundant control system with independent failure modes
+      · system reliability through redundant monitoring channels
+  [25] 代表名: commitment device  ·  12 条
+      · akrasia resolution via commitment device and information revelation
+      · commitment device and ulysses contract framework
+      · commitment device theory
+      · commitment device via irreversible information transfer
+      · commitment device via irrevocable constraint
+      · commitment device with external enforcement
+      · commitment device with forced trajectory
+      · commitment device with information ratcheting
+      · commitment device with third party monitoring
+      · temporal discounting with commitment devices
+      · temporal inconsistency with commitment devices
+      · ulysses contract framework
+  [26] 代表名: observability and controllability  ·  12 条
+      · controllability and observability framework
+      · discrete time linear dynamical system with state observation
+      · distributed control systems
+      · distributed monitoring and control system
+      · feedback inhibition with hierarchical control
+      · hierarchical control systems with nested feedback loops
+      · hierarchical control with stability precondition
+      · observability and controllability enhancement in dynamical system
+      · observability and controllability in linear dynamical systems
+      · observability and controllability in linear systems theory
+      · observability and state estimation in dynamical systems
+      · observability in discrete time dynamical systems
+  [27] 代表名: signal detection theory  ·  12 条
+      · classical test theory with signal detection theory
+      · sequential probability ratio test
+      · signal detection theory  [代表]
+      · signal detection theory with criterion shift
+      · signal detection theory with dynamic threshold
+      · signal detection theory with feedback amplification
+      · signal detection theory with noise calibration
+      · signal detection theory with noise reduction
+      · signal detection theory with observer bias correction
+      · signal detection theory with sensitivity index
+      · signal detection theory with threshold dynamics
+      · signal detection theory with threshold modulation
+  [28] 代表名: temporal difference learning  ·  12 条
+      · temporal difference learning  [代表]
+      · temporal difference learning with dopaminergic reward prediction error
+      · temporal difference learning with extinction
+      · temporal difference learning with model correction
+      · temporal difference learning with model mismatch
+      · temporal difference learning with policy gradient reversal
+      · temporal difference learning with policy replacement
+      · temporal difference learning with policy retraining
+      · temporal difference learning with prediction error reset
+      · temporal difference learning with reward prediction error correction
+      · temporal difference learning with value function retraining
+      · temporal difference reinforcement learning
+  [29] 代表名: bayesian model selection  ·  11 条
+      · bayesian latent variable model
+      · bayesian model comparison
+      · bayesian model comparison with evidence updating
+      · bayesian model comparison with misspecified priors
+      · bayesian model comparison with prior reweighting
+      · bayesian model selection  [代表]
+      · bayesian model selection under affect dependent evidence
+      · bayesian model selection with active learning
+      · bayesian model selection with evidence accumulation
+      · bayesian model selection with information acquisition
+      · bayesian model selection with latent variable inference
+  [30] 代表名: coupled oscillators  ·  9 条
+      · coupled oscillator damping
+      · coupled oscillator decoupling via constraint removal
+      · coupled oscillator decoupling via external forcing
+      · coupled oscillator decoupling via parameter intervention
+      · coupled oscillator decoupling with attractor basin escape
+      · coupled oscillator desynchronization and decoupling
+      · coupled oscillator model
+      · coupled oscillator model with heterogeneous damping
+      · coupled oscillator synchronization
+  [31] 代表名: prospect theory  ·  9 条
+      · prospect theory  [代表]
+      · prospect theory with certainty effect reversal
+      · prospect theory with cognitive bias correction
+      · prospect theory with reference point recalibration
+      · reference dependence model
+      · reference dependent utility theory
+      · state dependent utility function separation
+      · state dependent utility function with parameter degradation
+      · state dependent utility model
+  [32] 代表名: value of information  ·  9 条
+      · information acquisition under uncertainty
+      · information channel redundancy and gap reduction
+      · information channel separation
+      · information entropy reduction
+      · information entropy reduction in bayesian belief updating
+      · uncertainty reduction theory
+      · uncertainty reduction via information acquisition
+      · value of information  [代表]
+      · value of information framework
+  [33] 代表名: kalman filter  ·  7 条
+      · bayesian filtering
+      · bayesian filtering with bias correction
+      · bayesian screening
+      · kalman filter  [代表]
+      · kalman filter framework
+      · kalman filter principle
+      · kalman filter with external reference signal correction
+  [34] 代表名: optimal control  ·  7 条
+      · adaptive control
+      · adaptive control with discrete decision points
+      · adaptive control with feedback monitoring
+      · optimal control of state trajectories
+      · optimal control theory
+      · optimal control with state dependent parameters
+      · optimal control with state feedback
+  [35] 代表名: portfolio theory  ·  6 条
+      · modern portfolio theory
+      · option value preservation under uncertainty
+      · option value theory
+      · portfolio theory  [代表]
+      · real options theory
+      · real options valuation
+  [36] 代表名: multi armed bandit  ·  5 条
+      · exploration exploitation trade off in multi armed bandit with exhausted arms
+      · multi armed bandit with exploration and exploitation
+      · multi armed bandit with exploration bonus and context dependent reward restructuring
+      · multi armed bandit with exploration exploitation tradeoff
+      · multi armed bandit with information asymmetry
+  [37] 代表名: pareto optimality  ·  5 条
+      · constraint maintained equilibrium
+      · constraint relaxation in local equilibrium selection
+      · pareto optimality  [代表]
+      · pareto optimality under resource constraints
+      · pareto optimization
+  [38] 代表名: prediction error minimization  ·  4 条
+      · prediction error driven learning
+      · prediction error minimization  [代表]
+      · predictive processing with prediction error minimization
+      · reward prediction error recalibration
+  [39] 代表名: bayesian decision theory  ·  3 条
+      · bayesian decision theory  [代表]
+      · bayesian decision theory with competing loss functions
+      · information theory and bayesian decision making
+  [40] 代表名: path dependence  ·  3 条
+      · path dependence and lock in
+      · path dependence and lock in effects
+      · path dependence with lock in escape
+  [41] 代表名: availability heuristic  ·  2 条
+      · availability heuristic in institutional decision making
+      · availability heuristic reversal through documentation protocol
+  [42] 代表名: timescale separation  ·  2 条
+      · timescale separation  [代表]
+      · timescale separation and adiabatic elimination
+  [43] （单条）absorbing state escape via intervention cascade
+  [44] （单条）capability intent model of suicide
+  [45] （单条）context dependent memory encoding model
+  [46] （单条）control theory stability analysis
+  [47] （单条）controllability rank augmentation
+  [48] （单条）coordination game equilibrium selection
+  [49] （单条）cost augmented decision model
+  [50] （单条）cost benefit analysis
+  [51] （单条）cost minimization with temporal trade offs
+  [52] （单条）costly signaling with observer effects
+  [53] （单条）counterfactual reasoning with empirical resolution
+  [54] （单条）critical transition and time window optimization
+  [55] （单条）critical transition detection via leading indicators
+  [56] （单条）critical window dynamics
+  [57] （单条）cumulative contact model
+  [58] （单条）cusp catastrophe model
+  [59] （单条）damped harmonic oscillator with external forcing
+  [60] （单条）dimensionality expansion via basis transformation
+  [61] （单条）dimensionality reduction via external constraint
+  [62] （单条）dopamine regulation dynamics with threshold adaptation
+  [63] （单条）dual process bayesian inference with salience weighting
+  [64] （单条）dynamic programming with state space expansion
+  [65] （单条）early warning signal detection in dynamical systems
+  [66] （单条）effort cost discounting model
+  [67] （单条）energy conservation with state distribution
+  [68] （单条）exponential cost discounting with path dependence
+  [69] （单条）exponential decay model with intervention timing
+  [70] （单条）exponential decay with lag phase and critical duration threshold
+  [71] （单条）extinction learning with reconsolidation window
+  [72] （单条）factor analysis
+  [73] （单条）feedback control and self regulation
+  [74] （单条）feedback control with adaptive threshold replacement
+  [75] （单条）feedback loop damping via perturbation of loop driver
+  [76] （单条）feedback loop polarity reversal
+  [77] （单条）feedback stabilization and eigenvalue placement
+  [78] （单条）first order decay dynamics with forced duration
+  [79] （单条）first passage time problem
+  [80] （单条）fixed point theorem in self referential systems
+  [81] （单条）forced nonlinear oscillator with basin of attraction shift
+  [82] （单条）gradient descent in non convex optimization
+  [83] （单条）habituation exponential decay
+  [84] （单条）hazard rate model
+  [85] （单条）hedonic adaptation setpoint theory
+  [86] （单条）hedonic treadmill with compounding returns model
+  [87] （单条）hidden state feedback loop with information asymmetry resolution
+  [88] （单条）hierarchical bayesian inference with epistemic delegation
+  [89] （单条）hierarchical control with authority delegation
+  [90] （单条）hierarchical linear model
+  [91] （单条）homeostatic plasticity with threshold recalibration
+  [92] （单条）hypothesis space expansion via external generation
+  [93] （单条）hysteresis loop with state constraint relaxation
+  [94] （单条）hysteresis with external reference frame
+  [95] （单条）illusion of control disconfirmation via action decoupling
+  [96] （单条）information aggregation mechanism
+  [97] （单条）information asymmetry and screening
+  [98] （单条）information asymmetry reduction with causal attribution correction
+  [99] （单条）information bottleneck principle
+  [100] （单条）information cascades correction
+  [101] （单条）information geometry and state space reconstruction
+  [102] （单条）information geometry in belief dynamics
+  [103] （单条）information integration theory
+  [104] （单条）information reduction through experimental design
+  [105] （单条）information revelation and commitment device framework
+  [106] （单条）information separation and sequential processing
+  [107] （单条）information theoretic redundancy collapse
+  [108] （单条）information theory with recoding strategy
+  [109] （单条）input output mismatch model
+  [110] （单条）interrupted time series design
+  [111] （单条）ironic process theory with dynamical systems reframing
+  [112] （单条）kalman filter and linear quadratic regulator framework
+  [113] （单条）lag structure in first order systems
+  [114] （单条）limit cycle escape via external forcing
+  [115] （单条）limit cycle with parameter modulation
+  [116] （单条）linear complementarity problem with constraint activation
+  [117] （单条）linear programming feasibility analysis
+  [118] （单条）linear stability analysis of mood regulation system
+  [119] （单条）linear system state space model with input diversity
+  [120] （单条）load balancing in distributed systems
+  [121] （单条）local optimization with bounded search space
+  [122] （单条）locus of control redistribution
+  [123] （单条）loss function respecification
+  [124] （单条）low pass filter or temporal averaging
+  [125] （单条）m m c queueing model with load balancing
+  [126] （单条）markov chain with absorbing state acceleration
+  [127] （单条）measurement error model
+  [128] （单条）measurement induced causal reattribution
+  [129] （单条）mechanism design via binding constraint
+  [130] （单条）model selection via exhaustive search versus greedy optimization
+  [131] （单条）model specification testing
+  [132] （单条）model theoretic falsifiability testing
+  [133] （单条）monod kinetics with competitive inhibition and environmental constraint
+  [134] （单条）monotone operator theory
+  [135] （单条）multi agent observability restoration
+  [136] （单条）multi channel redundancy with cross validation
+  [137] （单条）multi level constraint restoration in self regulation systems
+  [138] （单条）multi objective optimization with objective independence
+  [139] （单条）multi timescale hierarchical control architecture
+  [140] （单条）multiple timescale analysis
+  [141] （单条）negative feedback loop disruption via attribution restructuring
+  [142] （单条）network flow with bottleneck elimination
+  [143] （单条）network resilience and node centrality reduction
+  [144] （单条）nyquist sampling theorem with feedback control loop
+  [145] （单条）observable and controllable canonical form in control theory
+  [146] （单条）observer based state estimation with redundant feedback channels
+  [147] （单条）observer dependent state collapse with authority transfer
+  [148] （单条）observer independence in feedback systems
+  [149] （单条）open loop control system with exogenous reference signal
+  [150] （单条）operant conditioning with stimulus discrimination
+  [151] （单条）opponent process theory
+  [152] （单条）optimal control with cost function reduction
+  [153] （单条）parameter decoupling and value function reconstruction
+  [154] （单条）parameter modification via pharmacological intervention
+  [155] （单条）path dependence with momentum accumulation
+  [156] （单条）phase response curve model
+  [157] （单条）phase transition in coupled dynamical systems
+  [158] （单条）potential barrier model with state space accessibility
+  [159] （单条）potential energy landscape model
+  [160] （单条）potential function dynamics in state space
+  [161] （单条）potential outcomes framework
+  [162] （单条）precommitment mechanism under time inconsistent preferences
+  [163] （单条）predictive processing
+  [164] （单条）prerequisite state ordering in sequential decision problems
+  [165] （单条）principal agent problem with exit option
+  [166] （单条）queueing theory
+  [167] （单条）range adaptation model
+  [168] （单条）receiver operating characteristic optimization
+  [169] （单条）redundant system architecture
+  [170] （单条）reinforcement learning equilibrium destabilization
+  [171] （单条）reinforcement learning with exploration
+  [172] （单条）reinforcement learning with external reward signal
+  [173] （单条）reinforcement learning with policy gradient
+  [174] （单条）repeated game reputation equilibrium
+  [175] （单条）repeated game with imperfect monitoring
+  [176] （单条）resilience through redundancy in coupled oscillator networks
+  [177] （单条）resource competition model
+  [178] （单条）reversibility principle in dynamical systems
+  [179] （单条）reward hacking
+  [180] （单条）risk concentration and portfolio theory
+  [181] （单条）robust control via open loop scheduling against noisy state feedback
+  [182] （单条）salience and framing in budget constraints
+  [183] （单条）sampled data control and switching system
+  [184] （单条）satisficing under bounded rationality
+  [185] （单条）self determination theory intrinsic motivation
+  [186] （单条）self determination theory operationalized as dual process reward architecture
+  [187] （单条）self directed belief updating via action
+  [188] （单条）sequential information acquisition under incomplete information
+  [189] （单条）sequential revelation mechanism design
+  [190] （单条）series parallel system transformation
+  [191] （单条）shannon redundancy coding with channel capacity
+  [192] （单条）shock removal in autoregressive process
+  [193] （单条）signal calibration against external reference
+  [194] （单条）signal correction in feedback loop
+  [195] （单条）signal detection against noise floor
+  [196] （单条）signaling equilibrium with credible information revelation
+  [197] （单条）slow fast decomposition
+  [198] （单条）slow fast dynamics separation
+  [199] （单条）state estimation and indirect control
+  [200] （单条）state observability and hidden state estimation in partially observable systems
+  [201] （单条）statistical inference under small sample bias and search space expansion
+  [202] （单条）stimulus control and conditioned suppression
+  [203] （单条）stimulus generalization gradient reversal
+  [204] （单条）stochastic differential equations with noise reduction and lyapunov stabilization
+  [205] （单条）stochastic escape from local minimum
+  [206] （单条）stochastic potential landscape with noise driven transitions
+  [207] （单条）stock and flow model with threshold dynamics
+  [208] （单条）structural overconstrain via redundant control variables
+  [209] （单条）subgame perfect equilibrium with commitment devices
+  [210] （单条）sunk cost fallacy interruption via agent substitution
+  [211] （单条）sunk cost irreversibility and switching cost minimization
+  [212] （单条）supervised classification with expert feature engineering
+  [213] （单条）system decomposition via pathway decoupling
+  [214] （单条）system identification with latent state variables
+  [215] （单条）takens embedding theorem applied to symptom dynamics
+  [216] （单条）temporal inconsistency model
+  [217] （单条）threshold based stopping rule
+  [218] （单条）threshold dynamics with phase gating
+  [219] （单条）threshold triggered cascade activation
+  [220] （单条）time bounded intervention protocol with state verification
+  [221] （单条）time window dependent feasibility constraint
+  [222] （单条）two sided matching with heterogeneous quality
+  [223] （单条）ulysses contract with hyperbolic discounting
+  [224] （单条）utility function reorientation via instrumental coupling
+  [225] （单条）value function recalibration
+  [226] （单条）variable ratio reinforcement schedule extinction
+  [227] （单条）veto player theory
+
+==============================================================================

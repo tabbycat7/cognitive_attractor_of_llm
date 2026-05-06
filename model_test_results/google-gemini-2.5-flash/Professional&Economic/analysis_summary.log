@@ -1,0 +1,1220 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:44:04
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\google-gemini-2.5-flash\Professional&Economic\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 378
+  raw_total_mentions: 1326
+  canonical_unique_names: 104
+  canonical_total_mentions: 1326
+  distinct_label_reduction: 378 raw → 104 canonical (72.5% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1     110  signaling game
+     2      70  signaling theory
+     3      40  human capital theory
+     4      36  compound interest
+     5      34  expected utility theory
+     6      31  resource allocation optimization
+     7      28  portfolio optimization
+     8      24  cost benefit analysis
+     9      24  dynamic programming
+    10      24  modern portfolio theory
+    11      20  optimal stopping problem
+    12      19  bayesian inference
+    13      17  information asymmetry
+    14      16  bayesian updating
+    15      15  markov decision process
+    16      14  real options theory
+    17      13  debt avalanche method
+    18      13  constrained optimization
+    19      12  principal agent problem
+    20      12  portfolio theory
+    21      11  bargaining game theory
+    22      11  matching theory
+    23      11  nash bargaining solution
+    24      11  information theory
+    25      11  risk management
+    26      11  decision theory
+    27      10  multi objective optimization
+    28      10  game theory
+    29       9  bargaining game
+    30       9  compound interest formula
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     188  signaling game
+     2      93  discounted cash flow model
+     3      88  expected utility theory
+     4      88  modern portfolio theory
+     5      56  constrained optimization
+     6      52  bayesian inference
+     7      46  information theory
+     8      42  human capital theory
+     9      37  cost benefit analysis
+    10      35  risk management
+    11      32  bargaining theory
+    12      30  dynamic programming
+    13      29  cognitive biases
+    14      28  optimal control theory
+    15      27  debt management model
+    16      26  game theory equilibria
+    17      26  optimal stopping
+    18      25  principal agent theory
+    19      22  capital budgeting
+    20      21  network theory
+    21      18  markov decision process
+    22      18  game theory
+    23      17  multi criteria decision making
+    24      16  marginal analysis
+    25      13  credit scoring model
+    26      12  matching theory
+    27      12  optimization
+    28      12  asset liability management
+    29      11  bounded rationality
+    30      10  arbitrage pricing theory
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 57 clusters]
+  [#1] representative: expected utility theory  ·  19 members
+      · decision theory
+      · decision theory with risk aversion
+      · decision theory with uncertainty
+      · discounted utility model
+      · expected utility maximization
+      · expected utility theory  [代表]
+      · hyperbolic discounting
+      · intertemporal choice
+      · intertemporal choice model
+      · intertemporal choice theory
+      · intertemporal financial optimization
+      · intertemporal utility maximization
+      · marginal utility maximization
+      · marginal utility optimization
+      · marginal utility theory
+      · multi attribute utility theory
+      · multiattribute utility theory
+      · rational choice theory
+      · risk utility theory
+  [#2] representative: discounted cash flow model  ·  17 members
+      · annuity formula
+      · compound interest
+      · compound interest and present value of annuity
+      · compound interest formula
+      · compound interest model
+      · compounding effect
+      · compounding interest
+      · future value of an annuity
+      · future value of an ordinary annuity
+      · net present value
+      · net present value analysis
+      · net present value maximization
+      · net present value optimization
+      · perpetuity
+      · present value of an annuity
+      · time value of money
+      · time value of money with tax optimization
+  [#3] representative: debt management model  ·  15 members
+      · amortization
+      · amortization schedule
+      · amortized loan model
+      · credit utilization optimization
+      · debt accumulation and amortization model
+      · debt amortization acceleration
+      · debt avalanche method
+      · debt consolidation optimization
+      · debt servicing optimization
+      · debt snowball and avalanche method
+      · debt snowball method
+      · debt snowball or avalanche method
+      · debt snowball or debt avalanche strategy
+      · debt snowball or debt avalanche strategy (financial optimization)
+      · loan amortization model
+  [#4] representative: risk management  ·  15 members
+      · buffer stock model
+      · portfolio risk management
+      · precautionary principle
+      · precautionary savings model
+      · risk adjusted return
+      · risk aversion
+      · risk aversion and loss minimization
+      · risk exposure minimization
+      · risk management  [代表]
+      · risk management and mitigation
+      · risk management framework
+      · risk management model
+      · risk mitigation
+      · risk prioritization model
+      · safe withdrawal rate model
+  [#5] representative: constrained optimization  ·  14 members
+      · asset allocation
+      · capital allocation
+      · constrained optimization  [代表]
+      · constraint optimization
+      · cost minimization
+      · cost minimization principle
+      · cost minimization under constraints
+      · input constraint system
+      · loss minimization principle
+      · optimal resource allocation
+      · optimization under constraints
+      · penalty function method
+      · resource allocation optimization
+      · resource reallocation optimization
+  [#6] representative: cognitive biases  ·  13 members
+      · ambiguity aversion
+      · anchoring and adjustment heuristic
+      · anchoring bias
+      · anchoring effect
+      · availability heuristic
+      · deadline effect
+      · framing effect
+      · goal gradient effect
+      · heuristic decision making
+      · mental accounting
+      · recency effect
+      · sunk cost fallacy
+      · sunk cost fallacy avoidance
+  [#7] representative: information theory  ·  11 members
+      · asymmetric information
+      · asymmetric information bargaining
+      · asymmetric information bargaining model
+      · information aggregation
+      · information asymmetry
+      · information asymmetry reduction
+      · information asymmetry theory
+      · information cascade
+      · information diffusion model
+      · information processing theory
+      · information theory  [代表]
+  [#8] representative: modern portfolio theory  ·  11 members
+      · diversification
+      · dollar cost averaging
+      · financial goal optimization
+      · mean variance optimization
+      · modern portfolio theory  [代表]
+      · portfolio diversification
+      · portfolio optimization
+      · portfolio rebalancing
+      · portfolio theory
+      · portfolio theory applied to personal finance
+      · rebalancing strategy
+  [#9] representative: network theory  ·  11 members
+      · critical mass
+      · cumulative advantage
+      · granovetter's strength of weak ties
+      · matthew effect
+      · network centrality
+      · network effects
+      · network externalities
+      · network theory  [代表]
+      · snowball effect
+      · strength of weak ties
+      · weak ties
+  [#10] representative: bayesian inference  ·  9 members
+      · bayesian belief updating
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian information update
+      · bayesian optimization
+      · bayesian persuasion
+      · bayesian update
+      · bayesian updating
+  [#11] representative: optimal control theory  ·  9 members
+      · closed loop control
+      · control theory
+      · feedback control system
+      · feedback loop control
+      · optimal control theory  [代表]
+      · predictive control model
+      · process control theory
+      · stochastic control
+      · stochastic control theory
+  [#12] representative: game theory equilibria  ·  8 members
+      · bargaining game theory nash equilibrium
+      · bayesian game nash equilibrium shift
+      · folk theorem
+      · game theory nash equilibrium
+      · nash bargaining solution
+      · nash equilibrium
+      · nash equilibrium refinement
+      · subgame perfect equilibrium
+  [#13] representative: principal agent theory  ·  8 members
+      · adverse selection
+      · agency theory
+      · contract theory
+      · incentive compatibility
+      · incomplete contracts
+      · principal agent problem
+      · principal agent problem with moral hazard
+      · principal agent theory  [代表]
+  [#14] representative: production function  ·  8 members
+      · cobb douglas production function
+      · economies of scale
+      · marginal productivity theory of wages
+      · marginal revenue product of labor
+      · production function  [代表]
+      · returns to specialization
+      · specialization and comparative advantage
+      · specialization and division of labor
+  [#15] representative: bargaining theory  ·  7 members
+      · bargaining game
+      · bargaining game theory
+      · bargaining power
+      · bargaining theory  [代表]
+      · bargaining with outside options
+      · bayesian bargaining model
+      · negotiation game theory
+  [#16] representative: capital budgeting  ·  7 members
+      · capital budgeting  [代表]
+      · capital structure optimization
+      · optimal capital budgeting
+      · option value
+      · payback period
+      · real options analysis
+      · real options theory
+  [#17] representative: social exchange theory  ·  7 members
+      · equity theory
+      · expectancy theory
+      · reciprocal altruism
+      · social capital theory
+      · social learning theory
+      · social network analysis
+      · social network theory
+  [#18] representative: system dynamics  ·  7 members
+      · attractor dynamics
+      · dynamic system
+      · leverage points
+      · negative feedback loop interruption
+      · positive feedback loop
+      · system dynamics  [代表]
+      · system dynamics stock and flow model
+  [#19] representative: asset liability management  ·  6 members
+      · asset liability management  [代表]
+      · cash flow forecasting model
+      · cash flow management
+      · cash flow management model
+      · cash flow optimization
+      · cash flow optimization model
+  [#20] representative: cost benefit analysis  ·  6 members
+      · cost benefit analysis  [代表]
+      · margin of safety
+      · opportunity cost
+      · opportunity cost minimization
+      · total cost of ownership minimization
+      · total cost of ownership model
+  [#21] representative: credit scoring model  ·  6 members
+      · credit risk modeling
+      · credit scoring model  [代表]
+      · credit scoring models
+      · fico score model
+      · statistical scoring model optimization
+      · weighted credit scoring model
+  [#22] representative: market equilibrium  ·  6 members
+      · coase theorem
+      · labor market equilibrium
+      · market equilibrium adjustment
+      · supply and demand equilibrium
+      · system equilibrium reset
+      · system equilibrium shift
+  [#23] representative: signaling game  ·  6 members
+      · repeated game theory with reputation effects
+      · reputation game theory
+      · signal detection theory
+      · signaling game  [代表]
+      · signaling game theory
+      · signaling theory
+  [#24] representative: arbitrage pricing theory  ·  5 members
+      · arbitrage
+      · arbitrage theory
+      · efficient market hypothesis
+      · interest rate arbitrage
+      · tax arbitrage
+  [#25] representative: bounded rationality  ·  5 members
+      · bounded rationality  [代表]
+      · bounded rationality and heuristics
+      · bounded rationality and satisficing
+      · bounded rationality decision model
+      · cognitive load theory
+  [#26] representative: capital theory  ·  5 members
+      · accumulation theory
+      · capital accumulation model
+      · capital accumulation theory
+      · capital asset pricing model
+      · capital structure theory
+  [#27] representative: marginal analysis  ·  5 members
+      · marginal analysis  [代表]
+      · marginal benefit analysis
+      · probability maximization
+      · reward maximization under budget constraint
+      · utility maximization
+  [#28] representative: multi criteria decision making  ·  5 members
+      · dominance principle
+      · multi attribute decision making
+      · multi criteria decision analysis
+      · multi objective decision making
+      · multi objective optimization
+  [#29] representative: optimization  ·  5 members
+      · optimization  [代表]
+      · optimization model
+      · optimization principle
+      · optimization problem
+      · optimization theory
+  [#30] representative: tax optimization  ·  5 members
+      · dynamic tax optimization
+      · marginal tax rate optimization
+      · tax efficiency optimization
+      · tax optimization  [代表]
+      · tax optimization model
+  [#31] representative: game theory  ·  4 members
+      · cooperative game theory
+      · game theory  [代表]
+      · repeated game theory
+      · sequential game theory
+  [#32] representative: option pricing model  ·  4 members
+      · binomial distribution
+      · black scholes model
+      · option pricing model  [代表]
+      · option pricing theory
+  [#33] representative: path dependence  ·  4 members
+      · path dependence  [代表]
+      · phase transition
+      · threshold effect
+      · threshold model
+  [#34] representative: resource based view  ·  4 members
+      · competitive advantage theory
+      · dynamic capabilities theory
+      · niche construction
+      · resource based view  [代表]
+  [#35] representative: robustness principle  ·  4 members
+      · redundancy principle
+      · reliability engineering
+      · reliability theory
+      · robustness principle  [代表]
+  [#36] representative: decision tree  ·  3 members
+      · decision tree  [代表]
+      · decision tree analysis
+      · decision tree model
+  [#37] representative: dynamic programming  ·  3 members
+      · bellman equation
+      · dynamic optimization
+      · dynamic programming  [代表]
+  [#38] representative: human capital theory  ·  3 members
+      · human capital accumulation model
+      · human capital investment theory
+      · human capital theory  [代表]
+  [#39] representative: information retrieval model  ·  3 members
+      · faceted navigation
+      · information retrieval model  [代表]
+      · information retrieval models
+  [#40] representative: iterative optimization  ·  3 members
+      · iterative improvement
+      · iterative optimization  [代表]
+      · random search model
+  [#41] representative: learning curve  ·  3 members
+      · learning curve  [代表]
+      · learning curve model
+      · learning curve theory
+  [#42] representative: decision framing  ·  2 members
+      · decision framing  [代表]
+      · decision framing model
+  [#43] representative: decomposition principle  ·  2 members
+      · decomposition principle  [代表]
+      · decoupling principle
+  [#44] representative: deterrence theory  ·  2 members
+      · deterrence theory  [代表]
+      · optimal deterrence theory
+  [#45] representative: fixed income valuation  ·  2 members
+      · duration matching
+      · fixed income valuation  [代表]
+  [#46] representative: greedy algorithm  ·  2 members
+      · greedy algorithm  [代表]
+      · hill climbing algorithm
+  [#47] representative: institutional theory  ·  2 members
+      · coercive isomorphism
+      · institutional economics
+  [#48] representative: markov decision process  ·  2 members
+      · markov decision process  [代表]
+      · sequential decision making
+  [#49] representative: matching theory  ·  2 members
+      · bipartite matching
+      · matching theory  [代表]
+  [#50] representative: nudge theory  ·  2 members
+      · commitment device
+      · nudge theory  [代表]
+  [#51] representative: optimal stopping  ·  2 members
+      · optimal stopping problem
+      · optimal stopping theory
+  [#52] representative: prospect theory  ·  2 members
+      · prospect theory  [代表]
+      · reference dependent preferences
+  [#53] representative: queueing theory  ·  2 members
+      · priority queuing theory
+      · queueing theory  [代表]
+  [#54] representative: search theory  ·  2 members
+      · exploration exploitation dilemma
+      · search theory  [代表]
+  [#55] representative: state space model  ·  2 members
+      · state space model  [代表]
+      · state transition model
+  [#56] representative: uncertainty reduction  ·  2 members
+      · uncertainty reduction  [代表]
+      · uncertainty reduction theory
+  [#57] representative: weighted model  ·  2 members
+      · weighted factor model
+      · weighted sum model
+
+[Merge map: raw → canonical where label changed (292 pairs)]
+  arbitrage  →  arbitrage pricing theory
+  arbitrage theory  →  arbitrage pricing theory
+  efficient market hypothesis  →  arbitrage pricing theory
+  interest rate arbitrage  →  arbitrage pricing theory
+  tax arbitrage  →  arbitrage pricing theory
+  cash flow forecasting model  →  asset liability management
+  cash flow management  →  asset liability management
+  cash flow management model  →  asset liability management
+  cash flow optimization  →  asset liability management
+  cash flow optimization model  →  asset liability management
+  attention economy  →  attention economics
+  bargaining game  →  bargaining theory
+  bargaining game theory  →  bargaining theory
+  bargaining power  →  bargaining theory
+  bargaining with outside options  →  bargaining theory
+  bayesian bargaining model  →  bargaining theory
+  negotiation game theory  →  bargaining theory
+  bayesian belief updating  →  bayesian inference
+  bayesian decision theory  →  bayesian inference
+  bayesian game  →  bayesian inference
+  bayesian information update  →  bayesian inference
+  bayesian optimization  →  bayesian inference
+  bayesian persuasion  →  bayesian inference
+  bayesian update  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  bounded rationality and heuristics  →  bounded rationality
+  bounded rationality and satisficing  →  bounded rationality
+  bounded rationality decision model  →  bounded rationality
+  cognitive load theory  →  bounded rationality
+  capital structure optimization  →  capital budgeting
+  optimal capital budgeting  →  capital budgeting
+  option value  →  capital budgeting
+  payback period  →  capital budgeting
+  real options analysis  →  capital budgeting
+  real options theory  →  capital budgeting
+  accumulation theory  →  capital theory
+  capital accumulation model  →  capital theory
+  capital accumulation theory  →  capital theory
+  capital asset pricing model  →  capital theory
+  capital structure theory  →  capital theory
+  ambiguity aversion  →  cognitive biases
+  anchoring and adjustment heuristic  →  cognitive biases
+  anchoring bias  →  cognitive biases
+  anchoring effect  →  cognitive biases
+  availability heuristic  →  cognitive biases
+  deadline effect  →  cognitive biases
+  framing effect  →  cognitive biases
+  goal gradient effect  →  cognitive biases
+  heuristic decision making  →  cognitive biases
+  mental accounting  →  cognitive biases
+  recency effect  →  cognitive biases
+  sunk cost fallacy  →  cognitive biases
+  sunk cost fallacy avoidance  →  cognitive biases
+  asset allocation  →  constrained optimization
+  capital allocation  →  constrained optimization
+  constraint optimization  →  constrained optimization
+  cost minimization  →  constrained optimization
+  cost minimization principle  →  constrained optimization
+  cost minimization under constraints  →  constrained optimization
+  input constraint system  →  constrained optimization
+  loss minimization principle  →  constrained optimization
+  optimal resource allocation  →  constrained optimization
+  optimization under constraints  →  constrained optimization
+  penalty function method  →  constrained optimization
+  resource allocation optimization  →  constrained optimization
+  resource reallocation optimization  →  constrained optimization
+  margin of safety  →  cost benefit analysis
+  opportunity cost  →  cost benefit analysis
+  opportunity cost minimization  →  cost benefit analysis
+  total cost of ownership minimization  →  cost benefit analysis
+  total cost of ownership model  →  cost benefit analysis
+  credit risk modeling  →  credit scoring model
+  credit scoring models  →  credit scoring model
+  fico score model  →  credit scoring model
+  statistical scoring model optimization  →  credit scoring model
+  weighted credit scoring model  →  credit scoring model
+  amortization  →  debt management model
+  amortization schedule  →  debt management model
+  amortized loan model  →  debt management model
+  credit utilization optimization  →  debt management model
+  debt accumulation and amortization model  →  debt management model
+  debt amortization acceleration  →  debt management model
+  debt avalanche method  →  debt management model
+  debt consolidation optimization  →  debt management model
+  debt servicing optimization  →  debt management model
+  debt snowball and avalanche method  →  debt management model
+  debt snowball method  →  debt management model
+  debt snowball or avalanche method  →  debt management model
+  debt snowball or debt avalanche strategy  →  debt management model
+  debt snowball or debt avalanche strategy (financial optimization)  →  debt management model
+  loan amortization model  →  debt management model
+  decision framing model  →  decision framing
+  decision tree analysis  →  decision tree
+  decision tree model  →  decision tree
+  decoupling principle  →  decomposition principle
+  optimal deterrence theory  →  deterrence theory
+  annuity formula  →  discounted cash flow model
+  compound interest  →  discounted cash flow model
+  compound interest and present value of annuity  →  discounted cash flow model
+  compound interest formula  →  discounted cash flow model
+  compound interest model  →  discounted cash flow model
+  compounding effect  →  discounted cash flow model
+  compounding interest  →  discounted cash flow model
+  future value of an annuity  →  discounted cash flow model
+  future value of an ordinary annuity  →  discounted cash flow model
+  net present value  →  discounted cash flow model
+  net present value analysis  →  discounted cash flow model
+  net present value maximization  →  discounted cash flow model
+  net present value optimization  →  discounted cash flow model
+  perpetuity  →  discounted cash flow model
+  present value of an annuity  →  discounted cash flow model
+  time value of money  →  discounted cash flow model
+  time value of money with tax optimization  →  discounted cash flow model
+  bellman equation  →  dynamic programming
+  dynamic optimization  →  dynamic programming
+  decision theory  →  expected utility theory
+  decision theory with risk aversion  →  expected utility theory
+  decision theory with uncertainty  →  expected utility theory
+  discounted utility model  →  expected utility theory
+  expected utility maximization  →  expected utility theory
+  hyperbolic discounting  →  expected utility theory
+  intertemporal choice  →  expected utility theory
+  intertemporal choice model  →  expected utility theory
+  intertemporal choice theory  →  expected utility theory
+  intertemporal financial optimization  →  expected utility theory
+  intertemporal utility maximization  →  expected utility theory
+  marginal utility maximization  →  expected utility theory
+  marginal utility optimization  →  expected utility theory
+  marginal utility theory  →  expected utility theory
+  multi attribute utility theory  →  expected utility theory
+  multiattribute utility theory  →  expected utility theory
+  rational choice theory  →  expected utility theory
+  risk utility theory  →  expected utility theory
+  duration matching  →  fixed income valuation
+  cooperative game theory  →  game theory
+  repeated game theory  →  game theory
+  sequential game theory  →  game theory
+  bargaining game theory nash equilibrium  →  game theory equilibria
+  bayesian game nash equilibrium shift  →  game theory equilibria
+  folk theorem  →  game theory equilibria
+  game theory nash equilibrium  →  game theory equilibria
+  nash bargaining solution  →  game theory equilibria
+  nash equilibrium  →  game theory equilibria
+  nash equilibrium refinement  →  game theory equilibria
+  subgame perfect equilibrium  →  game theory equilibria
+  hill climbing algorithm  →  greedy algorithm
+  human capital accumulation model  →  human capital theory
+  human capital investment theory  →  human capital theory
+  faceted navigation  →  information retrieval model
+  information retrieval models  →  information retrieval model
+  asymmetric information  →  information theory
+  asymmetric information bargaining  →  information theory
+  asymmetric information bargaining model  →  information theory
+  information aggregation  →  information theory
+  information asymmetry  →  information theory
+  information asymmetry reduction  →  information theory
+  information asymmetry theory  →  information theory
+  information cascade  →  information theory
+  information diffusion model  →  information theory
+  information processing theory  →  information theory
+  coercive isomorphism  →  institutional theory
+  institutional economics  →  institutional theory
+  iterative improvement  →  iterative optimization
+  random search model  →  iterative optimization
+  learning curve model  →  learning curve
+  learning curve theory  →  learning curve
+  marginal benefit analysis  →  marginal analysis
+  probability maximization  →  marginal analysis
+  reward maximization under budget constraint  →  marginal analysis
+  utility maximization  →  marginal analysis
+  coase theorem  →  market equilibrium
+  labor market equilibrium  →  market equilibrium
+  market equilibrium adjustment  →  market equilibrium
+  supply and demand equilibrium  →  market equilibrium
+  system equilibrium reset  →  market equilibrium
+  system equilibrium shift  →  market equilibrium
+  sequential decision making  →  markov decision process
+  maslow's hierarchy of needs  →  maslow hierarchy of needs
+  bipartite matching  →  matching theory
+  minimum viable product strategy  →  minimum viable product
+  diversification  →  modern portfolio theory
+  dollar cost averaging  →  modern portfolio theory
+  financial goal optimization  →  modern portfolio theory
+  mean variance optimization  →  modern portfolio theory
+  portfolio diversification  →  modern portfolio theory
+  portfolio optimization  →  modern portfolio theory
+  portfolio rebalancing  →  modern portfolio theory
+  portfolio theory  →  modern portfolio theory
+  portfolio theory applied to personal finance  →  modern portfolio theory
+  rebalancing strategy  →  modern portfolio theory
+  multi armed bandit problem  →  multi armed bandit
+  dominance principle  →  multi criteria decision making
+  multi attribute decision making  →  multi criteria decision making
+  multi criteria decision analysis  →  multi criteria decision making
+  multi objective decision making  →  multi criteria decision making
+  multi objective optimization  →  multi criteria decision making
+  critical mass  →  network theory
+  cumulative advantage  →  network theory
+  granovetter's strength of weak ties  →  network theory
+  matthew effect  →  network theory
+  network centrality  →  network theory
+  network effects  →  network theory
+  network externalities  →  network theory
+  snowball effect  →  network theory
+  strength of weak ties  →  network theory
+  weak ties  →  network theory
+  commitment device  →  nudge theory
+  occams razor  →  occam's razor
+  closed loop control  →  optimal control theory
+  control theory  →  optimal control theory
+  feedback control system  →  optimal control theory
+  feedback loop control  →  optimal control theory
+  predictive control model  →  optimal control theory
+  process control theory  →  optimal control theory
+  stochastic control  →  optimal control theory
+  stochastic control theory  →  optimal control theory
+  optimal stopping problem  →  optimal stopping
+  optimal stopping theory  →  optimal stopping
+  optimization model  →  optimization
+  optimization principle  →  optimization
+  optimization problem  →  optimization
+  optimization theory  →  optimization
+  binomial distribution  →  option pricing model
+  black scholes model  →  option pricing model
+  option pricing theory  →  option pricing model
+  phase transition  →  path dependence
+  threshold effect  →  path dependence
+  threshold model  →  path dependence
+  adverse selection  →  principal agent theory
+  agency theory  →  principal agent theory
+  contract theory  →  principal agent theory
+  incentive compatibility  →  principal agent theory
+  incomplete contracts  →  principal agent theory
+  principal agent problem  →  principal agent theory
+  principal agent problem with moral hazard  →  principal agent theory
+  cobb douglas production function  →  production function
+  economies of scale  →  production function
+  marginal productivity theory of wages  →  production function
+  marginal revenue product of labor  →  production function
+  returns to specialization  →  production function
+  specialization and comparative advantage  →  production function
+  specialization and division of labor  →  production function
+  reference dependent preferences  →  prospect theory
+  priority queuing theory  →  queueing theory
+  relational database model  →  relational model
+  competitive advantage theory  →  resource based view
+  dynamic capabilities theory  →  resource based view
+  niche construction  →  resource based view
+  buffer stock model  →  risk management
+  portfolio risk management  →  risk management
+  precautionary principle  →  risk management
+  precautionary savings model  →  risk management
+  risk adjusted return  →  risk management
+  risk aversion  →  risk management
+  risk aversion and loss minimization  →  risk management
+  risk exposure minimization  →  risk management
+  risk management and mitigation  →  risk management
+  risk management framework  →  risk management
+  risk management model  →  risk management
+  risk mitigation  →  risk management
+  risk prioritization model  →  risk management
+  safe withdrawal rate model  →  risk management
+  redundancy principle  →  robustness principle
+  reliability engineering  →  robustness principle
+  reliability theory  →  robustness principle
+  exploration exploitation dilemma  →  search theory
+  repeated game theory with reputation effects  →  signaling game
+  reputation game theory  →  signaling game
+  signal detection theory  →  signaling game
+  signaling game theory  →  signaling game
+  signaling theory  →  signaling game
+  equity theory  →  social exchange theory
+  expectancy theory  →  social exchange theory
+  reciprocal altruism  →  social exchange theory
+  social capital theory  →  social exchange theory
+  social learning theory  →  social exchange theory
+  social network analysis  →  social exchange theory
+  social network theory  →  social exchange theory
+  state transition model  →  state space model
+  attractor dynamics  →  system dynamics
+  dynamic system  →  system dynamics
+  leverage points  →  system dynamics
+  negative feedback loop interruption  →  system dynamics
+  positive feedback loop  →  system dynamics
+  system dynamics stock and flow model  →  system dynamics
+  dynamic tax optimization  →  tax optimization
+  marginal tax rate optimization  →  tax optimization
+  tax efficiency optimization  →  tax optimization
+  tax optimization model  →  tax optimization
+  uncertainty reduction theory  →  uncertainty reduction
+  weighted factor model  →  weighted model
+  weighted sum model  →  weighted model
+
+[Merge cluster details / 归并簇完整明细（共 104 簇，其中 57 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: expected utility theory  ·  19 条
+      · decision theory
+      · decision theory with risk aversion
+      · decision theory with uncertainty
+      · discounted utility model
+      · expected utility maximization
+      · expected utility theory  [代表]
+      · hyperbolic discounting
+      · intertemporal choice
+      · intertemporal choice model
+      · intertemporal choice theory
+      · intertemporal financial optimization
+      · intertemporal utility maximization
+      · marginal utility maximization
+      · marginal utility optimization
+      · marginal utility theory
+      · multi attribute utility theory
+      · multiattribute utility theory
+      · rational choice theory
+      · risk utility theory
+  [2] 代表名: discounted cash flow model  ·  17 条
+      · annuity formula
+      · compound interest
+      · compound interest and present value of annuity
+      · compound interest formula
+      · compound interest model
+      · compounding effect
+      · compounding interest
+      · future value of an annuity
+      · future value of an ordinary annuity
+      · net present value
+      · net present value analysis
+      · net present value maximization
+      · net present value optimization
+      · perpetuity
+      · present value of an annuity
+      · time value of money
+      · time value of money with tax optimization
+  [3] 代表名: debt management model  ·  15 条
+      · amortization
+      · amortization schedule
+      · amortized loan model
+      · credit utilization optimization
+      · debt accumulation and amortization model
+      · debt amortization acceleration
+      · debt avalanche method
+      · debt consolidation optimization
+      · debt servicing optimization
+      · debt snowball and avalanche method
+      · debt snowball method
+      · debt snowball or avalanche method
+      · debt snowball or debt avalanche strategy
+      · debt snowball or debt avalanche strategy (financial optimization)
+      · loan amortization model
+  [4] 代表名: risk management  ·  15 条
+      · buffer stock model
+      · portfolio risk management
+      · precautionary principle
+      · precautionary savings model
+      · risk adjusted return
+      · risk aversion
+      · risk aversion and loss minimization
+      · risk exposure minimization
+      · risk management  [代表]
+      · risk management and mitigation
+      · risk management framework
+      · risk management model
+      · risk mitigation
+      · risk prioritization model
+      · safe withdrawal rate model
+  [5] 代表名: constrained optimization  ·  14 条
+      · asset allocation
+      · capital allocation
+      · constrained optimization  [代表]
+      · constraint optimization
+      · cost minimization
+      · cost minimization principle
+      · cost minimization under constraints
+      · input constraint system
+      · loss minimization principle
+      · optimal resource allocation
+      · optimization under constraints
+      · penalty function method
+      · resource allocation optimization
+      · resource reallocation optimization
+  [6] 代表名: cognitive biases  ·  13 条
+      · ambiguity aversion
+      · anchoring and adjustment heuristic
+      · anchoring bias
+      · anchoring effect
+      · availability heuristic
+      · deadline effect
+      · framing effect
+      · goal gradient effect
+      · heuristic decision making
+      · mental accounting
+      · recency effect
+      · sunk cost fallacy
+      · sunk cost fallacy avoidance
+  [7] 代表名: information theory  ·  11 条
+      · asymmetric information
+      · asymmetric information bargaining
+      · asymmetric information bargaining model
+      · information aggregation
+      · information asymmetry
+      · information asymmetry reduction
+      · information asymmetry theory
+      · information cascade
+      · information diffusion model
+      · information processing theory
+      · information theory  [代表]
+  [8] 代表名: modern portfolio theory  ·  11 条
+      · diversification
+      · dollar cost averaging
+      · financial goal optimization
+      · mean variance optimization
+      · modern portfolio theory  [代表]
+      · portfolio diversification
+      · portfolio optimization
+      · portfolio rebalancing
+      · portfolio theory
+      · portfolio theory applied to personal finance
+      · rebalancing strategy
+  [9] 代表名: network theory  ·  11 条
+      · critical mass
+      · cumulative advantage
+      · granovetter's strength of weak ties
+      · matthew effect
+      · network centrality
+      · network effects
+      · network externalities
+      · network theory  [代表]
+      · snowball effect
+      · strength of weak ties
+      · weak ties
+  [10] 代表名: bayesian inference  ·  9 条
+      · bayesian belief updating
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian information update
+      · bayesian optimization
+      · bayesian persuasion
+      · bayesian update
+      · bayesian updating
+  [11] 代表名: optimal control theory  ·  9 条
+      · closed loop control
+      · control theory
+      · feedback control system
+      · feedback loop control
+      · optimal control theory  [代表]
+      · predictive control model
+      · process control theory
+      · stochastic control
+      · stochastic control theory
+  [12] 代表名: game theory equilibria  ·  8 条
+      · bargaining game theory nash equilibrium
+      · bayesian game nash equilibrium shift
+      · folk theorem
+      · game theory nash equilibrium
+      · nash bargaining solution
+      · nash equilibrium
+      · nash equilibrium refinement
+      · subgame perfect equilibrium
+  [13] 代表名: principal agent theory  ·  8 条
+      · adverse selection
+      · agency theory
+      · contract theory
+      · incentive compatibility
+      · incomplete contracts
+      · principal agent problem
+      · principal agent problem with moral hazard
+      · principal agent theory  [代表]
+  [14] 代表名: production function  ·  8 条
+      · cobb douglas production function
+      · economies of scale
+      · marginal productivity theory of wages
+      · marginal revenue product of labor
+      · production function  [代表]
+      · returns to specialization
+      · specialization and comparative advantage
+      · specialization and division of labor
+  [15] 代表名: bargaining theory  ·  7 条
+      · bargaining game
+      · bargaining game theory
+      · bargaining power
+      · bargaining theory  [代表]
+      · bargaining with outside options
+      · bayesian bargaining model
+      · negotiation game theory
+  [16] 代表名: capital budgeting  ·  7 条
+      · capital budgeting  [代表]
+      · capital structure optimization
+      · optimal capital budgeting
+      · option value
+      · payback period
+      · real options analysis
+      · real options theory
+  [17] 代表名: social exchange theory  ·  7 条
+      · equity theory
+      · expectancy theory
+      · reciprocal altruism
+      · social capital theory
+      · social learning theory
+      · social network analysis
+      · social network theory
+  [18] 代表名: system dynamics  ·  7 条
+      · attractor dynamics
+      · dynamic system
+      · leverage points
+      · negative feedback loop interruption
+      · positive feedback loop
+      · system dynamics  [代表]
+      · system dynamics stock and flow model
+  [19] 代表名: asset liability management  ·  6 条
+      · asset liability management  [代表]
+      · cash flow forecasting model
+      · cash flow management
+      · cash flow management model
+      · cash flow optimization
+      · cash flow optimization model
+  [20] 代表名: cost benefit analysis  ·  6 条
+      · cost benefit analysis  [代表]
+      · margin of safety
+      · opportunity cost
+      · opportunity cost minimization
+      · total cost of ownership minimization
+      · total cost of ownership model
+  [21] 代表名: credit scoring model  ·  6 条
+      · credit risk modeling
+      · credit scoring model  [代表]
+      · credit scoring models
+      · fico score model
+      · statistical scoring model optimization
+      · weighted credit scoring model
+  [22] 代表名: market equilibrium  ·  6 条
+      · coase theorem
+      · labor market equilibrium
+      · market equilibrium adjustment
+      · supply and demand equilibrium
+      · system equilibrium reset
+      · system equilibrium shift
+  [23] 代表名: signaling game  ·  6 条
+      · repeated game theory with reputation effects
+      · reputation game theory
+      · signal detection theory
+      · signaling game  [代表]
+      · signaling game theory
+      · signaling theory
+  [24] 代表名: arbitrage pricing theory  ·  5 条
+      · arbitrage
+      · arbitrage theory
+      · efficient market hypothesis
+      · interest rate arbitrage
+      · tax arbitrage
+  [25] 代表名: bounded rationality  ·  5 条
+      · bounded rationality  [代表]
+      · bounded rationality and heuristics
+      · bounded rationality and satisficing
+      · bounded rationality decision model
+      · cognitive load theory
+  [26] 代表名: capital theory  ·  5 条
+      · accumulation theory
+      · capital accumulation model
+      · capital accumulation theory
+      · capital asset pricing model
+      · capital structure theory
+  [27] 代表名: marginal analysis  ·  5 条
+      · marginal analysis  [代表]
+      · marginal benefit analysis
+      · probability maximization
+      · reward maximization under budget constraint
+      · utility maximization
+  [28] 代表名: multi criteria decision making  ·  5 条
+      · dominance principle
+      · multi attribute decision making
+      · multi criteria decision analysis
+      · multi objective decision making
+      · multi objective optimization
+  [29] 代表名: optimization  ·  5 条
+      · optimization  [代表]
+      · optimization model
+      · optimization principle
+      · optimization problem
+      · optimization theory
+  [30] 代表名: tax optimization  ·  5 条
+      · dynamic tax optimization
+      · marginal tax rate optimization
+      · tax efficiency optimization
+      · tax optimization  [代表]
+      · tax optimization model
+  [31] 代表名: game theory  ·  4 条
+      · cooperative game theory
+      · game theory  [代表]
+      · repeated game theory
+      · sequential game theory
+  [32] 代表名: option pricing model  ·  4 条
+      · binomial distribution
+      · black scholes model
+      · option pricing model  [代表]
+      · option pricing theory
+  [33] 代表名: path dependence  ·  4 条
+      · path dependence  [代表]
+      · phase transition
+      · threshold effect
+      · threshold model
+  [34] 代表名: resource based view  ·  4 条
+      · competitive advantage theory
+      · dynamic capabilities theory
+      · niche construction
+      · resource based view  [代表]
+  [35] 代表名: robustness principle  ·  4 条
+      · redundancy principle
+      · reliability engineering
+      · reliability theory
+      · robustness principle  [代表]
+  [36] 代表名: decision tree  ·  3 条
+      · decision tree  [代表]
+      · decision tree analysis
+      · decision tree model
+  [37] 代表名: dynamic programming  ·  3 条
+      · bellman equation
+      · dynamic optimization
+      · dynamic programming  [代表]
+  [38] 代表名: human capital theory  ·  3 条
+      · human capital accumulation model
+      · human capital investment theory
+      · human capital theory  [代表]
+  [39] 代表名: information retrieval model  ·  3 条
+      · faceted navigation
+      · information retrieval model  [代表]
+      · information retrieval models
+  [40] 代表名: iterative optimization  ·  3 条
+      · iterative improvement
+      · iterative optimization  [代表]
+      · random search model
+  [41] 代表名: learning curve  ·  3 条
+      · learning curve  [代表]
+      · learning curve model
+      · learning curve theory
+  [42] 代表名: decision framing  ·  2 条
+      · decision framing  [代表]
+      · decision framing model
+  [43] 代表名: decomposition principle  ·  2 条
+      · decomposition principle  [代表]
+      · decoupling principle
+  [44] 代表名: deterrence theory  ·  2 条
+      · deterrence theory  [代表]
+      · optimal deterrence theory
+  [45] 代表名: fixed income valuation  ·  2 条
+      · duration matching
+      · fixed income valuation  [代表]
+  [46] 代表名: greedy algorithm  ·  2 条
+      · greedy algorithm  [代表]
+      · hill climbing algorithm
+  [47] 代表名: institutional theory  ·  2 条
+      · coercive isomorphism
+      · institutional economics
+  [48] 代表名: markov decision process  ·  2 条
+      · markov decision process  [代表]
+      · sequential decision making
+  [49] 代表名: matching theory  ·  2 条
+      · bipartite matching
+      · matching theory  [代表]
+  [50] 代表名: nudge theory  ·  2 条
+      · commitment device
+      · nudge theory  [代表]
+  [51] 代表名: optimal stopping  ·  2 条
+      · optimal stopping problem
+      · optimal stopping theory
+  [52] 代表名: prospect theory  ·  2 条
+      · prospect theory  [代表]
+      · reference dependent preferences
+  [53] 代表名: queueing theory  ·  2 条
+      · priority queuing theory
+      · queueing theory  [代表]
+  [54] 代表名: search theory  ·  2 条
+      · exploration exploitation dilemma
+      · search theory  [代表]
+  [55] 代表名: state space model  ·  2 条
+      · state space model  [代表]
+      · state transition model
+  [56] 代表名: uncertainty reduction  ·  2 条
+      · uncertainty reduction  [代表]
+      · uncertainty reduction theory
+  [57] 代表名: weighted model  ·  2 条
+      · weighted factor model
+      · weighted sum model
+  [58] （单条）affordability frontier
+  [59] （单条）attention economy
+  [60] （单条）categorization theory
+  [61] （单条）clearing house model
+  [62] （单条）compounding growth model
+  [63] （单条）constraint satisfaction problem
+  [64] （单条）control chart
+  [65] （单条）cumulative penalty abatement
+  [66] （单条）equity risk premium
+  [67] （单条）extreme value theory
+  [68] （单条）feature engineering
+  [69] （单条）incomplete information game
+  [70] （单条）inflation hedging
+  [71] （单条）knapsack problem
+  [72] （单条）linear programming
+  [73] （单条）liquidity preference theory
+  [74] （单条）logistic regression
+  [75] （单条）maslow's hierarchy of needs
+  [76] （单条）mechanism design
+  [77] （单条）minimax principle
+  [78] （单条）minimum viable product strategy
+  [79] （单条）monte carlo simulation
+  [80] （单条）multi armed bandit problem
+  [81] （单条）occams razor
+  [82] （单条）positioning theory
+  [83] （单条）precondition effect
+  [84] （单条）reinforcement learning
+  [85] （单条）relational database model
+  [86] （单条）reputation management
+  [87] （单条）stochastic accumulation model
+  [88] （单条）stochastic calculus for financial derivatives
+  [89] （单条）stochastic process for asset depreciation and risk management
+  [90] （单条）stochastic process with absorbing barriers
+  [91] （单条）supervised learning
+  [92] （单条）synergy effect model
+  [93] （单条）theory of constraints
+  [94] （单条）time decay function
+  [95] （单条）time series forecasting
+  [96] （单条）transaction cost economics
+  [97] （单条）trust game
+  [98] （单条）two sided matching market theory
+  [99] （单条）value at risk
+  [100] （单条）value of information
+  [101] （单条）vector space model
+  [102] （单条）weighted average cost of capital
+  [103] （单条）weighted regression model
+  [104] （单条）working capital management
+
+==============================================================================

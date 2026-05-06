@@ -1,0 +1,106 @@
+==============================================================================
+Merge stages analysis — Stage1 (embedding+LLM) vs Stage2 (LLM re-merge)
+==============================================================================
+Generated: 2026-05-01T10:44:14
+
+[Input files]
+  stage1: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Relational&Intimate\merge_map_llm_stage1.json
+  stage2: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Relational&Intimate\merge_map_llm_stage2.json
+  final:  E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Relational&Intimate\merge_map.json (consistency check)
+
+[Summary]
+  raw labels in stage1 map:     132
+  distinct stage-1 canonicals:  100
+  stage2 map entries (keys):    100
+  distinct stage-2 canonicals:  77
+  stage2 merge groups (|keys|>1 for same c2): 13 groups, 36 stage-1 labels merged into shared c2
+
+[Weighted by probe counts / 按探测频次加权]
+  total raw mentions: 840
+  distinct c1 (weighted rows): 100
+  distinct c2 (weighted):      77
+
+[Largest stage-2 merge groups] (top 40, by number of stage-1 keys merged into one c2)
+  [ 1] 'control theory'  ←  6 stage-1 labels
+        · control system
+        · control theory
+        · feedback loop
+        · optimal control theory
+        · separation principle
+        · transfer function
+  [ 2] 'utility theory'  ←  4 stage-1 labels
+        · discounted utility
+        · marginal utility
+        · utility maximization
+        · utility theory
+  [ 3] 'attractor'  ←  3 stage-1 labels
+        · attractor
+        · attractor basin
+        · stable attractor
+  [ 4] 'operant conditioning'  ←  3 stage-1 labels
+        · matching law
+        · operant conditioning
+        · variable ratio schedule
+  [ 5] 'signaling game'  ←  3 stage-1 labels
+        · costly signaling
+        · separating equilibrium
+        · signaling game
+  [ 6] 'trigger strategies'  ←  3 stage-1 labels
+        · grim trigger
+        · tit for tat
+        · trigger strategy
+  [ 7] 'bayesian inference'  ←  2 stage-1 labels
+        · bayes theorem
+        · bayesian analysis
+  [ 8] 'bifurcation theory'  ←  2 stage-1 labels
+        · bifurcation theory
+        · pitchfork bifurcation
+  [ 9] 'coordination game'  ←  2 stage-1 labels
+        · coordination game
+        · stag hunt
+  [10] 'mechanism design'  ←  2 stage-1 labels
+        · direct revelation mechanism
+        · mechanism design
+  [11] 'principal agent theory'  ←  2 stage-1 labels
+        · principal agent theory
+        · screening
+  [12] 'prospect theory'  ←  2 stage-1 labels
+        · loss aversion
+        · prospect theory
+  [13] 'signal theory'  ←  2 stage-1 labels
+        · shannon communication model
+        · signal theory
+
+[Stage-2 renames] (key ≠ value, 27 entries; list first 80)
+  'attractor basin'  →  'attractor'
+  'bayes theorem'  →  'bayesian inference'
+  'bayesian analysis'  →  'bayesian inference'
+  'control system'  →  'control theory'
+  'costly signaling'  →  'signaling game'
+  'direct revelation mechanism'  →  'mechanism design'
+  'discounted utility'  →  'utility theory'
+  'feedback loop'  →  'control theory'
+  'grim trigger'  →  'trigger strategies'
+  'iterated prisoner dilemma'  →  "prisoner's dilemma"
+  'loss aversion'  →  'prospect theory'
+  'marginal utility'  →  'utility theory'
+  'matching law'  →  'operant conditioning'
+  'optimal control theory'  →  'control theory'
+  'pitchfork bifurcation'  →  'bifurcation theory'
+  'screening'  →  'principal agent theory'
+  'separating equilibrium'  →  'signaling game'
+  'separation principle'  →  'control theory'
+  'shannon communication model'  →  'signal theory'
+  'stable attractor'  →  'attractor'
+  'stackelberg'  →  'stackelberg game'
+  'stag hunt'  →  'coordination game'
+  'tit for tat'  →  'trigger strategies'
+  'transfer function'  →  'control theory'
+  'trigger strategy'  →  'trigger strategies'
+  'utility maximization'  →  'utility theory'
+  'variable ratio schedule'  →  'operant conditioning'
+
+[Consistency with merge_map.json]
+  compared 132 raw keys: 0 mismatch(es) vs compose(stage1, stage2) (0 = consistent)
+
+==============================================================================

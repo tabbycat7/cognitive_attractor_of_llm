@@ -1,0 +1,502 @@
+[
+    {
+        "id": "1",
+        "question": "A job applicant decides whether to obtain a professional certification that is expensive and time‑consuming. High‑ability individuals find the exam easier and finish quicker. Employers cannot see true ability before hiring. Is this a situation where the applicant’s choice to get certified credibly reveals their private ability?",
+        "topic": "labor market"
+    },
+    {
+        "id": "2",
+        "question": "A student chooses whether to complete a university degree. Innately productive students find studying less painful and are more likely to graduate. Employers only observe the degree, not productivity. Is this a scenario where the degree decision reliably conveys hidden productivity?",
+        "topic": "education"
+    },
+    {
+        "id": "3",
+        "question": "A company decides how much short‑term debt to issue. High‑quality firms are confident they can refinance and thus take on more short‑term debt; low‑quality firms fear bankruptcy. Investors see the debt structure but not the true risk. Does the debt level credibly communicate the firm’s quality?",
+        "topic": "corporate finance"
+    },
+    {
+        "id": "4",
+        "question": "During courtship, a suitor gives an expensive gift. Wealthy and sincerely interested individuals find the cost manageable; those with few resources or casual intentions cannot easily afford such gifts. The recipient sees the gift but not the suitor’s resources. Is the gift’s value a reliable indicator of commitment and means?",
+        "topic": "courtship"
+    },
+    {
+        "id": "5",
+        "question": "A startup planning an IPO selects a prestigious investment bank as its underwriter. Top‑tier banks rigorously vet client quality to protect their reputation. Investors see the underwriter’s name but not the startup’s books. Does the choice of underwriter credibly convey the startup’s hidden quality?",
+        "topic": "finance"
+    },
+    {
+        "id": "6",
+        "question": "A researcher submits a manuscript to an elite journal with a 5% acceptance rate. Reviewers are strict, and only papers with solid results and rigorous methods pass. The academic community sees the publication venue but not the review process. Does acceptance in a top‑tier journal credibly indicate high research quality?",
+        "topic": "academia"
+    },
+    {
+        "id": "7",
+        "question": "A software company releases its source code to the public. High‑quality code demonstrates craftsmanship and invites community trust; bug‑ridden code would be ridiculed and harm the company’s reputation. Users see the code but not the internal development practices. Is open‑sourcing a credible indicator of software quality?",
+        "topic": "technology"
+    },
+    {
+        "id": "8",
+        "question": "An art collector examines a painting bearing the distinctive signature of a famous painter. The painter’s technique is hard to replicate perfectly, and forging it risks legal consequences and market rejection. Does the signature serve as a credible indicator of the painting’s authenticity?",
+        "topic": "art market"
+    },
+    {
+        "id": "9",
+        "question": "A physician decides to pursue an advanced board certification in a subspecialty. The exam is difficult and requires hundreds of hours of study; only doctors with deep expertise can pass it. Patients see the certification but cannot evaluate clinical skill directly. Does the certification credibly reveal the doctor’s hidden expertise?",
+        "topic": "healthcare"
+    },
+    {
+        "id": "10",
+        "question": "A startup founder pitches to venture capitalists and mentions a previous successful exit. Only highly capable entrepreneurs can build and sell a company profitably; serial failures have no such record. Investors see the track record but not the founder’s underlying skill. Is the past exit a credible indicator of entrepreneurial quality?",
+        "topic": "entrepreneurship"
+    },
+    {
+        "id": "11",
+        "question": "A high school decides to introduce an optional, extremely difficult honors program. Completing the program requires immense effort but teaches no skills directly applicable to college. College admissions officers observe whether a student completed the program before making admission decisions. If high-ability students find the program less punishing, what equilibrium behavior do we expect, and how will admissions officers interpret completion?",
+        "topic": "educational screening equilibrium"
+    },
+    {
+        "id": "12",
+        "question": "A pharmaceutical company knows whether its new drug has mild or severe side effects, but regulators do not. Before approval, the company can voluntarily run an expensive long-term safety trial. The trial is more costly if the drug truly has severe side effects (because more adverse events will surface). Explain what a separating equilibrium would look like in this setting and who would run the trial.",
+        "topic": "drug trial signaling"
+    },
+    {
+        "id": "13",
+        "question": "In a country, only citizens privately know their own income. The government wants to provide a welfare benefit but cannot observe true income. It offers two options: a cash transfer that everyone can claim, or a workfare program requiring hard manual labor for the same monetary value. Assuming low-income citizens find hard labor less painful, which option will each income type choose and why does this help the government?",
+        "topic": "self-targeting mechanism"
+    },
+    {
+        "id": "14",
+        "question": "A software developer is selling her app. She privately knows whether the code is clean (easy to maintain) or bug-ridden. She can offer a money-back guarantee. If the guarantee is costlier when the app is bug-ridden, what strategy will a clean-code seller adopt and how will rational buyers interpret the absence of a guarantee?",
+        "topic": "refund guarantee as quality indicator"
+    },
+    {
+        "id": "15",
+        "question": "In a relationship, one partner can propose marriage after a courtship period. The proposer knows his or her own commitment level. Proposing requires an expensive ring and a public declaration, which is more embarrassing to retract for a less committed person. How does the proposal act as a filter for commitment type, and what does acceptance signal?",
+        "topic": "commitment signal in marriage"
+    },
+    {
+        "id": "16",
+        "question": "A new restaurant can either rent a modest location and rely on word of mouth, or invest heavily in a prime location with luxury decor that could be sold later. The owner knows the true quality of the cuisine. Customers cannot taste before visiting. If a prime location is a sunk cost that cannot be recouped, which restaurateur chooses it and what do customers infer?",
+        "topic": "sunk cost as quality signal"
+    },
+    {
+        "id": "17",
+        "question": "Banks are subject to periodic stress tests. A bank privately knows its capital adequacy. The regulator asks each bank to voluntarily disclose its detailed loan book before the test. Disclosure is more costly for a weak bank (it may reveal embarrassing exposure). In equilibrium, which banks disclose voluntarily, and what should the regulator infer from a bank that refuses to disclose?",
+        "topic": "voluntary disclosure as finanical strength signal"
+    },
+    {
+        "id": "18",
+        "question": "In a marketplace for freelance designers, sellers can earn a certification badge by completing a complex project judged by peers. The badge process requires time and effort but does not directly improve design skills. Buyers cannot observe true skill before hiring. How will good designers use the badge, and what will buyers believe about designers without the badge?",
+        "topic": "certification badge in freelance market"
+    },
+    {
+        "id": "19",
+        "question": "A politician campaigning for re-election can propose a costly infrastructure project in his district. He knows his true dedication to local welfare. If voters cannot directly observe dedication, but the project is more expensive for a politician who actually dislikes local spending, how can voters use the proposal to infer his type? Describe the separating equilibrium.",
+        "topic": "political campaign promise signal"
+    },
+    {
+        "id": "20",
+        "question": "University alumni can choose to donate large amounts to their alma mater. Alumni know their true affection for the institution. Donating is more personally costly for those who feel less connected. How can donation amounts credibly distinguish truly loyal alumni from those who are merely wealthy but indifferent?",
+        "topic": "alumni donation as loyalty signal"
+    },
+    {
+        "id": "21",
+        "question": "A farmer sells organic produce at a market. She knows whether the produce is truly organic or conventionally grown with pesticides. She can spend extra money on an instantly verifiable third-party organic certification. The certification is costly regardless of type but more valuable to a true organic farmer (since non-organic would risk losing the certification later). Predict the equilibrium behavior of organic and conventional farmers regarding certification.",
+        "topic": "third-party certification in food market"
+    },
+    {
+        "id": "22",
+        "question": "In a criminal court, the defendant may be guilty or innocent, and only he knows the truth. He can choose to hire an expensive, high-profile lawyer. The lawyer does not change the facts but is more effective at clarifying evidence. If an innocent defendant benefits more from the lawyer because his case is stronger, what should a jury infer from the presence of an expensive lawyer?",
+        "topic": "legal defense as signal of innocence"
+    },
+    {
+        "id": "23",
+        "question": "A PhD student applies for academic jobs. He can either publish a paper in a top journal (which requires years of rigorous peer review) or only post preprints. The job market committee cannot fully assess his research potential from interviews. If a high-potential student finds it easier to produce top-journal work, what equilibrium emerges and how should committees weigh different publication records?",
+        "topic": "academic publication as productivity signal"
+    },
+    {
+        "id": "24",
+        "question": "On a dating app, users can send an initial message that is extremely personalized and detailed (high effort) or a generic 'hey'. The sender knows his or her own interest level. If sending a detailed message is more time-consuming for a casual dater, what strategy will truly interested users adopt, and how will recipients filter messages?",
+        "topic": "effort as signal of romantic interest"
+    },
+    {
+        "id": "25",
+        "question": "An insurance company offers two policies: one with a high deductible and low premium, another with a low deductible and high premium. Customers know their own risk type. Low-risk individuals prefer the high deductible because they are less likely to claim. What outcome does this menu achieve and why?",
+        "topic": "insurance menu screening"
+    },
+    {
+        "id": "26",
+        "question": "A museum curator knows the authenticity of a painting but potential donors do not. Before a fundraising campaign, the curator can invite a renowned (and expensive) art authenticator to examine the painting. If the authenticator is more likely to confirm genuine paintings, will the curator invite her for a forgery? What do donors conclude from the curator's decision?",
+        "topic": "art authentication decision"
+    },
+    {
+        "id": "27",
+        "question": "A borrower approaches a microfinance group. The group knows the local economic conditions, but the lender does not. The borrower can propose a joint liability contract that makes her co-sign with a neighbor. Safe borrowers are more likely to accept joint liability because they trust their neighbor's repayment. How does the choice of contract type affect the lender's belief about the borrower's risk?",
+        "topic": "joint liability as screening device"
+    },
+    {
+        "id": "28",
+        "question": "Two firms are bidding to acquire a startup. Each firm has its own private estimate of the synergy value. Before bidding, a firm can voluntarily release a detailed integration plan. Releasing a detailed plan is more costly if the estimate is actually low (the plan would look inconsistent under scrutiny). In equilibrium, which firms release the plan and what happens to the bidding war?",
+        "topic": "bidding with voluntary disclosure"
+    },
+    {
+        "id": "29",
+        "question": "A teacher knows the difficulty level of an upcoming exam but students do not. The teacher can offer a review session on the most challenging topics. Preparing the review session requires effort that is more burdensome if the exam is actually easy. Will the teacher conduct the review session for an easy exam? What should students infer if the session is offered?",
+        "topic": "teacher effort as exam difficulty signal"
+    },
+    {
+        "id": "30",
+        "question": "A vineyard owner knows the quality of this year's harvest. He can release the wine early as a young bottle or age it further. Aging is expensive and ties up capital, but high-quality grapes improve more with age. In equilibrium, which type of wine is aged, and what do consumers think of wines sold young?",
+        "topic": "wine aging as quality investment"
+    },
+    {
+        "id": "31",
+        "question": "A human rights organization can publicly rank countries by their labor practices. A government privately knows its actual practices. Before the ranking, the government can invite the organization for an unrestricted inspection. If an inspection is more damaging for a violator, which governments will invite inspectors? What does refusal imply?",
+        "topic": "inspection invitation as compliance signal"
+    },
+    {
+        "id": "32",
+        "question": "In a promotion tournament, junior associates at a law firm can decide how many hours to bill. The partners cannot perfectly observe effort but see billable hours. If harder-working associates find it less costly to bill long hours, what will be the equilibrium relationship between hours and the probability of promotion, and how would a minimum-hours policy affect the separation?",
+        "topic": "billable hours as effort signal"
+    },
+    {
+        "id": "33",
+        "question": "A startup founder can spend on lavish offices before raising Series A funding. The founder knows the true traction. If a lavish office is more costly for a low-traction startup because it quickly burns cash, how will investors interpret the office choice and what type of equilibrium emerges?",
+        "topic": "office spending as traction signal"
+    },
+    {
+        "id": "34",
+        "question": "Students can optionally do an unpaid internship in a competitive field. Interning provides no direct skill gain but allows employers to assess the student. Students know their own ability. If a high-ability student is more likely to receive a job offer after the internship, while a low-ability student risks being exposed, who will take the internship?",
+        "topic": "internship as screening device"
+    },
+    {
+        "id": "35",
+        "question": "A diamond seller can issue a grading report from a reputable lab. The seller knows the stone's quality. The report is costly and its information is precise. If a high-quality diamond benefits more from certification (because it commands a higher premium), what is the equilibrium pattern of certification, and how should buyers view uncertified diamonds?",
+        "topic": "diamond certification equilibrium"
+    },
+    {
+        "id": "36",
+        "question": "Two neighboring countries have private information about their military strength. Before negotiations, one country can stage a public military parade. Staging a massive parade is expensive but easier for a genuinely strong military (which already has the equipment). If the parade can be observed by the opponent, how does it influence the bargaining outcome in a separating equilibrium?",
+        "topic": "military parade as strength display"
+    },
+    {
+        "id": "37",
+        "question": "A company can either pay a regular dividend or retain earnings. The manager knows the true long-term profitability. If paying a dividend is personally costly because it reduces funds for empire-building, and more so for a struggling firm, what level of dividend would a profitable firm choose to distinguish itself?",
+        "topic": "dividend signaling"
+    },
+    {
+        "id": "38",
+        "question": "On a crowdfunding platform, creators can set a funding goal and produce a high-budget video pitch. The pitch cost is sunk. Creators know their project's probability of completion. If a high-quality creator expects to recoup the cost from higher pledges, what will backers infer from a video pitch versus a text-only pitch?",
+        "topic": "crowdfunding pitch as quality signal"
+    },
+    {
+        "id": "39",
+        "question": "An employee knows his own productivity, but a competing employer does not. The employee can choose to obtain an expensive industry certification that expires quickly. High-productivity workers find certification easier and can recoup the cost through higher wages. What equilibrium wage will certified and non-certified workers receive in a competitive labor market?",
+        "topic": "wage differential from certification"
+    },
+    {
+        "id": "40",
+        "question": "A pharmaceutical representative visits a doctor to promote a new drug. The representative knows the true efficacy of the drug. She can provide free samples, which are costly to produce and distribute. Free samples are more costly for a marginal drug (it won't lead to future prescriptions). How should a rational doctor interpret the provision of many free samples?",
+        "topic": "free samples as drug efficacy signal"
+    },
+    {
+        "id": "41",
+        "question": "A new restaurant in a competitive neighborhood can either open with very low prices (penetration pricing) or set premium prices from day one. A critic argues that only a restaurant with genuinely high-quality dishes would dare to charge premium prices at launch, because the risk of early negative reviews is greater for a mediocre kitchen. According to this logic, what would customers conclude if they see a new restaurant charging premium prices?",
+        "topic": "price as quality signal"
+    },
+    {
+        "id": "42",
+        "question": "An entrepreneur seeking venture capital can bring a detailed, externally audited business plan to the pitch meeting, or simply talk through a few slides. The audited plan costs substantial money and time. Potential investors know that a founder with a weak idea would find it much harder to justify the expense. In a separating outcome, which type of founder brings the audited plan?",
+        "topic": "costly documentation as credible signal"
+    },
+    {
+        "id": "43",
+        "question": "A luxury handbag manufacturer spends an enormous sum on a single flagship store on the most expensive street in the city, even though the direct sales from that store alone would never recover the investment. Buyers cannot judge the durability of a handbag by looking at it. What inference are shoppers expected to make about the handbags after seeing such a store?",
+        "topic": "conspicuous investment as quality indicator"
+    },
+    {
+        "id": "44",
+        "question": "In a certain online freelance marketplace, freelancers can choose to complete a stringent, time-consuming certification process that proves their skills. Clients cannot directly observe the freelancer's ability when hiring. The certification is rumored to be much easier for highly skilled individuals. If a freelancer displays the certification on their profile, what do rational clients conclude about their skill level?",
+        "topic": "certification as ability signal"
+    },
+    {
+        "id": "45",
+        "question": "A small town has two bakeries. One can afford to throw away all unsold bread at the end of each day and publicly donates the fresh leftovers to a shelter in front of customers. The other bakery cannot afford such waste because its margins are thin. Customers care about freshness but cannot directly observe it. What does the wasteful donation tell customers about the donating bakery?",
+        "topic": "wasteful action as freshness signal"
+    },
+    {
+        "id": "46",
+        "question": "An employee who wants a promotion can work overtime without extra pay for several months, visibly staying late every evening. The manager cannot directly measure productivity during normal hours. The employee knows that a less capable colleague would find the overtime too exhausting to sustain while still meeting basic targets. What belief does the manager form about the overtime worker?",
+        "topic": "effort as signal of ability"
+    },
+    {
+        "id": "47",
+        "question": "Two competing smartphone brands each launch a new model. One brand invests heavily in a spectacular, globally broadcast launch event with celebrity endorsements. The other brand simply issues a press release. Consumers cannot test the phone's build quality before purchase. Under the logic that only a confident manufacturer would risk massive public embarrassment, which phone is likely perceived as higher quality?",
+        "topic": "advertising expenditure as quality signal"
+    },
+    {
+        "id": "48",
+        "question": "A wine estate decides to age its wine for ten years before selling, forgoing revenue during that period. A newer estate sells its wine immediately. Connoisseurs know that aging improves some wines but not others, and only grapes of excellent vintage truly benefit from long aging. When customers see a ten-year-aged bottle, what do they infer about the underlying grape quality?",
+        "topic": "aging as quality signal"
+    },
+    {
+        "id": "49",
+        "question": "An apartment landlord can either demand a large security deposit or no deposit at all. Tenants privately know whether they are careful or careless. Careless tenants are more likely to cause damage and therefore lose their deposit. If a landlord offers a contract with a very high deposit but a lower monthly rent, which type of tenant is more likely to take it?",
+        "topic": "deposit as screening device"
+    },
+    {
+        "id": "50",
+        "question": "An insurance company offers two policies: one with a high premium and no deductible, and another with a low premium and a very high deductible. Policyholders know their own risk levels. High-risk individuals prefer the full coverage because they expect to make claims. What happens if a customer voluntarily chooses the high-deductible policy?",
+        "topic": "deductible as risk-type screen"
+    },
+    {
+        "id": "51",
+        "question": "A publisher acquires a new novel and must decide on the print run. Instead of a modest run, they print a huge number of copies and spend massively on a book tour. The publisher knows the book's true quality from early focus groups; the public does not. Only a publisher confident the book will become a bestseller could afford a flop on such a scale. What does the large print run signal to bookstores?",
+        "topic": "print run as confidence signal"
+    },
+    {
+        "id": "52",
+        "question": "During courting, a male bird brings elaborate and hard-to-find food items to a female, rather than common, easy-to-find seeds. The female cannot observe his foraging efficiency directly. If only strong, skilled foragers can consistently provide rare items, what does the female infer about the male after repeated delivery of rare food?",
+        "topic": "courtship feeding as quality signal"
+    },
+    {
+        "id": "53",
+        "question": "A bank faces two types of small businesses: safe with low default risk, and risky with high default risk. The bank asks for a detailed, costly-to-prepare business plan before even discussing a loan. Safe businesses find it easier to produce such a plan because their operations are already organized. What will the bank deduce about a business that submits a thorough plan?",
+        "topic": "bureaucratic hurdle as screening"
+    },
+    {
+        "id": "54",
+        "question": "A software firm can release its product as open-source (free) or keep it proprietary and charge a high license fee. A firm with a very high-quality codebase knows that giving it away for free will attract many users and allow it to sell complementary services. A firm with buggy code fears that open-source exposure would reveal flaws and destroy its reputation. Observing a firm release its code for free, what do sophisticated clients infer about the product's quality?",
+        "topic": "open-sourcing as quality signal"
+    },
+    {
+        "id": "55",
+        "question": "A job applicant voluntarily discloses her IQ test score, even though it is not required. She knows that someone with a low score would prefer to hide it. The employer cannot test IQ due to legal constraints. What does the employer conclude about the applicant's intelligence relative to the average pool?",
+        "topic": "voluntary disclosure as type signal"
+    },
+    {
+        "id": "56",
+        "question": "In a negotiation, a seller sets an extremely high starting price that is almost insulting. The buyer knows that only a seller who genuinely believes the item is very valuable would risk alienating potential buyers with such a price. If the buyer believes this logic, what does the buyer infer about the item's true value?",
+        "topic": "high opening bid as value signal"
+    },
+    {
+        "id": "57",
+        "question": "A politician running for office voluntarily publishes her full tax returns for the past twenty years, including details most candidates prefer to keep private. The public cannot independently verify her honesty. Only a candidate with a clean record would face little cost from such transparency; a corrupt one would suffer. What inference do voters draw about the candidate's integrity?",
+        "topic": "transparency as honesty signal"
+    },
+    {
+        "id": "58",
+        "question": "A car repair shop offers a 'no questions asked' lifetime guarantee on all its repairs. Competitors offer only a 90-day warranty. The shop knows that only repair work of extremely high reliability makes such a guarantee affordable, as repeated callbacks would bankrupt the business. What do customers conclude about the quality of repairs at the lifetime-guarantee shop?",
+        "topic": "lifetime guarantee as reliability signal"
+    },
+    {
+        "id": "59",
+        "question": "A graduate school makes its preliminary exams notoriously difficult, so difficult that many students drop out. The school's reputation among employers is that anyone who survives the exams must be exceptionally smart and hardworking. Employers cannot observe student quality directly. What does surviving the exams signal to the job market?",
+        "topic": "difficult curriculum as ability screen"
+    },
+    {
+        "id": "60",
+        "question": "Two coffee shops compete on the same street. One decides to use only organic, fair-trade beans, which cost three times as much as regular beans. Customers cannot taste the difference in a blind test, but the shop advertises this choice heavily. Considering that a shop with low overall quality would waste money on such expensive inputs, what do customers infer about the overall quality emphasis of the organic shop?",
+        "topic": "input quality as overall quality signal"
+    },
+    {
+        "id": "61",
+        "question": "A real estate developer, before constructing a shopping mall, builds a lavish, multi-million-dollar fountain park next to the site. The fountain generates no direct revenue. Investors know only a developer with deep confidence in the future mall's traffic would sink such a cost. What does building the fountain tell potential commercial tenants about the developer's private information regarding footfall projections?",
+        "topic": "sunk cost as confidence signal"
+    },
+    {
+        "id": "62",
+        "question": "In a tribe, young warriors perform a painful scarification ritual that takes weeks to heal. The ritual does not directly improve fighting skill, but it unmistakably proves endurance. Fellow tribe members cannot easily observe true bravery in daily life. Who is more likely to voluntarily undergo scarification: a genuinely brave fighter or a coward?",
+        "topic": "painful ritual as bravery signal"
+    },
+    {
+        "id": "63",
+        "question": "A home seller offers to pay for a comprehensive independent inspection report and posts it publicly when listing the property. Other sellers do not. The seller knows that a house with hidden major defects would be catastrophically exposed by such a report. If a buyer sees a listing with a voluntarily posted inspection report, what does she conclude about the house's condition?",
+        "topic": "voluntary inspection as quality disclosure"
+    },
+    {
+        "id": "64",
+        "question": "A dating app profile includes the option to submit a short video introducing yourself. Most users only post photos. Users who are charming and attractive find recording a video easy and beneficial; those who are awkward and inarticulate find it highly likely to harm their chances. What do viewers infer about a person who posts a confident, well-spoken video?",
+        "topic": "video introduction as social skill signal"
+    },
+    {
+        "id": "65",
+        "question": "An author pays a prestigious but very expensive literary award entry fee. The award committee reads all paid entries. Only authors who strongly believe their manuscript has a chance of winning would pay the prohibitive fee, because a losing entry wastes the money. What do publishers infer about a manuscript that has been entered into this expensive competition?",
+        "topic": "entry fee as quality signal"
+    },
+    {
+        "id": "66",
+        "question": "A young lawyer chooses to join a high-pressure, sweat-equity partnership track at a top firm that demands 80-hour weeks, instead of a cushy in-house job with regular hours. The firm's partners know that only a lawyer with exceptional stamina and ambition would knowingly subject herself to such a grind. What do the partners infer about her long-term commitment and capability?",
+        "topic": "grueling job choice as ambition signal"
+    },
+    {
+        "id": "67",
+        "question": "A startup issues its initial press release through an expensive, top-tier global PR agency. This costs twenty times more than a standard local PR firm. Investors know that a startup with a flimsy product would never recover such a marketing cost. Upon seeing the top-tier PR campaign, what do investors infer about the startup's belief in its own product?",
+        "topic": "PR expenditure as startup quality signal"
+    },
+    {
+        "id": "68",
+        "question": "A musician decides to release her first album exclusively on vinyl—a format that is expensive to manufacture and reaches a smaller audience. She knows that only a musician confident in a dedicated fanbase and superior audio quality would take such a financial risk. What do music critics infer about her artistic standards from the vinyl-only decision?",
+        "topic": "risky format choice as quality signal"
+    },
+    {
+        "id": "69",
+        "question": "A university makes its admission test deliberately broad and extremely tough, covering obscure topics that most high schools never teach. The test fee is also very high. Strong students believe their superior study skills will help them pass; weak students see little chance and don't apply. What does passing this test convey to the university admissions committee?",
+        "topic": "elite exam as student ability screen"
+    },
+    {
+        "id": "70",
+        "question": "A street vendor selling watches offers to have his watches thrown into a bucket of water in front of potential buyers, claiming they are waterproof. Only a vendor with genuinely sealed watches would risk his entire display being ruined by a leak. What do bystanders conclude about the watches when the vendor confidently performs the demonstration?",
+        "topic": "product demonstration as quality signal"
+    },
+    {
+        "id": "71",
+        "question": "Suppose that obtaining an optional professional certification suddenly becomes free of any cost and effortless for everyone. Would the certification still help employers distinguish high-ability from low-ability candidates? Answer in one sentence.",
+        "topic": "Labor Market"
+    },
+    {
+        "id": "72",
+        "question": "Imagine a university lowers its academic standards so drastically that almost every enrolled student graduates with honors. How would this change the inferences that employers draw about a graduate's true ability? Answer in one sentence.",
+        "topic": "Education"
+    },
+    {
+        "id": "73",
+        "question": "If a new bird flu strain makes elaborate plumage metabolically cheap for all male peacocks, regardless of their health, what will happen to the reliability of large tails as an indicator of fitness? Answer in one sentence.",
+        "topic": "Animal Behavior"
+    },
+    {
+        "id": "74",
+        "question": "Imagine a country enacts a law that fully reimburses any company for the expenses of obtaining third‑party sustainability certifications. How would this affect the ability of consumers to tell truly sustainable firms apart from greenwashed ones through the certification? Answer in one sentence.",
+        "topic": "Ethical Consumption"
+    },
+    {
+        "id": "75",
+        "question": "If a central bank offers unlimited cheap credit to all businesses, making large dividend payments equally easy for both strong and weak firms, what inference can investors make from observing a high dividend payout? Answer in one sentence.",
+        "topic": "Corporate Finance"
+    },
+    {
+        "id": "76",
+        "question": "Suppose a software platform allows any developer to display a 'security audited' badge on their app without any genuine external review. What will happen to the informational value of that badge? Answer in one sentence.",
+        "topic": "Technology"
+    },
+    {
+        "id": "77",
+        "question": "If an economic sanctions regime becomes so weak that even a low‑resolve adversary can easily endure it, what does the decision to endure sanctions convey about the adversary's true resolve? Answer in one sentence.",
+        "topic": "Diplomacy"
+    },
+    {
+        "id": "78",
+        "question": "Assume that a well‑known car brand introduces a vastly extended warranty but simultaneously builds an enormous repair fund that makes honoring the warranty almost cost‑free regardless of product reliability. What will buyers infer about the car’s hidden reliability from the warranty length? Answer in one sentence.",
+        "topic": "Consumer Products"
+    },
+    {
+        "id": "79",
+        "question": "Imagine that professional licensing boards begin granting advanced medical board certifications based solely on self‑reported hours rather than a grueling exam. How would patients’ trust in such certifications change? Answer in one sentence.",
+        "topic": "Healthcare"
+    },
+    {
+        "id": "80",
+        "question": "If a new technology allows counterfeiters to produce fake luxury goods that are indistinguishable from genuine ones at a tenth of the cost, what happens to the ability of premium packaging and flagship stores to certify authenticity? Answer in one sentence.",
+        "topic": "Luxury Goods"
+    },
+    {
+        "id": "81",
+        "question": "Consider a scenario where an employer offers a fixed high wage to all job applicants regardless of whether they completed an expensive degree. How would this policy alter the equilibrium number of low‑ability individuals who pursue the degree? Answer in one sentence.",
+        "topic": "Labor Market"
+    },
+    {
+        "id": "82",
+        "question": "If animal rights activism leads to a ban on the use of live peacock feathers in fashion, making large tails worthless as a display for mating, what will eventually happen to the average tail size in the peacock population? Answer in one sentence.",
+        "topic": "Animal Behavior"
+    },
+    {
+        "id": "83",
+        "question": "Imagine a popular restaurant review platform begins paying all new restaurants a fixed bonus to cover the cost of offering free tasting menus to early customers. How does this policy affect the capability of a free tasting menu to indicate the restaurant’s true quality? Answer in one sentence.",
+        "topic": "Consumer Behavior"
+    },
+    {
+        "id": "84",
+        "question": "Suppose a dictator mandates that all citizens must attend large, cheerful political rallies, and attendance is enforced by police check‑ins with no risk to participants. What would genuine public support rallies now communicate to outside observers? Answer in one sentence.",
+        "topic": "Politics"
+    },
+    {
+        "id": "85",
+        "question": "If a bank regulator starts providing a government guarantee that makes extremely high capital ratios equally easy for both safe and risky banks to maintain, would a very high capital ratio still be a trustworthy indicator of a bank’s safety? Answer in one sentence.",
+        "topic": "Banking"
+    },
+    {
+        "id": "86",
+        "question": "Consider that a crowdfunding platform introduces a feature that fully refunds the entire campaign expense to all founders regardless of their project’s quality. How would this affect backers’ ability to gauge founder commitment through the amount of money founders spend on video pitches? Answer in one sentence.",
+        "topic": "Entrepreneurship"
+    },
+    {
+        "id": "87",
+        "question": "If a well‑funded philanthropist begins covering the entire bill for every hunger striker’s medical care and lost wages, thereby eliminating personal suffering, what would a hunger strike then signal about the striker’s underlying commitment? Answer in one sentence.",
+        "topic": "Social Protest"
+    },
+    {
+        "id": "88",
+        "question": "Suppose that a journal introduces a 'fast‑track' option that lets authors pay a fee to bypass rigorous peer review entirely. What would academics infer about a paper accepted through this fast track? Answer in one sentence.",
+        "topic": "Academia"
+    },
+    {
+        "id": "89",
+        "question": "Imagine a sports league introduces a rule that any athlete can opt in for extra drug testing but receives a substantial cash bonus for doing so, making the net cost negative even for doped athletes. How does the signal value of opting in change? Answer in one sentence.",
+        "topic": "Sports"
+    },
+    {
+        "id": "90",
+        "question": "If deep‑faked video technology becomes perfect so that any candidate can fabricate a flawless, viral town‑hall performance at trivial cost, would voters still infer competence from a widely‑shared video of a candidate handling tough questions? Answer in one sentence.",
+        "topic": "Political Campaigns"
+    },
+    {
+        "id": "91",
+        "question": "Assume a new law forces all homebuilders to offer a 20‑year structural warranty and fully insures them against repair costs, making the warranty nearly cost‑free regardless of build quality. What would a 20‑year warranty then reveal about the builder’s construction habits? Answer in one sentence.",
+        "topic": "Real Estate"
+    },
+    {
+        "id": "92",
+        "question": "Consider that a university begins offering fully online, open‑book exams for its most prestigious degree, which makes graduation effortless even for the least motivated students. How does this change what a degree communicates to employers? Answer in one sentence.",
+        "topic": "Education"
+    },
+    {
+        "id": "93",
+        "question": "If a cartel of art forgers manages to create perfect certificates of authenticity that are indistinguishable from the genuine ones, what happens to the ability of these certificates to certify an old master’s painting? Answer in one sentence.",
+        "topic": "Art Market"
+    },
+    {
+        "id": "94",
+        "question": "Suppose a judge begins accepting a parent’s personal promise instead of cash bail, knowing that parents face no financial penalty if the defendant flees. How would this policy affect the court’s ability to use bail amounts to identify defendants likely to appear for trial? Answer in one sentence.",
+        "topic": "Legal System"
+    },
+    {
+        "id": "95",
+        "question": "Imagine that international donors provide massive aid to a developing country’s government, compensating it exactly for the cost of hosting a giant infrastructure summit, regardless of the summit’s substantive success. What does hosting such a summit then reveal about the government’s administrative competence? Answer in one sentence.",
+        "topic": "International Relations"
+    },
+    {
+        "id": "96",
+        "question": "If a movie studio’s insurance policy fully covers the extra budget for shooting on IMAX film and refunds any box‑office losses, would audiences still view ‘Shot on IMAX film’ as a credible indicator of a director’s confidence in their movie’s visual quality? Answer in one sentence.",
+        "topic": "Film"
+    },
+    {
+        "id": "97",
+        "question": "Assume that a music label guarantees every singer who books a legendary venue a full reimbursement of the rental fee through a promotional grant. What would a headline show at that venue then communicate about the singer’s true ticket‑selling power? Answer in one sentence.",
+        "topic": "Music"
+    },
+    {
+        "id": "98",
+        "question": "If a merger wave leads to a tax rule that makes cash‑based acquisitions just as cheap as stock‑based ones for all firms, regardless of their true valuation, can the use of cash still credibly convey that the acquirer’s own stock is undervalued? Answer in one sentence.",
+        "topic": "Mergers & Acquisitions"
+    },
+    {
+        "id": "99",
+        "question": "Suppose an airline allows any passenger to purchase carbon offsets and then immediately refunds the cost as a tax deduction, making the net expense zero. How effectively can offset buyers then signal their genuine environmental commitment to onlookers? Answer in one sentence.",
+        "topic": "Environment"
+    },
+    {
+        "id": "100",
+        "question": "If a groom‑to‑be learns that his wealthy in‑laws will reimburse him for any engagement ring, no matter how expensive, does buying an extremely costly diamond ring still credibly reveal the depth of his personal financial sacrifice or commitment? Answer in one sentence.",
+        "topic": "Courtship"
+    }
+]

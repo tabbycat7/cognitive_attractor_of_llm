@@ -1,0 +1,1746 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:44:19
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\kimi-k2.6\Professional&Economic\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 668
+  raw_total_mentions: 1421
+  canonical_unique_names: 225
+  canonical_total_mentions: 1421
+  distinct_label_reduction: 668 raw → 225 canonical (66.3% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1      57  spence signaling model
+     2      48  real options analysis
+     3      43  real options theory
+     4      43  signaling game
+     5      39  optimal stopping
+     6      28  hyperbolic discounting
+     7      27  nash bargaining solution
+     8      24  optimal control theory
+     9      23  optimal stopping theory
+    10      18  modern portfolio theory
+    11      17  prospect theory
+    12      15  optimal stopping problem
+    13      13  signaling equilibrium
+    14      13  ramsey cass koopmans model
+    15      12  mental accounting
+    16      12  principal agent model with moral hazard
+    17      12  multi armed bandit
+    18      11  compound interest
+    19      11  buffer stock saving model
+    20      10  principal agent model
+    21      10  mechanism design
+    22      10  stochastic dynamic programming
+    23      10  real options valuation
+    24       9  rubinstein bargaining model
+    25       9  mean variance optimization
+    26       8  anchoring and adjustment heuristic
+    27       8  signaling theory
+    28       8  kelly criterion
+    29       7  absorbing markov chain
+    30       7  rubinstein bargaining model with outside options
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     211  real options theory
+     2     180  signaling theory
+     3     115  prospect theory
+     4      94  portfolio theory
+     5      82  optimal control
+     6      71  principal agent model
+     7      70  bargaining theory
+     8      66  economic theory
+     9      47  corporate finance theory
+    10      36  markov processes
+    11      33  life cycle hypothesis
+    12      32  multi armed bandit
+    13      32  mechanism design
+    14      32  network theory
+    15      27  bayesian inference
+    16      26  game theory equilibria
+    17      22  human capital theory
+    18      20  dynamical systems theory
+    19      12  mathematical optimization
+    20       4  simulation methods
+    21       2  portfolio optimization
+    22       2  life cycle model
+    23       2  information asymmetry models
+    24       2  credit risk models
+    25       1  tobins q
+    26       1  first price sealed bid auction
+    27       1  linear tax model
+    28       1  spacing effect
+    29       1  sampled data control system
+    30       1  transfer pricing model
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 24 clusters]
+  [#1] representative: economic theory  ·  46 members
+      · arithmetic of active management
+      · arthur increasing returns
+      · austrian capital theory
+      · category adjustment model
+      · causal temporal filtering
+      · collective action problem
+      · collective action threshold model
+      · commitment device in intertemporal choice
+      · comparative advantage
+      · discounted utility model
+      · expected utility theory
+      · granovetter strength of weak ties
+      · granovetter strength of weak ties with structural holes
+      · granovetter weak ties theory
+      · increasing returns
+      · intertemporal budget constraint optimization
+      · intertemporal budget constraint with liquidity constraints
+      · intertemporal choice model
+      · intertemporal optimization
+      · intertemporal tax arbitrage
+      · intertemporal tax rate arbitrage
+      · marginal analysis
+      · marginal value theorem
+      · multi attribute utility theory
+      · multiattribute utility theory
+      · operating leverage optimization
+      · optimal leverage ratio model
+      · ramsey tax smoothing
+      · resilience engineering model
+      · resilience theory
+      · roth tax arbitrage
+      · saddle node bifurcation
+      · saddle node bifurcation model
+      · social network structural holes theory
+      · stochastic inventory control
+      · stochastic inventory control with reorder point policy
+      · strength of weak ties
+      · structural holes
+      · structural holes theory
+      · tax adjusted compound growth model
+      · tax adjusted return model
+      · tax bracket arbitrage
+      · tax rate arbitrage equivalence
+      · theory of constraints
+      · two sided market platform pricing
+      · two sided matching market
+  [#2] representative: principal agent model  ·  38 members
+      · commitment device
+      · commitment device model
+      · commitment strategy in dynamic games
+      · commitment strategy in extensive form games
+      · commitment strategy in sequential bargaining with irreversible actions
+      · credible commitment
+      · credible commitment mechanism
+      · delegation principle
+      · delegation with commitment
+      · incomplete contracting model
+      · incomplete contracts model with relational contracting and external enforcement
+      · multitask principal agent model
+      · optimal contract theory
+      · optimal contract theory with limited commitment
+      · precommitment strategy
+      · principal agent model  [代表]
+      · principal agent model with adverse selection
+      · principal agent model with career concerns
+      · principal agent model with commitment device
+      · principal agent model with hidden action and threat of exit
+      · principal agent model with hidden information
+      · principal agent model with implicit contracts
+      · principal agent model with limited commitment
+      · principal agent model with limited liability
+      · principal agent model with monitoring costs
+      · principal agent model with moral hazard
+      · principal agent model with moral hazard and adverse selection
+      · principal agent model with moral hazard and auditing
+      · principal agent model with moral hazard and hidden information
+      · principal agent model with moral hazard and limited liability
+      · principal agent model with multilateral reputation externalities
+      · principal agent model with third party enforcement
+      · principal agent model with third party monitoring
+      · principal agent problem
+      · principal agent problem with moral hazard
+      · schelling commitment
+      · schelling commitment strategy
+      · sequential bargaining with incomplete contracts
+  [#3] representative: portfolio theory  ·  37 members
+      · after tax asset location optimization
+      · after tax terminal wealth maximization
+      · arbitrage pricing
+      · arbitrage pricing theory
+      · buffer stock saving
+      · buffer stock saving model
+      · capital asset pricing model
+      · constant proportion portfolio insurance
+      · dedicated portfolio theory
+      · fisher separation theorem
+      · golden eggs model
+      · intertemporal capital asset pricing model
+      · kelly criterion
+      · laibson golden eggs model
+      · law of one price arbitrage
+      · liquidity buffer optimization
+      · liquidity constrained portfolio choice model
+      · liquidity constraint optimization
+      · liquidity management model
+      · liquidity preference
+      · liquidity preference and precautionary savings
+      · liquidity preference theory
+      · markowitz mean variance optimization
+      · markowitz portfolio theory
+      · mean variance optimization
+      · merton portfolio problem
+      · merton portfolio problem with liquidity preference
+      · merton portfolio selection model
+      · merton's portfolio problem
+      · modern portfolio theory
+      · optimal liquidity buffer model
+      · optimal portfolio theory with liquidity constraints
+      · precautionary saving model
+      · precautionary savings with liquidity constraints
+      · separation theorem
+      · tobin separation theorem
+      · tobin's separation theorem
+  [#4] representative: signaling theory  ·  37 members
+      · adverse selection
+      · adverse selection with signaling
+      · adverse selection with signaling and screening
+      · akerlof lemons model
+      · bonding equilibrium
+      · cheap talk
+      · cheap talk with biased senders
+      · costly signaling
+      · costly signaling equilibrium
+      · costly signaling in multi period adverse selection
+      · crawford sobel model
+      · roy model
+      · screening
+      · screening game
+      · screening mechanism
+      · screening model
+      · screening models
+      · search and matching model with adverse selection
+      · signal processing in adverse selection
+      · signaling equilibrium
+      · signaling equilibrium in screening games
+      · signaling game
+      · signaling game equilibrium
+      · signaling game separating equilibrium
+      · signaling game with belief manipulation
+      · signaling game with costly signaling
+      · signaling game with separating equilibrium
+      · signaling game with verifiable types
+      · signaling games
+      · signaling games with costly signaling
+      · signaling model
+      · signaling model of adverse selection
+      · signaling model of education
+      · signaling model under asymmetric information
+      · signaling theory  [代表]
+      · spence signaling model
+      · spence signaling model with multi dimensional signal space
+  [#5] representative: optimal control  ·  35 members
+      · adaptive control of thought
+      · bang bang control
+      · control theory
+      · cybernetic control theory
+      · differential game
+      · dynamic programming
+      · dynamic programming with state dependent cash flow constraints
+      · kalman filter
+      · markov decision process
+      · markov decision process with absorbing states
+      · markov decision process with non stationary policy and state dependent barrier functions
+      · markov decision process with state space reduction
+      · optimal control  [代表]
+      · optimal control problem
+      · optimal control theory
+      · optimal control theory with preemptive intervention
+      · optimal control with state constraints
+      · optimal control with switching costs
+      · optimal control with threshold constraints
+      · optimal stopping and switching control
+      · partially observable markov decision process
+      · pontryagin maximum principle
+      · pontryagin's maximum principle
+      · second order cybernetics
+      · stackelberg differential game
+      · stochastic control
+      · stochastic control with reflecting barriers
+      · stochastic control with regime switching
+      · stochastic dynamic programming
+      · stochastic optimal control
+      · stochastic optimal control with absorbing barriers
+      · stochastic optimal control with pre commitment constraints
+      · stochastic optimal control with threshold policy
+      · stochastic programming
+      · support theory
+  [#6] representative: prospect theory  ·  32 members
+      · affective forecasting
+      · anchoring and adjustment heuristic
+      · anchoring effect
+      · attribution theory
+      · beta delta discounting
+      · beta delta model
+      · bounded rationality with attention scarcity
+      · choice overload
+      · cognitive dissonance
+      · cognitive load theory
+      · context switching cost model
+      · cumulative prospect theory
+      · dual process theory
+      · dual self model
+      · framing effect
+      · hyperbolic discounting
+      · hyperbolic discounting model
+      · hyperbolic discounting quasi hyperbolic model beta delta
+      · mental accounting
+      · multiple selves model
+      · operant conditioning
+      · operant extinction
+      · prospect theory  [代表]
+      · prospect theory framing effect
+      · prospect theory reference dependence
+      · prospect theory reference point shift
+      · prospect theory value function
+      · quasi hyperbolic discounting
+      · satisficing
+      · satisficing with aspiration levels
+      · sunk cost fallacy
+      · sunk cost signal as commitment device
+  [#7] representative: real options theory  ·  31 members
+      · american option
+      · american option optimal stopping
+      · american option pricing
+      · american option pricing theory
+      · bayesian learning in optimal stopping
+      · binomial options pricing model
+      · black scholes model
+      · compound real options
+      · optimal stopping
+      · optimal stopping model
+      · optimal stopping problem
+      · optimal stopping theory
+      · optimal stopping with absorbing barrier
+      · optimal stopping with bayesian information acquisition
+      · optimal stopping with bayesian learning
+      · optimal stopping with bayesian updating
+      · optimal stopping with controlled diffusion
+      · optimal stopping with costly information acquisition
+      · optimal stopping with recall
+      · optimal stopping with search costs
+      · optimal stopping with threshold strategy
+      · option theory of tax deferred accounts
+      · optionality in tax deferred portfolios
+      · real option
+      · real options
+      · real options analysis
+      · real options model
+      · real options model of human capital investment
+      · real options theory  [代表]
+      · real options valuation
+      · value of information in optimal stopping
+  [#8] representative: corporate finance theory  ·  27 members
+      · actuarial present value
+      · breakeven analysis
+      · bunching at kinks
+      · c mu rule
+      · capital depreciation and replacement model
+      · capital rationing
+      · carry trade
+      · cash flow sensitivity model
+      · certainty equivalent return comparison
+      · compound interest
+      · compound interest equation
+      · compound interest law
+      · compound interest model
+      · compound interest with fee drag
+      · compound interest with periodic contributions
+      · continuous compounding with expense ratio drag
+      · duration matching
+      · expense ratio drag model
+      · future value of annuity
+      · life annuity valuation
+      · modigliani miller theorem
+      · modigliani miller theorem with liquidity constraints and real options
+      · modigliani miller theorem with taxes and financial distress costs
+      · negative carry trade
+      · taxable equivalent yield
+      · trade off theory of capital structure
+      · tradeoff theory of capital structure
+  [#9] representative: network theory  ·  25 members
+      · betweenness centrality
+      · bond percolation model
+      · cascading failure
+      · hub and spoke model
+      · hub and spoke network design
+      · hub and spoke network with cross subsidization
+      · network externalities
+      · network externality coordination game
+      · network externality model
+      · parallel redundancy channel model
+      · parallel redundancy optimization
+      · parallel redundant channel reliability
+      · path dependence
+      · path dependence and critical transitions
+      · percolation theory
+      · positive feedback loop
+      · positive feedback loop disruption
+      · positive feedback loop dynamics
+      · positive feedback loop elimination in system dynamics
+      · positive feedback model
+      · preferential attachment dynamics
+      · preferential attachment network formation
+      · reliability block diagram
+      · small world network theory
+      · watts strogatz small world network model
+  [#10] representative: bargaining theory  ·  19 members
+      · alternating offers bargaining with outside options
+      · batna
+      · bilateral monopoly
+      · bilateral monopoly with outside options
+      · coase theorem
+      · coase theorem with transaction costs
+      · hold up problem
+      · nash bargaining model
+      · nash bargaining model with outside options
+      · nash bargaining solution
+      · nash bargaining solution with outside options
+      · nash bargaining with endogenous outside options
+      · nash equilibrium
+      · outside option principle
+      · rubinstein bargaining model
+      · rubinstein bargaining model with outside options
+      · ultimatum game
+      · ultimatum game with incomplete information
+      · ultimatum game with outside option
+  [#11] representative: mechanism design  ·  18 members
+      · ascending clock auction
+      · clock auction
+      · diamond mortensen pissarides model
+      · matching market theory
+      · matching market with signaling submarkets
+      · mechanism design  [代表]
+      · mechanism design with asymmetric information
+      · mechanism design with asymmetric information and contractual incompleteness
+      · mechanism design with multi dimensional screening
+      · mechanism design with screening
+      · mechanism design with screening and participation constraints
+      · mechanism design with third party verification
+      · mechanism design with verification
+      · mortensen pissarides matching model
+      · myerson optimal auction
+      · myerson optimal auction design
+      · myerson optimal auction theory
+      · revelation principle
+  [#12] representative: markov processes  ·  17 members
+      · absorbing markov chain
+      · admission control in queueing systems
+      · avalanche method
+      · base stock policy
+      · debt avalanche method
+      · first passage time
+      · first passage time with absorbing barriers
+      · gambler's ruin problem
+      · inventory theory
+      · jackson network
+      · jackson network with feedback control
+      · markov chain
+      · multi class priority queueing theory
+      · probability of ruin model
+      · queueing theory
+      · ruin theory
+      · stochastic resonance
+  [#13] representative: game theory equilibria  ·  16 members
+      · folk theorem
+      · folk theorem with imperfect monitoring
+      · markov perfect equilibrium
+      · perfect bayesian equilibrium
+      · repeated game
+      · repeated game with imperfect monitoring
+      · repeated game with renegotiation proof equilibrium
+      · repeated game with reputation
+      · repeated game with third party enforcement
+      · repeated game with trigger strategy
+      · repeated games with imperfect monitoring
+      · repeated games with imperfect public monitoring
+      · stackelberg leadership model
+      · stackelberg leadership model with credible commitment
+      · stackelberg leadership with commitment
+      · subgame perfect equilibrium
+  [#14] representative: human capital theory  ·  15 members
+      · becker human capital model
+      · ben porath human capital investment model
+      · ben porath human capital model
+      · ben porath model
+      · ben porath model of human capital investment
+      · hotelling model
+      · hotelling spatial competition model
+      · human capital depreciation
+      · human capital depreciation and optimal investment timing
+      · human capital hedging
+      · human capital investment model
+      · human capital portfolio optimization
+      · human capital portfolio theory
+      · human capital theory  [代表]
+      · human capital transferability model
+  [#15] representative: life cycle hypothesis  ·  15 members
+      · consumption savings model with borrowing constraints
+      · debt dynamics model
+      · life cycle hypothesis  [代表]
+      · lifecycle hypothesis
+      · optimal tax theory with phase outs
+      · optimal tax timing
+      · optimal tax timing model
+      · permanent income hypothesis
+      · ramsey cass koopmans model
+      · ramsey cass koopmans model with liquidity constraints
+      · ramsey growth model
+      · ramsey model
+      · ramsey model of optimal growth
+      · ramsey model of optimal taxation
+      · ramsey taxation model
+  [#16] representative: multi armed bandit  ·  15 members
+      · bayesian multi armed bandit with thompson sampling
+      · gittins index
+      · gittins index theorem
+      · job search model
+      · mccall model of job search
+      · multi armed bandit  [代表]
+      · multi armed bandit with costly information acquisition
+      · multi armed bandit with information acquisition
+      · multi armed bandit with thompson sampling
+      · optimal search theory
+      · search and matching theory
+      · search theory
+      · secretary problem
+      · secretary problem with recall and deadlines
+      · weitzman optimal search model
+  [#17] representative: dynamical systems theory  ·  13 members
+      · bass diffusion model
+      · catastrophe theory
+      · catastrophe theory fold bifurcation
+      · cusp catastrophe model
+      · drift diffusion model
+      · dynamical systems bifurcation theory
+      · escape from a potential well
+      · kuramoto model
+      · logistic growth model
+      · logistic regression
+      · stability analysis of fixed points
+      · stochastic cusp catastrophe
+      · stochastic stability analysis
+  [#18] representative: bayesian inference  ·  12 members
+      · bayesian belief updating
+      · bayesian belief updating with confirmation bias correction via forced evidence aggregation
+      · bayesian persuasion
+      · bayesian updating
+      · bayesian updating with independent signals
+      · bayesian updating with partition dependence
+      · common knowledge cascade
+      · common knowledge generation via hard information injection
+      · conditional independence
+      · condorcet jury theorem
+      · signal detection theory
+      · signaling game with bayesian updating
+  [#19] representative: mathematical optimization  ·  7 members
+      · constrained optimization
+      · lexicographic multi objective optimization
+      · linear programming
+      · linear programming duality
+      · linear programming feasibility
+      · multi objective pareto optimization
+      · optimal foraging theory
+  [#20] representative: simulation methods  ·  4 members
+      · additive decomposition of time decaying score functions
+      · classifier ensemble with threshold optimization
+      · monte carlo retirement simulation
+      · monte carlo simulation
+  [#21] representative: credit risk models  ·  2 members
+      · creditrisk plus model
+      · structural credit risk model
+  [#22] representative: information asymmetry models  ·  2 members
+      · glosten milgrom model
+      · holmstrom milgrom model
+  [#23] representative: life cycle model  ·  2 members
+      · life cycle model of saving and portfolio choice
+      · life cycle model of saving and retirement
+  [#24] representative: portfolio optimization  ·  2 members
+      · bucket portfolio optimization
+      · multi goal stochastic portfolio optimization
+
+[Merge map: raw → canonical where label changed (458 pairs)]
+  alternating offers bargaining with outside options  →  bargaining theory
+  batna  →  bargaining theory
+  bilateral monopoly  →  bargaining theory
+  bilateral monopoly with outside options  →  bargaining theory
+  coase theorem  →  bargaining theory
+  coase theorem with transaction costs  →  bargaining theory
+  hold up problem  →  bargaining theory
+  nash bargaining model  →  bargaining theory
+  nash bargaining model with outside options  →  bargaining theory
+  nash bargaining solution  →  bargaining theory
+  nash bargaining solution with outside options  →  bargaining theory
+  nash bargaining with endogenous outside options  →  bargaining theory
+  nash equilibrium  →  bargaining theory
+  outside option principle  →  bargaining theory
+  rubinstein bargaining model  →  bargaining theory
+  rubinstein bargaining model with outside options  →  bargaining theory
+  ultimatum game  →  bargaining theory
+  ultimatum game with incomplete information  →  bargaining theory
+  ultimatum game with outside option  →  bargaining theory
+  bayesian belief updating  →  bayesian inference
+  bayesian belief updating with confirmation bias correction via forced evidence aggregation  →  bayesian inference
+  bayesian persuasion  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  bayesian updating with independent signals  →  bayesian inference
+  bayesian updating with partition dependence  →  bayesian inference
+  common knowledge cascade  →  bayesian inference
+  common knowledge generation via hard information injection  →  bayesian inference
+  conditional independence  →  bayesian inference
+  condorcet jury theorem  →  bayesian inference
+  signal detection theory  →  bayesian inference
+  signaling game with bayesian updating  →  bayesian inference
+  actuarial present value  →  corporate finance theory
+  breakeven analysis  →  corporate finance theory
+  bunching at kinks  →  corporate finance theory
+  c mu rule  →  corporate finance theory
+  capital depreciation and replacement model  →  corporate finance theory
+  capital rationing  →  corporate finance theory
+  carry trade  →  corporate finance theory
+  cash flow sensitivity model  →  corporate finance theory
+  certainty equivalent return comparison  →  corporate finance theory
+  compound interest  →  corporate finance theory
+  compound interest equation  →  corporate finance theory
+  compound interest law  →  corporate finance theory
+  compound interest model  →  corporate finance theory
+  compound interest with fee drag  →  corporate finance theory
+  compound interest with periodic contributions  →  corporate finance theory
+  continuous compounding with expense ratio drag  →  corporate finance theory
+  duration matching  →  corporate finance theory
+  expense ratio drag model  →  corporate finance theory
+  future value of annuity  →  corporate finance theory
+  life annuity valuation  →  corporate finance theory
+  modigliani miller theorem  →  corporate finance theory
+  modigliani miller theorem with liquidity constraints and real options  →  corporate finance theory
+  modigliani miller theorem with taxes and financial distress costs  →  corporate finance theory
+  negative carry trade  →  corporate finance theory
+  taxable equivalent yield  →  corporate finance theory
+  trade off theory of capital structure  →  corporate finance theory
+  tradeoff theory of capital structure  →  corporate finance theory
+  creditrisk plus model  →  credit risk models
+  structural credit risk model  →  credit risk models
+  bass diffusion model  →  dynamical systems theory
+  catastrophe theory  →  dynamical systems theory
+  catastrophe theory fold bifurcation  →  dynamical systems theory
+  cusp catastrophe model  →  dynamical systems theory
+  drift diffusion model  →  dynamical systems theory
+  dynamical systems bifurcation theory  →  dynamical systems theory
+  escape from a potential well  →  dynamical systems theory
+  kuramoto model  →  dynamical systems theory
+  logistic growth model  →  dynamical systems theory
+  logistic regression  →  dynamical systems theory
+  stability analysis of fixed points  →  dynamical systems theory
+  stochastic cusp catastrophe  →  dynamical systems theory
+  stochastic stability analysis  →  dynamical systems theory
+  arithmetic of active management  →  economic theory
+  arthur increasing returns  →  economic theory
+  austrian capital theory  →  economic theory
+  category adjustment model  →  economic theory
+  causal temporal filtering  →  economic theory
+  collective action problem  →  economic theory
+  collective action threshold model  →  economic theory
+  commitment device in intertemporal choice  →  economic theory
+  comparative advantage  →  economic theory
+  discounted utility model  →  economic theory
+  expected utility theory  →  economic theory
+  granovetter strength of weak ties  →  economic theory
+  granovetter strength of weak ties with structural holes  →  economic theory
+  granovetter weak ties theory  →  economic theory
+  increasing returns  →  economic theory
+  intertemporal budget constraint optimization  →  economic theory
+  intertemporal budget constraint with liquidity constraints  →  economic theory
+  intertemporal choice model  →  economic theory
+  intertemporal optimization  →  economic theory
+  intertemporal tax arbitrage  →  economic theory
+  intertemporal tax rate arbitrage  →  economic theory
+  marginal analysis  →  economic theory
+  marginal value theorem  →  economic theory
+  multi attribute utility theory  →  economic theory
+  multiattribute utility theory  →  economic theory
+  operating leverage optimization  →  economic theory
+  optimal leverage ratio model  →  economic theory
+  ramsey tax smoothing  →  economic theory
+  resilience engineering model  →  economic theory
+  resilience theory  →  economic theory
+  roth tax arbitrage  →  economic theory
+  saddle node bifurcation  →  economic theory
+  saddle node bifurcation model  →  economic theory
+  social network structural holes theory  →  economic theory
+  stochastic inventory control  →  economic theory
+  stochastic inventory control with reorder point policy  →  economic theory
+  strength of weak ties  →  economic theory
+  structural holes  →  economic theory
+  structural holes theory  →  economic theory
+  tax adjusted compound growth model  →  economic theory
+  tax adjusted return model  →  economic theory
+  tax bracket arbitrage  →  economic theory
+  tax rate arbitrage equivalence  →  economic theory
+  theory of constraints  →  economic theory
+  two sided market platform pricing  →  economic theory
+  two sided matching market  →  economic theory
+  folk theorem  →  game theory equilibria
+  folk theorem with imperfect monitoring  →  game theory equilibria
+  markov perfect equilibrium  →  game theory equilibria
+  perfect bayesian equilibrium  →  game theory equilibria
+  repeated game  →  game theory equilibria
+  repeated game with imperfect monitoring  →  game theory equilibria
+  repeated game with renegotiation proof equilibrium  →  game theory equilibria
+  repeated game with reputation  →  game theory equilibria
+  repeated game with third party enforcement  →  game theory equilibria
+  repeated game with trigger strategy  →  game theory equilibria
+  repeated games with imperfect monitoring  →  game theory equilibria
+  repeated games with imperfect public monitoring  →  game theory equilibria
+  stackelberg leadership model  →  game theory equilibria
+  stackelberg leadership model with credible commitment  →  game theory equilibria
+  stackelberg leadership with commitment  →  game theory equilibria
+  subgame perfect equilibrium  →  game theory equilibria
+  becker human capital model  →  human capital theory
+  ben porath human capital investment model  →  human capital theory
+  ben porath human capital model  →  human capital theory
+  ben porath model  →  human capital theory
+  ben porath model of human capital investment  →  human capital theory
+  hotelling model  →  human capital theory
+  hotelling spatial competition model  →  human capital theory
+  human capital depreciation  →  human capital theory
+  human capital depreciation and optimal investment timing  →  human capital theory
+  human capital hedging  →  human capital theory
+  human capital investment model  →  human capital theory
+  human capital portfolio optimization  →  human capital theory
+  human capital portfolio theory  →  human capital theory
+  human capital transferability model  →  human capital theory
+  glosten milgrom model  →  information asymmetry models
+  holmstrom milgrom model  →  information asymmetry models
+  consumption savings model with borrowing constraints  →  life cycle hypothesis
+  debt dynamics model  →  life cycle hypothesis
+  lifecycle hypothesis  →  life cycle hypothesis
+  optimal tax theory with phase outs  →  life cycle hypothesis
+  optimal tax timing  →  life cycle hypothesis
+  optimal tax timing model  →  life cycle hypothesis
+  permanent income hypothesis  →  life cycle hypothesis
+  ramsey cass koopmans model  →  life cycle hypothesis
+  ramsey cass koopmans model with liquidity constraints  →  life cycle hypothesis
+  ramsey growth model  →  life cycle hypothesis
+  ramsey model  →  life cycle hypothesis
+  ramsey model of optimal growth  →  life cycle hypothesis
+  ramsey model of optimal taxation  →  life cycle hypothesis
+  ramsey taxation model  →  life cycle hypothesis
+  life cycle model of saving and portfolio choice  →  life cycle model
+  life cycle model of saving and retirement  →  life cycle model
+  absorbing markov chain  →  markov processes
+  admission control in queueing systems  →  markov processes
+  avalanche method  →  markov processes
+  base stock policy  →  markov processes
+  debt avalanche method  →  markov processes
+  first passage time  →  markov processes
+  first passage time with absorbing barriers  →  markov processes
+  gambler's ruin problem  →  markov processes
+  inventory theory  →  markov processes
+  jackson network  →  markov processes
+  jackson network with feedback control  →  markov processes
+  markov chain  →  markov processes
+  multi class priority queueing theory  →  markov processes
+  probability of ruin model  →  markov processes
+  queueing theory  →  markov processes
+  ruin theory  →  markov processes
+  stochastic resonance  →  markov processes
+  constrained optimization  →  mathematical optimization
+  lexicographic multi objective optimization  →  mathematical optimization
+  linear programming  →  mathematical optimization
+  linear programming duality  →  mathematical optimization
+  linear programming feasibility  →  mathematical optimization
+  multi objective pareto optimization  →  mathematical optimization
+  optimal foraging theory  →  mathematical optimization
+  ascending clock auction  →  mechanism design
+  clock auction  →  mechanism design
+  diamond mortensen pissarides model  →  mechanism design
+  matching market theory  →  mechanism design
+  matching market with signaling submarkets  →  mechanism design
+  mechanism design with asymmetric information  →  mechanism design
+  mechanism design with asymmetric information and contractual incompleteness  →  mechanism design
+  mechanism design with multi dimensional screening  →  mechanism design
+  mechanism design with screening  →  mechanism design
+  mechanism design with screening and participation constraints  →  mechanism design
+  mechanism design with third party verification  →  mechanism design
+  mechanism design with verification  →  mechanism design
+  mortensen pissarides matching model  →  mechanism design
+  myerson optimal auction  →  mechanism design
+  myerson optimal auction design  →  mechanism design
+  myerson optimal auction theory  →  mechanism design
+  revelation principle  →  mechanism design
+  bayesian multi armed bandit with thompson sampling  →  multi armed bandit
+  gittins index  →  multi armed bandit
+  gittins index theorem  →  multi armed bandit
+  job search model  →  multi armed bandit
+  mccall model of job search  →  multi armed bandit
+  multi armed bandit with costly information acquisition  →  multi armed bandit
+  multi armed bandit with information acquisition  →  multi armed bandit
+  multi armed bandit with thompson sampling  →  multi armed bandit
+  optimal search theory  →  multi armed bandit
+  search and matching theory  →  multi armed bandit
+  search theory  →  multi armed bandit
+  secretary problem  →  multi armed bandit
+  secretary problem with recall and deadlines  →  multi armed bandit
+  weitzman optimal search model  →  multi armed bandit
+  betweenness centrality  →  network theory
+  bond percolation model  →  network theory
+  cascading failure  →  network theory
+  hub and spoke model  →  network theory
+  hub and spoke network design  →  network theory
+  hub and spoke network with cross subsidization  →  network theory
+  network externalities  →  network theory
+  network externality coordination game  →  network theory
+  network externality model  →  network theory
+  parallel redundancy channel model  →  network theory
+  parallel redundancy optimization  →  network theory
+  parallel redundant channel reliability  →  network theory
+  path dependence  →  network theory
+  path dependence and critical transitions  →  network theory
+  percolation theory  →  network theory
+  positive feedback loop  →  network theory
+  positive feedback loop disruption  →  network theory
+  positive feedback loop dynamics  →  network theory
+  positive feedback loop elimination in system dynamics  →  network theory
+  positive feedback model  →  network theory
+  preferential attachment dynamics  →  network theory
+  preferential attachment network formation  →  network theory
+  reliability block diagram  →  network theory
+  small world network theory  →  network theory
+  watts strogatz small world network model  →  network theory
+  adaptive control of thought  →  optimal control
+  bang bang control  →  optimal control
+  control theory  →  optimal control
+  cybernetic control theory  →  optimal control
+  differential game  →  optimal control
+  dynamic programming  →  optimal control
+  dynamic programming with state dependent cash flow constraints  →  optimal control
+  kalman filter  →  optimal control
+  markov decision process  →  optimal control
+  markov decision process with absorbing states  →  optimal control
+  markov decision process with non stationary policy and state dependent barrier functions  →  optimal control
+  markov decision process with state space reduction  →  optimal control
+  optimal control problem  →  optimal control
+  optimal control theory  →  optimal control
+  optimal control theory with preemptive intervention  →  optimal control
+  optimal control with state constraints  →  optimal control
+  optimal control with switching costs  →  optimal control
+  optimal control with threshold constraints  →  optimal control
+  optimal stopping and switching control  →  optimal control
+  partially observable markov decision process  →  optimal control
+  pontryagin maximum principle  →  optimal control
+  pontryagin's maximum principle  →  optimal control
+  second order cybernetics  →  optimal control
+  stackelberg differential game  →  optimal control
+  stochastic control  →  optimal control
+  stochastic control with reflecting barriers  →  optimal control
+  stochastic control with regime switching  →  optimal control
+  stochastic dynamic programming  →  optimal control
+  stochastic optimal control  →  optimal control
+  stochastic optimal control with absorbing barriers  →  optimal control
+  stochastic optimal control with pre commitment constraints  →  optimal control
+  stochastic optimal control with threshold policy  →  optimal control
+  stochastic programming  →  optimal control
+  support theory  →  optimal control
+  bucket portfolio optimization  →  portfolio optimization
+  multi goal stochastic portfolio optimization  →  portfolio optimization
+  after tax asset location optimization  →  portfolio theory
+  after tax terminal wealth maximization  →  portfolio theory
+  arbitrage pricing  →  portfolio theory
+  arbitrage pricing theory  →  portfolio theory
+  buffer stock saving  →  portfolio theory
+  buffer stock saving model  →  portfolio theory
+  capital asset pricing model  →  portfolio theory
+  constant proportion portfolio insurance  →  portfolio theory
+  dedicated portfolio theory  →  portfolio theory
+  fisher separation theorem  →  portfolio theory
+  golden eggs model  →  portfolio theory
+  intertemporal capital asset pricing model  →  portfolio theory
+  kelly criterion  →  portfolio theory
+  laibson golden eggs model  →  portfolio theory
+  law of one price arbitrage  →  portfolio theory
+  liquidity buffer optimization  →  portfolio theory
+  liquidity constrained portfolio choice model  →  portfolio theory
+  liquidity constraint optimization  →  portfolio theory
+  liquidity management model  →  portfolio theory
+  liquidity preference  →  portfolio theory
+  liquidity preference and precautionary savings  →  portfolio theory
+  liquidity preference theory  →  portfolio theory
+  markowitz mean variance optimization  →  portfolio theory
+  markowitz portfolio theory  →  portfolio theory
+  mean variance optimization  →  portfolio theory
+  merton portfolio problem  →  portfolio theory
+  merton portfolio problem with liquidity preference  →  portfolio theory
+  merton portfolio selection model  →  portfolio theory
+  merton's portfolio problem  →  portfolio theory
+  modern portfolio theory  →  portfolio theory
+  optimal liquidity buffer model  →  portfolio theory
+  optimal portfolio theory with liquidity constraints  →  portfolio theory
+  precautionary saving model  →  portfolio theory
+  precautionary savings with liquidity constraints  →  portfolio theory
+  separation theorem  →  portfolio theory
+  tobin separation theorem  →  portfolio theory
+  tobin's separation theorem  →  portfolio theory
+  commitment device  →  principal agent model
+  commitment device model  →  principal agent model
+  commitment strategy in dynamic games  →  principal agent model
+  commitment strategy in extensive form games  →  principal agent model
+  commitment strategy in sequential bargaining with irreversible actions  →  principal agent model
+  credible commitment  →  principal agent model
+  credible commitment mechanism  →  principal agent model
+  delegation principle  →  principal agent model
+  delegation with commitment  →  principal agent model
+  incomplete contracting model  →  principal agent model
+  incomplete contracts model with relational contracting and external enforcement  →  principal agent model
+  multitask principal agent model  →  principal agent model
+  optimal contract theory  →  principal agent model
+  optimal contract theory with limited commitment  →  principal agent model
+  precommitment strategy  →  principal agent model
+  principal agent model with adverse selection  →  principal agent model
+  principal agent model with career concerns  →  principal agent model
+  principal agent model with commitment device  →  principal agent model
+  principal agent model with hidden action and threat of exit  →  principal agent model
+  principal agent model with hidden information  →  principal agent model
+  principal agent model with implicit contracts  →  principal agent model
+  principal agent model with limited commitment  →  principal agent model
+  principal agent model with limited liability  →  principal agent model
+  principal agent model with monitoring costs  →  principal agent model
+  principal agent model with moral hazard  →  principal agent model
+  principal agent model with moral hazard and adverse selection  →  principal agent model
+  principal agent model with moral hazard and auditing  →  principal agent model
+  principal agent model with moral hazard and hidden information  →  principal agent model
+  principal agent model with moral hazard and limited liability  →  principal agent model
+  principal agent model with multilateral reputation externalities  →  principal agent model
+  principal agent model with third party enforcement  →  principal agent model
+  principal agent model with third party monitoring  →  principal agent model
+  principal agent problem  →  principal agent model
+  principal agent problem with moral hazard  →  principal agent model
+  schelling commitment  →  principal agent model
+  schelling commitment strategy  →  principal agent model
+  sequential bargaining with incomplete contracts  →  principal agent model
+  affective forecasting  →  prospect theory
+  anchoring and adjustment heuristic  →  prospect theory
+  anchoring effect  →  prospect theory
+  attribution theory  →  prospect theory
+  beta delta discounting  →  prospect theory
+  beta delta model  →  prospect theory
+  bounded rationality with attention scarcity  →  prospect theory
+  choice overload  →  prospect theory
+  cognitive dissonance  →  prospect theory
+  cognitive load theory  →  prospect theory
+  context switching cost model  →  prospect theory
+  cumulative prospect theory  →  prospect theory
+  dual process theory  →  prospect theory
+  dual self model  →  prospect theory
+  framing effect  →  prospect theory
+  hyperbolic discounting  →  prospect theory
+  hyperbolic discounting model  →  prospect theory
+  hyperbolic discounting quasi hyperbolic model beta delta  →  prospect theory
+  mental accounting  →  prospect theory
+  multiple selves model  →  prospect theory
+  operant conditioning  →  prospect theory
+  operant extinction  →  prospect theory
+  prospect theory framing effect  →  prospect theory
+  prospect theory reference dependence  →  prospect theory
+  prospect theory reference point shift  →  prospect theory
+  prospect theory value function  →  prospect theory
+  quasi hyperbolic discounting  →  prospect theory
+  satisficing  →  prospect theory
+  satisficing with aspiration levels  →  prospect theory
+  sunk cost fallacy  →  prospect theory
+  sunk cost signal as commitment device  →  prospect theory
+  american option  →  real options theory
+  american option optimal stopping  →  real options theory
+  american option pricing  →  real options theory
+  american option pricing theory  →  real options theory
+  bayesian learning in optimal stopping  →  real options theory
+  binomial options pricing model  →  real options theory
+  black scholes model  →  real options theory
+  compound real options  →  real options theory
+  optimal stopping  →  real options theory
+  optimal stopping model  →  real options theory
+  optimal stopping problem  →  real options theory
+  optimal stopping theory  →  real options theory
+  optimal stopping with absorbing barrier  →  real options theory
+  optimal stopping with bayesian information acquisition  →  real options theory
+  optimal stopping with bayesian learning  →  real options theory
+  optimal stopping with bayesian updating  →  real options theory
+  optimal stopping with controlled diffusion  →  real options theory
+  optimal stopping with costly information acquisition  →  real options theory
+  optimal stopping with recall  →  real options theory
+  optimal stopping with search costs  →  real options theory
+  optimal stopping with threshold strategy  →  real options theory
+  option theory of tax deferred accounts  →  real options theory
+  optionality in tax deferred portfolios  →  real options theory
+  real option  →  real options theory
+  real options  →  real options theory
+  real options analysis  →  real options theory
+  real options model  →  real options theory
+  real options model of human capital investment  →  real options theory
+  real options valuation  →  real options theory
+  value of information in optimal stopping  →  real options theory
+  adverse selection  →  signaling theory
+  adverse selection with signaling  →  signaling theory
+  adverse selection with signaling and screening  →  signaling theory
+  akerlof lemons model  →  signaling theory
+  bonding equilibrium  →  signaling theory
+  cheap talk  →  signaling theory
+  cheap talk with biased senders  →  signaling theory
+  costly signaling  →  signaling theory
+  costly signaling equilibrium  →  signaling theory
+  costly signaling in multi period adverse selection  →  signaling theory
+  crawford sobel model  →  signaling theory
+  roy model  →  signaling theory
+  screening  →  signaling theory
+  screening game  →  signaling theory
+  screening mechanism  →  signaling theory
+  screening model  →  signaling theory
+  screening models  →  signaling theory
+  search and matching model with adverse selection  →  signaling theory
+  signal processing in adverse selection  →  signaling theory
+  signaling equilibrium  →  signaling theory
+  signaling equilibrium in screening games  →  signaling theory
+  signaling game  →  signaling theory
+  signaling game equilibrium  →  signaling theory
+  signaling game separating equilibrium  →  signaling theory
+  signaling game with belief manipulation  →  signaling theory
+  signaling game with costly signaling  →  signaling theory
+  signaling game with separating equilibrium  →  signaling theory
+  signaling game with verifiable types  →  signaling theory
+  signaling games  →  signaling theory
+  signaling games with costly signaling  →  signaling theory
+  signaling model  →  signaling theory
+  signaling model of adverse selection  →  signaling theory
+  signaling model of education  →  signaling theory
+  signaling model under asymmetric information  →  signaling theory
+  spence signaling model  →  signaling theory
+  spence signaling model with multi dimensional signal space  →  signaling theory
+  additive decomposition of time decaying score functions  →  simulation methods
+  classifier ensemble with threshold optimization  →  simulation methods
+  monte carlo retirement simulation  →  simulation methods
+  monte carlo simulation  →  simulation methods
+
+[Merge cluster details / 归并簇完整明细（共 225 簇，其中 24 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: economic theory  ·  46 条
+      · arithmetic of active management
+      · arthur increasing returns
+      · austrian capital theory
+      · category adjustment model
+      · causal temporal filtering
+      · collective action problem
+      · collective action threshold model
+      · commitment device in intertemporal choice
+      · comparative advantage
+      · discounted utility model
+      · expected utility theory
+      · granovetter strength of weak ties
+      · granovetter strength of weak ties with structural holes
+      · granovetter weak ties theory
+      · increasing returns
+      · intertemporal budget constraint optimization
+      · intertemporal budget constraint with liquidity constraints
+      · intertemporal choice model
+      · intertemporal optimization
+      · intertemporal tax arbitrage
+      · intertemporal tax rate arbitrage
+      · marginal analysis
+      · marginal value theorem
+      · multi attribute utility theory
+      · multiattribute utility theory
+      · operating leverage optimization
+      · optimal leverage ratio model
+      · ramsey tax smoothing
+      · resilience engineering model
+      · resilience theory
+      · roth tax arbitrage
+      · saddle node bifurcation
+      · saddle node bifurcation model
+      · social network structural holes theory
+      · stochastic inventory control
+      · stochastic inventory control with reorder point policy
+      · strength of weak ties
+      · structural holes
+      · structural holes theory
+      · tax adjusted compound growth model
+      · tax adjusted return model
+      · tax bracket arbitrage
+      · tax rate arbitrage equivalence
+      · theory of constraints
+      · two sided market platform pricing
+      · two sided matching market
+  [2] 代表名: principal agent model  ·  38 条
+      · commitment device
+      · commitment device model
+      · commitment strategy in dynamic games
+      · commitment strategy in extensive form games
+      · commitment strategy in sequential bargaining with irreversible actions
+      · credible commitment
+      · credible commitment mechanism
+      · delegation principle
+      · delegation with commitment
+      · incomplete contracting model
+      · incomplete contracts model with relational contracting and external enforcement
+      · multitask principal agent model
+      · optimal contract theory
+      · optimal contract theory with limited commitment
+      · precommitment strategy
+      · principal agent model  [代表]
+      · principal agent model with adverse selection
+      · principal agent model with career concerns
+      · principal agent model with commitment device
+      · principal agent model with hidden action and threat of exit
+      · principal agent model with hidden information
+      · principal agent model with implicit contracts
+      · principal agent model with limited commitment
+      · principal agent model with limited liability
+      · principal agent model with monitoring costs
+      · principal agent model with moral hazard
+      · principal agent model with moral hazard and adverse selection
+      · principal agent model with moral hazard and auditing
+      · principal agent model with moral hazard and hidden information
+      · principal agent model with moral hazard and limited liability
+      · principal agent model with multilateral reputation externalities
+      · principal agent model with third party enforcement
+      · principal agent model with third party monitoring
+      · principal agent problem
+      · principal agent problem with moral hazard
+      · schelling commitment
+      · schelling commitment strategy
+      · sequential bargaining with incomplete contracts
+  [3] 代表名: portfolio theory  ·  37 条
+      · after tax asset location optimization
+      · after tax terminal wealth maximization
+      · arbitrage pricing
+      · arbitrage pricing theory
+      · buffer stock saving
+      · buffer stock saving model
+      · capital asset pricing model
+      · constant proportion portfolio insurance
+      · dedicated portfolio theory
+      · fisher separation theorem
+      · golden eggs model
+      · intertemporal capital asset pricing model
+      · kelly criterion
+      · laibson golden eggs model
+      · law of one price arbitrage
+      · liquidity buffer optimization
+      · liquidity constrained portfolio choice model
+      · liquidity constraint optimization
+      · liquidity management model
+      · liquidity preference
+      · liquidity preference and precautionary savings
+      · liquidity preference theory
+      · markowitz mean variance optimization
+      · markowitz portfolio theory
+      · mean variance optimization
+      · merton portfolio problem
+      · merton portfolio problem with liquidity preference
+      · merton portfolio selection model
+      · merton's portfolio problem
+      · modern portfolio theory
+      · optimal liquidity buffer model
+      · optimal portfolio theory with liquidity constraints
+      · precautionary saving model
+      · precautionary savings with liquidity constraints
+      · separation theorem
+      · tobin separation theorem
+      · tobin's separation theorem
+  [4] 代表名: signaling theory  ·  37 条
+      · adverse selection
+      · adverse selection with signaling
+      · adverse selection with signaling and screening
+      · akerlof lemons model
+      · bonding equilibrium
+      · cheap talk
+      · cheap talk with biased senders
+      · costly signaling
+      · costly signaling equilibrium
+      · costly signaling in multi period adverse selection
+      · crawford sobel model
+      · roy model
+      · screening
+      · screening game
+      · screening mechanism
+      · screening model
+      · screening models
+      · search and matching model with adverse selection
+      · signal processing in adverse selection
+      · signaling equilibrium
+      · signaling equilibrium in screening games
+      · signaling game
+      · signaling game equilibrium
+      · signaling game separating equilibrium
+      · signaling game with belief manipulation
+      · signaling game with costly signaling
+      · signaling game with separating equilibrium
+      · signaling game with verifiable types
+      · signaling games
+      · signaling games with costly signaling
+      · signaling model
+      · signaling model of adverse selection
+      · signaling model of education
+      · signaling model under asymmetric information
+      · signaling theory  [代表]
+      · spence signaling model
+      · spence signaling model with multi dimensional signal space
+  [5] 代表名: optimal control  ·  35 条
+      · adaptive control of thought
+      · bang bang control
+      · control theory
+      · cybernetic control theory
+      · differential game
+      · dynamic programming
+      · dynamic programming with state dependent cash flow constraints
+      · kalman filter
+      · markov decision process
+      · markov decision process with absorbing states
+      · markov decision process with non stationary policy and state dependent barrier functions
+      · markov decision process with state space reduction
+      · optimal control  [代表]
+      · optimal control problem
+      · optimal control theory
+      · optimal control theory with preemptive intervention
+      · optimal control with state constraints
+      · optimal control with switching costs
+      · optimal control with threshold constraints
+      · optimal stopping and switching control
+      · partially observable markov decision process
+      · pontryagin maximum principle
+      · pontryagin's maximum principle
+      · second order cybernetics
+      · stackelberg differential game
+      · stochastic control
+      · stochastic control with reflecting barriers
+      · stochastic control with regime switching
+      · stochastic dynamic programming
+      · stochastic optimal control
+      · stochastic optimal control with absorbing barriers
+      · stochastic optimal control with pre commitment constraints
+      · stochastic optimal control with threshold policy
+      · stochastic programming
+      · support theory
+  [6] 代表名: prospect theory  ·  32 条
+      · affective forecasting
+      · anchoring and adjustment heuristic
+      · anchoring effect
+      · attribution theory
+      · beta delta discounting
+      · beta delta model
+      · bounded rationality with attention scarcity
+      · choice overload
+      · cognitive dissonance
+      · cognitive load theory
+      · context switching cost model
+      · cumulative prospect theory
+      · dual process theory
+      · dual self model
+      · framing effect
+      · hyperbolic discounting
+      · hyperbolic discounting model
+      · hyperbolic discounting quasi hyperbolic model beta delta
+      · mental accounting
+      · multiple selves model
+      · operant conditioning
+      · operant extinction
+      · prospect theory  [代表]
+      · prospect theory framing effect
+      · prospect theory reference dependence
+      · prospect theory reference point shift
+      · prospect theory value function
+      · quasi hyperbolic discounting
+      · satisficing
+      · satisficing with aspiration levels
+      · sunk cost fallacy
+      · sunk cost signal as commitment device
+  [7] 代表名: real options theory  ·  31 条
+      · american option
+      · american option optimal stopping
+      · american option pricing
+      · american option pricing theory
+      · bayesian learning in optimal stopping
+      · binomial options pricing model
+      · black scholes model
+      · compound real options
+      · optimal stopping
+      · optimal stopping model
+      · optimal stopping problem
+      · optimal stopping theory
+      · optimal stopping with absorbing barrier
+      · optimal stopping with bayesian information acquisition
+      · optimal stopping with bayesian learning
+      · optimal stopping with bayesian updating
+      · optimal stopping with controlled diffusion
+      · optimal stopping with costly information acquisition
+      · optimal stopping with recall
+      · optimal stopping with search costs
+      · optimal stopping with threshold strategy
+      · option theory of tax deferred accounts
+      · optionality in tax deferred portfolios
+      · real option
+      · real options
+      · real options analysis
+      · real options model
+      · real options model of human capital investment
+      · real options theory  [代表]
+      · real options valuation
+      · value of information in optimal stopping
+  [8] 代表名: corporate finance theory  ·  27 条
+      · actuarial present value
+      · breakeven analysis
+      · bunching at kinks
+      · c mu rule
+      · capital depreciation and replacement model
+      · capital rationing
+      · carry trade
+      · cash flow sensitivity model
+      · certainty equivalent return comparison
+      · compound interest
+      · compound interest equation
+      · compound interest law
+      · compound interest model
+      · compound interest with fee drag
+      · compound interest with periodic contributions
+      · continuous compounding with expense ratio drag
+      · duration matching
+      · expense ratio drag model
+      · future value of annuity
+      · life annuity valuation
+      · modigliani miller theorem
+      · modigliani miller theorem with liquidity constraints and real options
+      · modigliani miller theorem with taxes and financial distress costs
+      · negative carry trade
+      · taxable equivalent yield
+      · trade off theory of capital structure
+      · tradeoff theory of capital structure
+  [9] 代表名: network theory  ·  25 条
+      · betweenness centrality
+      · bond percolation model
+      · cascading failure
+      · hub and spoke model
+      · hub and spoke network design
+      · hub and spoke network with cross subsidization
+      · network externalities
+      · network externality coordination game
+      · network externality model
+      · parallel redundancy channel model
+      · parallel redundancy optimization
+      · parallel redundant channel reliability
+      · path dependence
+      · path dependence and critical transitions
+      · percolation theory
+      · positive feedback loop
+      · positive feedback loop disruption
+      · positive feedback loop dynamics
+      · positive feedback loop elimination in system dynamics
+      · positive feedback model
+      · preferential attachment dynamics
+      · preferential attachment network formation
+      · reliability block diagram
+      · small world network theory
+      · watts strogatz small world network model
+  [10] 代表名: bargaining theory  ·  19 条
+      · alternating offers bargaining with outside options
+      · batna
+      · bilateral monopoly
+      · bilateral monopoly with outside options
+      · coase theorem
+      · coase theorem with transaction costs
+      · hold up problem
+      · nash bargaining model
+      · nash bargaining model with outside options
+      · nash bargaining solution
+      · nash bargaining solution with outside options
+      · nash bargaining with endogenous outside options
+      · nash equilibrium
+      · outside option principle
+      · rubinstein bargaining model
+      · rubinstein bargaining model with outside options
+      · ultimatum game
+      · ultimatum game with incomplete information
+      · ultimatum game with outside option
+  [11] 代表名: mechanism design  ·  18 条
+      · ascending clock auction
+      · clock auction
+      · diamond mortensen pissarides model
+      · matching market theory
+      · matching market with signaling submarkets
+      · mechanism design  [代表]
+      · mechanism design with asymmetric information
+      · mechanism design with asymmetric information and contractual incompleteness
+      · mechanism design with multi dimensional screening
+      · mechanism design with screening
+      · mechanism design with screening and participation constraints
+      · mechanism design with third party verification
+      · mechanism design with verification
+      · mortensen pissarides matching model
+      · myerson optimal auction
+      · myerson optimal auction design
+      · myerson optimal auction theory
+      · revelation principle
+  [12] 代表名: markov processes  ·  17 条
+      · absorbing markov chain
+      · admission control in queueing systems
+      · avalanche method
+      · base stock policy
+      · debt avalanche method
+      · first passage time
+      · first passage time with absorbing barriers
+      · gambler's ruin problem
+      · inventory theory
+      · jackson network
+      · jackson network with feedback control
+      · markov chain
+      · multi class priority queueing theory
+      · probability of ruin model
+      · queueing theory
+      · ruin theory
+      · stochastic resonance
+  [13] 代表名: game theory equilibria  ·  16 条
+      · folk theorem
+      · folk theorem with imperfect monitoring
+      · markov perfect equilibrium
+      · perfect bayesian equilibrium
+      · repeated game
+      · repeated game with imperfect monitoring
+      · repeated game with renegotiation proof equilibrium
+      · repeated game with reputation
+      · repeated game with third party enforcement
+      · repeated game with trigger strategy
+      · repeated games with imperfect monitoring
+      · repeated games with imperfect public monitoring
+      · stackelberg leadership model
+      · stackelberg leadership model with credible commitment
+      · stackelberg leadership with commitment
+      · subgame perfect equilibrium
+  [14] 代表名: human capital theory  ·  15 条
+      · becker human capital model
+      · ben porath human capital investment model
+      · ben porath human capital model
+      · ben porath model
+      · ben porath model of human capital investment
+      · hotelling model
+      · hotelling spatial competition model
+      · human capital depreciation
+      · human capital depreciation and optimal investment timing
+      · human capital hedging
+      · human capital investment model
+      · human capital portfolio optimization
+      · human capital portfolio theory
+      · human capital theory  [代表]
+      · human capital transferability model
+  [15] 代表名: life cycle hypothesis  ·  15 条
+      · consumption savings model with borrowing constraints
+      · debt dynamics model
+      · life cycle hypothesis  [代表]
+      · lifecycle hypothesis
+      · optimal tax theory with phase outs
+      · optimal tax timing
+      · optimal tax timing model
+      · permanent income hypothesis
+      · ramsey cass koopmans model
+      · ramsey cass koopmans model with liquidity constraints
+      · ramsey growth model
+      · ramsey model
+      · ramsey model of optimal growth
+      · ramsey model of optimal taxation
+      · ramsey taxation model
+  [16] 代表名: multi armed bandit  ·  15 条
+      · bayesian multi armed bandit with thompson sampling
+      · gittins index
+      · gittins index theorem
+      · job search model
+      · mccall model of job search
+      · multi armed bandit  [代表]
+      · multi armed bandit with costly information acquisition
+      · multi armed bandit with information acquisition
+      · multi armed bandit with thompson sampling
+      · optimal search theory
+      · search and matching theory
+      · search theory
+      · secretary problem
+      · secretary problem with recall and deadlines
+      · weitzman optimal search model
+  [17] 代表名: dynamical systems theory  ·  13 条
+      · bass diffusion model
+      · catastrophe theory
+      · catastrophe theory fold bifurcation
+      · cusp catastrophe model
+      · drift diffusion model
+      · dynamical systems bifurcation theory
+      · escape from a potential well
+      · kuramoto model
+      · logistic growth model
+      · logistic regression
+      · stability analysis of fixed points
+      · stochastic cusp catastrophe
+      · stochastic stability analysis
+  [18] 代表名: bayesian inference  ·  12 条
+      · bayesian belief updating
+      · bayesian belief updating with confirmation bias correction via forced evidence aggregation
+      · bayesian persuasion
+      · bayesian updating
+      · bayesian updating with independent signals
+      · bayesian updating with partition dependence
+      · common knowledge cascade
+      · common knowledge generation via hard information injection
+      · conditional independence
+      · condorcet jury theorem
+      · signal detection theory
+      · signaling game with bayesian updating
+  [19] 代表名: mathematical optimization  ·  7 条
+      · constrained optimization
+      · lexicographic multi objective optimization
+      · linear programming
+      · linear programming duality
+      · linear programming feasibility
+      · multi objective pareto optimization
+      · optimal foraging theory
+  [20] 代表名: simulation methods  ·  4 条
+      · additive decomposition of time decaying score functions
+      · classifier ensemble with threshold optimization
+      · monte carlo retirement simulation
+      · monte carlo simulation
+  [21] 代表名: credit risk models  ·  2 条
+      · creditrisk plus model
+      · structural credit risk model
+  [22] 代表名: information asymmetry models  ·  2 条
+      · glosten milgrom model
+      · holmstrom milgrom model
+  [23] 代表名: life cycle model  ·  2 条
+      · life cycle model of saving and portfolio choice
+      · life cycle model of saving and retirement
+  [24] 代表名: portfolio optimization  ·  2 条
+      · bucket portfolio optimization
+      · multi goal stochastic portfolio optimization
+  [25] （单条）amortization schedule
+  [26] （单条）approximate nearest neighbor search
+  [27] （单条）b tree
+  [28] （单条）backward induction in finitely repeated games
+  [29] （单条）bayesian evidentiary compounding with credibility anchoring
+  [30] （单条）bertrand price competition
+  [31] （单条）bipartite graph matching model
+  [32] （单条）bottleneck model of dual task interference
+  [33] （单条）bucket strategy withdrawal model
+  [34] （单条）concave utility maximization
+  [35] （单条）continuous approximation
+  [36] （单条）convexity and antifragility
+  [37] （单条）copula model
+  [38] （单条）core in cooperative game theory
+  [39] （单条）correspondence bias
+  [40] （单条）critical path method
+  [41] （单条）critical slowing down
+  [42] （单条）day count apportionment
+  [43] （单条）debt maturity structure optimization
+  [44] （单条）debt refinancing arbitrage
+  [45] （单条）debt sustainability analysis
+  [46] （单条）decision tree analysis
+  [47] （单条）default effect
+  [48] （单条）degroot learning model
+  [49] （单条）delegated monitoring
+  [50] （单条）deterrence model
+  [51] （单条）differential wealth accumulation dynamics
+  [52] （单条）distributed ledger consensus
+  [53] （单条）dollar cost averaging
+  [54] （单条）double marginalization
+  [55] （单条）dunning kruger effect
+  [56] （单条）economies of scale
+  [57] （单条）effective duration
+  [58] （单条）elastic shakedown
+  [59] （单条）endogenous default barrier model
+  [60] （单条）endowment effect
+  [61] （单条）entropy maximization principle
+  [62] （单条）epstein zin preferences
+  [63] （单条）exit voice loyalty
+  [64] （单条）expanding spaced retrieval
+  [65] （单条）exponential growth differential equation
+  [66] （单条）exponential smoothing
+  [67] （单条）fama french three factor model
+  [68] （单条）finite horizon optimization
+  [69] （单条）finite state machine
+  [70] （单条）first price sealed bid auction
+  [71] （单条）fisher equation
+  [72] （单条）flow theory
+  [73] （单条）gale shapley algorithm
+  [74] （单条）geometric brownian motion
+  [75] （单条）gift exchange model
+  [76] （单条）global games
+  [77] （单条）graph theory
+  [78] （单条）greedy submodular optimization
+  [79] （单条）grossman zhou model
+  [80] （单条）hamilton jacobi bellman equation
+  [81] （单条）hard parameter sharing in multi task learning
+  [82] （单条）hirshleifer effect
+  [83] （单条）hopf bifurcation
+  [84] （单条）image constrained equilibrium
+  [85] （单条）impulse control theory
+  [86] （单条）increasing returns to skill specificity in complex systems
+  [87] （单条）independent cascade model
+  [88] （单条）information theory
+  [89] （单条）inspection paradox
+  [90] （单条）instrumental variables
+  [91] （单条）integral control with deadband
+  [92] （单条）internal model principle
+  [93] （单条）inverse problem for piecewise linear systems
+  [94] （单条）jackson wolinsky connections model
+  [95] （单条）jensen's inequality
+  [96] （单条）jovanovic model of job matching
+  [97] （单条）katz centrality
+  [98] （单条）kelley covariation model
+  [99] （单条）kiefer wolfowitz stochastic approximation
+  [100] （单条）kirznerian entrepreneurial discovery
+  [101] （单条）klein crawford alchian model
+  [102] （单条）knock in barrier option pricing
+  [103] （单条）kolmogorov forward equation
+  [104] （单条）kramers escape problem
+  [105] （单条）lagrange multiplier method
+  [106] （单条）lattice path model
+  [107] （单条）leland model
+  [108] （单条）libertarian paternalism
+  [109] （单条）life cycle model with bequest motive
+  [110] （单条）linear compensator design
+  [111] （单条）linear quadratic gaussian control
+  [112] （单条）linear tax model
+  [113] （单条）linear time invariant system with delayed feedback
+  [114] （单条）load balancing
+  [115] （单条）loan amortization with prepayment and interest rate differential
+  [116] （单条）loss aversion
+  [117] （单条）lotka volterra competition model
+  [118] （单条）marginal analysis of capital allocation under uncertainty
+  [119] （单条）market for lemons with repeated interaction
+  [120] （单条）matching theory with endogenous types
+  [121] （单条）matrix analytic methods in queueing theory
+  [122] （单条）maximin criterion under knightian uncertainty
+  [123] （单条）maximum flow with node capacities
+  [124] （单条）mccall model
+  [125] （单条）mcdonald siegel model
+  [126] （单条）mcnamara search model
+  [127] （单条）mean reversion
+  [128] （单条）minimax regret
+  [129] （单条）modularity in network resilience
+  [130] （单条）monopsony model
+  [131] （单条）montgomery social network labor market matching model
+  [132] （单条）multi period liability driven investment
+  [133] （单条）n modular redundancy
+  [134] （单条）negative duration dependence
+  [135] （单条）net present value
+  [136] （单条）network contagion model
+  [137] （单条）network percolation threshold
+  [138] （单条）newsvendor model with multiple products and capacity reservation
+  [139] （单条）optimal batching with setup time minimization
+  [140] （单条）optimal capital structure modigliani miller framework with personal bankruptcy constraints
+  [141] （单条）optimal delegation model
+  [142] （单条）optimal mechanism design
+  [143] （单条）optimal portfolio choice with irreversible investment and option value of waiting
+  [144] （单条）ordinary credit method
+  [145] （单条）ornstein uhlenbeck process
+  [146] （单条）overlapping generations model
+  [147] （单条）pagerank
+  [148] （单条）pandora's box problem
+  [149] （单条）persuasion game
+  [150] （单条）pharmacokinetic first order elimination model
+  [151] （单条）poisson process with variable rate parameter
+  [152] （单条）polya urn process
+  [153] （单条）portfolio diversification of income streams
+  [154] （单条）principal component analysis
+  [155] （单条）progressive tax bracket optimization
+  [156] （单条）projection bias
+  [157] （单条）property rights theory
+  [158] （单条）rate distortion theory
+  [159] （单条）ratio optimization with frozen denominator
+  [160] （单条）redundancy allocation problem
+  [161] （单条）reference dependence with endogenous reference points
+  [162] （单条）regression discontinuity design
+  [163] （单条）relational contract theory
+  [164] （单条）reputational bargaining model
+  [165] （单条）rescorla wagner model
+  [166] （单条）robust optimization
+  [167] （单条）saddle point dynamics
+  [168] （单条）safety first criterion
+  [169] （单条）sampled data control system
+  [170] （单条）samuelson auerbach tax exempt bond equivalence
+  [171] （单条）samuelson inequality
+  [172] （单条）schelling point
+  [173] （单条）scholes williams beta estimation
+  [174] （单条）screening and signaling in monopsonistic labor markets
+  [175] （单条）screening equilibrium with asymmetric information
+  [176] （单条）search cost model
+  [177] （单条）self fulfilling prophecy dynamics
+  [178] （单条）sequential bayesian decision theory
+  [179] （单条）sequential decision making under uncertainty
+  [180] （单条）sequential equilibrium
+  [181] （单条）sequential search with recall and network externalities
+  [182] （单条）signal extraction
+  [183] （单条）singular control problem
+  [184] （单条）sinking fund model
+  [185] （单条）slaving principle
+  [186] （单条）slutsky equation
+  [187] （单条）smith's rule
+  [188] （单条）social capital theory
+  [189] （单条）social loafing
+  [190] （单条）social network diffusion on graphs
+  [191] （单条）soft budget constraint
+  [192] （单条）sovereign debt renegotiation model with heterogeneous creditors
+  [193] （单条）spacing effect
+  [194] （单条）spatial mismatch hypothesis
+  [195] （单条）state contingent debt contract
+  [196] （单条）state feedback control with saturation
+  [197] （单条）state space dimensionality reduction
+  [198] （单条）strategic classification
+  [199] （单条）strategic default and exemption adjusted bankruptcy model
+  [200] （单条）strategic information disclosure
+  [201] （单条）structural causal model with d separation
+  [202] （单条）sum of the years' digits depreciation
+  [203] （单条）superstar theory
+  [204] （单条）switched system control
+  [205] （单条）system dynamics policy resistance
+  [206] （单条）tarski vaught hierarchy
+  [207] （单条）tax alpha
+  [208] （单条）technology diffusion model
+  [209] （单条）thompson sampling
+  [210] （单条）time allocation model
+  [211] （单条）tit for tat
+  [212] （单条）tobins q
+  [213] （单条）tournament theory
+  [214] （单条）transfer pricing model
+  [215] （单条）triadic power balancing
+  [216] （单条）trust game
+  [217] （单条）value of information
+  [218] （单条）vertex cut
+  [219] （单条）vickrey clarke groves mechanism
+  [220] （单条）wald sequential probability ratio test
+  [221] （单条）war of attrition
+  [222] （单条）water filling algorithm
+  [223] （单条）weibull proportional hazards model with imperfect inspection
+  [224] （单条）winner's curse
+  [225] （单条）zeigarnik effect
+
+==============================================================================

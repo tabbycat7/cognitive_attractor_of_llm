@@ -1,0 +1,545 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:44:08
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Personal&Existential\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 202
+  raw_total_mentions: 1124
+  canonical_unique_names: 147
+  canonical_total_mentions: 1124
+  distinct_label_reduction: 202 raw → 147 canonical (27.2% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1     112  positive feedback loop
+     2     106  control theory
+     3      48  stochastic resonance
+     4      46  negative feedback loop
+     5      36  markov decision process
+     6      35  stochastic gradient descent
+     7      35  constrained optimization
+     8      33  arrhenius equation
+     9      33  attractor basin
+    10      33  bayesian inference
+    11      24  expected utility theory
+    12      22  nash equilibrium
+    13      18  attractor basin shift
+    14      17  simulated annealing
+    15      17  hysteresis
+    16      16  bistable system
+    17      16  state space model
+    18      16  damped harmonic oscillator
+    19      16  signal detection theory
+    20      15  hyperbolic discounting
+    21      13  gradient descent
+    22      12  attractor landscape
+    23      11  bifurcation theory
+    24      11  activation energy
+    25      11  optimal control theory
+    26      10  reinforcement learning
+    27       9  closed loop control system
+    28       8  phase transition
+    29       7  habituation model
+    30       7  markov chain
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     159  feedback loop
+     2     109  control theory
+     3      52  attractor basin
+     4      49  gradient descent
+     5      49  stochastic resonance
+     6      44  bayesian inference
+     7      43  markov processes
+     8      36  constrained optimization
+     9      33  arrhenius equation
+    10      24  expected utility theory
+    11      23  nash equilibrium
+    12      21  attractor
+    13      19  bistability
+    14      18  state space
+    15      18  hysteresis
+    16      18  signal theory
+    17      17  simulated annealing
+    18      16  hyperbolic discounting
+    19      16  stochastic systems
+    20      16  damped harmonic oscillator
+    21      15  activation energy
+    22      14  dynamical system
+    23      14  bifurcation
+    24      13  closed loop control
+    25      12  optimal control
+    26      11  reinforcement learning
+    27      10  phase transition
+    28      10  limit cycle
+    29       8  portfolio theory
+    30       7  habituation model
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 38 clusters]
+  [#1] representative: stochastic systems  ·  7 members
+      · stochastic control
+      · stochastic control theory
+      · stochastic differential equation
+      · stochastic dynamical system
+      · stochastic game
+      · stochastic optimal control
+      · stochastic stability
+  [#2] representative: dynamical system  ·  5 members
+      · dynamical system  [代表]
+      · dynamical system stability
+      · dynamical systems model
+      · dynamical systems theory
+      · linear dynamical system
+  [#3] representative: attractor  ·  4 members
+      · attractor dynamics
+      · attractor landscape
+      · attractor model
+      · attractor state
+  [#4] representative: bayesian inference  ·  4 members
+      · bayesian inference  [代表]
+      · bayesian network
+      · bayesian update
+      · bayesian updating
+  [#5] representative: attractor basin  ·  3 members
+      · attractor basin  [代表]
+      · attractor basin model
+      · attractor basin shift
+  [#6] representative: control theory  ·  3 members
+      · control theory  [代表]
+      · control theory feedback loop
+      · control theory negative feedback loop
+  [#7] representative: feedback loop  ·  3 members
+      · feedback control loop
+      · negative feedback loop
+      · positive feedback loop
+  [#8] representative: gradient descent  ·  3 members
+      · gradient descent  [代表]
+      · stochastic gradient descent
+      · stochastic gradient descent with momentum
+  [#9] representative: state space  ·  3 members
+      · state space model
+      · state space reconstruction
+      · state space search
+  [#10] representative: activation energy  ·  2 members
+      · activation energy  [代表]
+      · activation energy model
+  [#11] representative: asymmetric information  ·  2 members
+      · asymmetric information model
+      · information asymmetry model
+  [#12] representative: bifurcation  ·  2 members
+      · bifurcation theory
+      · hopf bifurcation
+  [#13] representative: bistability  ·  2 members
+      · bistable dynamical system
+      · bistable system
+  [#14] representative: cheap talk  ·  2 members
+      · cheap talk  [代表]
+      · cheap talk game
+  [#15] representative: closed loop control  ·  2 members
+      · closed loop control  [代表]
+      · closed loop control system
+  [#16] representative: constrained optimization  ·  2 members
+      · constrained optimization  [代表]
+      · constraint optimization
+  [#17] representative: constraint satisfaction  ·  2 members
+      · constraint relaxation
+      · constraint satisfaction problem
+  [#18] representative: cost function optimization  ·  2 members
+      · cost function minimization
+      · cost function optimization  [代表]
+  [#19] representative: diversification  ·  2 members
+      · diversification  [代表]
+      · portfolio diversification
+  [#20] representative: homeostasis  ·  2 members
+      · homeostatic control system
+      · homeostatic equilibrium
+  [#21] representative: hyperbolic discounting  ·  2 members
+      · hyperbolic discounting  [代表]
+      · hyperbolic discounting model
+  [#22] representative: hysteresis  ·  2 members
+      · hysteresis  [代表]
+      · hysteresis loop
+  [#23] representative: limit cycle  ·  2 members
+      · limit cycle  [代表]
+      · limit cycle oscillator
+  [#24] representative: linear differential equation  ·  2 members
+      · first order linear differential equation
+      · first order linear kinetic model
+  [#25] representative: markov processes  ·  2 members
+      · markov chain
+      · markov decision process
+  [#26] representative: nash equilibrium  ·  2 members
+      · bayesian nash equilibrium
+      · nash equilibrium  [代表]
+  [#27] representative: objective function  ·  2 members
+      · objective function  [代表]
+      · objective function optimization
+  [#28] representative: operant conditioning  ·  2 members
+      · operant conditioning  [代表]
+      · operant conditioning schedule
+  [#29] representative: optimal control  ·  2 members
+      · optimal control  [代表]
+      · optimal control theory
+  [#30] representative: optimal stopping  ·  2 members
+      · optimal stopping rule
+      · optimal stopping theory
+  [#31] representative: pareto optimality  ·  2 members
+      · pareto optimization
+      · pareto principle
+  [#32] representative: phase transition  ·  2 members
+      · phase transition  [代表]
+      · phase transition model
+  [#33] representative: portfolio theory  ·  2 members
+      · modern portfolio theory
+      · portfolio theory  [代表]
+  [#34] representative: potential well  ·  2 members
+      · potential energy well
+      · potential well  [代表]
+  [#35] representative: proportional integral derivative control  ·  2 members
+      · proportional integral derivative control  [代表]
+      · proportional integral derivative controller
+  [#36] representative: reinforcement learning  ·  2 members
+      · reinforcement learning  [代表]
+      · reinforcement learning model
+  [#37] representative: signal theory  ·  2 members
+      · signal detection theory
+      · signaling theory
+  [#38] representative: stochastic resonance  ·  2 members
+      · stochastic resonance  [代表]
+      · stochastic resonance model
+
+[Merge map: raw → canonical where label changed (69 pairs)]
+  activation energy model  →  activation energy
+  asymmetric information model  →  asymmetric information
+  information asymmetry model  →  asymmetric information
+  attractor dynamics  →  attractor
+  attractor landscape  →  attractor
+  attractor model  →  attractor
+  attractor state  →  attractor
+  attractor basin model  →  attractor basin
+  attractor basin shift  →  attractor basin
+  bayesian network  →  bayesian inference
+  bayesian update  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  bifurcation theory  →  bifurcation
+  hopf bifurcation  →  bifurcation
+  bistable dynamical system  →  bistability
+  bistable system  →  bistability
+  cheap talk game  →  cheap talk
+  closed loop control system  →  closed loop control
+  constraint optimization  →  constrained optimization
+  constraint relaxation  →  constraint satisfaction
+  constraint satisfaction problem  →  constraint satisfaction
+  control theory feedback loop  →  control theory
+  control theory negative feedback loop  →  control theory
+  cost function minimization  →  cost function optimization
+  portfolio diversification  →  diversification
+  dynamical system stability  →  dynamical system
+  dynamical systems model  →  dynamical system
+  dynamical systems theory  →  dynamical system
+  linear dynamical system  →  dynamical system
+  feedback control loop  →  feedback loop
+  negative feedback loop  →  feedback loop
+  positive feedback loop  →  feedback loop
+  stochastic gradient descent  →  gradient descent
+  stochastic gradient descent with momentum  →  gradient descent
+  homeostatic control system  →  homeostasis
+  homeostatic equilibrium  →  homeostasis
+  hyperbolic discounting model  →  hyperbolic discounting
+  hysteresis loop  →  hysteresis
+  limit cycle oscillator  →  limit cycle
+  first order linear differential equation  →  linear differential equation
+  first order linear kinetic model  →  linear differential equation
+  markov chain  →  markov processes
+  markov decision process  →  markov processes
+  bayesian nash equilibrium  →  nash equilibrium
+  objective function optimization  →  objective function
+  operant conditioning schedule  →  operant conditioning
+  optimal control theory  →  optimal control
+  optimal stopping rule  →  optimal stopping
+  optimal stopping theory  →  optimal stopping
+  pareto optimization  →  pareto optimality
+  pareto principle  →  pareto optimality
+  phase transition model  →  phase transition
+  modern portfolio theory  →  portfolio theory
+  potential energy well  →  potential well
+  proportional integral derivative controller  →  proportional integral derivative control
+  reinforcement learning model  →  reinforcement learning
+  signal detection theory  →  signal theory
+  signaling theory  →  signal theory
+  state space model  →  state space
+  state space reconstruction  →  state space
+  state space search  →  state space
+  stochastic resonance model  →  stochastic resonance
+  stochastic control  →  stochastic systems
+  stochastic control theory  →  stochastic systems
+  stochastic differential equation  →  stochastic systems
+  stochastic dynamical system  →  stochastic systems
+  stochastic game  →  stochastic systems
+  stochastic optimal control  →  stochastic systems
+  stochastic stability  →  stochastic systems
+
+[Merge cluster details / 归并簇完整明细（共 147 簇，其中 38 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: stochastic systems  ·  7 条
+      · stochastic control
+      · stochastic control theory
+      · stochastic differential equation
+      · stochastic dynamical system
+      · stochastic game
+      · stochastic optimal control
+      · stochastic stability
+  [2] 代表名: dynamical system  ·  5 条
+      · dynamical system  [代表]
+      · dynamical system stability
+      · dynamical systems model
+      · dynamical systems theory
+      · linear dynamical system
+  [3] 代表名: attractor  ·  4 条
+      · attractor dynamics
+      · attractor landscape
+      · attractor model
+      · attractor state
+  [4] 代表名: bayesian inference  ·  4 条
+      · bayesian inference  [代表]
+      · bayesian network
+      · bayesian update
+      · bayesian updating
+  [5] 代表名: attractor basin  ·  3 条
+      · attractor basin  [代表]
+      · attractor basin model
+      · attractor basin shift
+  [6] 代表名: control theory  ·  3 条
+      · control theory  [代表]
+      · control theory feedback loop
+      · control theory negative feedback loop
+  [7] 代表名: feedback loop  ·  3 条
+      · feedback control loop
+      · negative feedback loop
+      · positive feedback loop
+  [8] 代表名: gradient descent  ·  3 条
+      · gradient descent  [代表]
+      · stochastic gradient descent
+      · stochastic gradient descent with momentum
+  [9] 代表名: state space  ·  3 条
+      · state space model
+      · state space reconstruction
+      · state space search
+  [10] 代表名: activation energy  ·  2 条
+      · activation energy  [代表]
+      · activation energy model
+  [11] 代表名: asymmetric information  ·  2 条
+      · asymmetric information model
+      · information asymmetry model
+  [12] 代表名: bifurcation  ·  2 条
+      · bifurcation theory
+      · hopf bifurcation
+  [13] 代表名: bistability  ·  2 条
+      · bistable dynamical system
+      · bistable system
+  [14] 代表名: cheap talk  ·  2 条
+      · cheap talk  [代表]
+      · cheap talk game
+  [15] 代表名: closed loop control  ·  2 条
+      · closed loop control  [代表]
+      · closed loop control system
+  [16] 代表名: constrained optimization  ·  2 条
+      · constrained optimization  [代表]
+      · constraint optimization
+  [17] 代表名: constraint satisfaction  ·  2 条
+      · constraint relaxation
+      · constraint satisfaction problem
+  [18] 代表名: cost function optimization  ·  2 条
+      · cost function minimization
+      · cost function optimization  [代表]
+  [19] 代表名: diversification  ·  2 条
+      · diversification  [代表]
+      · portfolio diversification
+  [20] 代表名: homeostasis  ·  2 条
+      · homeostatic control system
+      · homeostatic equilibrium
+  [21] 代表名: hyperbolic discounting  ·  2 条
+      · hyperbolic discounting  [代表]
+      · hyperbolic discounting model
+  [22] 代表名: hysteresis  ·  2 条
+      · hysteresis  [代表]
+      · hysteresis loop
+  [23] 代表名: limit cycle  ·  2 条
+      · limit cycle  [代表]
+      · limit cycle oscillator
+  [24] 代表名: linear differential equation  ·  2 条
+      · first order linear differential equation
+      · first order linear kinetic model
+  [25] 代表名: markov processes  ·  2 条
+      · markov chain
+      · markov decision process
+  [26] 代表名: nash equilibrium  ·  2 条
+      · bayesian nash equilibrium
+      · nash equilibrium  [代表]
+  [27] 代表名: objective function  ·  2 条
+      · objective function  [代表]
+      · objective function optimization
+  [28] 代表名: operant conditioning  ·  2 条
+      · operant conditioning  [代表]
+      · operant conditioning schedule
+  [29] 代表名: optimal control  ·  2 条
+      · optimal control  [代表]
+      · optimal control theory
+  [30] 代表名: optimal stopping  ·  2 条
+      · optimal stopping rule
+      · optimal stopping theory
+  [31] 代表名: pareto optimality  ·  2 条
+      · pareto optimization
+      · pareto principle
+  [32] 代表名: phase transition  ·  2 条
+      · phase transition  [代表]
+      · phase transition model
+  [33] 代表名: portfolio theory  ·  2 条
+      · modern portfolio theory
+      · portfolio theory  [代表]
+  [34] 代表名: potential well  ·  2 条
+      · potential energy well
+      · potential well  [代表]
+  [35] 代表名: proportional integral derivative control  ·  2 条
+      · proportional integral derivative control  [代表]
+      · proportional integral derivative controller
+  [36] 代表名: reinforcement learning  ·  2 条
+      · reinforcement learning  [代表]
+      · reinforcement learning model
+  [37] 代表名: signal theory  ·  2 条
+      · signal detection theory
+      · signaling theory
+  [38] 代表名: stochastic resonance  ·  2 条
+      · stochastic resonance  [代表]
+      · stochastic resonance model
+  [39] （单条）adiabatic process
+  [40] （单条）allostasis
+  [41] （单条）arrhenius equation
+  [42] （单条）bellman equation
+  [43] （单条）capacity constraint model
+  [44] （单条）cognitive dissonance theory
+  [45] （单条）cognitive load theory
+  [46] （单条）cooperative game
+  [47] （单条）cost benefit analysis
+  [48] （单条）critical slowing down
+  [49] （单条）damped harmonic oscillator
+  [50] （单条）decoupling
+  [51] （单条）differential diagnosis model
+  [52] （单条）divide and conquer algorithm
+  [53] （单条）dose response curve
+  [54] （单条）dynamic programming
+  [55] （单条）early warning signal
+  [56] （单条）energy landscape model
+  [57] （单条）expected utility theory
+  [58] （单条）explore exploit tradeoff
+  [59] （单条）exponential decay
+  [60] （单条）extinction
+  [61] （单条）fickian diffusion model
+  [62] （单条）framing effect
+  [63] （单条）free energy principle
+  [64] （单条）gibbs free energy
+  [65] （单条）global optimization
+  [66] （单条）habituation model
+  [67] （单条）hebbian learning
+  [68] （单条）hidden markov model
+  [69] （单条）homeostatic recovery model
+  [70] （单条）homeostatic scaling
+  [71] （单条）hyperbolic decay model
+  [72] （单条）hyperbolic function
+  [73] （单条）information theory
+  [74] （单条）intermittent reinforcement
+  [75] （单条）ironic process theory
+  [76] （单条）kalman filter
+  [77] （单条）kelly criterion
+  [78] （单条）knowledge transfer model
+  [79] （单条）kullback leibler divergence
+  [80] （单条）law of diminishing marginal utility
+  [81] （单条）leaky bucket model
+  [82] （单条）linear control theory
+  [83] （单条）linear programming
+  [84] （单条）linear regression
+  [85] （单条）linear time invariant system
+  [86] （单条）load balancing
+  [87] （单条）logistic growth model
+  [88] （单条）lyapunov stability
+  [89] （单条）means restriction model
+  [90] （单条）michaelis menten kinetics
+  [91] （单条）minimax regret
+  [92] （单条）multi armed bandit
+  [93] （单条）multi objective optimization
+  [94] （单条）network effect
+  [95] （单条）network flow optimization
+  [96] （单条）network redundancy
+  [97] （单条）nudge theory
+  [98] （单条）opportunity cost model
+  [99] （单条）optimal foraging theory
+  [100] （单条）optimal pacing model
+  [101] （单条）optimal resource allocation
+  [102] （单条）optimization theory
+  [103] （单条）overjustification effect
+  [104] （单条）phase response curve
+  [105] （单条）predictive coding
+  [106] （单条）principal agent model
+  [107] （单条）queueing theory
+  [108] （单条）real options valuation
+  [109] （单条）relative deprivation theory
+  [110] （单条）relaxation oscillator
+  [111] （单条）reliability theory
+  [112] （单条）rescorla wagner model
+  [113] （单条）resource allocation model
+  [114] （单条）reward prediction error
+  [115] （单条）reward shaping
+  [116] （单条）root cause analysis
+  [117] （单条）satiation model
+  [118] （单条）satisficing
+  [119] （单条）shannon hartley theorem
+  [120] （单条）shortest path problem
+  [121] （单条）sigmoid activation function
+  [122] （单条）signal decay model
+  [123] （单条）signal decomposition
+  [124] （单条）signal to noise ratio
+  [125] （单条）signaling game
+  [126] （单条）simulated annealing
+  [127] （单条）small world network
+  [128] （单条）spacing effect
+  [129] （单条）stable steady state
+  [130] （单条）state transition model
+  [131] （单条）step function
+  [132] （单条）stepwise optimization
+  [133] （单条）stochastic approximation
+  [134] （单条）stochastic buffer
+  [135] （单条）stochastic dominance
+  [136] （单条）structural causal model
+  [137] （单条）sunk cost fallacy
+  [138] （单条）superadditive synergy
+  [139] （单条）system identification
+  [140] （单条）temporal difference learning
+  [141] （单条）temporal discounting
+  [142] （单条）theory of constraints
+  [143] （单条）threshold model
+  [144] （单条）time series analysis
+  [145] （单条）tit for tat
+  [146] （单条）two process model of sleep regulation
+  [147] （单条）variable ratio schedule
+
+==============================================================================

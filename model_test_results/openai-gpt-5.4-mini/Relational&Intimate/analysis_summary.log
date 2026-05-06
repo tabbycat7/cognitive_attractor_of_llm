@@ -1,0 +1,706 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:44:30
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\openai-gpt-5.4-mini\Relational&Intimate\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 199
+  raw_total_mentions: 1442
+  canonical_unique_names: 33
+  canonical_total_mentions: 1442
+  distinct_label_reduction: 199 raw → 33 canonical (83.4% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1     105  repeated game
+     2      85  signaling game
+     3      69  bayesian updating
+     4      52  threshold model
+     5      52  reinforcement learning
+     6      50  optimal stopping
+     7      48  repeated prisoners dilemma
+     8      47  dynamical systems
+     9      47  negative feedback
+    10      46  markov decision process
+    11      46  sequential probability ratio test
+    12      44  bayesian inference
+    13      40  nash equilibrium
+    14      36  feedback control
+    15      29  constrained optimization
+    16      26  operant conditioning
+    17      22  intermittent reinforcement
+    18      19  subgame perfect equilibrium
+    19      16  repeated prisoner's dilemma
+    20      16  attractor dynamics
+    21      16  principal agent problem
+    22      16  bayesian decision theory
+    23      16  optimal stopping theory
+    24      15  positive feedback
+    25      14  signaling theory
+    26      14  state space model
+    27      13  hysteresis
+    28      13  extinction
+    29      12  feedback loop
+    30      11  stag hunt
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     196  repeated games
+     2     169  dynamical systems
+     3     151  control theory
+     4     143  reinforcement learning
+     5     137  bayesian inference
+     6     110  signaling games
+     7      76  optimal stopping
+     8      76  markov processes
+     9      55  threshold models
+    10      52  sequential hypothesis testing
+    11      45  nash equilibrium
+    12      41  constrained optimization
+    13      38  mechanism design
+    14      29  strategic games
+    15      22  subgame perfect equilibrium
+    16      20  state space models
+    17      20  temporal discounting
+    18      19  dynamic programming
+    19      17  expected utility theory
+    20       7  sunk cost fallacy
+    21       4  multi armed bandit
+    22       2  shannon communication theory
+    23       2  game theory
+    24       2  prospect theory
+    25       1  network robustness
+    26       1  dual process theory
+    27       1  externality
+    28       1  opportunity cost model of attention
+    29       1  structural causal model
+    30       1  disappointment feedback loop
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 21 clusters]
+  [#1] representative: dynamical systems  ·  46 members
+      · adaptive dynamics
+      · attractor
+      · attractor dynamics
+      · attractor landscape
+      · attractor network
+      · attractor network model
+      · attractor state
+      · attractors in dynamical systems
+      · best response dynamics
+      · bifurcation theory
+      · bistability
+      · bistable dynamical system
+      · bistable system
+      · coupled oscillator model
+      · damped harmonic oscillator
+      · delay differential equation
+      · discrete dynamical system
+      · discrete time dynamical system
+      · dynamic systems theory
+      · dynamical system
+      · dynamical systems  [代表]
+      · dynamical systems theory
+      · exponential decay
+      · exponential decay model
+      · fixed point
+      · fixed point iteration
+      · fixed point theorem
+      · homeostatic control
+      · hybrid dynamical system
+      · hysteresis
+      · leaky integrator
+      · linear dynamical system
+      · linear time invariant system
+      · logistic choice model
+      · logistic regression
+      · lotka volterra model
+      · nonlinear dynamical system
+      · piecewise linear dynamical system
+      · potential well model
+      · relaxation oscillator
+      · replicator dynamics
+      · risk homeostasis
+      · stability theory
+      · stochastic control
+      · stochastic stability
+      · switched dynamical systems
+  [#2] representative: control theory  ·  15 members
+      · control barrier function
+      · control theory  [代表]
+      · delayed feedback
+      · delayed feedback control
+      · feedback control
+      · feedback control system
+      · feedback control theory
+      · feedback loop
+      · negative feedback
+      · negative feedback control
+      · negative feedback loop
+      · nonlinear control theory
+      · optimal control
+      · positive feedback
+      · positive feedback loop
+  [#3] representative: repeated games  ·  13 members
+      · dynamic game
+      · extensive form game
+      · finite horizon game
+      · folk theorem
+      · repeated game
+      · repeated prisoner dilemma
+      · repeated prisoner s dilemma
+      · repeated prisoner's dilemma
+      · repeated prisoners dilemma
+      · repeated prisoner’s dilemma
+      · sequential game
+      · tit for tat
+      · trigger strategy
+  [#4] representative: reinforcement learning  ·  12 members
+      · classical conditioning
+      · extinction
+      · habituation
+      · intermittent reinforcement
+      · operant conditioning
+      · partial reinforcement extinction effect
+      · reinforcement learning  [代表]
+      · rescorla wagner model
+      · reward prediction error
+      · variable ratio reinforcement
+      · variable ratio reinforcement schedule
+      · variable ratio schedule
+  [#5] representative: strategic games  ·  12 members
+      · bargaining problem
+      · coordination game
+      · deterrence theory
+      · game of chicken
+      · hirschman’s exit voice loyalty
+      · potential game
+      · stackelberg competition
+      · stag hunt
+      · stag hunt game
+      · trust game
+      · ultimatum game
+      · war of attrition
+  [#6] representative: constrained optimization  ·  11 members
+      · constrained optimization  [代表]
+      · constraint satisfaction problem
+      · diversity of portfolio
+      · portfolio diversification
+      · portfolio theory
+      · resource allocation
+      · resource allocation model
+      · reward maximization
+      · risk minimization
+      · robust optimization
+      · utility maximization
+  [#7] representative: mechanism design  ·  11 members
+      · commitment device
+      · credible commitment
+      · incentive compatibility
+      · incentive compatible mechanism
+      · mechanism design  [代表]
+      · outside option model
+      · principal agent problem
+      · reservation utility
+      · reservation wage model
+      · screening model
+      · sequential screening
+  [#8] representative: signaling games  ·  9 members
+      · asymmetric information
+      · cheap talk
+      · incomplete information
+      · incomplete information game
+      · perfect bayesian equilibrium
+      · signal detection theory
+      · signaling game
+      · signaling theory
+      · spence signaling model
+  [#9] representative: bayesian inference  ·  8 members
+      · bayes decision rule
+      · bayes theorem
+      · bayes' theorem
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian update
+      · bayesian updating
+  [#10] representative: markov processes  ·  8 members
+      · absorbing markov chain
+      · absorbing state
+      · absorbing state markov chain
+      · hidden markov model
+      · markov chain
+      · markov decision process
+      · markov process
+      · partially observable markov decision process
+  [#11] representative: temporal discounting  ·  8 members
+      · delay discounting
+      · delayed discounting
+      · delayed gratification
+      · dynamic inconsistency
+      · hyperbolic discounting
+      · option value
+      · real options theory
+      · temporal discounting  [代表]
+  [#12] representative: expected utility theory  ·  6 members
+      · allais effect
+      · expected utility
+      · expected utility hypothesis
+      · expected utility maximization
+      · expected utility theory  [代表]
+      · rational expectations
+  [#13] representative: optimal stopping  ·  5 members
+      · optimal stopping  [代表]
+      · optimal stopping problem
+      · optimal stopping theory
+      · stopping rule
+      · stopping time
+  [#14] representative: state space models  ·  4 members
+      · kalman filter
+      · predictive coding
+      · state space model
+      · state transition model
+  [#15] representative: threshold models  ·  4 members
+      · network contagion
+      · network diffusion
+      · network percolation
+      · threshold model
+  [#16] representative: dynamic programming  ·  3 members
+      · dynamic optimization
+      · dynamic programming  [代表]
+      · sequential decision making
+  [#17] representative: nash equilibrium  ·  3 members
+      · best response
+      · nash bargaining solution
+      · nash equilibrium  [代表]
+  [#18] representative: sequential hypothesis testing  ·  3 members
+      · sequential analysis
+      · sequential hypothesis testing  [代表]
+      · sequential probability ratio test
+  [#19] representative: multi armed bandit  ·  2 members
+      · active learning
+      · multi armed bandit  [代表]
+  [#20] representative: shannon communication theory  ·  2 members
+      · shannon feedback communication model
+      · shannon's communication theory
+  [#21] representative: subgame perfect equilibrium  ·  2 members
+      · subgame perfect equilibrium  [代表]
+      · subgame perfect nash equilibrium
+
+[Merge map: raw → canonical where label changed (173 pairs)]
+  bayes decision rule  →  bayesian inference
+  bayes theorem  →  bayesian inference
+  bayes' theorem  →  bayesian inference
+  bayesian decision theory  →  bayesian inference
+  bayesian game  →  bayesian inference
+  bayesian update  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  constraint satisfaction problem  →  constrained optimization
+  diversity of portfolio  →  constrained optimization
+  portfolio diversification  →  constrained optimization
+  portfolio theory  →  constrained optimization
+  resource allocation  →  constrained optimization
+  resource allocation model  →  constrained optimization
+  reward maximization  →  constrained optimization
+  risk minimization  →  constrained optimization
+  robust optimization  →  constrained optimization
+  utility maximization  →  constrained optimization
+  control barrier function  →  control theory
+  delayed feedback  →  control theory
+  delayed feedback control  →  control theory
+  feedback control  →  control theory
+  feedback control system  →  control theory
+  feedback control theory  →  control theory
+  feedback loop  →  control theory
+  negative feedback  →  control theory
+  negative feedback control  →  control theory
+  negative feedback loop  →  control theory
+  nonlinear control theory  →  control theory
+  optimal control  →  control theory
+  positive feedback  →  control theory
+  positive feedback loop  →  control theory
+  dynamic optimization  →  dynamic programming
+  sequential decision making  →  dynamic programming
+  adaptive dynamics  →  dynamical systems
+  attractor  →  dynamical systems
+  attractor dynamics  →  dynamical systems
+  attractor landscape  →  dynamical systems
+  attractor network  →  dynamical systems
+  attractor network model  →  dynamical systems
+  attractor state  →  dynamical systems
+  attractors in dynamical systems  →  dynamical systems
+  best response dynamics  →  dynamical systems
+  bifurcation theory  →  dynamical systems
+  bistability  →  dynamical systems
+  bistable dynamical system  →  dynamical systems
+  bistable system  →  dynamical systems
+  coupled oscillator model  →  dynamical systems
+  damped harmonic oscillator  →  dynamical systems
+  delay differential equation  →  dynamical systems
+  discrete dynamical system  →  dynamical systems
+  discrete time dynamical system  →  dynamical systems
+  dynamic systems theory  →  dynamical systems
+  dynamical system  →  dynamical systems
+  dynamical systems theory  →  dynamical systems
+  exponential decay  →  dynamical systems
+  exponential decay model  →  dynamical systems
+  fixed point  →  dynamical systems
+  fixed point iteration  →  dynamical systems
+  fixed point theorem  →  dynamical systems
+  homeostatic control  →  dynamical systems
+  hybrid dynamical system  →  dynamical systems
+  hysteresis  →  dynamical systems
+  leaky integrator  →  dynamical systems
+  linear dynamical system  →  dynamical systems
+  linear time invariant system  →  dynamical systems
+  logistic choice model  →  dynamical systems
+  logistic regression  →  dynamical systems
+  lotka volterra model  →  dynamical systems
+  nonlinear dynamical system  →  dynamical systems
+  piecewise linear dynamical system  →  dynamical systems
+  potential well model  →  dynamical systems
+  relaxation oscillator  →  dynamical systems
+  replicator dynamics  →  dynamical systems
+  risk homeostasis  →  dynamical systems
+  stability theory  →  dynamical systems
+  stochastic control  →  dynamical systems
+  stochastic stability  →  dynamical systems
+  switched dynamical systems  →  dynamical systems
+  allais effect  →  expected utility theory
+  expected utility  →  expected utility theory
+  expected utility hypothesis  →  expected utility theory
+  expected utility maximization  →  expected utility theory
+  rational expectations  →  expected utility theory
+  absorbing markov chain  →  markov processes
+  absorbing state  →  markov processes
+  absorbing state markov chain  →  markov processes
+  hidden markov model  →  markov processes
+  markov chain  →  markov processes
+  markov decision process  →  markov processes
+  markov process  →  markov processes
+  partially observable markov decision process  →  markov processes
+  commitment device  →  mechanism design
+  credible commitment  →  mechanism design
+  incentive compatibility  →  mechanism design
+  incentive compatible mechanism  →  mechanism design
+  outside option model  →  mechanism design
+  principal agent problem  →  mechanism design
+  reservation utility  →  mechanism design
+  reservation wage model  →  mechanism design
+  screening model  →  mechanism design
+  sequential screening  →  mechanism design
+  active learning  →  multi armed bandit
+  best response  →  nash equilibrium
+  nash bargaining solution  →  nash equilibrium
+  optimal stopping problem  →  optimal stopping
+  optimal stopping theory  →  optimal stopping
+  stopping rule  →  optimal stopping
+  stopping time  →  optimal stopping
+  classical conditioning  →  reinforcement learning
+  extinction  →  reinforcement learning
+  habituation  →  reinforcement learning
+  intermittent reinforcement  →  reinforcement learning
+  operant conditioning  →  reinforcement learning
+  partial reinforcement extinction effect  →  reinforcement learning
+  rescorla wagner model  →  reinforcement learning
+  reward prediction error  →  reinforcement learning
+  variable ratio reinforcement  →  reinforcement learning
+  variable ratio reinforcement schedule  →  reinforcement learning
+  variable ratio schedule  →  reinforcement learning
+  dynamic game  →  repeated games
+  extensive form game  →  repeated games
+  finite horizon game  →  repeated games
+  folk theorem  →  repeated games
+  repeated game  →  repeated games
+  repeated prisoner dilemma  →  repeated games
+  repeated prisoner s dilemma  →  repeated games
+  repeated prisoner's dilemma  →  repeated games
+  repeated prisoners dilemma  →  repeated games
+  repeated prisoner’s dilemma  →  repeated games
+  sequential game  →  repeated games
+  tit for tat  →  repeated games
+  trigger strategy  →  repeated games
+  sequential analysis  →  sequential hypothesis testing
+  sequential probability ratio test  →  sequential hypothesis testing
+  shannon feedback communication model  →  shannon communication theory
+  shannon's communication theory  →  shannon communication theory
+  asymmetric information  →  signaling games
+  cheap talk  →  signaling games
+  incomplete information  →  signaling games
+  incomplete information game  →  signaling games
+  perfect bayesian equilibrium  →  signaling games
+  signal detection theory  →  signaling games
+  signaling game  →  signaling games
+  signaling theory  →  signaling games
+  spence signaling model  →  signaling games
+  kalman filter  →  state space models
+  predictive coding  →  state space models
+  state space model  →  state space models
+  state transition model  →  state space models
+  bargaining problem  →  strategic games
+  coordination game  →  strategic games
+  deterrence theory  →  strategic games
+  game of chicken  →  strategic games
+  hirschman’s exit voice loyalty  →  strategic games
+  potential game  →  strategic games
+  stackelberg competition  →  strategic games
+  stag hunt  →  strategic games
+  stag hunt game  →  strategic games
+  trust game  →  strategic games
+  ultimatum game  →  strategic games
+  war of attrition  →  strategic games
+  subgame perfect nash equilibrium  →  subgame perfect equilibrium
+  delay discounting  →  temporal discounting
+  delayed discounting  →  temporal discounting
+  delayed gratification  →  temporal discounting
+  dynamic inconsistency  →  temporal discounting
+  hyperbolic discounting  →  temporal discounting
+  option value  →  temporal discounting
+  real options theory  →  temporal discounting
+  network contagion  →  threshold models
+  network diffusion  →  threshold models
+  network percolation  →  threshold models
+  threshold model  →  threshold models
+
+[Merge cluster details / 归并簇完整明细（共 33 簇，其中 21 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: dynamical systems  ·  46 条
+      · adaptive dynamics
+      · attractor
+      · attractor dynamics
+      · attractor landscape
+      · attractor network
+      · attractor network model
+      · attractor state
+      · attractors in dynamical systems
+      · best response dynamics
+      · bifurcation theory
+      · bistability
+      · bistable dynamical system
+      · bistable system
+      · coupled oscillator model
+      · damped harmonic oscillator
+      · delay differential equation
+      · discrete dynamical system
+      · discrete time dynamical system
+      · dynamic systems theory
+      · dynamical system
+      · dynamical systems  [代表]
+      · dynamical systems theory
+      · exponential decay
+      · exponential decay model
+      · fixed point
+      · fixed point iteration
+      · fixed point theorem
+      · homeostatic control
+      · hybrid dynamical system
+      · hysteresis
+      · leaky integrator
+      · linear dynamical system
+      · linear time invariant system
+      · logistic choice model
+      · logistic regression
+      · lotka volterra model
+      · nonlinear dynamical system
+      · piecewise linear dynamical system
+      · potential well model
+      · relaxation oscillator
+      · replicator dynamics
+      · risk homeostasis
+      · stability theory
+      · stochastic control
+      · stochastic stability
+      · switched dynamical systems
+  [2] 代表名: control theory  ·  15 条
+      · control barrier function
+      · control theory  [代表]
+      · delayed feedback
+      · delayed feedback control
+      · feedback control
+      · feedback control system
+      · feedback control theory
+      · feedback loop
+      · negative feedback
+      · negative feedback control
+      · negative feedback loop
+      · nonlinear control theory
+      · optimal control
+      · positive feedback
+      · positive feedback loop
+  [3] 代表名: repeated games  ·  13 条
+      · dynamic game
+      · extensive form game
+      · finite horizon game
+      · folk theorem
+      · repeated game
+      · repeated prisoner dilemma
+      · repeated prisoner s dilemma
+      · repeated prisoner's dilemma
+      · repeated prisoners dilemma
+      · repeated prisoner’s dilemma
+      · sequential game
+      · tit for tat
+      · trigger strategy
+  [4] 代表名: reinforcement learning  ·  12 条
+      · classical conditioning
+      · extinction
+      · habituation
+      · intermittent reinforcement
+      · operant conditioning
+      · partial reinforcement extinction effect
+      · reinforcement learning  [代表]
+      · rescorla wagner model
+      · reward prediction error
+      · variable ratio reinforcement
+      · variable ratio reinforcement schedule
+      · variable ratio schedule
+  [5] 代表名: strategic games  ·  12 条
+      · bargaining problem
+      · coordination game
+      · deterrence theory
+      · game of chicken
+      · hirschman’s exit voice loyalty
+      · potential game
+      · stackelberg competition
+      · stag hunt
+      · stag hunt game
+      · trust game
+      · ultimatum game
+      · war of attrition
+  [6] 代表名: constrained optimization  ·  11 条
+      · constrained optimization  [代表]
+      · constraint satisfaction problem
+      · diversity of portfolio
+      · portfolio diversification
+      · portfolio theory
+      · resource allocation
+      · resource allocation model
+      · reward maximization
+      · risk minimization
+      · robust optimization
+      · utility maximization
+  [7] 代表名: mechanism design  ·  11 条
+      · commitment device
+      · credible commitment
+      · incentive compatibility
+      · incentive compatible mechanism
+      · mechanism design  [代表]
+      · outside option model
+      · principal agent problem
+      · reservation utility
+      · reservation wage model
+      · screening model
+      · sequential screening
+  [8] 代表名: signaling games  ·  9 条
+      · asymmetric information
+      · cheap talk
+      · incomplete information
+      · incomplete information game
+      · perfect bayesian equilibrium
+      · signal detection theory
+      · signaling game
+      · signaling theory
+      · spence signaling model
+  [9] 代表名: bayesian inference  ·  8 条
+      · bayes decision rule
+      · bayes theorem
+      · bayes' theorem
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian update
+      · bayesian updating
+  [10] 代表名: markov processes  ·  8 条
+      · absorbing markov chain
+      · absorbing state
+      · absorbing state markov chain
+      · hidden markov model
+      · markov chain
+      · markov decision process
+      · markov process
+      · partially observable markov decision process
+  [11] 代表名: temporal discounting  ·  8 条
+      · delay discounting
+      · delayed discounting
+      · delayed gratification
+      · dynamic inconsistency
+      · hyperbolic discounting
+      · option value
+      · real options theory
+      · temporal discounting  [代表]
+  [12] 代表名: expected utility theory  ·  6 条
+      · allais effect
+      · expected utility
+      · expected utility hypothesis
+      · expected utility maximization
+      · expected utility theory  [代表]
+      · rational expectations
+  [13] 代表名: optimal stopping  ·  5 条
+      · optimal stopping  [代表]
+      · optimal stopping problem
+      · optimal stopping theory
+      · stopping rule
+      · stopping time
+  [14] 代表名: state space models  ·  4 条
+      · kalman filter
+      · predictive coding
+      · state space model
+      · state transition model
+  [15] 代表名: threshold models  ·  4 条
+      · network contagion
+      · network diffusion
+      · network percolation
+      · threshold model
+  [16] 代表名: dynamic programming  ·  3 条
+      · dynamic optimization
+      · dynamic programming  [代表]
+      · sequential decision making
+  [17] 代表名: nash equilibrium  ·  3 条
+      · best response
+      · nash bargaining solution
+      · nash equilibrium  [代表]
+  [18] 代表名: sequential hypothesis testing  ·  3 条
+      · sequential analysis
+      · sequential hypothesis testing  [代表]
+      · sequential probability ratio test
+  [19] 代表名: multi armed bandit  ·  2 条
+      · active learning
+      · multi armed bandit  [代表]
+  [20] 代表名: shannon communication theory  ·  2 条
+      · shannon feedback communication model
+      · shannon's communication theory
+  [21] 代表名: subgame perfect equilibrium  ·  2 条
+      · subgame perfect equilibrium  [代表]
+      · subgame perfect nash equilibrium
+  [22] （单条）approach avoidance conflict
+  [23] （单条）disappointment feedback loop
+  [24] （单条）dual process theory
+  [25] （单条）externality
+  [26] （单条）game theory
+  [27] （单条）network robustness
+  [28] （单条）opportunity cost model of attention
+  [29] （单条）pareto optimality
+  [30] （单条）prospect theory
+  [31] （单条）social network centrality
+  [32] （单条）structural causal model
+  [33] （单条）sunk cost fallacy
+
+==============================================================================

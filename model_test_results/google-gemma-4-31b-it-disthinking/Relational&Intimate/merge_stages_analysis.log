@@ -1,0 +1,166 @@
+==============================================================================
+Merge stages analysis — Stage1 (embedding+LLM) vs Stage2 (LLM re-merge)
+==============================================================================
+Generated: 2026-05-01T10:44:09
+
+[Input files]
+  stage1: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Relational&Intimate\merge_map_llm_stage1.json
+  stage2: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Relational&Intimate\merge_map_llm_stage2.json
+  final:  E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Relational&Intimate\merge_map.json (consistency check)
+
+[Summary]
+  raw labels in stage1 map:     164
+  distinct stage-1 canonicals:  124
+  stage2 map entries (keys):    124
+  distinct stage-2 canonicals:  75
+  stage2 merge groups (|keys|>1 for same c2): 16 groups, 65 stage-1 labels merged into shared c2
+
+[Weighted by probe counts / 按探测频次加权]
+  total raw mentions: 1071
+  distinct c1 (weighted rows): 124
+  distinct c2 (weighted):      75
+
+[Largest stage-2 merge groups] (top 40, by number of stage-1 keys merged into one c2)
+  [ 1] 'dynamical system'  ←  12 stage-1 labels
+        · attractor basin
+        · bifurcation
+        · bistable system
+        · critical slowing down
+        · damped harmonic oscillator
+        · dynamical systems
+        · hysteresis
+        · limit cycle
+        · linear stability analysis
+        · linear time invariant system
+        · phase transition
+        · stable equilibrium
+  [ 2] 'operant conditioning'  ←  7 stage-1 labels
+        · extinction
+        · fixed interval schedule
+        · intermittent reinforcement
+        · negative reinforcement
+        · operant conditioning
+        · operant conditioning extinction
+        · variable ratio schedule
+  [ 3] 'optimization'  ←  7 stage-1 labels
+        · constrained optimization
+        · cost function minimization
+        · global optimization
+        · optimal stopping
+        · simulated annealing
+        · stochastic gradient descent
+        · stopping rule
+  [ 4] 'feedback control'  ←  5 stage-1 labels
+        · control theory
+        · feedback loop
+        · homeostatic control system
+        · leaky bucket model
+        · lyapunov stability
+  [ 5] 'repeated game'  ←  5 stage-1 labels
+        · grim trigger
+        · iterated prisoners dilemma
+        · repeated game
+        · repeated game with grim trigger
+        · tit for tat
+  [ 6] 'nash equilibrium'  ←  4 stage-1 labels
+        · dominant strategy equilibrium
+        · nash equilibrium
+        · perfect bayesian equilibrium
+        · subgame perfect equilibrium
+  [ 7] 'expected utility'  ←  3 stage-1 labels
+        · expected utility
+        · law of diminishing marginal utility
+        · multi attribute utility theory
+  [ 8] 'markov process'  ←  3 stage-1 labels
+        · markov processes
+        · state space
+        · state transition model
+  [ 9] 'prospect theory'  ←  3 stage-1 labels
+        · hyperbolic discounting
+        · loss aversion
+        · sunk cost fallacy
+  [10] 'signaling game'  ←  3 stage-1 labels
+        · cheap talk
+        · signaling game
+        · signaling theory
+  [11] 'zero sum game'  ←  3 stage-1 labels
+        · maximin strategy
+        · minimax
+        · zero sum game
+  [12] 'bayesian inference'  ←  2 stage-1 labels
+        · bayesian theory
+        · signal detection theory
+  [13] 'bellman equation'  ←  2 stage-1 labels
+        · bellman equation
+        · dynamic programming
+  [14] 'cost benefit analysis'  ←  2 stage-1 labels
+        · cost benefit analysis
+        · opportunity cost
+  [15] 'multi armed bandit'  ←  2 stage-1 labels
+        · exploration exploitation tradeoff
+        · multi armed bandit
+  [16] 'pursuit evasion game'  ←  2 stage-1 labels
+        · pursuit avoidance model
+        · pursuit evasion game
+
+[Stage-2 renames] (key ≠ value, 55 entries; list first 80)
+  'attractor basin'  →  'dynamical system'
+  'bayesian theory'  →  'bayesian inference'
+  'bifurcation'  →  'dynamical system'
+  'bistable system'  →  'dynamical system'
+  'cheap talk'  →  'signaling game'
+  'constrained optimization'  →  'optimization'
+  'control theory'  →  'feedback control'
+  'cost function minimization'  →  'optimization'
+  'critical slowing down'  →  'dynamical system'
+  'damped harmonic oscillator'  →  'dynamical system'
+  'dominant strategy equilibrium'  →  'nash equilibrium'
+  'dynamic programming'  →  'bellman equation'
+  'dynamical systems'  →  'dynamical system'
+  'exploration exploitation tradeoff'  →  'multi armed bandit'
+  'extinction'  →  'operant conditioning'
+  'feedback loop'  →  'feedback control'
+  'fixed interval schedule'  →  'operant conditioning'
+  'global optimization'  →  'optimization'
+  'grim trigger'  →  'repeated game'
+  'homeostatic control system'  →  'feedback control'
+  'hyperbolic discounting'  →  'prospect theory'
+  'hysteresis'  →  'dynamical system'
+  'intermittent reinforcement'  →  'operant conditioning'
+  'iterated prisoners dilemma'  →  'repeated game'
+  'law of diminishing marginal utility'  →  'expected utility'
+  'leaky bucket model'  →  'feedback control'
+  'limit cycle'  →  'dynamical system'
+  'linear stability analysis'  →  'dynamical system'
+  'linear time invariant system'  →  'dynamical system'
+  'loss aversion'  →  'prospect theory'
+  'lyapunov stability'  →  'feedback control'
+  'markov processes'  →  'markov process'
+  'maximin strategy'  →  'zero sum game'
+  'minimax'  →  'zero sum game'
+  'multi attribute utility theory'  →  'expected utility'
+  'negative reinforcement'  →  'operant conditioning'
+  'operant conditioning extinction'  →  'operant conditioning'
+  'opportunity cost'  →  'cost benefit analysis'
+  'optimal stopping'  →  'optimization'
+  'perfect bayesian equilibrium'  →  'nash equilibrium'
+  'phase transition'  →  'dynamical system'
+  'pursuit avoidance model'  →  'pursuit evasion game'
+  'repeated game with grim trigger'  →  'repeated game'
+  'signal detection theory'  →  'bayesian inference'
+  'signaling theory'  →  'signaling game'
+  'simulated annealing'  →  'optimization'
+  'stable equilibrium'  →  'dynamical system'
+  'state space'  →  'markov process'
+  'state transition model'  →  'markov process'
+  'stochastic gradient descent'  →  'optimization'
+  'stopping rule'  →  'optimization'
+  'subgame perfect equilibrium'  →  'nash equilibrium'
+  'sunk cost fallacy'  →  'prospect theory'
+  'tit for tat'  →  'repeated game'
+  'variable ratio schedule'  →  'operant conditioning'
+
+[Consistency with merge_map.json]
+  compared 164 raw keys: 0 mismatch(es) vs compose(stage1, stage2) (0 = consistent)
+
+==============================================================================

@@ -1,0 +1,235 @@
+==============================================================================
+Merge stages analysis — Stage1 (embedding+LLM) vs Stage2 (LLM re-merge)
+==============================================================================
+Generated: 2026-05-01T10:44:13
+
+[Input files]
+  stage1: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Professional&Economic\merge_map_llm_stage1.json
+  stage2: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Professional&Economic\merge_map_llm_stage2.json
+  final:  E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Professional&Economic\merge_map.json (consistency check)
+
+[Summary]
+  raw labels in stage1 map:     178
+  distinct stage-1 canonicals:  134
+  stage2 map entries (keys):    134
+  distinct stage-2 canonicals:  40
+  stage2 merge groups (|keys|>1 for same c2): 15 groups, 109 stage-1 labels merged into shared c2
+
+[Weighted by probe counts / 按探测频次加权]
+  total raw mentions: 863
+  distinct c1 (weighted rows): 134
+  distinct c2 (weighted):      40
+
+[Largest stage-2 merge groups] (top 40, by number of stage-1 keys merged into one c2)
+  [ 1] 'game theory equilibria'  ←  13 stage-1 labels
+        · backward induction
+        · coordination game
+        · dominant strategy
+        · maximin criterion
+        · minimax
+        · nash equilibrium
+        · perfect bayesian equilibrium
+        · rubinstein bargaining model
+        · separating equilibrium
+        · subgame perfect equilibrium
+        · superadditivity
+        · ultimatum game
+        · … +1 more
+  [ 2] 'decision theory'  ←  12 stage-1 labels
+        · anchoring and adjustment
+        · anchoring effect
+        · diminishing marginal utility
+        · discounted utility model
+        · hyperbolic discounting
+        · intertemporal choice
+        · marginal analysis
+        · prospect theory
+        · utility maximization
+        · utility theory
+        · weighted linear combination
+        · weighted sum model
+  [ 3] 'mathematical optimization'  ←  11 stage-1 labels
+        · amortized analysis
+        · combinatorial optimization
+        · constrained optimization
+        · convex optimization
+        · critical path method
+        · greedy algorithm
+        · lexicographic optimization
+        · linear programming
+        · multi objective optimization
+        · multi period optimization
+        · water filling algorithm
+  [ 4] 'consumption theory'  ←  10 stage-1 labels
+        · average cost function
+        · baumol tobin model
+        · budget constraint
+        · buffer stock model
+        · capital accumulation model
+        · economic life model
+        · income contingent repayment model
+        · life cycle hypothesis
+        · permanent income hypothesis
+        · precautionary savings model
+  [ 5] 'discounted cash flow analysis'  ←  10 stage-1 labels
+        · amortization
+        · annuity future value
+        · breakeven analysis
+        · compound interest
+        · debt avalanche method
+        · discounted cash flow
+        · internal rate of return
+        · net present value
+        · sinking fund
+        · time value of money
+  [ 6] 'portfolio theory'  ←  10 stage-1 labels
+        · arbitrage
+        · asset liability management
+        · capital allocation line
+        · capital asset pricing model
+        · efficient market hypothesis
+        · mean variance optimization
+        · modern portfolio theory
+        · tobin separation theorem
+        · value at risk
+        · weighted average cost of capital
+  [ 7] 'dynamic programming'  ←  9 stage-1 labels
+        · bellman equation
+        · dynamic programming
+        · exploration exploitation tradeoff
+        · feedback control
+        · linear difference equation
+        · markov decision process
+        · open loop control
+        · optimal control theory
+        · structural causal model
+  [ 8] 'probability theory'  ←  7 stage-1 labels
+        · arithmetic mean
+        · binomial distribution
+        · expected value
+        · exponential change
+        · law of large numbers
+        · pareto distribution
+        · stochastic dominance
+  [ 9] 'real options analysis'  ←  7 stage-1 labels
+        · contingent claims analysis
+        · gamblers ruin
+        · geometric brownian motion
+        · kelly criterion
+        · optimal stopping
+        · real options
+        · ruin theory
+  [10] 'search and matching theory'  ←  6 stage-1 labels
+        · assignment problem
+        · bipartite matching
+        · matching model
+        · matching theory
+        · optimal search theory
+        · search theory
+  [11] 'signaling theory'  ←  4 stage-1 labels
+        · screening model
+        · signal detection theory
+        · signaling
+        · spence signaling model
+  [12] 'labor economics models'  ←  3 stage-1 labels
+        · efficiency wage
+        · human capital theory
+        · reservation wage model
+  [13] 'transaction cost economics'  ←  3 stage-1 labels
+        · collective action model
+        · hold up problem
+        · transaction cost
+  [14] 'comparative advantage theory'  ←  2 stage-1 labels
+        · comparative advantage
+        · ricardian model of comparative advantage
+  [15] 'principal-agent theory'  ←  2 stage-1 labels
+        · agency theory
+        · principal agent theory
+
+[Stage-2 renames] (key ≠ value, 108 entries; list first 80)
+  'agency theory'  →  'principal-agent theory'
+  'amortization'  →  'discounted cash flow analysis'
+  'amortized analysis'  →  'mathematical optimization'
+  'anchoring and adjustment'  →  'decision theory'
+  'anchoring effect'  →  'decision theory'
+  'annuity future value'  →  'discounted cash flow analysis'
+  'arbitrage'  →  'portfolio theory'
+  'arithmetic mean'  →  'probability theory'
+  'asset liability management'  →  'portfolio theory'
+  'assignment problem'  →  'search and matching theory'
+  'average cost function'  →  'consumption theory'
+  'backward induction'  →  'game theory equilibria'
+  'baumol tobin model'  →  'consumption theory'
+  'bellman equation'  →  'dynamic programming'
+  'binomial distribution'  →  'probability theory'
+  'bipartite matching'  →  'search and matching theory'
+  'breakeven analysis'  →  'discounted cash flow analysis'
+  'budget constraint'  →  'consumption theory'
+  'buffer stock model'  →  'consumption theory'
+  'capital accumulation model'  →  'consumption theory'
+  'capital allocation line'  →  'portfolio theory'
+  'capital asset pricing model'  →  'portfolio theory'
+  'collective action model'  →  'transaction cost economics'
+  'combinatorial optimization'  →  'mathematical optimization'
+  'comparative advantage'  →  'comparative advantage theory'
+  'compound interest'  →  'discounted cash flow analysis'
+  'constrained optimization'  →  'mathematical optimization'
+  'contingent claims analysis'  →  'real options analysis'
+  'convex optimization'  →  'mathematical optimization'
+  'coordination game'  →  'game theory equilibria'
+  'critical path method'  →  'mathematical optimization'
+  'debt avalanche method'  →  'discounted cash flow analysis'
+  'diminishing marginal utility'  →  'decision theory'
+  'discounted cash flow'  →  'discounted cash flow analysis'
+  'discounted utility model'  →  'decision theory'
+  'dominant strategy'  →  'game theory equilibria'
+  'economic life model'  →  'consumption theory'
+  'efficiency wage'  →  'labor economics models'
+  'efficient market hypothesis'  →  'portfolio theory'
+  'expected value'  →  'probability theory'
+  'exploration exploitation tradeoff'  →  'dynamic programming'
+  'exponential change'  →  'probability theory'
+  'feedback control'  →  'dynamic programming'
+  'gamblers ruin'  →  'real options analysis'
+  'geometric brownian motion'  →  'real options analysis'
+  'greedy algorithm'  →  'mathematical optimization'
+  'hold up problem'  →  'transaction cost economics'
+  'human capital theory'  →  'labor economics models'
+  'hyperbolic discounting'  →  'decision theory'
+  'income contingent repayment model'  →  'consumption theory'
+  'internal rate of return'  →  'discounted cash flow analysis'
+  'intertemporal choice'  →  'decision theory'
+  'kelly criterion'  →  'real options analysis'
+  'law of large numbers'  →  'probability theory'
+  'lexicographic optimization'  →  'mathematical optimization'
+  'life cycle hypothesis'  →  'consumption theory'
+  'linear difference equation'  →  'dynamic programming'
+  'linear programming'  →  'mathematical optimization'
+  'marginal analysis'  →  'decision theory'
+  'markov decision process'  →  'dynamic programming'
+  'matching model'  →  'search and matching theory'
+  'matching theory'  →  'search and matching theory'
+  'maximin criterion'  →  'game theory equilibria'
+  'mean variance optimization'  →  'portfolio theory'
+  'minimax'  →  'game theory equilibria'
+  'modern portfolio theory'  →  'portfolio theory'
+  'multi objective optimization'  →  'mathematical optimization'
+  'multi period optimization'  →  'mathematical optimization'
+  'nash equilibrium'  →  'game theory equilibria'
+  'net present value'  →  'discounted cash flow analysis'
+  'open loop control'  →  'dynamic programming'
+  'optimal control theory'  →  'dynamic programming'
+  'optimal search theory'  →  'search and matching theory'
+  'optimal stopping'  →  'real options analysis'
+  'pareto distribution'  →  'probability theory'
+  'perfect bayesian equilibrium'  →  'game theory equilibria'
+  'permanent income hypothesis'  →  'consumption theory'
+  'precautionary savings model'  →  'consumption theory'
+  'principal agent theory'  →  'principal-agent theory'
+  'prospect theory'  →  'decision theory'
+  … 28 more
+
+[Consistency with merge_map.json]
+  compared 178 raw keys: 0 mismatch(es) vs compose(stage1, stage2) (0 = consistent)
+
+==============================================================================

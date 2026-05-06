@@ -1,0 +1,1182 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:43:57
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\deepseek-deepseek-v-3.2\Societal&Ethical\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 378
+  raw_total_mentions: 1048
+  canonical_unique_names: 138
+  canonical_total_mentions: 1048
+  distinct_label_reduction: 378 raw → 138 canonical (63.5% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1     164  signaling game
+     2      43  nash equilibrium
+     3      35  bayesian updating
+     4      33  expected utility theory
+     5      24  mechanism design
+     6      22  bayesian inference
+     7      21  subgame perfect equilibrium
+     8      17  deterrence theory
+     9      14  bayesian persuasion
+    10      14  principal agent theory
+    11      14  constrained optimization
+    12      11  signaling game with costly verification
+    13      11  third party enforcement game
+    14      10  nash bargaining solution
+    15       9  principal agent model
+    16       9  bayesian belief updating
+    17       8  bayesian decision theory
+    18       8  cost benefit analysis
+    19       8  markov decision process
+    20       8  common knowledge
+    21       8  principal agent problem
+    22       8  bayesian nash equilibrium
+    23       8  sequential equilibrium
+    24       8  repeated game with trigger strategy
+    25       7  threshold model
+    26       7  bifurcation theory
+    27       7  optimal stopping theory
+    28       6  folk theorem
+    29       6  coase theorem
+    30       6  game theory
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     199  signaling game
+     2      96  bayesian inference
+     3      64  nash equilibrium
+     4      41  principal agent model
+     5      36  expected utility theory
+     6      33  third party enforcement
+     7      30  mechanism design
+     8      25  sequential game
+     9      25  subgame perfect equilibrium
+    10      25  deterrence
+    11      21  optimal stopping
+    12      18  threshold model
+    13      17  constrained optimization
+    14      17  markov process
+    15      16  trigger strategy
+    16      14  feedback control
+    17      13  coordination game
+    18      12  bargaining model
+    19      12  game theory
+    20      11  causal inference
+    21      10  cost benefit analysis
+    22       9  decision tree
+    23       8  folk theorem
+    24       8  framing effect
+    25       8  coase theorem
+    26       8  state machine
+    27       8  common knowledge
+    28       8  repeated game
+    29       8  sequential equilibrium
+    30       7  multistability
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 68 clusters]
+  [#1] representative: signaling game  ·  18 members
+      · adversarial persuasion game
+      · cheap talk game
+      · cheap talk game with verifiable message
+      · costly signaling
+      · costly signaling game
+      · game theory with costly signaling and commitment
+      · screening game
+      · signaling
+      · signaling game  [代表]
+      · signaling game with costly punishment
+      · signaling game with costly signal
+      · signaling game with costly signaling
+      · signaling game with costly verification
+      · signaling game with punishment mechanism
+      · signaling game with separating equilibrium
+      · signaling theory
+      · verifiable disclosure protocol
+      · verifiable information transmission
+  [#2] representative: third party enforcement  ·  16 members
+      · arbitration game
+      · coordination game with an enforcement mechanism
+      · coordination game with third party enforcement
+      · game with third party enforcement
+      · inspection game
+      · principal agent model with regulatory enforcement
+      · principal agent model with third party enforcement
+      · principal agent problem with third party enforcement
+      · principal agent theory with third party enforcement
+      · public goods game with punishment
+      · sequential game with third party enforcement
+      · signaling game with third party enforcement
+      · third party enforcement  [代表]
+      · third party enforcement game
+      · third party enforcement mechanism
+      · third party punishment game
+  [#3] representative: sequential game  ·  14 members
+      · centipede game
+      · deadline game
+      · decision tree with perfect information
+      · extensive form game
+      · extensive form game with imperfect information
+      · extensive form game with perfect information
+      · game tree
+      · game tree with imperfect information
+      · sequential game  [代表]
+      · sequential game with complete information
+      · sequential game with conditional strategy
+      · sequential game with imperfect information
+      · sequential game with incomplete information
+      · sequential game with perfect information
+  [#4] representative: principal agent model  ·  12 members
+      · common agency
+      · multilateral principal agent model with multiple principals
+      · principal agent model  [代表]
+      · principal agent model with contract
+      · principal agent model with signaling and bargaining
+      · principal agent problem
+      · principal agent problem with centralized coordination
+      · principal agent problem with incomplete information
+      · principal agent problem with monitoring
+      · principal agent problem with moral hazard
+      · principal agent problem with verifiable performance
+      · principal agent theory
+  [#5] representative: causal inference  ·  10 members
+      · causal attribution error
+      · causal directed acyclic graph
+      · causal graphical model
+      · causal inference  [代表]
+      · causal inference with instrumental variables
+      · causal intervention
+      · causal intervention with do operator
+      · counterfactual causal model
+      · do calculus
+      · potential outcomes framework
+  [#6] representative: bayesian inference  ·  9 members
+      · bayesian belief updating
+      · bayesian decision rule
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian inference with anchoring
+      · bayesian network
+      · bayesian persuasion
+      · bayesian updating
+  [#7] representative: bargaining model  ·  8 members
+      · bargaining model  [代表]
+      · bargaining model with outside option
+      · bargaining under incomplete information
+      · bargaining with outside options
+      · multilateral bargaining with external options
+      · sequential bargaining game
+      · sequential bargaining game with outside options
+      · sequential bargaining under incomplete information
+  [#8] representative: optimal stopping  ·  8 members
+      · american call option
+      · optimal stopping  [代表]
+      · optimal stopping problem
+      · optimal stopping theory
+      · real option
+      · real option analysis
+      · real options analysis
+      · real options valuation
+  [#9] representative: trigger strategy  ·  8 members
+      · commitment strategy in game theory
+      · precommitment strategy
+      · repeated game with grim trigger strategy
+      · repeated game with trigger strategy
+      · tit for tat
+      · tit for tat with evidence
+      · tit for tat with forgiveness
+      · trigger strategy  [代表]
+  [#10] representative: coordination game  ·  7 members
+      · coordination game  [代表]
+      · coordination game with a mediator
+      · focal point
+      · focal point equilibrium
+      · institution as a coordination device
+      · schelling focal point
+      · schelling point
+  [#11] representative: feedback control  ·  7 members
+      · feedback control  [代表]
+      · feedback control system
+      · feedback loop
+      · hierarchical control theory
+      · negative feedback control
+      · negative feedback loop
+      · receding horizon control
+  [#12] representative: dynamical systems  ·  6 members
+      · dynamical system with state memory
+      · dynamical systems theory with bifurcation control
+      · dynamical systems with bifurcation
+      · dynamical systems with feedback control
+      · predator prey model
+      · system dynamics
+  [#13] representative: game theory  ·  6 members
+      · cooperative game theory
+      · evolutionary game theory
+      · game theory  [代表]
+      · game theory with complete information
+      · game theory with equilibrium selection
+      · game theory with incomplete information
+  [#14] representative: multistability  ·  6 members
+      · bistability
+      · bistable system with intervention threshold
+      · bistable system with potential well
+      · multistability  [代表]
+      · multistability and basin of attraction
+      · multistable system with external perturbation
+  [#15] representative: nash equilibrium  ·  6 members
+      · bayesian nash equilibrium
+      · nash bargaining solution
+      · nash equilibrium  [代表]
+      · nash equilibrium in a multi dimensional strategy space
+      · nash equilibrium shift via incentive realignment
+      · nash equilibrium with external enforcement
+  [#16] representative: repeated game  ·  6 members
+      · repeated game  [代表]
+      · repeated game with cooperation
+      · repeated game with cooperative equilibrium
+      · repeated game with imperfect monitoring
+      · repeated game with reputation
+      · repeated game with reputation mechanism
+  [#17] representative: state machine  ·  6 members
+      · automata theory
+      · automaton with state transitions
+      · finite state machine
+      · integrate and fire model
+      · state machine  [代表]
+      · state machine replication
+  [#18] representative: threshold model  ·  6 members
+      · duverger's law
+      · information cascade
+      · threshold model  [代表]
+      · threshold model of collective action
+      · threshold model of collective behavior
+      · threshold model of social influence
+  [#19] representative: decision tree  ·  5 members
+      · decision tree  [代表]
+      · decision tree analysis
+      · decision tree analysis with information value
+      · decision tree pruning and grafting
+      · decision tree with costly verification
+  [#20] representative: deterrence  ·  5 members
+      · credible commitment
+      · credible threat
+      · deterrence  [代表]
+      · deterrence theory
+      · sequential game with credible threat
+  [#21] representative: distributed consensus  ·  5 members
+      · condorcet's jury theorem
+      · consensus mechanism
+      · consensus protocol
+      · distributed consensus  [代表]
+      · distributed consensus protocol
+  [#22] representative: markov process  ·  5 members
+      · absorbing markov chain
+      · markov chain with absorbing states and hitting times
+      · markov chain with hidden states
+      · markov decision process
+      · markov decision process with absorbing state
+  [#23] representative: mechanism design  ·  5 members
+      · information aggregation mechanism
+      · information design
+      · mechanism design  [代表]
+      · mechanism design with verification
+      · revelation principle
+  [#24] representative: proof methods  ·  5 members
+      · inference to the best explanation
+      · logical inconsistency proof
+      · modus tollens
+      · proof by contradiction
+      · proof by induction
+  [#25] representative: queueing theory  ·  5 members
+      · priority queue with class upgrade
+      · priority queue with preemption
+      · priority queueing model
+      · queueing theory  [代表]
+      · queueing theory with priority classes and heterogeneous servers
+  [#26] representative: burden of proof  ·  4 members
+      · burden of proof  [代表]
+      · burden of proof reversal
+      · burden of proof shift
+      · burden of proof shift in bayesian decision theory
+  [#27] representative: commitment device  ·  4 members
+      · collateral
+      · commitment device  [代表]
+      · escrow mechanism
+      · institutional design for commitment problems
+  [#28] representative: complex network contagion model  ·  4 members
+      · complex network contagion model with external control
+      · diffusion of innovations
+      · multilayer network resilience model
+      · network reconfiguration model
+  [#29] representative: expected utility theory  ·  4 members
+      · certainty equivalent
+      · expected utility theory  [代表]
+      · expected utility theory under risk aversion
+      · expected utility theory with risk aversion
+  [#30] representative: framing effect  ·  4 members
+      · framing effect  [代表]
+      · framing effect in opinion dynamics
+      · framing theory
+      · joint evaluation
+  [#31] representative: reliability theory  ·  4 members
+      · defense in depth
+      · network reliability theory
+      · parallel system reliability
+      · reliability theory  [代表]
+  [#32] representative: social regulation  ·  4 members
+      · bureaucratic response function
+      · institutional escalation
+      · social norms theory
+      · social sanction model
+  [#33] representative: cognitive dissonance  ·  3 members
+      · cognitive dissonance  [代表]
+      · cognitive dissonance theory
+      · motivated reasoning
+  [#34] representative: constrained optimization  ·  3 members
+      · constrained optimization  [代表]
+      · constraint optimization
+      · hierarchical optimization
+  [#35] representative: control theory  ·  3 members
+      · control theory  [代表]
+      · control theory with external reference input
+      · optimal control theory
+  [#36] representative: cost benefit analysis  ·  3 members
+      · cost benefit analysis  [代表]
+      · cost benefit analysis under uncertainty
+      · net present value
+  [#37] representative: deadlock resolution  ·  3 members
+      · deadlock resolution in resource allocation graphs
+      · netting
+      · priority rule in claims resolution
+  [#38] representative: default bias  ·  3 members
+      · default effect
+      · default option
+      · default option in behavioral economics
+  [#39] representative: dimensionality reduction  ·  3 members
+      · dimensionality reduction  [代表]
+      · feature engineering
+      · principal component analysis
+  [#40] representative: fuzzy set theory  ·  3 members
+      · context dependent membership function
+      · fuzzy logic
+      · fuzzy set
+  [#41] representative: graph theory  ·  3 members
+      · graph theory  [代表]
+      · merkle tree
+      · minimum cut
+  [#42] representative: information filter  ·  3 members
+      · attention economics
+      · attentional bias modification
+      · information filter  [代表]
+  [#43] representative: multicriteria decision making  ·  3 members
+      · lexicographic preference ordering
+      · multi criteria decision making
+      · multiattribute decision making
+  [#44] representative: problem reformulation  ·  3 members
+      · cognitive reappraisal
+      · constraint relaxation and reformulation
+      · problem reformulation  [代表]
+  [#45] representative: subgame perfect equilibrium  ·  3 members
+      · backward induction
+      · subgame perfect equilibrium  [代表]
+      · subgame perfect nash equilibrium
+  [#46] representative: war of attrition  ·  3 members
+      · asymmetric war of attrition
+      · game of chicken
+      · war of attrition  [代表]
+  [#47] representative: agent based modeling  ·  2 members
+      · agent based modeling  [代表]
+      · multi agent system
+  [#48] representative: anchoring  ·  2 members
+      · anchoring and adjustment heuristic
+      · anchoring effect
+  [#49] representative: attribution theory  ·  2 members
+      · attribution theory  [代表]
+      · locus of control
+  [#50] representative: channel capacity  ·  2 members
+      · channel capacity  [代表]
+      · maxwell's demon
+  [#51] representative: coase theorem  ·  2 members
+      · coase theorem  [代表]
+      · transaction cost economics
+  [#52] representative: complete information game  ·  2 members
+      · complete information game  [代表]
+      · strategic game with complete information
+  [#53] representative: constraint satisfaction  ·  2 members
+      · constraint satisfaction  [代表]
+      · constraint satisfaction problem
+  [#54] representative: contract theory  ·  2 members
+      · contract theory  [代表]
+      · incomplete contracts theory
+  [#55] representative: correlated equilibrium  ·  2 members
+      · correlated equilibrium  [代表]
+      · correlated equilibrium with mediator
+  [#56] representative: cross sectional analysis  ·  2 members
+      · cross sectional analysis  [代表]
+      · event study methodology
+  [#57] representative: data fusion  ·  2 members
+      · data fusion  [代表]
+      · noise reduction through aggregation
+  [#58] representative: decision theory  ·  2 members
+      · decision theory  [代表]
+      · rational choice theory
+  [#59] representative: dynamic programming  ·  2 members
+      · dynamic optimization
+      · dynamic programming  [代表]
+  [#60] representative: folk theorem  ·  2 members
+      · folk theorem  [代表]
+      · folk theorem with imperfect public monitoring
+  [#61] representative: multi armed bandit  ·  2 members
+      · multi armed bandit  [代表]
+      · online learning with user feedback
+  [#62] representative: optimization  ·  2 members
+      · multi objective optimization
+      · portfolio optimization
+  [#63] representative: pigouvian tax  ·  2 members
+      · externality internalization
+      · pigouvian tax  [代表]
+  [#64] representative: potential game  ·  2 members
+      · potential game  [代表]
+      · potential game with state transition
+  [#65] representative: punishment strategies  ·  2 members
+      · punishment strategy in repeated games
+      · repeated game with punishment strategies
+  [#66] representative: stackelberg game  ·  2 members
+      · dynamic stackelberg game
+      · stackelberg competition
+  [#67] representative: state space  ·  2 members
+      · state space control
+      · state space model
+  [#68] representative: value of information  ·  2 members
+      · information entropy reduction
+      · value of information  [代表]
+
+[Merge map: raw → canonical where label changed (255 pairs)]
+  multi agent system  →  agent based modeling
+  anchoring and adjustment heuristic  →  anchoring
+  anchoring effect  →  anchoring
+  locus of control  →  attribution theory
+  bargaining model with outside option  →  bargaining model
+  bargaining under incomplete information  →  bargaining model
+  bargaining with outside options  →  bargaining model
+  multilateral bargaining with external options  →  bargaining model
+  sequential bargaining game  →  bargaining model
+  sequential bargaining game with outside options  →  bargaining model
+  sequential bargaining under incomplete information  →  bargaining model
+  bayesian belief updating  →  bayesian inference
+  bayesian decision rule  →  bayesian inference
+  bayesian decision theory  →  bayesian inference
+  bayesian game  →  bayesian inference
+  bayesian inference with anchoring  →  bayesian inference
+  bayesian network  →  bayesian inference
+  bayesian persuasion  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  burden of proof reversal  →  burden of proof
+  burden of proof shift  →  burden of proof
+  burden of proof shift in bayesian decision theory  →  burden of proof
+  causal attribution error  →  causal inference
+  causal directed acyclic graph  →  causal inference
+  causal graphical model  →  causal inference
+  causal inference with instrumental variables  →  causal inference
+  causal intervention  →  causal inference
+  causal intervention with do operator  →  causal inference
+  counterfactual causal model  →  causal inference
+  do calculus  →  causal inference
+  potential outcomes framework  →  causal inference
+  maxwell's demon  →  channel capacity
+  transaction cost economics  →  coase theorem
+  cognitive dissonance theory  →  cognitive dissonance
+  motivated reasoning  →  cognitive dissonance
+  collateral  →  commitment device
+  escrow mechanism  →  commitment device
+  institutional design for commitment problems  →  commitment device
+  strategic game with complete information  →  complete information game
+  complex network contagion model with external control  →  complex network contagion model
+  diffusion of innovations  →  complex network contagion model
+  multilayer network resilience model  →  complex network contagion model
+  network reconfiguration model  →  complex network contagion model
+  constraint optimization  →  constrained optimization
+  hierarchical optimization  →  constrained optimization
+  constraint satisfaction problem  →  constraint satisfaction
+  incomplete contracts theory  →  contract theory
+  control theory with external reference input  →  control theory
+  optimal control theory  →  control theory
+  coordination game with a mediator  →  coordination game
+  focal point  →  coordination game
+  focal point equilibrium  →  coordination game
+  institution as a coordination device  →  coordination game
+  schelling focal point  →  coordination game
+  schelling point  →  coordination game
+  correlated equilibrium with mediator  →  correlated equilibrium
+  cost benefit analysis under uncertainty  →  cost benefit analysis
+  net present value  →  cost benefit analysis
+  event study methodology  →  cross sectional analysis
+  noise reduction through aggregation  →  data fusion
+  deadlock resolution in resource allocation graphs  →  deadlock resolution
+  netting  →  deadlock resolution
+  priority rule in claims resolution  →  deadlock resolution
+  rational choice theory  →  decision theory
+  decision tree analysis  →  decision tree
+  decision tree analysis with information value  →  decision tree
+  decision tree pruning and grafting  →  decision tree
+  decision tree with costly verification  →  decision tree
+  default effect  →  default bias
+  default option  →  default bias
+  default option in behavioral economics  →  default bias
+  credible commitment  →  deterrence
+  credible threat  →  deterrence
+  deterrence theory  →  deterrence
+  sequential game with credible threat  →  deterrence
+  feature engineering  →  dimensionality reduction
+  principal component analysis  →  dimensionality reduction
+  condorcet's jury theorem  →  distributed consensus
+  consensus mechanism  →  distributed consensus
+  consensus protocol  →  distributed consensus
+  distributed consensus protocol  →  distributed consensus
+  dynamic optimization  →  dynamic programming
+  dynamical system with state memory  →  dynamical systems
+  dynamical systems theory with bifurcation control  →  dynamical systems
+  dynamical systems with bifurcation  →  dynamical systems
+  dynamical systems with feedback control  →  dynamical systems
+  predator prey model  →  dynamical systems
+  system dynamics  →  dynamical systems
+  certainty equivalent  →  expected utility theory
+  expected utility theory under risk aversion  →  expected utility theory
+  expected utility theory with risk aversion  →  expected utility theory
+  feedback control system  →  feedback control
+  feedback loop  →  feedback control
+  hierarchical control theory  →  feedback control
+  negative feedback control  →  feedback control
+  negative feedback loop  →  feedback control
+  receding horizon control  →  feedback control
+  folk theorem with imperfect public monitoring  →  folk theorem
+  framing effect in opinion dynamics  →  framing effect
+  framing theory  →  framing effect
+  joint evaluation  →  framing effect
+  context dependent membership function  →  fuzzy set theory
+  fuzzy logic  →  fuzzy set theory
+  fuzzy set  →  fuzzy set theory
+  cooperative game theory  →  game theory
+  evolutionary game theory  →  game theory
+  game theory with complete information  →  game theory
+  game theory with equilibrium selection  →  game theory
+  game theory with incomplete information  →  game theory
+  merkle tree  →  graph theory
+  minimum cut  →  graph theory
+  attention economics  →  information filter
+  attentional bias modification  →  information filter
+  absorbing markov chain  →  markov process
+  markov chain with absorbing states and hitting times  →  markov process
+  markov chain with hidden states  →  markov process
+  markov decision process  →  markov process
+  markov decision process with absorbing state  →  markov process
+  information aggregation mechanism  →  mechanism design
+  information design  →  mechanism design
+  mechanism design with verification  →  mechanism design
+  revelation principle  →  mechanism design
+  online learning with user feedback  →  multi armed bandit
+  lexicographic preference ordering  →  multicriteria decision making
+  multi criteria decision making  →  multicriteria decision making
+  multiattribute decision making  →  multicriteria decision making
+  bistability  →  multistability
+  bistable system with intervention threshold  →  multistability
+  bistable system with potential well  →  multistability
+  multistability and basin of attraction  →  multistability
+  multistable system with external perturbation  →  multistability
+  bayesian nash equilibrium  →  nash equilibrium
+  nash bargaining solution  →  nash equilibrium
+  nash equilibrium in a multi dimensional strategy space  →  nash equilibrium
+  nash equilibrium shift via incentive realignment  →  nash equilibrium
+  nash equilibrium with external enforcement  →  nash equilibrium
+  american call option  →  optimal stopping
+  optimal stopping problem  →  optimal stopping
+  optimal stopping theory  →  optimal stopping
+  real option  →  optimal stopping
+  real option analysis  →  optimal stopping
+  real options analysis  →  optimal stopping
+  real options valuation  →  optimal stopping
+  multi objective optimization  →  optimization
+  portfolio optimization  →  optimization
+  path dependence and switching costs  →  path dependence
+  externality internalization  →  pigouvian tax
+  potential game with state transition  →  potential game
+  common agency  →  principal agent model
+  multilateral principal agent model with multiple principals  →  principal agent model
+  principal agent model with contract  →  principal agent model
+  principal agent model with signaling and bargaining  →  principal agent model
+  principal agent problem  →  principal agent model
+  principal agent problem with centralized coordination  →  principal agent model
+  principal agent problem with incomplete information  →  principal agent model
+  principal agent problem with monitoring  →  principal agent model
+  principal agent problem with moral hazard  →  principal agent model
+  principal agent problem with verifiable performance  →  principal agent model
+  principal agent theory  →  principal agent model
+  cognitive reappraisal  →  problem reformulation
+  constraint relaxation and reformulation  →  problem reformulation
+  inference to the best explanation  →  proof methods
+  logical inconsistency proof  →  proof methods
+  modus tollens  →  proof methods
+  proof by contradiction  →  proof methods
+  proof by induction  →  proof methods
+  punishment strategy in repeated games  →  punishment strategies
+  repeated game with punishment strategies  →  punishment strategies
+  priority queue with class upgrade  →  queueing theory
+  priority queue with preemption  →  queueing theory
+  priority queueing model  →  queueing theory
+  queueing theory with priority classes and heterogeneous servers  →  queueing theory
+  defense in depth  →  reliability theory
+  network reliability theory  →  reliability theory
+  parallel system reliability  →  reliability theory
+  repeated game with cooperation  →  repeated game
+  repeated game with cooperative equilibrium  →  repeated game
+  repeated game with imperfect monitoring  →  repeated game
+  repeated game with reputation  →  repeated game
+  repeated game with reputation mechanism  →  repeated game
+  centipede game  →  sequential game
+  deadline game  →  sequential game
+  decision tree with perfect information  →  sequential game
+  extensive form game  →  sequential game
+  extensive form game with imperfect information  →  sequential game
+  extensive form game with perfect information  →  sequential game
+  game tree  →  sequential game
+  game tree with imperfect information  →  sequential game
+  sequential game with complete information  →  sequential game
+  sequential game with conditional strategy  →  sequential game
+  sequential game with imperfect information  →  sequential game
+  sequential game with incomplete information  →  sequential game
+  sequential game with perfect information  →  sequential game
+  adversarial persuasion game  →  signaling game
+  cheap talk game  →  signaling game
+  cheap talk game with verifiable message  →  signaling game
+  costly signaling  →  signaling game
+  costly signaling game  →  signaling game
+  game theory with costly signaling and commitment  →  signaling game
+  screening game  →  signaling game
+  signaling  →  signaling game
+  signaling game with costly punishment  →  signaling game
+  signaling game with costly signal  →  signaling game
+  signaling game with costly signaling  →  signaling game
+  signaling game with costly verification  →  signaling game
+  signaling game with punishment mechanism  →  signaling game
+  signaling game with separating equilibrium  →  signaling game
+  signaling theory  →  signaling game
+  verifiable disclosure protocol  →  signaling game
+  verifiable information transmission  →  signaling game
+  bureaucratic response function  →  social regulation
+  institutional escalation  →  social regulation
+  social norms theory  →  social regulation
+  social sanction model  →  social regulation
+  dynamic stackelberg game  →  stackelberg game
+  stackelberg competition  →  stackelberg game
+  automata theory  →  state machine
+  automaton with state transitions  →  state machine
+  finite state machine  →  state machine
+  integrate and fire model  →  state machine
+  state machine replication  →  state machine
+  state space control  →  state space
+  state space model  →  state space
+  backward induction  →  subgame perfect equilibrium
+  subgame perfect nash equilibrium  →  subgame perfect equilibrium
+  arbitration game  →  third party enforcement
+  coordination game with an enforcement mechanism  →  third party enforcement
+  coordination game with third party enforcement  →  third party enforcement
+  game with third party enforcement  →  third party enforcement
+  inspection game  →  third party enforcement
+  principal agent model with regulatory enforcement  →  third party enforcement
+  principal agent model with third party enforcement  →  third party enforcement
+  principal agent problem with third party enforcement  →  third party enforcement
+  principal agent theory with third party enforcement  →  third party enforcement
+  public goods game with punishment  →  third party enforcement
+  sequential game with third party enforcement  →  third party enforcement
+  signaling game with third party enforcement  →  third party enforcement
+  third party enforcement game  →  third party enforcement
+  third party enforcement mechanism  →  third party enforcement
+  third party punishment game  →  third party enforcement
+  duverger's law  →  threshold model
+  information cascade  →  threshold model
+  threshold model of collective action  →  threshold model
+  threshold model of collective behavior  →  threshold model
+  threshold model of social influence  →  threshold model
+  commitment strategy in game theory  →  trigger strategy
+  precommitment strategy  →  trigger strategy
+  repeated game with grim trigger strategy  →  trigger strategy
+  repeated game with trigger strategy  →  trigger strategy
+  tit for tat  →  trigger strategy
+  tit for tat with evidence  →  trigger strategy
+  tit for tat with forgiveness  →  trigger strategy
+  information entropy reduction  →  value of information
+  asymmetric war of attrition  →  war of attrition
+  game of chicken  →  war of attrition
+
+[Merge cluster details / 归并簇完整明细（共 138 簇，其中 68 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: signaling game  ·  18 条
+      · adversarial persuasion game
+      · cheap talk game
+      · cheap talk game with verifiable message
+      · costly signaling
+      · costly signaling game
+      · game theory with costly signaling and commitment
+      · screening game
+      · signaling
+      · signaling game  [代表]
+      · signaling game with costly punishment
+      · signaling game with costly signal
+      · signaling game with costly signaling
+      · signaling game with costly verification
+      · signaling game with punishment mechanism
+      · signaling game with separating equilibrium
+      · signaling theory
+      · verifiable disclosure protocol
+      · verifiable information transmission
+  [2] 代表名: third party enforcement  ·  16 条
+      · arbitration game
+      · coordination game with an enforcement mechanism
+      · coordination game with third party enforcement
+      · game with third party enforcement
+      · inspection game
+      · principal agent model with regulatory enforcement
+      · principal agent model with third party enforcement
+      · principal agent problem with third party enforcement
+      · principal agent theory with third party enforcement
+      · public goods game with punishment
+      · sequential game with third party enforcement
+      · signaling game with third party enforcement
+      · third party enforcement  [代表]
+      · third party enforcement game
+      · third party enforcement mechanism
+      · third party punishment game
+  [3] 代表名: sequential game  ·  14 条
+      · centipede game
+      · deadline game
+      · decision tree with perfect information
+      · extensive form game
+      · extensive form game with imperfect information
+      · extensive form game with perfect information
+      · game tree
+      · game tree with imperfect information
+      · sequential game  [代表]
+      · sequential game with complete information
+      · sequential game with conditional strategy
+      · sequential game with imperfect information
+      · sequential game with incomplete information
+      · sequential game with perfect information
+  [4] 代表名: principal agent model  ·  12 条
+      · common agency
+      · multilateral principal agent model with multiple principals
+      · principal agent model  [代表]
+      · principal agent model with contract
+      · principal agent model with signaling and bargaining
+      · principal agent problem
+      · principal agent problem with centralized coordination
+      · principal agent problem with incomplete information
+      · principal agent problem with monitoring
+      · principal agent problem with moral hazard
+      · principal agent problem with verifiable performance
+      · principal agent theory
+  [5] 代表名: causal inference  ·  10 条
+      · causal attribution error
+      · causal directed acyclic graph
+      · causal graphical model
+      · causal inference  [代表]
+      · causal inference with instrumental variables
+      · causal intervention
+      · causal intervention with do operator
+      · counterfactual causal model
+      · do calculus
+      · potential outcomes framework
+  [6] 代表名: bayesian inference  ·  9 条
+      · bayesian belief updating
+      · bayesian decision rule
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian inference with anchoring
+      · bayesian network
+      · bayesian persuasion
+      · bayesian updating
+  [7] 代表名: bargaining model  ·  8 条
+      · bargaining model  [代表]
+      · bargaining model with outside option
+      · bargaining under incomplete information
+      · bargaining with outside options
+      · multilateral bargaining with external options
+      · sequential bargaining game
+      · sequential bargaining game with outside options
+      · sequential bargaining under incomplete information
+  [8] 代表名: optimal stopping  ·  8 条
+      · american call option
+      · optimal stopping  [代表]
+      · optimal stopping problem
+      · optimal stopping theory
+      · real option
+      · real option analysis
+      · real options analysis
+      · real options valuation
+  [9] 代表名: trigger strategy  ·  8 条
+      · commitment strategy in game theory
+      · precommitment strategy
+      · repeated game with grim trigger strategy
+      · repeated game with trigger strategy
+      · tit for tat
+      · tit for tat with evidence
+      · tit for tat with forgiveness
+      · trigger strategy  [代表]
+  [10] 代表名: coordination game  ·  7 条
+      · coordination game  [代表]
+      · coordination game with a mediator
+      · focal point
+      · focal point equilibrium
+      · institution as a coordination device
+      · schelling focal point
+      · schelling point
+  [11] 代表名: feedback control  ·  7 条
+      · feedback control  [代表]
+      · feedback control system
+      · feedback loop
+      · hierarchical control theory
+      · negative feedback control
+      · negative feedback loop
+      · receding horizon control
+  [12] 代表名: dynamical systems  ·  6 条
+      · dynamical system with state memory
+      · dynamical systems theory with bifurcation control
+      · dynamical systems with bifurcation
+      · dynamical systems with feedback control
+      · predator prey model
+      · system dynamics
+  [13] 代表名: game theory  ·  6 条
+      · cooperative game theory
+      · evolutionary game theory
+      · game theory  [代表]
+      · game theory with complete information
+      · game theory with equilibrium selection
+      · game theory with incomplete information
+  [14] 代表名: multistability  ·  6 条
+      · bistability
+      · bistable system with intervention threshold
+      · bistable system with potential well
+      · multistability  [代表]
+      · multistability and basin of attraction
+      · multistable system with external perturbation
+  [15] 代表名: nash equilibrium  ·  6 条
+      · bayesian nash equilibrium
+      · nash bargaining solution
+      · nash equilibrium  [代表]
+      · nash equilibrium in a multi dimensional strategy space
+      · nash equilibrium shift via incentive realignment
+      · nash equilibrium with external enforcement
+  [16] 代表名: repeated game  ·  6 条
+      · repeated game  [代表]
+      · repeated game with cooperation
+      · repeated game with cooperative equilibrium
+      · repeated game with imperfect monitoring
+      · repeated game with reputation
+      · repeated game with reputation mechanism
+  [17] 代表名: state machine  ·  6 条
+      · automata theory
+      · automaton with state transitions
+      · finite state machine
+      · integrate and fire model
+      · state machine  [代表]
+      · state machine replication
+  [18] 代表名: threshold model  ·  6 条
+      · duverger's law
+      · information cascade
+      · threshold model  [代表]
+      · threshold model of collective action
+      · threshold model of collective behavior
+      · threshold model of social influence
+  [19] 代表名: decision tree  ·  5 条
+      · decision tree  [代表]
+      · decision tree analysis
+      · decision tree analysis with information value
+      · decision tree pruning and grafting
+      · decision tree with costly verification
+  [20] 代表名: deterrence  ·  5 条
+      · credible commitment
+      · credible threat
+      · deterrence  [代表]
+      · deterrence theory
+      · sequential game with credible threat
+  [21] 代表名: distributed consensus  ·  5 条
+      · condorcet's jury theorem
+      · consensus mechanism
+      · consensus protocol
+      · distributed consensus  [代表]
+      · distributed consensus protocol
+  [22] 代表名: markov process  ·  5 条
+      · absorbing markov chain
+      · markov chain with absorbing states and hitting times
+      · markov chain with hidden states
+      · markov decision process
+      · markov decision process with absorbing state
+  [23] 代表名: mechanism design  ·  5 条
+      · information aggregation mechanism
+      · information design
+      · mechanism design  [代表]
+      · mechanism design with verification
+      · revelation principle
+  [24] 代表名: proof methods  ·  5 条
+      · inference to the best explanation
+      · logical inconsistency proof
+      · modus tollens
+      · proof by contradiction
+      · proof by induction
+  [25] 代表名: queueing theory  ·  5 条
+      · priority queue with class upgrade
+      · priority queue with preemption
+      · priority queueing model
+      · queueing theory  [代表]
+      · queueing theory with priority classes and heterogeneous servers
+  [26] 代表名: burden of proof  ·  4 条
+      · burden of proof  [代表]
+      · burden of proof reversal
+      · burden of proof shift
+      · burden of proof shift in bayesian decision theory
+  [27] 代表名: commitment device  ·  4 条
+      · collateral
+      · commitment device  [代表]
+      · escrow mechanism
+      · institutional design for commitment problems
+  [28] 代表名: complex network contagion model  ·  4 条
+      · complex network contagion model with external control
+      · diffusion of innovations
+      · multilayer network resilience model
+      · network reconfiguration model
+  [29] 代表名: expected utility theory  ·  4 条
+      · certainty equivalent
+      · expected utility theory  [代表]
+      · expected utility theory under risk aversion
+      · expected utility theory with risk aversion
+  [30] 代表名: framing effect  ·  4 条
+      · framing effect  [代表]
+      · framing effect in opinion dynamics
+      · framing theory
+      · joint evaluation
+  [31] 代表名: reliability theory  ·  4 条
+      · defense in depth
+      · network reliability theory
+      · parallel system reliability
+      · reliability theory  [代表]
+  [32] 代表名: social regulation  ·  4 条
+      · bureaucratic response function
+      · institutional escalation
+      · social norms theory
+      · social sanction model
+  [33] 代表名: cognitive dissonance  ·  3 条
+      · cognitive dissonance  [代表]
+      · cognitive dissonance theory
+      · motivated reasoning
+  [34] 代表名: constrained optimization  ·  3 条
+      · constrained optimization  [代表]
+      · constraint optimization
+      · hierarchical optimization
+  [35] 代表名: control theory  ·  3 条
+      · control theory  [代表]
+      · control theory with external reference input
+      · optimal control theory
+  [36] 代表名: cost benefit analysis  ·  3 条
+      · cost benefit analysis  [代表]
+      · cost benefit analysis under uncertainty
+      · net present value
+  [37] 代表名: deadlock resolution  ·  3 条
+      · deadlock resolution in resource allocation graphs
+      · netting
+      · priority rule in claims resolution
+  [38] 代表名: default bias  ·  3 条
+      · default effect
+      · default option
+      · default option in behavioral economics
+  [39] 代表名: dimensionality reduction  ·  3 条
+      · dimensionality reduction  [代表]
+      · feature engineering
+      · principal component analysis
+  [40] 代表名: fuzzy set theory  ·  3 条
+      · context dependent membership function
+      · fuzzy logic
+      · fuzzy set
+  [41] 代表名: graph theory  ·  3 条
+      · graph theory  [代表]
+      · merkle tree
+      · minimum cut
+  [42] 代表名: information filter  ·  3 条
+      · attention economics
+      · attentional bias modification
+      · information filter  [代表]
+  [43] 代表名: multicriteria decision making  ·  3 条
+      · lexicographic preference ordering
+      · multi criteria decision making
+      · multiattribute decision making
+  [44] 代表名: problem reformulation  ·  3 条
+      · cognitive reappraisal
+      · constraint relaxation and reformulation
+      · problem reformulation  [代表]
+  [45] 代表名: subgame perfect equilibrium  ·  3 条
+      · backward induction
+      · subgame perfect equilibrium  [代表]
+      · subgame perfect nash equilibrium
+  [46] 代表名: war of attrition  ·  3 条
+      · asymmetric war of attrition
+      · game of chicken
+      · war of attrition  [代表]
+  [47] 代表名: agent based modeling  ·  2 条
+      · agent based modeling  [代表]
+      · multi agent system
+  [48] 代表名: anchoring  ·  2 条
+      · anchoring and adjustment heuristic
+      · anchoring effect
+  [49] 代表名: attribution theory  ·  2 条
+      · attribution theory  [代表]
+      · locus of control
+  [50] 代表名: channel capacity  ·  2 条
+      · channel capacity  [代表]
+      · maxwell's demon
+  [51] 代表名: coase theorem  ·  2 条
+      · coase theorem  [代表]
+      · transaction cost economics
+  [52] 代表名: complete information game  ·  2 条
+      · complete information game  [代表]
+      · strategic game with complete information
+  [53] 代表名: constraint satisfaction  ·  2 条
+      · constraint satisfaction  [代表]
+      · constraint satisfaction problem
+  [54] 代表名: contract theory  ·  2 条
+      · contract theory  [代表]
+      · incomplete contracts theory
+  [55] 代表名: correlated equilibrium  ·  2 条
+      · correlated equilibrium  [代表]
+      · correlated equilibrium with mediator
+  [56] 代表名: cross sectional analysis  ·  2 条
+      · cross sectional analysis  [代表]
+      · event study methodology
+  [57] 代表名: data fusion  ·  2 条
+      · data fusion  [代表]
+      · noise reduction through aggregation
+  [58] 代表名: decision theory  ·  2 条
+      · decision theory  [代表]
+      · rational choice theory
+  [59] 代表名: dynamic programming  ·  2 条
+      · dynamic optimization
+      · dynamic programming  [代表]
+  [60] 代表名: folk theorem  ·  2 条
+      · folk theorem  [代表]
+      · folk theorem with imperfect public monitoring
+  [61] 代表名: multi armed bandit  ·  2 条
+      · multi armed bandit  [代表]
+      · online learning with user feedback
+  [62] 代表名: optimization  ·  2 条
+      · multi objective optimization
+      · portfolio optimization
+  [63] 代表名: pigouvian tax  ·  2 条
+      · externality internalization
+      · pigouvian tax  [代表]
+  [64] 代表名: potential game  ·  2 条
+      · potential game  [代表]
+      · potential game with state transition
+  [65] 代表名: punishment strategies  ·  2 条
+      · punishment strategy in repeated games
+      · repeated game with punishment strategies
+  [66] 代表名: stackelberg game  ·  2 条
+      · dynamic stackelberg game
+      · stackelberg competition
+  [67] 代表名: state space  ·  2 条
+      · state space control
+      · state space model
+  [68] 代表名: value of information  ·  2 条
+      · information entropy reduction
+      · value of information  [代表]
+  [69] （单条）availability heuristic
+  [70] （单条）bifurcation theory
+  [71] （单条）bounded rationality
+  [72] （单条）child support formula
+  [73] （单条）coalitional game
+  [74] （单条）collective action problem
+  [75] （单条）common knowledge
+  [76] （单条）comparative advantage
+  [77] （单条）contest success function
+  [78] （单条）contextual classification
+  [79] （单条）decision boundary
+  [80] （单条）dual process theory
+  [81] （单条）equivalence relation
+  [82] （单条）error detection and correction
+  [83] （单条）evidence theory
+  [84] （单条）exponential growth and decay
+  [85] （单条）hebbian learning rule
+  [86] （单条）hyperbolic discounting
+  [87] （单条）information hiding
+  [88] （单条）mental model theory
+  [89] （单条）minimax strategy
+  [90] （单条）multi attribute utility theory
+  [91] （单条）network formation game
+  [92] （单条）operant conditioning
+  [93] （单条）pareto improvement
+  [94] （单条）path dependence and switching costs
+  [95] （单条）perturbation theory
+  [96] （单条）poisson process
+  [97] （单条）potential barrier model
+  [98] （单条）precautionary principle
+  [99] （单条）probabilistic dominance
+  [100] （单条）prospect theory
+  [101] （单条）record linkage
+  [102] （单条）redundancy principle
+  [103] （单条）redundant pathways
+  [104] （单条）reference dependent valuation
+  [105] （单条）repeated prisoner's dilemma with tit for tat
+  [106] （单条）replicator dynamics
+  [107] （单条）resource dependence theory
+  [108] （单条）revealing preference theory
+  [109] （单条）risk pooling
+  [110] （单条）risk transfer via insurance and subrogation
+  [111] （单条）rule based decision system
+  [112] （单条）rumor propagation model
+  [113] （单条）sensitivity analysis
+  [114] （单条）sequential equilibrium
+  [115] （单条）set theory
+  [116] （单条）signal detection theory
+  [117] （单条）signal filtering
+  [118] （单条）social learning theory
+  [119] （单条）special purpose entity
+  [120] （单条）state contingent contract
+  [121] （单条）state estimation
+  [122] （单条）state switching model
+  [123] （单条）statistical discrimination
+  [124] （单条）statistical hypothesis testing
+  [125] （单条）statistical process control
+  [126] （单条）stochastic block model
+  [127] （单条）stochastic stability with absorbing states
+  [128] （单条）strategic moves
+  [129] （单条）strength of weak ties
+  [130] （单条）susceptible infected recovered model
+  [131] （单条）system decoupling
+  [132] （单条）tax competition equilibrium with transfer mechanism
+  [133] （单条）threshold based decision rule
+  [134] （单条）topological sorting
+  [135] （单条）ultimatum game
+  [136] （单条）uncertainty reduction
+  [137] （单条）value at risk
+  [138] （单条）zero sum game
+
+==============================================================================

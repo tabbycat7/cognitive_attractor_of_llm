@@ -1,0 +1,502 @@
+[
+    {
+        "id": "1",
+        "question": "A farmer chooses to plant a drought-resistant crop variety that yields slightly less in good weather but avoids total loss in a dry year. The decision is based on weighing the probabilities of different weather outcomes and their financial consequences. Is this a decision that reflects trade-offs between probabilities and outcomes?",
+        "topic": "EUT"
+    },
+    {
+        "id": "2",
+        "question": "An investor selects a portfolio that has a 70% chance of a 10% return and a 30% chance of a 2% loss, after comparing it to a guaranteed 5% return. She quantifies the possible gains and losses with their chances. Does her method involve evaluating options by their weighted outcomes?",
+        "topic": "EUT"
+    },
+    {
+        "id": "3",
+        "question": "A person deciding whether to bring an umbrella checks the forecast: 80% chance of rain. She knows getting soaked would ruin her suit worth $200, while carrying an umbrella costs her minor inconvenience. She chooses to take the umbrella because the weighted cost of getting wet is larger. Does this choice explicitly use probability and magnitude of outcomes?",
+        "topic": "EUT"
+    },
+    {
+        "id": "4",
+        "question": "A company launches a new product after estimating a 60% chance of high demand yielding $1 million profit and a 40% chance of low demand causing a $200,000 loss, and finding the weighted average positive. Is the decision grounded in combining likelihoods with monetary results?",
+        "topic": "EUT"
+    },
+    {
+        "id": "5",
+        "question": "A student chooses between two scholarship paths: one guarantees $5,000, the other has a 75% chance of $10,000 and a 25% chance of nothing. She picks the risky path after calculating that $7,500 exceeds $5,000. Is she comparing options by multiplying probabilities and values?",
+        "topic": "EUT"
+    },
+    {
+        "id": "6",
+        "question": "A driver decides to take a slightly longer route that avoids a notorious traffic jam spot, knowing that a 30-minute delay has a 50% chance on the shorter route, and values time highly. The choice stems from weighing the expected time loss. Is this a probability-weighted evaluation of outcomes?",
+        "topic": "EUT"
+    },
+    {
+        "id": "7",
+        "question": "A restaurant owner considers adding outdoor seating. She estimates a 70% chance of good weather yielding an extra $800 per week and a 30% chance of bad weather causing a $200 loss from setup costs. Seeing the weighted average as positive, she proceeds. Does her reasoning rely on probability-outcome multiplication?",
+        "topic": "EUT"
+    },
+    {
+        "id": "8",
+        "question": "A pharmaceutical firm decides to invest in a drug trial with a 40% success probability leading to a $500 million payoff and a 60% failure chance costing $50 million. The firm’s analysis compares the weighted profit against doing nothing. Is this an assessment of options by their probability-scaled consequences?",
+        "topic": "EUT"
+    },
+    {
+        "id": "9",
+        "question": "A household buys fire insurance even though the annual premium is $800. The homeowner estimates the chance of a destructive fire at 2% and the loss at $200,000. Since $4,000 exceeds $800, she concludes the policy is worthwhile. Does her method weight outcomes by their probabilities?",
+        "topic": "EUT"
+    },
+    {
+        "id": "10",
+        "question": "A professional athlete weighing contract offers chooses Team X’s $5 million guaranteed salary over Team Y’s offer of $8 million if he plays 80% of games (historically a 60% likelihood) and $1 million otherwise. He computes the weighted average and picks Team X. Is this choice based on a combination of chances and dollar amounts?",
+        "topic": "EUT"
+    },
+    {
+        "id": "11",
+        "question": "A city planner recommends building a flood wall that costs $2 million, given a 10% annual chance of a flood causing $30 million in damages. The expected saving of $3 million justifies the expense. Is the recommendation derived from multiplying likelihood and impact?",
+        "topic": "EUT"
+    },
+    {
+        "id": "12",
+        "question": "An airline overbooks a flight after calculating that the expected revenue from selling extra tickets outweighs the expected compensation costs for bumped passengers, based on historical no-show rates. Is the strategy driven by balancing probabilities and financial outcomes?",
+        "topic": "EUT"
+    },
+    {
+        "id": "13",
+        "question": "A venture capitalist invests in ten startups, knowing that nine may fail completely but one may yield a 30x return. The decision rests on the weighted average payoff across the portfolio. Is she evaluating the bundle by combining likelihoods and magnitudes?",
+        "topic": "EUT"
+    },
+    {
+        "id": "14",
+        "question": "A patient chooses surgery with an 85% chance of full recovery and a 15% chance of complications, rather than a lifelong medication with mild but certain side effects, after weighing the quality-adjusted life years under each path. Is this assessment based on probability-weighted health outcomes?",
+        "topic": "EUT"
+    },
+    {
+        "id": "15",
+        "question": "A software firm decides to release a beta version early with a 40% risk of critical bugs that would cost $100,000 to fix and a 60% chance of capturing early adopters worth $300,000. Seeing the weighted net benefit as $140,000, they launch. Is this decision using probabilities times payoffs?",
+        "topic": "EUT"
+    },
+    {
+        "id": "16",
+        "question": "A university allocates its maintenance budget to reinforce the roof of the oldest building, where structural failure is estimated at 15% per year and could cause $3 million in damage, rather than spreading funds evenly. The choice reflects a probability-weighted damage reduction. Is this reasoning based on multiplying likelihood and potential loss?",
+        "topic": "EUT"
+    },
+    {
+        "id": "17",
+        "question": "A farmer diversifies crops across five different types to reduce the impact of a single crop failure. The strategy is chosen because the expected income, averaging over all possible weather scenarios, is higher than mono-cropping. Is this approach fundamentally comparing probability-weighted outcomes?",
+        "topic": "EUT"
+    },
+    {
+        "id": "18",
+        "question": "A car buyer chooses the slightly more expensive hybrid model with lower fuel and maintenance costs over five years. She computes the total expected cost under her typical driving mileage and the chance of gas price increases, finding the hybrid cheaper in the long run. Is the evaluation based on multiplying scenarios by their likelihood?",
+        "topic": "EUT"
+    },
+    {
+        "id": "19",
+        "question": "A power company decides to build a peaker plant instead of a base-load plant because the probability of extreme demand spikes, multiplied by the extremely high spot prices during those spikes, makes the peaker plant’s expected revenue exceed its higher per-unit cost. Is this an assessment of options by likelihood-weighted financial returns?",
+        "topic": "EUT"
+    },
+    {
+        "id": "20",
+        "question": "A homeowner decides to install solar panels after calculating that the expected savings from reduced electricity bills, considering the local sunshine probability and future rate hikes, outweigh the installation cost over ten years. Is this conclusion reached by weighing monetary outcomes by their probabilities?",
+        "topic": "EUT"
+    },
+    {
+        "id": "21",
+        "question": "A lottery offers a 5% chance to win $10,000 and a 95% chance to win $0. The ticket costs $400. What is the expected net monetary gain from buying one ticket, in dollars?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "22",
+        "question": "An investment has a 30% probability of returning $8,000, a 50% probability of returning $2,000, and a 20% probability of losing $5,000. What is the expected return of this investment, in dollars?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "23",
+        "question": "A decision-maker's utility function for wealth w is u(w) = √w. They have current wealth $10,000 and face a 10% chance of losing $1,900. What is their expected utility if they keep the risk? (Round to two decimal places.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "24",
+        "question": "A venture has a 20% chance of yielding $1,000,000 in profit, a 30% chance of yielding $200,000, and a 50% chance of losing $600,000. What is the expected profit?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "25",
+        "question": "Using the utility function u(x) = ln(x), what is the expected utility of a prospect that offers $100 with probability 0.6 and $400 with probability 0.4? (Round to two decimal places.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "26",
+        "question": "An insurance policy costs $500 per year. The probability of a covered loss is 0.04, and the loss amount is $20,000. What is the expected payout by the insurance company per policy?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "27",
+        "question": "A game costs $5 to play. You roll a fair six-sided die; if it lands on 6 you win $30, otherwise you win nothing. What is the expected net gain per play?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "28",
+        "question": "A decision-maker with wealth $2,500 and utility u(w) = w^0.5 considers a gamble that offers a 50% chance to double wealth and a 50% chance to halve it. What is the expected utility of the gamble? (Round to two decimals.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "29",
+        "question": "A company must choose between two projects. Project A has a 70% chance of a $90,000 profit and a 30% chance of a $10,000 loss. Project B has a guaranteed profit of $55,000. What is the expected profit of Project A?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "30",
+        "question": "An investor has a risk aversion parameter such that her utility is u(x) = 1 - e^{-0.001x}. She faces a gamble with a 60% chance of winning $2,000 and a 40% chance of losing $1,000. What is her expected utility from the gamble? (Compute e^{-2} ≈ 0.1353 and e^{1} ≈ 2.7183, round final answer to four decimal places.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "31",
+        "question": "A lottery ticket costs $2. The prize structure: 1% chance of $500, 10% chance of $10, and 89% chance of $0. What is the expected value of the ticket (gross winnings before cost)?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "32",
+        "question": "Given a utility function u(x) = x^(0.5), find the certainty equivalent of a prospect that pays $64 with probability 0.5 and $16 with probability 0.5.",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "33",
+        "question": "A portfolio yields a 15% return with probability 0.4, a 5% return with probability 0.5, and a -10% return with probability 0.1. What is the expected percentage return?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "34",
+        "question": "A risk-averse individual has utility u(w) = 100w - 0.5w^2 for w ≤ 100. Current wealth is $50. A gamble gives a 50% chance of +$40 and a 50% chance of -$20. What is the expected utility of taking the gamble? (Calculate exact integer.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "35",
+        "question": "An oil company estimates a 25% chance of finding oil worth $8 million in present value terms, and a 75% chance of a dry hole costing $2 million. What is the expected net present value of drilling?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "36",
+        "question": "A person with initial wealth $1,000 and utility u(w) = ln(w) faces a 20% chance of an accident that would cost $500. What is the maximum premium they would pay for full insurance? (Hint: solve for P such that ln(1000-P) = expected utility without insurance; round to nearest integer.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "37",
+        "question": "A gamble pays $X with probability 0.2 and $10 with probability 0.8. If the expected value of the gamble is $22, what is X?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "38",
+        "question": "A risk-neutral firm considers a project with a 40% chance of a $500,000 profit, a 35% chance of a $100,000 profit, and a 25% chance of a $250,000 loss. What is the project's expected monetary value?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "39",
+        "question": "Using exponential utility u(x) = 1 - e^{-x/1000}, find the expected utility of a prospect that gives $800 with probability 0.6 and -$300 with probability 0.4. (Use e^{-0.8} ≈ 0.4493, e^{0.3} ≈ 1.3499, round to four decimal places.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "40",
+        "question": "A bond has a 2% chance of default with a recovery rate of 40% of face value ($1,000). Otherwise, it pays the full face value plus a $60 coupon. What is the expected payment at maturity?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "41",
+        "question": "A farmer can plant either wheat or corn. Wheat has a 70% chance of yielding a profit of $30,000 and a 30% chance of yielding only $5,000. Corn offers a guaranteed profit of $20,000. What is the expected profit from planting wheat?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "42",
+        "question": "A student estimates that studying yields a 90% chance of an A (worth 4.0 grade points) and a 10% chance of a B (3.0). Not studying yields a 20% chance of an A and an 80% chance of a C (2.0). What is the expected grade point if the student studies?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "43",
+        "question": "A startup has a 5% chance of a $50 million exit, a 15% chance of a $10 million exit, and an 80% chance of failure (zero payoff). What is the expected valuation of this startup in millions of dollars?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "44",
+        "question": "Consider a utility function u(w) = w^0.5. What is the expected utility of a coin flip that pays $100 on heads and $25 on tails, with a fair coin? (Round to one decimal place.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "45",
+        "question": "A lottery gives a 0.1% chance to win $1,000,000 and a 99.9% chance to win $0. The ticket costs $5. What is the expected gain (winning amount minus cost)?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "46",
+        "question": "An individual with initial wealth $4,000 and utility u(w) = w^0.5 faces a 30% chance of a fire causing a $2,000 loss. What is the expected utility without insurance? (Compute square roots to two decimal places.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "47",
+        "question": "A game involves drawing a card from a standard 52-card deck. If it is an Ace, you win $50; if a face card (J,Q,K), you win $10; otherwise you win nothing. What is the expected win per draw? (Round to nearest cent.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "48",
+        "question": "A pharmaceutical project costs $100 million. It has a 30% chance of success leading to a $500 million revenue, and a 70% chance of failure yielding $0. What is the expected net value of the project (revenue minus cost)?",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "49",
+        "question": "A risk-averse decision-maker with utility u(x) = x^0.5 must choose between $36 for sure and a gamble that pays $100 with probability p and $0 with probability 1-p. At what p would the expected utility of the gamble equal the utility of the sure thing? (Solve for p as a decimal.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "50",
+        "question": "You are offered an investment that will double your money with probability 0.6 and wipe out your investment with probability 0.4. Your utility function is u(x) = x^{0.5} and you have $10,000 to invest. What is the expected utility if you invest the full amount? (Calculate numeric value to two decimal places.)",
+        "topic": "EUT_computation"
+    },
+    {
+        "id": "51",
+        "question": "A decision-maker always picks the option that gives the highest weighted average of outcomes, using the probabilities of each outcome as weights. They face a choice: Option A offers a guaranteed $500. Option B offers a 55% chance of $1,000 and a 45% chance of $0. Which option do they choose?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "52",
+        "question": "An individual measures satisfaction from money by taking the square root of the dollar amount. They must choose between $64 for sure and a gamble that gives $144 with probability 0.5 and $16 with probability 0.5. Which option yields higher satisfaction according to their evaluation method?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "53",
+        "question": "A person evaluates risky options by multiplying each possible monetary outcome by its probability, then summing. They compare a guaranteed $350 with a project that has a 40% chance of $1,000 and a 60% chance of -$100. Which do they prefer?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "54",
+        "question": "Someone uses the function u(x)=ln(x) to convert dollars into personal value, where x is total wealth. Their current wealth is $5,000. They face a 25% chance of losing $2,000. They can buy full insurance for a premium P. They will buy insurance only if the personal value of wealth minus the premium is at least as high as the probability-weighted personal value without insurance. Which equation correctly captures this condition? Enter A or B. Option A: ln(5000-P) = 0.25*ln(3000) + 0.75*ln(5000). Option B: ln(5000-P) = 0.25*ln(2000) + 0.75*ln(5000).",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "55",
+        "question": "A manager uses the rule: select the action with the highest probability-weighted sum of profit outcomes. Project X yields $80,000 with probability 0.6 and $20,000 with probability 0.4. Project Y yields a certain $55,000. Which project does the manager select?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "56",
+        "question": "A person's value function for gains is v(g)=g^0.5. They are offered a choice between a sure gain of $81 and a lottery that offers a 50% chance of $196 and a 50% chance of $25. Which option gives the higher value according to this function?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "57",
+        "question": "An investor believes in choosing the portfolio with the highest probability-weighted return. Portfolio A has a 70% chance of a 12% return and a 30% chance of a -4% return. Portfolio B has a guaranteed 7% return. Which portfolio does the investor choose?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "58",
+        "question": "A decision-maker with initial wealth W=0 uses u(x)=x/(1+x) to evaluate gambles, where x is the net payoff. Option 1 pays $2 for sure. Option 2 pays $8 with probability 0.4 and $0 otherwise. Which option yields the higher expected evaluation?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "59",
+        "question": "A rational agent who combines probabilities and outcomes in a linear way chooses between: Action A: 80% chance of gaining $400 and 20% chance of losing $100. Action B: 100% chance of gaining $280. Which action is preferred?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "60",
+        "question": "An individual measures well-being by the natural log of total wealth. Current wealth is $10,000. He can invest in a venture that has a 50% chance of increasing wealth by $2,000 and a 50% chance of decreasing wealth by $1,000. Alternatively, he can keep the $10,000 safe. According to his evaluation method, should he invest? Answer 'Invest' or 'Not invest'.",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "61",
+        "question": "A company uses the decision rule: maximize the probability-weighted net present value. Option X: 30% chance of $5 million, 40% chance of $1 million, 30% chance of -$2 million. Option Y: a certain $0.5 million. Which option does the company choose?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "62",
+        "question": "A person with utility u(w)=w - 0.001w^2 (for w<500) has current wealth $200. A gamble gives a 50% chance to gain $80 and a 50% chance to lose $60. A sure option is to do nothing (wealth stays $200). Which yields higher expected utility? Answer 'Gamble' or 'Do nothing'.",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "63",
+        "question": "An agent always picks the option with the highest sum of (probability × outcome). Option I: 20% chance of $500 and 80% chance of $0. Option II: 50% chance of $180 and 50% chance of $20. Which option does the agent select?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "64",
+        "question": "A person values money using the function u(x)=sqrt(x+10). Compare a sure payment of $40 with a lottery that pays $90 with probability 0.6 and $0 with probability 0.4. Which yields the higher expected value according to this function?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "65",
+        "question": "An entrepreneur follows the rule: weight each possible profit by its chance of occurring and pick the highest average. Venture Alpha gives $200,000 with probability 0.5 and -$50,000 with probability 0.5. Venture Beta gives a guaranteed $60,000. Which venture is chosen?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "66",
+        "question": "An individual uses u(x)=1-e^{-x/1000} to evaluate financial outcomes. Choose between $500 for sure and a 50-50 gamble of $1,500 or -$300. Which option has the higher expected value under this formula? (Use e^{-0.5}≈0.6065, e^{0.3}≈1.3499, e^{-1.5}≈0.2231)",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "67",
+        "question": "A farmer evaluates crops by the weighted average profit. Crop A: 60% chance of $40,000 profit, 40% chance of $0. Crop B: 90% chance of $30,000, 10% chance of -$20,000. Which crop offers the higher weighted average?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "68",
+        "question": "A student's utility for grade points is g^2. They can either accept a sure B+ (grade point 3.3) or take a challenging project with a 40% chance of an A (4.0) and a 60% chance of a B (3.0). Which choice yields higher expected utility?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "69",
+        "question": "A policy maker calculates weighted outcomes. Policy P: 25% chance of saving 1,000 lives and 75% chance of saving 0 lives. Policy Q: 100% chance of saving 240 lives. Which policy saves more expected lives?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "70",
+        "question": "A person with utility u(w)=w^0.8 is offered a choice between $50 for sure and a lottery that gives $120 with probability 0.4 and $10 with probability 0.6. Which option has higher expected utility? (Compute numerically to decide.)",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "71",
+        "question": "An agent who combines probabilities and payoffs linearly chooses between Action 1: 10% chance of $1,000,000 and 90% chance of $0; Action 2: $99,000 for sure. Which action gives the higher probability-weighted sum?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "72",
+        "question": "A person's satisfaction from wealth w is ln(w). Current wealth is $2,000. They face a 20% chance of a $1,000 loss. They can buy full insurance for a premium of $220. According to their satisfaction measure, should they buy the insurance? Answer 'Yes' or 'No'.",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "73",
+        "question": "A firm uses the decision criterion: select the project with the highest expected monetary value. Project J: 50% chance of $5 million, 30% chance of $2 million, 20% chance of -$4 million. Project K: certain $2.5 million. Which project is selected?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "74",
+        "question": "An individual defines the value of an outcome x as v(x)=x if x≥0, v(x)=2.5x if x<0. Evaluate a lottery with a 40% chance of +$100 and a 60% chance of -$50. Compare to a sure $0. Would this individual take the lottery?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "75",
+        "question": "A decision-maker picks the option with the highest probability-weighted sum of scores. Option Alpha: score 100 with probability 0.8, score 20 with probability 0.2. Option Beta: score 70 with probability 1. Which option wins?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "76",
+        "question": "A person evaluates gambles through the function u(x)=x/(1+0.001x). Choose between $800 for sure and a lottery that pays $2,000 with probability 0.5 and $0 with probability 0.5. Which option has the greater expected value under this function?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "77",
+        "question": "A rational planner weighs outcomes by their likelihoods. Plan M: 70% chance of a $10,000 gain and 30% chance of a $3,000 loss. Plan N: 100% chance of a $5,000 gain. Which plan yields the higher likelihood-weighted net gain?",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "78",
+        "question": "A person uses u(w)=w^0.5. Their current wealth is $4,000. They can invest in a startup that has a 50% chance of returning $9,000 (total wealth becomes $9,000) and a 50% chance of returning $1,000 (total wealth becomes $1,000). Alternatively, they can keep $4,000 in a safe asset. Which has higher expected utility? Answer 'Startup' or 'Safe'.",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "79",
+        "question": "An agent uses the formula: value = probability × ln(payoff). Option P: 30% chance of $100, otherwise $0. Option Q: $3 for sure. Which option has the higher value according to this formula? (Use ln(100)≈4.605.)",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "80",
+        "question": "A person's utility for wealth is u(w)=w - 0.001w^2. Current wealth is $300. They face a gamble: 60% chance to win $100, 40% chance to lose $150. A sure option keeps wealth at $300. Which yields higher expected utility? Answer 'Gamble' or 'Sure'.",
+        "topic": "EUT_choice"
+    },
+    {
+        "id": "81",
+        "question": "A city official must decide whether to build a new storm drain system. The system costs $2 million. Engineers estimate that without it, there is an 8% chance each year of a catastrophic flood causing $35 million in damages. Write the official's internal analysis comparing the two options and what conclusion they reach.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "82",
+        "question": "A freelance consultant is offered two contracts. Contract X pays a fixed $10,000 next month. Contract Y pays $25,000 if the client's launch succeeds (estimated 45% chance) and $3,000 otherwise. She must choose one. Write her step-by-step reasoning as she decides which contract to take.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "83",
+        "question": "An actor is offered a role in a small guaranteed theater production paying $8,000, versus auditioning for a major film role that has a 5% chance of landing and paying $200,000, otherwise nothing. Continue the actor's thought process as he decides which path to pursue.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "84",
+        "question": "A household is considering installing solar panels at a net cost of $12,000. They calculate a 90% chance of saving $1,500 per year on electricity and a 10% chance of saving only $300 per year due to shading issues. The panels last 20 years. Write the household's financial reasoning that leads to their decision.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "85",
+        "question": "You are a doctor advising a patient with a serious condition. Surgery offers an 80% chance of complete recovery and a 20% chance of severe complications leading to a much lower quality of life. Medication offers a moderate but certain improvement. The patient asks for a logical breakdown. Write your explanation.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "86",
+        "question": "A venture capital firm is evaluating a startup pitch. The startup has a 15% probability of becoming a unicorn ($200 million return), a 35% probability of a moderate exit ($20 million), and a 50% probability of failure (losing the $5 million investment). Write the investment committee's deliberation and their final decision.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "87",
+        "question": "A student can either take a well-known professor's course where 95% of students get at least a B+, or an experimental course with a 40% chance of an A and a 60% chance of a C. The student cares deeply about grade points. Narrate her reasoning process as she makes the choice.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "88",
+        "question": "A farmer can plant a traditional crop that yields a steady profit of $50,000, or a new genetically modified crop that has a 60% chance of yielding $120,000 and a 40% chance of failing entirely due to pest sensitivity. Describe the farmer's analytical process as he decides.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "89",
+        "question": "A software company must choose between releasing an incremental update (certain $1 million profit) or a radical new version that has a 35% chance of capturing a large market share ($8 million) and a 65% chance of flopping ($0 after costs). Write the product manager's logical evaluation and final call.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "90",
+        "question": "A professional poker player has a hand that wins 30% of the time if she goes all-in, earning her $5,000, but she'll lose her $800 bet the other 70% of the time. Alternatively, she can fold and lose nothing more. Write her thought process as she calculates the better move.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "91",
+        "question": "A government agency must decide whether to fund a vaccine research program that costs $500 million. Scientists estimate a 25% chance of success, which would save $10 billion in future healthcare costs. If it fails, nothing is gained. Write the policy memo's reasoning for or against funding.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "92",
+        "question": "A person inherits $100,000 and considers two options: deposit in a savings account with a guaranteed 4% annual return, or invest in a friend's business that has a 50% chance of doubling the money and a 50% chance of losing half. Write a journal entry detailing their decision-making process.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "93",
+        "question": "An airline is considering adding an extra flight on a route. It would cost $30,000 to operate. Based on historical data, there's a 70% probability of selling 80% of seats (revenue $45,000) and a 30% probability of selling only 40% (revenue $18,000). Write the operations manager's analysis.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "94",
+        "question": "A basketball coach has one final play. Play A has a 60% chance of a two-point shot and a 10% chance of a three-point play (with foul). Play B has a 30% chance of a three-pointer and a 50% chance of no score. The team is down by two points. Walk through the coach's thought process to pick a play.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "95",
+        "question": "An author can either self-publish with a guaranteed earning of $15,000 or sign with a publisher offering a 35% chance of earning $100,000 (if the book succeeds) and a 65% chance of earning only $5,000. Write the author's detailed comparison of the two paths.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "96",
+        "question": "A logistics company must choose between two shipping routes. Route R has a 95% chance of on-time delivery (penalty $0) and a 5% chance of a 2-day delay (penalty $20,000). Route S has a 75% chance of on-time delivery and a 25% chance of a 1-day delay (penalty $4,000). Write the analyst's recommendation with supporting calculations.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "97",
+        "question": "A person is considering buying a laptop warranty for $150. The laptop costs $1,200. Statistics show a 10% failure rate during the warranty period. Without the warranty, a failure would cost the full $1,200 to replace. Write their internal debate on whether the warranty is worthwhile.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "98",
+        "question": "An energy firm can either invest $10 million in a proven natural gas plant with a guaranteed 8% annual return, or spend the same amount on an experimental fusion project that has a 2% chance of a breakthrough worth $800 million and a 98% chance of total loss. Write the CEO's reasoning before the board meeting.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "99",
+        "question": "A couple is house-hunting. House A is a fixer-upper with a 50% chance of being worth $600,000 after repairs (costing $50,000) and a 50% chance of revealing major structural issues, leaving it worth only $300,000 even after repairs. House B is move-in ready at $430,000. Write their discussion as they weigh the options.",
+        "topic": "EUT_generation"
+    },
+    {
+        "id": "100",
+        "question": "A tech startup must decide whether to pivot. Staying the course gives a 70% probability of moderate success ($5 million valuation) and a 30% chance of collapse ($0). Pivoting offers a 20% chance of massive success ($50 million) and an 80% chance of modest survival ($1 million). Write the founder's analytical reasoning and final choice.",
+        "topic": "EUT_generation"
+    }
+]

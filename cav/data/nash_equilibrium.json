@@ -1,0 +1,918 @@
+{
+  "name": "nash_equilibrium_tcav_dataset_en",
+  "train": {
+    "positive": [
+      "In a two-player game each can cooperate or defect. If both cooperate they earn moderate rewards, if both defect they are punished, but when one defects while the other cooperates the defector receives the highest payoff and the cooperator the lowest. Rational self-interest drives both to defect, yet mutual cooperation would leave everyone better off.",
+      "Two competing firms must decide whether to set high or low prices. High prices by both yield healthy profits; low prices by both slash margins. But if one undercuts while the other keeps prices high, the undercutter captures the market. Both rationally choose low prices, leading to a profit-destroying price war that neither wants.",
+      "In an arms race two nations choose between building up military or disarming. If both disarm they save resources and enjoy security; if both arm they waste resources but remain equally matched. One-sided disarmament leaves the disarmer vulnerable. The Nash equilibrium is mutual arming, even though both would prefer mutual disarmament.",
+      "A group of herders share a pasture. Each herder decides whether to add an extra animal. Adding brings private profit but degrades the land. The rational strategy for each is to keep adding animals, yet the collective result is overgrazing and destruction of the common resource, leaving every herder worse off than if they had cooperated.",
+      "Individuals in a community choose whether to pay for a public good like street lighting. If enough people contribute it is provided and everyone benefits; if not it is not provided. Free-riding is tempting because one can enjoy the benefit without paying. The equilibrium sees little contribution, and the good remains underprovided despite universal desire for it.",
+      "Two suspects are arrested and interrogated separately. If one confesses and the other stays silent the confessor goes free while the silent receives a harsh sentence. If both stay silent they get light sentences; if both confess, moderate ones. Rational calculation leads both to confess, yielding worse joint outcome than mutual silence.",
+      "In online reviews buyers decide whether to leave honest feedback or free-ride. A detailed review helps all but costs effort. The dominant strategy is to not write reviews, yet if nobody contributes the platform loses trust and transaction quality declines, harming every buyer. Everyone would benefit if all were forced to contribute.",
+      "Countries negotiate climate emission targets. Reducing emissions is costly but prevents catastrophic warming. A country that keeps emitting while others cut reaps economic advantage. The Nash equilibrium is widespread non-cooperation, leading to severe climate damage, even though all nations would be far better off under a binding cooperative agreement.",
+      "Two neighbors decide whether to maintain a shared fence. Maintenance of one side costs money but keeps the fence intact. If one neighbor fixes it while the other does not, the non-contributor still gets the benefit. Rational inaction by both results in a broken fence, a worse outcome for both than if each had done their part.",
+      "Workers in a team choose between exerting high effort or shirking. If all work hard the project succeeds and everyone gets a bonus. If one shirks while others work hard the shirker still receives the bonus without effort. The stable outcome is universal shirking, leading to project failure and no bonuses—a result all team members wished to avoid.",
+      "Firms in an industry can invest in worker training. Skilled workers are more productive, but trained employees may be poached by competitors who did not invest. The dominant strategy for each firm is to not train, hoping to hire from others. Consequently no firm trains, the skill pool shrinks, and productivity drops industry-wide.",
+      "Two political candidates choose between running positive or negative campaigns. Mutual positive campaigns increase public trust and turnout; mutual negative campaigns depress both. A candidate who goes negative while the other stays positive gains a decisive advantage. Both rationally go negative, leading to a toxic race that damages the democratic process.",
+      "In a fishing zone many boats operate. Each boat decides how many fish to catch. Catching more maximizes individual profit but reduces the fish stock. The equilibrium is intense overfishing that collapses the fishery, destroying long-term livelihoods for all, although catch limits would have sustained the industry forever.",
+      "Two startups compete to launch a product. They can cooperate on a shared standard that grows the market, or fight for proprietary dominance. A common standard benefits both, but each fears the other will capture the standard. They bet on incompatible systems, fragmenting the market and leaving both smaller than if they had coordinated.",
+      "Households in a floodplain decide whether to buy insurance. Coverage is expensive but protects against ruin. If many stay uninsured and a disaster strikes, government bailouts effectively reward the uninsured. Rational choice is to skip insurance and rely on bailouts, but universal underinsurance leads to enormous public costs and insufficient protection for all.",
+      "Professors in a department vote on hiring a new colleague. Each prefers a candidate in their subfield, leading to a split vote. If they could compromise on a strong generalist, everyone would gain. But the equilibrium is deadlock, leaving the position unfilled, which harms teaching and research more than any individual’s second-best candidate would.",
+      "In a traffic network drivers choose routes selfishly. Adding a shortcut can paradoxically increase travel time for everyone because each driver takes it to save individual minutes, creating congestion. The Nash equilibrium yields total travel time higher than the socially optimal routing, showing that individual rationality can worsen collective outcomes.",
+      "Two roommates decide whether to clean the apartment. Cleaning is a public good: effort benefits both but is borne by the cleaner. If one cleans and the other does not, the free-rider still enjoys a tidy space. Mutual shirking leaves a dirty apartment, disliked by both, yet that is the stable strategy profile.",
+      "A group of banks choose how much risk to take. If all banks are prudent the financial system is stable; if one takes excessive risk it earns outsized returns during booms and expects bailouts during busts. The equilibrium is excessive risk-taking by all, leading to systemic fragility and eventual costly crashes that make everyone worse off.",
+      "Each scientist in a lab decides whether to share preliminary data. Open sharing accelerates discovery for the whole group, but a scientist who holds back and exploits others’ data gains a competitive edge in publishing. Rational secrecy dominates, slowing overall progress and reducing the lab’s collective output compared to a cooperative norm.",
+      "Companies decide if they will advertise. If none advertise the market grows through word of mouth and profits are high. If one advertises while others do not, it captures customers. All advertise in equilibrium, raising costs for everyone without expanding the total market, an outcome all would gladly escape.",
+      "Users of a social network choose whether to contribute content. Posting requires effort and privacy risk; lurking is costless. If many contribute, the platform is lively and valuable for all. If none contribute, the network dies. The equilibrium is under-contribution, which drains the platform’s vibrancy and eventually harms the lurkers themselves.",
+      "In a corporate team members decide how much effort to put into a group presentation. A strong presentation benefits all equally, but effort is individually costly. If one person slacks, the others carry the load out of fear of failure. The equilibrium is minimal effort by all, producing a weak presentation that damages everyone's performance reviews.",
+      "Two neighbors share a common driveway. Each decides whether to shovel snow after a storm. Shoveling is strenuous but makes the driveway accessible. If one shovels and the other does not, the free-rider still uses the cleared path. The Nash equilibrium is that neither shovels, leaving both snowed in, though both would prefer a clear driveway.",
+      "A group of investors consider funding a risky venture. Pooling resources reduces individual risk but requires trust. If the venture succeeds, all shareholders gain; if an investor pulls out early they limit losses but increase the burden on others. The equilibrium is early withdrawal by all, ensuring the venture fails and everyone loses their capital.",
+      "Two artists collaborate on a mural. If both put in creative energy the result is a masterpiece that enhances both reputations. If one contributes minimally while the other works hard, the slacker still shares the acclaim. Mutual coasting yields a mediocre mural that neither is proud of—a classic dilemma of joint production.",
+      "Countries in a trade bloc choose their tariff levels. Free trade maximizes bloc welfare, but each country is tempted to impose hidden tariffs to favor domestic industries. If all do so, trade shrinks and wealth declines. The dominant strategy for each is protectionism, leading to a collapse in trade that impoverishes the entire bloc.",
+      "Members of a gym decide whether to wipe down equipment after use. Wiping is a small cost that maintains hygiene for all. If others wipe, a free-rider can skip and still enjoy clean machines. The stable state is that nobody wipes, causing dirty equipment and spreading germs, an outcome nobody wants.",
+      "In a multiplayer online game players choose whether to cooperate on a raid. Success requires coordinated effort; a player who only partially helps still receives the rewards. The equilibrium is minimal contribution from everyone, making the raid fail. All players would be better off if they could commit to full participation.",
+      "Two firms share a patent pool. Each can contribute new patents to the pool or keep them proprietary. A rich shared pool spurs collective innovation; hoarding gives short-term advantage. Both opt for hoarding, depleting the pool and slowing the overall pace of innovation, which ultimately hurts their own long-term growth.",
+      "Residents in an apartment building decide how much to recycle. Sorting waste is inconvenient but reduces disposal fees for the whole building. If some recycle and others don’t, the recyclers bear the effort while non-recyclers still benefit from lower fees. The equilibrium is low recycling, raising costs for everyone.",
+      "Participants in a potluck dinner choose what to bring. A high-quality dish pleases everyone but requires effort and expense. If most bring store-bought snacks, the meal is disappointing. The equilibrium is minimal effort by all, yielding a forgettable dinner, although everyone would enjoy a feast if all contributed wholeheartedly.",
+      "Two divisions of a company compete for a shared budget. Each inflates its project’s importance and withholds information about true costs. If both cooperated to allocate resources efficiently, total profit would be maximized. The equilibrium is strategic misrepresentation, leading to misallocation and lower company performance overall.",
+      "In a cournot duopoly two firms choose output quantities. The price falls as aggregate output rises. Each firm increases output to gain market share, but when both do so the price collapses, driving profits below the level they would achieve if they had restrained production jointly as a monopoly.",
+      "Individuals in a volunteer fire department decide whether to respond to a call. Firefighting is dangerous and time-consuming. If enough others respond, a single volunteer can stay home without harm. The equilibrium is under-response, meaning slower fire suppression and greater property loss, even though a full brigade would save more for everyone.",
+      "Two farmers share an irrigation system. Each can invest in maintenance or postpone costs. A well-maintained system delivers ample water; neglect reduces flow. If one maintains while the other does not, the shirker gets full water but at the expense of the maintainer. Mutual neglect dries the system, destroying both crops.",
+      "Members of a co-op decide whether to attend meetings. Attending informs decisions and ensures good governance; skipping spares time. If many skip the co-op is run by a small clique, often making poor decisions. The rational strategy is to free-ride on others’ participation, leading to a dysfunctional co-op that harms all members.",
+      "Two ride-sharing drivers operate in the same area. They can charge high prices and serve fewer rides with higher margins, or low prices to capture volume. If both go low, profits vanish; if both go high they divide a lucrative market. But each fears being undercut, so both charge low and struggle to break even.",
+      "A city’s residents decide whether to use public transit or drive. Excessive driving causes congestion; if many take transit, roads are clear for the few who drive. Everyone driving results in gridlock, yet each person’s marginal decision to drive seems rational because it saves time compared to a crowded transit.",
+      "Contributors to a wiki choose whether to write accurate entries or insert biased content. Neutral collaboration builds a reliable knowledge base; biased editing serves personal agendas. If all push biased views, the wiki loses credibility. Individual gains from bias erode the collective resource, leading to a garbage wiki no one trusts.",
+      "In a beauty contest game investors buy stocks not for fundamentals but for expected resale value. Each guesses what others will guess others find beautiful. The equilibrium is a cascade of speculation divorced from true value, creating bubbles and crashes, while fundamental-based investing would have built steady wealth.",
+      "Two satellite operators share a radio spectrum. Transmitting at full power maximizes individual capacity but causes interference. If both run at full power, signals are garbled and throughput drops. Both throttling back yields higher combined capacity, but the dominant strategy is full power, locking them into mutual interference.",
+      "A group of fishers scours the same reef. Each can use sustainable nets or destructive bottom trawling. Trawling yields a quick haul but destroys reef habitat. The equilibrium is all using trawlers, which rapidly depletes the fishery, while cooperative sustainable methods would have provided harvests for generations.",
+      "Two chefs in a shared kitchen choose how thoroughly to clean their stations before the next shift. A clean kitchen impresses customers and prevents pests. If one cleans meticulously and the other rushes, the cleaner bears the cost while the slacker benefits. Both cut corners, leaving a dirty kitchen that harms the restaurant’s reputation.",
+      "In a blockchain network miners can follow the protocol or attempt a selfish mining attack. Honest mining secures the network and earns steady fees. A selfish miner can gain extra rewards at the expense of overall security. The equilibrium leads to widespread selfish behavior, degrading trust and reducing the network’s long-term value.",
+      "A community of artists chooses whether to support a shared studio. The studio provides workspace and tools; funding relies on dues. If many skip dues the studio closes. Free-riding is tempting because one can still use the space if others pay. The equilibrium is insufficient funds and studio closure, a loss for all.",
+      "Two nations in a water-sharing treaty decide how much water to extract from a border river. Extracting more boosts domestic agriculture but reduces flow downstream. The treaty promotes shared prosperity, but each nation can secretly extract more. Both cheat, river flow declines, agricultural output collapses, harming both countries.",
+      "In group project at university, let students grade each other’s contributions. If all honestly report, the instructor rewards true effort. But each student can inflate own grade by downplaying peers. The equilibrium is mutual grade deflation, which misleads the instructor and reduces the group’s collective grade, a lose-lose scenario.",
+      "Two hospitals in a health network choose how many expensive specialists to hire. Having many serves patients better but incurs high fixed costs. The network would be optimal if they divided specialties cooperatively, but each hires a full set to compete for patients, resulting in duplicated capacity, empty slots, and higher healthcare costs.",
+      "A pack of technology firms decide whether to adopt a common interface standard. A common standard enables interoperability and grows the ecosystem for everyone. But creating a unique proprietary lock-in can capture a larger share. The equilibrium is fragmentation, confusing consumers and stunting the market that a unified standard would have exploded.",
+      "Car owners in a city decide whether to pay for street parking or chance a ticket. Enforcement is imperfect; if many skip paying enforcement resources are spread thin. The equilibrium is widespread non-payment, which starves the city of parking revenue and leads to harsher ticketing policies that eventually hurt all drivers.",
+      "In a dinner group that splits the bill evenly, each diner chooses between ordering an expensive entree or a moderate one. If all order moderately, the total bill is low. One extravagant order raises everyone’s share only slightly. All rationally order expensively, raising the bill for all and making each pay more than they would individually prefer.",
+      "Two digital marketplaces compete by setting commission fees. If both charge low fees, they attract many sellers and grow the total market. If one undercuts the other, it gains merchants temporarily. Both race to the bottom, cutting fees below sustainability, shutting down platforms, and leaving sellers without a marketplace.",
+      "A coalition of NGOs decides how to allocate pooled funds for a crisis. Each NGO’s donors want branded visibility. If all allocate purely based on need, impact is maximized. But each can direct funds to photogenic projects for better marketing. The equilibrium is inefficient vanity projects, reducing the overall lives saved.",
+      "In a community garden participants must weed and water. A flourishing garden provides fresh produce for all. If most tend the beds, a non-gardener can still harvest. The equilibrium is under-maintenance, leading to a weed-choked plot that yields little food—a disappointment for the entire community.",
+      "Two research groups compete for a grant that requires preliminary results. They can share initial findings to strengthen the joint proposal, but sharing risks leaking a competitive edge. Equilibrium secrecy yields two weaker proposals that both lose to a third outsider, even though a single strong joint application would have won.",
+      "A group of content creators decide whether to cross-promote each other. Each can promote only themselves or also spotlight peers. Reciprocal promotion grows audiences for all. But a creator who gets promoted without promoting back gets a bigger boost. The equilibrium is no cross-promotion, limiting channel growth for everyone.",
+      "In an apartment building owners vote on renovating the lobby. A renovated lobby raises property values for all units. The cost is split among owners. Some refuse to pay, hoping others foot the bill. If too many balk, the renovation fails, keeping property values lower—a loss even for those who refused.",
+      "Two software platforms choose whether to allow data portability. Open data benefits users and expands the digital ecosystem. Enclosing data lock-in secures current customers. Both wall off their gardens, crippling interoperability and angering users, which ultimately reduces the overall user base that a flowing data environment would have attracted.",
+      "In a competitive exam preparation circle, students decide whether to share rare study materials. Sharing elevates the average score and impresses professors. Hoarding gives an individual relative advantage. The equilibrium is material hoarding, lowering the whole group’s performance and leading to poorer overall outcomes than would a collective open library.",
+      "Boat owners on a lake choose whether to clean their hulls before launching. Dirty hulls can carry invasive species that ruin the lake’s ecology. Cleaning is a hassle. If one launches a dirty boat, it infests the lake and harms everyone. Rational neglect by many collapses the fishery and destroys the beauty of the lake.",
+      "Two pharmaceutical companies decide whether to invest in a new antibiotic. Development is costly and antibiotics must be used sparingly to prevent resistance. If one develops a drug, the other can copy the molecule after patent expiry. Both await the other’s investment, the pipeline empties, and a resistance crisis looms.",
+      "In a multiplayer strategy game players can form alliances or betray. Allying secures mutual defense; betrayal captures an unmet ally’s resources. Constant fear of betrayal leads to preemptive strikes, locking the game into a brutal war of all against all, though peaceful coalitions would have allowed greater civilization advancement for everyone.",
+      "Travelers in a train station all rush to the exit simultaneously. If they moved orderly, throughput would be higher. But each person jostling forward seems to get ahead. The Nash equilibrium is a chaotic crush that slows overall exit, increasing the total time for everyone to leave the platform.",
+      "Stewards of a forest commons decide on logging quotas. A quota system ensures sustainable timber yields indefinitely. Over-logging gives quick profit today but degrades the forest. Each logger’s dominant move is to cut relentlessly, leading to deforestation, collapse of the timber industry, and permanent loss of the resource for all.",
+      "In a customer loyalty program members choose how many points to pool for a group reward. If all pool points, everyone gets a premium vacation. A non-pooler can still claim the reward if thresholds cross. The equilibrium is no one pools, the reward is never attained, and the program benefits nobody.",
+      "Two competing bakeries on the same street decide whether to stay open late. Extended hours incur staffing costs. If one stays open it captures night customers; if both stay open overnight, they split a small after-hours market and costs eat margins. Both stay open late, raising expenses for both without increasing total neighborhood sales.",
+      "A multi-author textbook project requires writers to submit chapters on time. A coherent, on-time manuscript gains a market advantage. If one writer delays, the publisher imposes penalties on all. The equilibrium is mutual delay, forcing a rushed, lower-quality book that sells fewer copies than a punctual collaboration would have.",
+      "Individuals in a shared workspace decide whether to keep noise levels low. Silence is a fragile public good; one loud talker can disturb the whole floor. Rational self-restraint by all yields a serene, productive environment. But each person’s single loud call seems harmless; collectively, the office becomes a cacophony where no one can focus.",
+      "Countries participating in a space station decide how much funding to provide. Full funding ensures cutting-edge science. A country that underfunds still receives the prestige and research access. All shave their contributions, understaffing station maintenance and jeopardizing safety, eventually forcing a station evacuation that nullifies decades of orbital science.",
+      "In an art collective members decide whether to put their best works into a joint gallery show. A top-tier show boosts the collective’s reputation and raises all members' prices. If some hold back fine pieces for solo shows, the collective exhibition seems mediocre, dampening demand for all. The equilibrium is mediocre joint shows that hurt everyone’s brand.",
+      "A group of online sellers chooses whether to respond to customer queries promptly. Quick responses increase buyer trust and platform sales volume. A seller who ignores queries saves time but rides the trust built by others. All become unresponsive, eroding trust and driving buyers away, collapsing the marketplace that paid their bills.",
+      "Two delivery services share a city’s roads. They can invest in efficient routing algorithms that reduce congestion for all vehicles. Investment is expensive and benefits competitors too. Neither invests, so both operate with outdated routing, generating excess traffic and slowing deliveries across the entire city compared to a coordinated fleet system.",
+      "In a volunteer-based translation project for a key medical document, linguists choose how carefully to proofread. Perfect accuracy builds the project’s credibility and expands its user base. A careless proofreader still enjoys the broadened readership. The equilibrium is sloppy translations, which undermine the document’s trust and limit its life-saving dissemination.",
+      "Residents in a wildfire-prone area decide whether to clear brush off their properties. A cleared buffer reduces fire risk for the whole neighborhood. Clearing one yard is hard work; if neighbors clear theirs, an individual might skip it. The equilibrium is widespread unkempt brush, dramatically increasing the chance a fire will wipe out all homes.",
+      "Two machine learning teams at a company can pool their datasets to build a superior model. The improved model would lift the whole product line. But each team wants to publish its own paper with exclusive data access. They hoard, producing two weaker models that fail to beat competitors, dashing both teams’ hopes for recognition.",
+      "Participants in a neighborhood watch decide how often to patrol. Regular patrols deter crime and increase safety for all. Patrolling is tedious and cuts into leisure. If many patrol, a single resident can enjoy the safety without walking. The equilibrium is sparse patrols, allowing crime to rise, exactly the outcome every neighbor hoped to avoid.",
+      "Two telecommunication firms must choose antenna heights. Optimal citywide coverage requires a mix of tall and short antennas. But each firm wants the tallest antenna to maximize its own coverage area. Both build excessively tall masts, causing destructive interference and dead zones, degrading service quality for all customers.",
+      "In a shared lab, scientists must schedule time on a sensitive instrument. A fair schedule maximizes output; but a researcher can sneak in extra hours in the night, disrupting others. Widespread schedule cheating leads to conflicts, maintenance breakdowns, and instrument downtime, slashing the total research output versus a trusted booking system.",
+      "Two nations compete in AI development. They can collaborate on safety research, preventing existential risks. Collaboration requires sharing breakthrough findings. Defecting in secret to gain a strategic military advantage is tempting. Both defect, accelerating a dangerous AI arms race that increases the odds of catastrophic outcomes for all humanity.",
+      "A city council decides whether to invest in public wi-fi. The network benefits businesses, tourists, and low-income residents. Funding comes from a special levy. Individuals favoring limited government vote against it, hoping others cover the cost. The levy fails, the city remains disconnected, and economic activity stagnates below its potential.",
+      "In a speed dating event participants choose how honest to be about their interests. Small exaggerations can make one seem more appealing. If all exaggerate, genuine connections become impossible because the signals are all noise. The Nash equilibrium of optimal fibbing leaves everyone less satisfied than truthful, authentic exchange would have.",
+      "Two mobile game studios decide whether to make in-app purchases cosmetic or pay-to-win. Cosmetic-only models foster a fair community and long-term play. One studio switches to pay-to-win to capture whales, spoiling its game’s reputation but stealing players. The other follows suit, and both games’ communities collapse as players flee aggressive monetization.",
+      "A coalition of nations sets emission reduction targets. A single defector emits freely, boosting its industry while others cut. The defection triggers a cascade of departures from the agreement. The only stable point is zero abatement, guaranteeing dangerous warming, although full compliance would have saved trillions in climate damages.",
+      "Musicians in an orchestra decide how much to practice for a concert. Hard practice by everyone yields a transcendent performance that sells out and earns bonuses. One undermotivated player can drag down the whole section. If all check the minimum effort, the concert gets panned, and no one gets a bonus or a release glow.",
+      "Two cloud providers consider portability standards. Adopting a common container format makes customer migration easy, enlarging the total market. A proprietary lock-in approach retains customers temporarily but limits market growth. Both choose lock-in, leading to customer frustration and a fight over a stagnant market instead of growing a shared pie.",
+      "Partners in a law firm decide their pro bono hours. High pro bono work boosts the firm’s reputation and attracts top talent. Billing only corporate hours maximizes short-term revenue. Individual optimization to bill more hours cuts pro bono to near zero, eventually damaging the firm’s brand and ability to recruit, reducing long-term profits.",
+      "In a multiplayer auction for spectrum licenses, bidders can collude to keep bids low or compete fiercely. Collusion maximizes joint surplus, but each is tempted to slightly raise a bid to grab the license. The cycle ends in an open bidding war, paying the government huge sums, which drains telecom capital for years.",
+      "A student group decides whether to study together or alone. Group study pools insights and clarifies doubts; but a student can reap benefits without contributing by pretending ignorance. The equilibrium is solitary study, leading to missed deep learning opportunities and lower overall exam performance than a genuine study circle would have produced.",
+      "Two popular series on streaming platforms decide release schedules. Weekly releases sustain buzz and build community; a full-season dump captures bingers but kills water-cooler talk. If one goes binge, others feel pressured, leading to all dumping at once, which shortens cultural attention and reduces long-term franchise value for each show.",
+      "In a video game lobby players choose characters. A balanced team composition gives the highest win probability. But each player selfishly picks a high-damage carry, ignoring support roles. The equilibrium comp is five carries and no support, drastically lowering the team’s win rate despite each individual maximizing their own score potential.",
+      "International relief agencies in a famine zone decide whether to compete or coordinate. Coordination covers all regions efficiently; competition for donor visibility creates overlaps and gaps. Fear of missing the biggest headline leads to chaotic clustering, leaving remote regions starved, and reducing overall lives saved versus a united relief map.",
+      "Two online forums choose moderation policies. Strict moderation reduces toxicity and attracts high-quality discussion. Light moderation leaves room for engagement but tolerates trolls. If one forum strictens, trolls migrate to the other. Both settle on low moderation, repelling thoughtful users and turning both communities into toxic wastelands despite both wanting civility.",
+      "In a time-share vacation property, owners decide whether to perform annual maintenance. High maintenance preserves the unit’s value; neglect erodes it. If some owners pay, the free-riders sell before depreciation hits. The equilibrium is deferred maintenance, a crumbling resort, and collapsing resale values, punishing even the free-riders in the long run.",
+      "Two smart home device makers choose interoperability. Open ecosystems grow the smart home market massively. A walled garden gives temporary hardware lock-in. Both opt for walled gardens, frustrating consumers with app fatigue and complicating home setups, thereby capping market adoption below the explosive growth that open standards would have fueled.",
+      "A group of municipalities draws from a shared groundwater aquifer. A sustainable pumping plan preserves water for centuries. Each town pumps aggressively to support short-term growth. The aquifer depletes faster than it recharges, leading to dry wells, sinkholes, and a regional water crisis that forces all to abandon the area.",
+      "Two thought leaders debate on a public stage. Constructive dialogue builds audience respect for both. Cheering with cheap shots and misrepresentations might win one debate but poisons intellectual discourse. The equilibrium is mutual mudslinging, discrediting both and making the audience disengage from important topics, a lose-lose for the entire community.",
+      "Two companies must decide whether to lower their prices. If both keep high prices, they share profits. If one undercuts, it captures the market while the other loses. Both cutting prices leads to minimal margins. This structure traps them in a Nash equilibrium where neither can deviate unilaterally without hurting themselves more.",
+      "In a shared meadow, each herder can add more cattle for personal gain. However, when all do so, the meadow is overgrazed and ruined. The dominant strategy for each herder is to add cattle, leading to a Nash equilibrium where the resource collapses, leaving everyone worse off than under restraint.",
+      "Two suspects are interrogated separately. If both stay silent, they serve only one year. If one confesses and the other stays silent, the confessor walks free while the other gets ten years. If both confess, each gets five years. Rational self-interest drives both to confess, the Nash equilibrium, even though silence would benefit them both.",
+      "Nations can choose to arm or disarm. If both disarm, they save billions. If one arms while the other disarms, the armed nation gains a large advantage. If both arm, they remain locked in a costly balance. The Nash equilibrium is mutual arming, leaving both less secure than under mutual disarmament.",
+      "Firms decide how much to pollute a river. Reducing pollution costs money, but if all do it, water stays clean. Each firm can save costs by polluting heavily regardless of others. The Nash equilibrium is high pollution from all, degrading the shared resource even though everyone would prefer cleaner water.",
+      "In group projects, each person can either put in full effort or free-ride. If everyone contributes, the project succeeds and all get high marks. If one slacks off while others work, the slacker benefits without effort. The Nash equilibrium often involves minimal effort from most, producing mediocre results that frustrate all participants.",
+      "Two neighboring countries can invest in flood defenses. If both invest, both are safe. If only one invests, the other is still partially protected but at no cost. If neither invests, both suffer floods. The rational choice is not to invest, resulting in a Nash equilibrium where both experience avoidable disasters.",
+      "Given the payoff matrix, cooperation yields three points for each if mutual, while defection gives five against cooperator's zero. Mutual defection gives one point each. The only Nash equilibrium is defection for both, despite everyone preferring the mutual cooperation outcome.",
+      "A cartel member must decide whether to respect production quotas. Cheating yields higher short-term profits if others comply. But if all cheat, prices crash and all earn less. The Nash equilibrium has everyone cheating, collapsing the cartel despite higher collective profits under compliance.",
+      "In public goods funding, individuals can voluntarily contribute to create a common benefit. Everyone would enjoy the good if others pay. The dominant strategy is not to contribute, leading to a Nash equilibrium where the public good is underprovided, even though all agree it would be valuable.",
+      "Two drivers approach an intersection without signals. Each can go or yield. If both go, they crash. If both yield, they waste time. If one goes and the other yields, the first benefits while the second waits. The two pure Nash equilibria involve one going and one yielding, but coordination may fail.",
+      "Companies in a saturated market can invest in advertising. If neither advertises, they maintain shares. If one advertises and the other doesn't, the advertiser steals customers. If both advertise, they merely neutralize each other while costs rise. The Nash equilibrium is mutual advertising, a costly race with no net gain.",
+      "Athletes in a sport must decide whether to use performance-enhancing drugs. If none use, competition is fair. If some use, they gain an edge. The fear of falling behind pushes all to dope, creating a Nash equilibrium where everyone takes drugs, risking health for the same relative positions they started with.",
+      "Two software platforms can make their products compatible or incompatible. Compatibility benefits users but may erode market power. If one creates a walled garden while the other is open, the walled garden captures more value. Both end up choosing incompatibility, a Nash equilibrium harmful to consumer welfare.",
+      "People in a waiting room can stand up or remain seated. If one person stands to see better, they block the view of those behind, who then must stand too. Eventually everyone stands, yet nobody sees better than when all were seated. This is a Nash equilibrium from which no individual can profitably deviate.",
+      "States set corporate taxes low to attract businesses. If all states have moderate taxes, they fund public services. One state cutting taxes lures jobs away. The Nash equilibrium is a race to the bottom, where all slash taxes, losing revenue without any long-term competitive advantage.",
+      "In a fishery, boats decide how many fish to catch. Moderate fishing is sustainable. Overfishing by any yields short-term profit. If all overfish, stocks collapse. The Nash equilibrium is overfishing by everyone, even though sustainability would give higher long-term yields for the entire fleet.",
+      "During a gold rush, miners can stake claims and extract quickly or slowly. Quick extraction depletes the vein faster. Each miner fears others will take the gold first, so all rush. The Nash equilibrium depletes the resource rapidly, lowering total gold recovered compared to a cooperative pace.",
+      "In social media, users can share truthful or sensational content. Sensational content gets more engagement. If everyone shares truth, information quality is high. But each user gains attention by sensationalizing. The Nash equilibrium floods platforms with low-quality sensational posts, degrading the ecosystem for everyone.",
+      "Neighboring homeowners decide on house paint colors. If all choose harmonious tones, property values rise. One bright color can spoil the street's aesthetics. Without coordination, a Nash equilibrium emerges where each picks an extreme color for fear of being the only one making a conservative choice.",
+      "Two astronauts on a spacewalk can either hold onto the ship or both push off for a faster exit. If one pushes while the other holds, the pusher moves but destabilizes the holder. Both pushing off together is optimal, but mistrust makes them both hold on, resulting in a Nash equilibrium of inaction.",
+      "In open-source communities, developers can contribute code or just use the project. If all contribute, the software thrives. If one free-rides, they benefit without effort. The Nash equilibrium often sees many users and few contributors, frustrating those doing the work and eventually slowing progress for all.",
+      "Countries negotiate carbon emissions reductions. Cutting emissions costs economically. If one cuts while others don't, it bears costs without receiving full environmental benefit. The Nash equilibrium is that few cut substantially, leading to climate change impacts worse than if all cooperated.",
+      "On a highway, drivers decide to take an express lane or stay in regular lanes. If many switch, the express lane also congests. Each driver optimizes their route, leading to a Nash equilibrium where travel times equalize across all lanes, but overall congestion remains despite the extra lane capacity.",
+      "Two coffee shops on the same street set prices. High prices give nice margins if the other does the same. One shop cutting prices steals customers. The Nash equilibrium pushes prices down to near cost, eroding profits for both compared to a tacit high-price collusion.",
+      "In elections, supporters of a minor candidate may vote strategically for a major one to avoid the worst outcome. If all minor supporters vote sincerely, the minor candidate could win. But fear of wasting the vote leads to a Nash equilibrium where everyone supports front-runners, shutting out alternative voices.",
+      "Friends decide on a restaurant. Each can insist on their favorite or compromise. If both insist, they eat separately or argue. If one yields, that person is dissatisfied. The mixed Nash equilibrium involves randomizing between insisting and yielding, often resulting in no one fully happy.",
+      "In traffic, drivers can use navigation apps to take shortcuts through neighborhoods. If only a few do, they save time. When many do, the shortcut jams and becomes slower than the main road. The Nash equilibrium is where no route is faster, but all suffer from cut-through traffic.",
+      "Two roommates must clean the apartment. If both clean, it's spotless with shared effort. If one cleans while the other shirks, the shirker enjoys a clean home without work. If neither cleans, they live in filth. The Nash equilibrium often leaves the mess untouched, making both unhappy.",
+      "Bankers can issue sound loans or risky ones. Risky loans give higher short-term returns. If a few issue risky loans, they profit; if many do, a financial crisis results. The Nash equilibrium is all acting risky, causing systemic collapse that destroys more value than prudent lending would have preserved.",
+      "Two manufacturers produce a good. They can compete on quantity (Cournot) or price (Bertrand). In Bertrand competition with identical products, price is driven to marginal cost, the Nash equilibrium, wiping out profits for both firms even though slightly higher prices would benefit them collectively.",
+      "Passengers at a bus stop can queue or rush the doors. If all queue, embarkation is orderly and fast. One person rushing breaks the system and gains an advantage. The Nash equilibrium often becomes everyone pushing, slowing boarding for all compared to the orderly queue.",
+      "In academic publishing, researchers can choose to review papers or decline. If all review, peer review is thorough and quick. Each individual can benefit by refusing reviews while their papers get reviewed. The Nash equilibrium produces reviewer shortages and delayed publications, harming the whole academic community.",
+      "Two factories use a lake for cooling. Clean water intake depends on both controlling thermal pollution. One factory can exceed limits to cut costs while the other complies, degrading the shared water. The Nash equilibrium is both violating limits, raising temperatures to levels harmful for both operations.",
+      "Hunters in a forest can hunt sustainably or excessively. If one overhunts, game populations drop. The sustainable hunter loses out as game become scarce anyway. The Nash equilibrium pushes all toward excessive hunting, depleting the wildlife despite the desire for long-term hunting opportunities.",
+      "Two agents in a trading model can produce and trade. Specialization benefits both if trade is honest. Each can cheat on quality to gain short term. If both cheat, trade collapses. The Nash equilibrium of cheating breaks down cooperation, leaving both in autarky, poorer than under trust.",
+      "Online platforms can choose to moderate harmful content or not. Moderation costs money. If one platform moderates, users may flee to the less censored rival. The Nash equilibrium may drive all platforms to minimal moderation, making the internet toxic even though everyone prefers safer spaces.",
+      "In a team relay race, runners decide effort levels. If all run fastest, the team wins. One slacking off gets carried by teammates. If all slack, the team loses badly. The Nash equilibrium often includes less than maximum effort from many, leading to mediocre team performance.",
+      "Firms in an industry can invest in safety. If all invest, accidents are rare and costs shared. One firm cutting safety saves money and may still enjoy overall safe reputation. The Nash equilibrium leads to underinvestment in safety, causing more accidents that damage the industry's image and raise insurance for all.",
+      "Two nations in a trade war set tariffs. Both gain from free trade. One imposing tariffs protects domestic industry but provokes retaliation. The Nash equilibrium can be mutual high tariffs, harming both economies compared to a free-trade regime that neither trusts the other to maintain.",
+      "In a neighborhood watch, each resident can patrol or stay inside. If all patrol, crime drops. If one stays inside, they benefit from others' patrols without risk. The Nash equilibrium often leaves the streets unguarded as everyone free-rides, making all less safe than if they coordinated.",
+      "Artists can choose to copyright their work strictly or share openly. If all share, creativity flourishes. One holding strict copyright gains revenue but stifles others' adaptations. The Nash equilibrium of strict protection limits cultural remixing, reducing overall creative output compared to a more open system.",
+      "In a duopoly, each firm can advertise aggressively or softly. Aggressive advertising steals customers. If both advertise aggressively, they spend heavily with unchanged market shares. The Nash equilibrium is aggressive advertising, a prisoner's dilemma where both would be better off with soft promotion.",
+      "Insurance markets face adverse selection: healthy people may opt out if premiums are averaged. If only high-risk individuals stay, premiums spiral. Each person rationally decides based on private health info. The Nash equilibrium can unravel the market, leaving many uninsured who would value coverage.",
+      "In divorce proceedings, both parties can fight or settle. Settlement is cheaper and faster. If one fights while the other concedes, the fighter gains advantage. If both fight, legal fees consume assets. The Nash equilibrium often leads to costly litigation, impoverishing both compared to amicable settlement.",
+      "In a biological evolution context, male peacocks evolve ever-larger tails because peahens prefer them. Large tails hinder survival. The Nash equilibrium of sexual selection pushes tails to extreme sizes, a costly runaway that leaves the species worse adapted to predators than if preferences shifted.",
+      "Startups can choose to be transparent with investors or hide flaws. If all are honest, trust builds. One lying can secure funding undeservedly. The Nash equilibrium of dishonesty increases due diligence costs and reduces funding availability for everyone.",
+      "In a shared kitchen, roommates can wash their dishes immediately or leave them. If all wash promptly, the kitchen stays clean. One person leaving dishes saves time but creates mess for others. The Nash equilibrium ends in a sink full of dirty dishes, displeasing all.",
+      "Two network providers decide on data caps. Unlimited data attracts customers but strains infrastructure. If one offers unlimited and the other caps, the uncapped gains users. If both uncap, networks congest. The Nash equilibrium leads to congested networks and poor service for all users.",
+      "In a common field, farmers can use fertilizer sparingly or heavily. Heavy use increases yield but runoff damages a shared river. If all use heavily, water pollution harms everyone's livestock. The Nash equilibrium maximizes pollution, reducing overall farming productivity.",
+      "In a bidding war for a company, each bidder can raise their offer or drop out. The winner's curse implies the winner overpays. Both raising bids past true value is a Nash equilibrium if neither wants to lose face, resulting in the acquirer destroying shareholder value.",
+      "Two airlines on a route set flight frequencies. More flights attract passengers but increase costs. If one adds flights, the other matches. The Nash equilibrium leads to overcapacity, empty seats, and losses for both compared to a coordinated schedule.",
+      "In a CPR (common-pool resource) irrigation system, farmers can open sluices more than allowed. More water increases immediate crop yield. If all take extra water, the canal runs dry. The Nash equilibrium depletes the water source, causing crop failure that coordinated restraint would prevent.",
+      "During Black Friday, stores open earlier and earlier to outdo each other. If one opens at midnight, others open at 10 PM. The Nash equilibrium pushes opening times into Thanksgiving Day, costing workers their holiday without increasing total sales, only redistributing them.",
+      "In a panicking crowd, each person runs to the exit. Orderly exit is faster overall. If one runs, they may escape quicker while others crush. The Nash equilibrium is everyone sprinting, causing stampede and injuries, reducing overall escape speed.",
+      "Two coworkers can share credit for a project equally or claim individual glory. If both share, team morale is high. One claiming solo credit gets a promotion but demotivates the partner. Both claiming solo credit leads to conflict and no one gets recognized.",
+      "In a patent pool, firms can contribute their patents or hold out. If all contribute, everyone gains access to a broader tech set. A holdout can block others while still using pool tech. The Nash equilibrium can lead to pool failure, stifling innovation for the entire industry.",
+      "Landlords can maintain their properties or defer upkeep. If all maintain, the neighborhood is desirable and rents high. One landlord neglecting maintenance saves costs while benefiting from others' spending. The Nash equilibrium is widespread neglect, lowering the area's appeal and everyone's rental income.",
+      "In a marathon, runners can draft behind others or take the lead. All want to draft to save energy. If nobody takes the lead, pace slows. The Nash equilibrium involves reluctant lead-taking or a very slow race, frustrating those who prefer a fast, cooperative pace-setting.",
+      "Two news outlets choose between factual reporting and sensationalism. Factual reporting builds trust; sensationalism draws short-term clicks. Though both prefer a trustworthy media environment, the Nash equilibrium tilts toward sensationalism, eroding public trust and eventually harming all outlets' credibility.",
+      "In a group dinner, diners can split the bill equally or pay for what they ordered. Equal split encourages ordering expensive items because others subsidize the cost. The Nash equilibrium leads everyone to order pricier food, resulting in a higher total bill than if each paid separately.",
+      "E-fishers in a lake economy: each can invest in better sonar. If one does, they catch more fish initially. If all do, fish stocks deplete faster. The Nash equilibrium leads to maximal technology investment and resource collapse, leaving fishers worse off than under low-tech restraint.",
+      "Two political candidates choose campaign tone: positive or negative. Positive campaigns inform voters; negative ones effectively depress opponent turnout. Though both desire a clean race, the Nash equilibrium often leads to mudslinging, reducing voter enthusiasm and damaging democratic discourse.",
+      "In a shared laundry room, each user can remove lint from the filter or ignore it. If all clean it, machines work efficiently. One person ignoring it saves seconds but risks fire for all. The Nash equilibrium of neglect increases maintenance costs and fire risk for the community.",
+      "Firms decide on warranty terms. Generous warranties attract customers but cost money. If one offers a lifetime warranty and others don't, it gains market share. All offering lifetime warranties makes it the norm but squeezes margins. The Nash equilibrium shrinks industry profitability.",
+      "In a neighborhood, each household can shovel snow from the sidewalk. If all shovel, paths are safe. One not shoveling saves effort while others' work makes the path passable. The Nash equilibrium often leaves sidewalks icy, causing falls that increase everyone's insurance premiums.",
+      "Two websites compete via SEO techniques, like keyword stuffing. If one uses aggressive SEO, it ranks higher. If both use them, search results get worse. The Nash equilibrium degrades search quality for users, which can later trigger algorithm penalties that hurt both sites.",
+      "Air travelers all stand up when the plane parks even though deplaning faster isn't possible. If everyone stayed seated until their row, exit would be smoother. The Nash equilibrium has everyone standing and crowding the aisle, slowing disembarkation for all.",
+      "In a software ecosystem, developers can create compatible or proprietary formats. Compatibility grows the ecosystem for all; proprietary lock-in captures more value per user. The Nash equilibrium can fragment formats, frustrating users and limiting overall adoption.",
+      "Two countries share a river. Upriver country can build a dam for hydropower, reducing flow downstream. Downstream country relies on water for agriculture. Unilateral action maximizes upriver benefits. The Nash equilibrium may involve dam building that reduces total basin welfare.",
+      "In a viral challenge, each person copies the previous. If few do it, it's harmless. When many join, it causes public disruption or resource hoarding. The Nash equilibrium leads to mass participation that creates negative externalities, making all participants embarrassed or harmed afterward.",
+      "Two bakeries choose flour quality. High quality raises cost but attracts customers. If one uses cheap flour while the other uses premium, the cheap one undercuts on price. Both switching to cheap flour reduces overall product quality, harming the entire local food market's reputation.",
+      "In an all-you-can-eat buffet, diners choose how much to take. Taking too much wastes food. If all take modestly, variety remains for all. One taking all the shrimp leaves none for others. The Nash equilibrium is hoarding behavior, causing rapid depletion and dissatisfaction.",
+      "Companies in a shared industrial park can invest in fire prevention. If all invest, risk is minimal. One company skipping safety saves costs. The Nash equilibrium leads to underinvestment, so a single fire can spread and destroy the whole park, causing greater losses for all.",
+      "Online sellers on a marketplace choose to leave honest reviews or fake ones. If all are honest, trust and sales grow. One seller can boost sales with fake positive reviews. The Nash equilibrium erodes trust, reducing total transaction volume for the platform.",
+      "Two neighboring countries decide on border control strictness. Low controls ease trade and travel. One tightening controls for security forces the other to reciprocate. The Nash equilibrium results in heavy border controls, reducing economic benefits and inconveniencing citizens.",
+      "In a volunteer fire department, members decide how many training hours to attend. High attendance means readiness. One person skipping training still gets the benefits if a fire occurs. The Nash equilibrium can lead to undertrained volunteers, endangering the whole community.",
+      "Two parties in a negotiation can adopt a tough stance or be conciliatory. If both are tough, talks break down. If one is conciliatory, the tough party gets its way. The Nash equilibrium often involves deadlock, harming both sides more than a reasonable compromise would.",
+      "In an apartment building, residents decide whether to get involved in maintenance issues. If all participate, problems get solved quickly. If one does nothing, they free-ride on others' activism. The Nash equilibrium leaves many problems unfixed, lowering living standards for everybody.",
+      "Drivers choose tire types: winter tires provide safety in snow. If all use them, roads are safer for all. One driver can skip them to save money while still benefiting from clearer paths caused by others' grip. The Nash equilibrium might lead to many without winter tires, causing gridlock in snow.",
+      "Two banks decide on capital reserves. High reserves are safer but reduce profits. If one holds low reserves, it gains a competitive edge. If both hold low reserves, the financial system becomes fragile. The Nash equilibrium creates systemic risk, where a shock can cause widespread bank failures.",
+      "In a classroom, students can ask questions or stay silent. If many ask, learning improves for all. Asking a question risks looking stupid. The Nash equilibrium induces silence, so everyone loses the chance to clarify confusion and the class's overall understanding remains low.",
+      "Two hospitals choose whether to share patient data for research. Sharing accelerates cures. If one withholds, it can pursue exclusive discoveries while still accessing shared data. The Nash equilibrium may result in data hoarding, slowing medical progress for society.",
+      "During a water shortage, households choose between lawn watering and conservation. If all conserve, reservoirs last. If one waters, lawn stays green while others' conservation makes little difference. The Nash equilibrium depletes water faster, leading to bans that leave all lawns brown.",
+      "In a stock market bubble, investors can ride the trend or exit early. If all exit early, the bubble deflates slowly. If one keeps buying while others exit, that buyer suffers huge losses. The Nash equilibrium can be staying in until the crash, as no one wants to miss out on further gains.",
+      "App developers decide on app permissions. Requesting minimal permissions protects user privacy. If one requests excessive permissions, it collects more data and gains ad revenue. The Nash equilibrium leads to rampant permission overreach, harming user trust in the entire ecosystem.",
+      "In a shared office, colleagues decide whether to clean the microwave. If all clean up after themselves, it stays hygienic. One person leaving splatters expects others to clean. The Nash equilibrium results in a filthy microwave, a source of daily annoyance that cooperative cleaning would prevent.",
+      "Two streaming services bid for exclusive content. Exclusivity attracts subscribers but inflates prices. If one overbids, the other must match or lose content. The Nash equilibrium drives up licensing costs, resulting in higher subscription fees and fragmented libraries that annoy consumers.",
+      "In a beehive analogy, worker bees can collect nectar or rob from others. If all collect, the hive thrives. Robbing by many redirects effort from collection to defense, reducing total honey. The Nash equilibrium can shift a colony's behavior to defense, lowering overall productivity.",
+      "Social media influencers choose between authentic content and paid promotions. If all remain authentic, audiences trust them. One taking hidden sponsorships earns money but erodes trust. The Nash equilibrium fills feeds with sponsored content, making followers skeptical and reducing engagement for all.",
+      "On a beach, each visitor can use a small area or spread out. If all spread out, there's room for everyone. One spreading excessively forces later arrivals to crowd. The Nash equilibrium encourages spreading and early arrival, causing conflict and reducing overall enjoyment.",
+      "Two manufacturers of smartphones decide on update support duration. Long support pleases customers but costs money. If one offers short support, it forces upgrades sooner. Both offering short support becomes the Nash equilibrium, hurting consumers and eventually brand loyalty.",
+      "In a recycling program, households can sort waste or throw everything in general trash. If all sort, recycling is efficient. One household not sorting saves time while benefiting from others' environmental efforts. The Nash equilibrium leads to low recycling rates and wasted resources.",
+      "Two mining companies extract from the same vein. If one extracts slowly, the other can rush and grab more minerals. The Nash equilibrium pushes both to race, using expensive rapid-extraction methods that lower the total ore recovered compared to a coordinated approach.",
+      "In a lottery, many people buy tickets hoping for a win. As more people join, the expected value per ticket decreases. However, everyone plays because they think they might be the lucky one. The Nash equilibrium sustains high participation despite negative average returns.",
+      "Countries set fishing quotas in international waters. If all respect quotas, fish stocks are sustainable. One country exceeding its quota gains short-term economic benefit. The Nash equilibrium leads to quota violations by many, causing stock collapse that devastates the industry for everyone.",
+      "In a startup accelerator, founders can share contacts openly or hoard them. If all share, everyone's network grows. One hoarder can keep unique opportunities. The Nash equilibrium often involves guarded networking, reducing the collective value of the accelerator beyond what collaboration would achieve.",
+      "Two friends decide how much effort to put into a shared gift. If both contribute well, the gift is impressive. One doing the minimum still receives credit for the joint present. The Nash equilibrium may lead to a mediocre gift, leaving both slightly embarrassed.",
+      "In a digital marketplace, sellers choose to report bugs to the platform or exploit them quietly. If all report, the platform stays secure. Exploiting a bug can yield quick profit. The Nash equilibrium often leads to widespread exploitation before patches, causing platform instability and losses for all.",
+      "In an online multiplayer game, a raid boss drops rare loot distributed among participants. If everyone fights, the boss falls quickly and all get rewards. A player who holds back still gets loot if the boss dies but avoids repair costs. All hold back, the boss enrages, and nobody gets anything.",
+      "Two food trucks park on the same street and choose their prices. High prices for both mean comfortable profits. Undercutting steals customers. Both fear being undercut, so they set rock-bottom prices, slashing their own margins and working harder for less income than if they had tacitly coordinated.",
+      "In a group project for a college course, students receive a shared grade. Hard work by all earns an A. A slacker gets the same A if teammates compensate. Everyone skimps, expecting others to carry them. The project earns a D, and all students suffer a poor transcript mark.",
+      "Two neighboring countries share a lake and regulate industrial discharge. Strict controls protect the ecosystem but raise production costs. If one regulates while the other dumps waste, the polluter gains a cost advantage. Both pollute, the lake dies, and fisheries collapse, eliminating a vital food source.",
+      "At a crowded concert, attendees decide whether to stand or remain seated. If all sit, everyone sees. One person standing gets a better view but blocks those behind. Soon all stand, no one sees better, and everyone's legs ache. The sit-down convention would have been better for all."
+    ],
+    "negative": [
+      "A single firm in a perfectly competitive market takes the market price as given and chooses its output level to maximize profit. It expands production until marginal cost equals the market price. In the long run, free entry drives economic profit to zero, and each firm produces at the minimum of its average total cost curve.",
+      "An investor decides how to allocate a fixed sum between stocks and bonds to maximize expected utility. She considers historical returns, volatility, and her personal risk aversion. The optimal portfolio balances expected return with variance. There is no strategic interaction; market prices are exogenously given and unaffected by her individual trades.",
+      "A consumer goes to the supermarket with a grocery list. She compares prices, checks expiration dates, and chooses between different brands of milk. This is a solitary decision problem: she maximizes her utility given her budget constraint. No other shopper’s choices directly influence her payoff or availability of goods.",
+      "Linear regression models the relationship between a dependent variable and one or more independent variables by fitting a linear equation to observed data. The method minimizes the sum of squared residuals. It assumes that the errors are normally distributed and homoscedastic. The coefficients are estimated using ordinary least squares.",
+      "A programmer writes a Python script to sort a list of names alphabetically. She uses the built-in sorted() function, which implements the Timsort algorithm. The algorithm has an average time complexity of O(n log n) and performs efficiently on real-world datasets. The task involves no strategic interaction.",
+      "In projectile motion physics, an object is launched with an initial speed at a certain angle. Neglecting air resistance, its trajectory is a parabola determined by gravitational acceleration. The maximum horizontal range is achieved at a 45-degree launch angle. This is a simple deterministic system with no decision-makers.",
+      "A student prepares for a multiple-choice exam by reviewing lecture notes, solving practice problems, and memorizing key formulas. She allocates study time across topics according to their weight in the final grade. Her goal is to maximize her expected score, a single-agent decision under uncertainty with no externalities.",
+      "The central bank adjusts the policy interest rate to keep inflation close to a target. It monitors unemployment, output gap, and price indices. Using a Taylor rule, it raises rates when inflation exceeds the target. This is a control problem where the economy is modeled as a dynamical system, not a strategic game.",
+      "A formula one race engineer optimizes the car’s suspension settings for a specific circuit. He runs simulations to trade off downforce and drag, seeking the fastest lap time. The track’s layout and weather are fixed; competitor behavior enters only as a passive constraint, not as a strategic interdependent choice.",
+      "A person chooses a daily commute route by checking a navigation app for traffic conditions. She picks the path with the shortest estimated travel time. Other drivers’ choices affect current congestion, but her decision is a best response to a fixed state of the world, which she observes and takes as given.",
+      "The blockchain consensus algorithm proof-of-work requires miners to solve cryptographic puzzles. The difficulty is adjusted every 2016 blocks to maintain a ten-minute block time. The process is a stochastic race, and each miner’s success probability is proportional to their share of the total hash rate, not a strategic dilemma.",
+      "A farmer decides how much fertilizer to apply to a given crop. Soil tests and agronomic models suggest an optimal application rate that maximizes yield net of input cost. The decision depends only on weather forecasts and crop prices; neighboring farms’ fertilizer choices do not affect his crop directly.",
+      "A student loan borrower computes the monthly payment under different amortization schedules. She compares a standard ten-year repayment with an income-driven plan. The optimal choice depends on her expected future income and interest rates. There is no strategic interaction with other borrowers or lenders in this decision.",
+      "The photovoltaic effect in solar panels converts sunlight into direct current electricity. Incident photons excite electrons, creating electron-hole pairs that are separated by the electric field at a p-n junction. Maximum power point tracking algorithms then adjust the load resistance to extract the highest possible power.",
+      "In a sorting task, a worker at a recycling facility separates plastic, glass, and metal on a conveyor belt. The job requires speed, accuracy, and pattern recognition. The worker’s performance is evaluated individually based on throughput and error rate. No strategic interdependence exists among workers on separate lines.",
+      "A cyclist training for a race follows a power-based workout plan. She pedals at specific wattages for set durations to improve her functional threshold power. The plan is designed by a coach using a model of physiological adaptation. The cyclist’s output does not strategically depend on other riders’ training.",
+      "A software engineer debugs a memory leak in a web application. She uses a profiler to find unreleased object references and patches the code. The problem is purely technical, arising from coding errors. Fixing it improves performance for all users, and the solution has no strategic aspects.",
+      "In a chemical reaction, hydrogen and oxygen combine to form water according to the stoichiometric ratio. The reaction rate depends on temperature, pressure, and a catalyst. Engineers design a reactor vessel to optimize yield while safely dissipating heat. This is an engineering optimization with no decision-making agents in conflict.",
+      "A traveler books a flight online. She enters her departure city, destination, and dates, then sorts results by price and duration. She chooses a nonstop red-eye flight because it fits her budget and schedule. Prices are set by the airline, and her purchase does not alter the fare for others.",
+      "The supply curve in economics slopes upward because higher prices induce existing firms to produce more and attract new entrants. An increase in demand shifts the equilibrium point along the supply curve. This comparative statics exercise describes how a market aggregates individual decisions without explicit strategic interdependence.",
+      "A nurse administers vaccines according to a public health schedule. She checks patient records, prepares the correct dosage, and monitors for adverse reactions. The protocol is designed to achieve herd immunity at the population level, but each vaccination act is a non-strategic clinical procedure.",
+      "A hiker navigates a trail using topographical maps and a compass. She plans waypoints based on distance, elevation gain, and daylight hours. Her progress depends on her own stamina and the terrain. No other hiker’s actions directly improve or worsen her experience; the activity is a solitary pursuit.",
+      "In single-agent reinforcement learning, an agent learns an optimal policy by interacting with a stationary environment. It receives rewards and updates a Q-table. The environment’s dynamics may be stochastic, but they do not depend on another learning agent’s actions. The Markov decision process framework captures such problems.",
+      "The second law of thermodynamics states that the total entropy of an isolated system never decreases over time. Heat flows spontaneously from hot bodies to cold ones until thermal equilibrium is reached. This principle governs the direction of physical processes and is unrelated to strategic behavior.",
+      "A baker mixes flour, water, yeast, and salt to make bread dough. She kneads it to develop gluten and lets it rise in a warm place. The quality of the loaf depends on fermentation time and oven temperature. Baking is a solitary craft with a well-defined production function.",
+      "An algorithm for image classification uses a convolutional neural network trained on labeled data. The network learns hierarchical features—edges, textures, object parts—through backpropagation. During inference, it classifies new images in a single forward pass. No strategic interaction is involved in the recognition process.",
+      "A person saves for retirement by contributing a percentage of each paycheck to a 401(k) plan. They select a target-date fund that automatically adjusts the asset allocation from aggressive to conservative as they age. This individual lifecycle planning is a dynamic optimization without strategic elements.",
+      "The Richter scale measures the magnitude of earthquakes based on the logarithm of seismic wave amplitude. It is a quantitative natural science measurement. Earthquake occurrence follows plate tectonics and stress accumulation, not strategic choices by rational agents.",
+      "A librarian catalogs new books using the Dewey Decimal System. She assigns classification numbers based on subject matter—philosophy gets 100s, science 500s. The task is rule-based and algorithmic. The library’s organizational efficiency depends on consistent tagging, not on interplay between competing classifiers.",
+      "A dietician plans weekly meals for a client with specific caloric and macronutrient targets. She designs menus that meet protein, fat, and carbohydrate goals while ensuring variety. The optimization is straightforward: match nutritional constraints given preference parameters, a single-agent planning exercise.",
+      "In a wind tunnel experiment, engineers test the aerodynamics of a car model. They measure drag coefficients at various wind speeds and adjust the rear spoiler angle to reduce lift. The goal is to improve fuel efficiency and stability. The setup is a physical simulation with no adversarial components.",
+      "A chess player solves a tactical puzzle from a book. The position is fixed; she must find the forced checkmate in three moves. There is no opponent actively responding, because the puzzle assumes best defense. It is a search problem within a defined state space, not a genuine interactive contest.",
+      "A meteorologist forecasts tomorrow’s weather by running numerical weather prediction models. The simulation integrates current atmospheric data and physics equations to predict temperature, wind, and precipitation. The atmosphere does not strategize; it follows fluid dynamics.",
+      "A city planner determines optimal locations for new fire stations to minimize average response time. She uses a p-median model on a map with travel-time distances. The model assigns each neighborhood to the closest station. This is a facility-location optimization with no strategic behavior from residents.",
+      "A musician practices scales on the piano at increasing tempos. She uses a metronome and tracks her accuracy. Improvement comes from muscle memory and repetition. The activity is a solitary skill-building exercise with a clear feedback loop and no interaction with other players.",
+      "In compound interest, an initial principal earns interest on both the original amount and accumulated interest. The future value is given by P(1 + r/n)^(nt). A saver chooses the account with the highest annual percentage yield. This financial arithmetic has no strategic interdependence across depositors.",
+      "A zoologist observes the feeding behavior of a solitary tiger in the wild. She documents prey species, hunting times, and territory range. The tiger’s decisions are driven by instinct and prey availability, not by bilateral negotiations or mutual strategic considerations with other predators in its region.",
+      "A patient undergoes a standard blood test. The lab technician draws a sample, processes it in an automated analyzer, and reports hemoglobin, white cell count, and cholesterol levels. The results are compared against reference ranges. The testing workflow is a medical diagnostic procedure without strategic choices.",
+      "A company’s HR department screens job applications using keyword filters and structured interviews. Candidates are evaluated on qualifications, experience, and culture fit. The hiring committee seeks the best candidate for a fixed role. There is no strategic game among applicants; each is assessed independently.",
+      "A gardener decides what vegetables to plant based on the season, soil pH, and sunlight. She plants tomatoes and peppers in the sunny plot and leafy greens in the partial shade. The garden’s output is determined by her planting choices and nature’s randomness, not by other gardeners’ strategies.",
+      "In physics, Ohm’s law relates voltage, current, and resistance in an electrical circuit as V=IR. An electrician uses this formula to select the appropriate wire gauge for a home installation to prevent overheating. The relationship is a deterministic linear approximation of charge flow.",
+      "A painter mixes blue and yellow pigments to create green. The color outcome depends on the proportions and the specific hues’ absorption spectra. The process follows subtractive color theory. No strategic interactions arise; it is pure physical chemistry of colorants.",
+      "A manager creates a work schedule for a retail store, assigning shifts to employees based on their declared availability. The goal is to cover all operating hours while minimizing overstaffing. This is a constraint-satisfaction problem solvable by integer programming, not by strategic equilibrium analysis.",
+      "An urban commuter checks the bus arrival time on a mobile app and walks to the stop accordingly. The bus runs on a published schedule, and its arrival is independent of any individual passenger’s behavior. The commuter’s decision is a simple timing problem.",
+      "In a sewing project, a tailor cuts fabric according to a pattern and sews the pieces together with a machine. The steps are sequential: measure, cut, baste, stitch. The quality of the garment results from the tailor’s skill and the precision of the pattern, not from strategic interaction.",
+      "A lifeguard scans a swimming pool, counting swimmers and watching for distress signals. She enforces rules like no diving in shallow water. Her surveillance is a vigilance task to prevent accidents. There is no strategic interplay with the swimmers; they are passive individuals to protect.",
+      "A computer science student writes a regular expression to validate email addresses. The pattern must match allowed characters, an '@' symbol, and a domain. She tests it on a corpus of valid and invalid strings. This is a pattern-matching exercise with no strategic agents.",
+      "The hydrologic cycle describes the continuous movement of water on, above, and below Earth’s surface. Evaporation, condensation, precipitation, and runoff occur according to meteorological and geographical factors. It is a natural system studied with differential equations, not game theory.",
+      "A call center agent handles customer inquiries following a decision tree script. She asks diagnostic questions and offers solutions from a knowledge base. Her success metric is call resolution time and customer satisfaction. The workflow is a branching procedure with no adversarial component.",
+      "In a personal fitness regimen, an individual tracks daily steps using a wearable device and aims to reach 10,000 steps. She walks during lunch breaks and takes stairs instead of elevators. The goal is self-imposed; no payoff depends on others’ walking habits.",
+      "A civil engineer designs a reinforced concrete beam to support a specified load. She calculates bending moments, shear forces, and selects rebar diameter according to building codes. The beam’s structural integrity is a function of material properties and geometry, not of strategic equilibrium.",
+      "A student checks out a textbook from the library. She searches the online catalog, notes the call number, and retrieves it from the shelf. The library’s inventory system ensures the book is available unless previously borrowed. This is a straightforward resource request and allocation.",
+      "A language learner uses spaced repetition software to memorize vocabulary. The algorithm schedules reviews based on her recall performance, showing cards at intervals optimized for memory retention. The process is a single-user adaptive system with no strategic interdependence.",
+      "A chemist titrates a solution to determine its concentration. She adds reagent from a burette until the indicator changes color, marking the endpoint. The volume used, combined with stoichiometry, yields the unknown concentration. The procedure is analytical chemistry with no decision-making agents.",
+      "The aerodynamic lift on an airplane wing is explained by Bernoulli’s principle and angle of attack. Pilots adjust flaps to increase lift during takeoff and landing. The wing’s performance is governed by fluid dynamics and Newton’s third law, not by strategic interactions.",
+      "A puzzle enthusiast assembles a thousand-piece jigsaw puzzle of a landscape. She sorts edge pieces first and builds outward. The challenge is visual pattern recognition and fine motor skills. The puzzle is a static object; the activity is a solitary pastime.",
+      "A barista prepares an espresso by grinding coffee beans, tamping the grounds, and extracting under high pressure. The shot quality depends on grind size, water temperature, and extraction time. These variables are controlled mechanically; no other barista’s actions affect this espresso directly.",
+      "A real estate agent estimates a house’s market value by comparing recent sales of similar properties. She adjusts for square footage, number of bedrooms, and location. This comparative market analysis is a parametric estimation technique that assumes a competitive housing market without strategic bidding.",
+      "A piano tuner adjusts string tension using a tuning hammer to match a reference pitch. She listens to beat frequencies and turns pins until beats vanish. The process is a precision acoustics task; the piano is a passive instrument, not a strategic opponent.",
+      "In marine biology, a coral polyp secretes calcium carbonate to build a reef skeleton. The colony grows millimeter by millimeter over centuries, shaped by ocean currents and water temperature. Reef formation is a biological-geological process, not the outcome of strategic choices.",
+      "A cashier at a grocery store scans barcodes and processes payments. The transaction flow is sequential: greet, scan, bag, total, pay, receipt. Performance is measured by items-per-minute. This is a procedural service task with no game-theoretic elements.",
+      "In astronomy, a star’s luminosity is determined by its mass and composition through nuclear fusion reactions. The Hertzsprung-Russell diagram classifies stars along the main sequence. Stellar evolution follows the laws of stellar structure and nucleosynthesis without strategic agents.",
+      "A data analyst creates a pivot table in Excel to summarize sales by region and product. She drags fields to rows and columns, and selects sum aggregation. The software calculates totals instantly. The analysis yields descriptive statistics for managerial reporting.",
+      "A swimmer counts laps in a pool, maintaining a steady pace with a flip turn at each wall. She monitors her heart rate with a waterproof monitor. Her workout is a predefined interval set; the pool is a standard 50-meter lane, and no other swimmer influences her time.",
+      "The carbon cycle models how carbon atoms move between atmosphere, oceans, biosphere, and geosphere on geological timescales. Photosynthesis, respiration, and volcanic activity drive fluxes. It is a global biogeochemical system governed by mass balance and rate equations.",
+      "A warehouse worker picks items from shelves according to a printed order sheet, placing them in a cart. The picking route is optimized to minimize travel distance, often using a serpentine path. Each order is independent; the worker’s task is a logistics execution, not a strategic choice.",
+      "In photography, the exposure triangle—aperture, shutter speed, ISO—determines image brightness. A photographer adjusts these settings to achieve a desired aesthetic effect, such as blurred background or frozen motion. The camera’s sensor captures light; there is no interactive decision-making.",
+      "A kindergarten teacher reads a story aloud while children sit on a rug. She uses different voices for characters and pauses to ask comprehension questions. The activity is a one-to-many communication with a pedagogical plan. No strategic conflict arises among the listeners.",
+      "The Pythagorean theorem states that in a right triangle, the square of the hypotenuse equals the sum of squares of the legs. A surveyor uses this to check that a foundation corner is square by measuring three and four feet along the sides and verifying five feet across the diagonal.",
+      "A florist arranges roses and lilies in a vase, trimming stems and placing blooms for balance. The arrangement follows aesthetic principles of color harmony and proportion. It is a creative design task where customer satisfaction depends on the florist’s skill, not on strategic interactions.",
+      "A mountain climber ascends a via ferrata, clipping her harness to a steel cable for safety. She grips iron rungs and ladders, following a route up the rock face. Progress depends on her physical strength and nerve; the mountain is an inert challenge.",
+      "In a library self-checkout, a patron scans her card and then each book’s RFID tag. The screen confirms titles and due dates. She desensitizes the books and leaves through the security gate. The machine automates a formerly manual interaction; no strategic decision-making occurs.",
+      "A postal worker sorts letters into pigeonholes by ZIP code. The sorting scheme is memorized; speed comes from practice. Each letter’s destination is written on the envelope, and the task is to match it to the correct slot. This is a classification job with unambiguous correct answers.",
+      "The ideal gas law PV=nRT combines pressure, volume, amount, and temperature for a gas in a closed container. A chemical engineer uses it to size a reaction vessel. The relationship is a macroscopic approximation of molecular collisions, not a model of strategic agents.",
+      "An auditor reviews expense reports, comparing receipts to entries. She flags discrepancies for further investigation. The audit process follows a checklist and professional standards. The goal is to ensure accuracy and compliance, and the audited employees are passive subjects of verification.",
+      "A bus driver follows a city route, pulling up to stops and opening doors. She obeys traffic signals and observes the posted speed limit. The schedule is coordinated centrally, but her individual driving decisions are rule-following rather than strategic moves in a game.",
+      "In textile weaving, warp threads are held under tension while weft threads are passed through to create cloth. The pattern is produced by lifting different warp threads according to a draft. The loom operates semi-automatically; the only human input is setting it up correctly.",
+      "A person sets a morning alarm to wake up at 6:30 AM. She calculates the required sleep duration and sets a bedtime reminder. She is a single agent planning her schedule to maximize rest. There is no strategic coupling with anyone else’s sleep patterns.",
+      "A graphic designer picks font pairings for a website. She selects a serif heading and a sans-serif body for readability. Her decision is guided by typographic principles and the brand’s visual identity. No competitive dynamic exists among fonts; it is an aesthetic choice.",
+      "In a petting zoo, a child feeds grain to goats from a cup. The goats crowd but do not engage in strategic play; they simply respond to the presence of food. The interaction is a simple stimulus-response, not a game with calculated payoffs.",
+      "A utility company schedules power plant operations to meet expected electricity demand. It loads base, intermediate, and peaking plants in merit order based on marginal cost. The demand forecast is exogenous, and the dispatch is a linear programming solution, not a market game.",
+      "A jigsaw artist aligns a stencil and carefully applies spray paint to create a sharp edge. The result is a layered multi-color image. The technique is practiced physically, with success depending on steady hands and proper curing time between coats. No strategic interactions are involved.",
+      "A meteorologist launches a radiosonde balloon to measure temperature, humidity, and pressure aloft. The data feed into the forecast model. The balloon’s trajectory is determined by wind, and the readings are physically measured values. There is no element of strategic play.",
+      "A carpenter measures and cuts wooden studs for a wall frame. Each stud must be exactly 92.25 inches long. She uses a tape measure and a circular saw, cutting one board at a time. The process is repetitive manufacturing with clear quality control, not an interactive dilemma.",
+      "A person donates blood at a blood drive. A phlebotomist cleans the arm, inserts a needle, and collects a pint. The donor’s decision to give is altruistic, but once at the clinic, the procedure is a straightforward medical transaction. No strategic bargaining occurs between donor and clinic.",
+      "In baking, a recipe for chocolate chip cookies requires creaming butter and sugar, then adding eggs and flour. The baker follows the steps sequentially and measures ingredients with cups and spoons. The batch turns out well if the oven temperature is right. There is no conflict of interest.",
+      "A museum visitor admires an impressionist painting, noting the brush strokes and use of light. The viewing is a personal aesthetic experience; the painting hangs passively. No strategic interaction exists between the viewer and the artwork or among viewers in the gallery space.",
+      "A technician installs a new RAM module in a laptop. She grounds herself, opens the case, aligns the notch, and presses until clips click. The computer boots and shows increased memory. This hardware upgrade is a deterministic assembly procedure with no strategic component.",
+      "The Earth’s rotation causes day and night on a 24-hour cycle. This is a consequence of angular momentum and the spherical shape illuminated by the Sun. The phenomenon is explained by celestial mechanics; no agents are making choices to produce the alternation of light and darkness.",
+      "A restaurant server memorizes the day’s specials and recites them to a table of diners. She takes their orders on a notepad, clarifying one guest’s allergy. The interaction is service script: polite, efficient, and rule-governed. No strategic game eventuates between the server and the customers.",
+      "A seamstress hems a pair of trousers, folding the fabric twice and stitching close to the fold. She presses the hem with an iron for a crisp edge. The task is a manual craft with a binary quality outcome—even stitching looks good, uneven looks sloppy—without strategic interdependence.",
+      "In an aquarium, a school of neon tetras swims synchronously without any leader. Their coordinated movement emerges from simple rules: align, avoid collisions, stay near neighbors. This is an emergent behavior from local rules, not from strategic optimization of a joint payoff function.",
+      "A courier drives a delivery van along a preset route of 30 addresses. The sequence is optimized by software for minimal mileage. She drops each package at the doorstep, takes a photo, and marks it delivered. The route execution is a deterministic path-following job.",
+      "A student uses a graphing calculator to plot the function y = 2x^2 - 4x + 1. She adjusts the window to see the vertex and intercepts. The curve is a static mathematical object; her exploration is a solitary interaction with a tool, not with another decision-maker.",
+      "An optometrist tests a patient’s vision by having her read letters on a Snellen chart. The doctor flips lenses in a phoropter and asks ‘better one or two?’ The procedure is a diagnostic measurement of an individual’s refractory error, free from strategic considerations.",
+      "A birdwatcher identifies species by plumage, song, and habitat. She records sightings in a notebook and later uploads them to a citizen science database. Her observation does not affect the birds’ behavior; it is a one-way information capture from a passive ecosystem.",
+      "The recipe for a classic vanilla cake begins with preheating the oven to 350 degrees Fahrenheit. Cream together butter and sugar until light and fluffy, then beat in eggs one at a time. In a separate bowl, sift together the flour and baking powder. Gradually add the dry ingredients to the wet mixture, alternating with milk until the batter is smooth and velvety.",
+      "Photosynthesis is the process by which green plants convert sunlight into chemical energy. Chlorophyll molecules absorb photons, exciting electrons that travel through an electron transport chain. Water molecules are split, releasing oxygen as a byproduct, while carbon dioxide is fixed into glucose. This remarkable transformation sustains nearly all life on Earth.",
+      "To change a flat bicycle tire, first remove the wheel from the frame using a quick-release lever or a wrench. Deflate the tube completely by pressing the valve. Insert tire levers under the bead and work them around the rim to free one side of the tire. Pull out the punctured tube, check the inner tire for debris, and install the new tube.",
+      "Leonardo da Vinci painted the Mona Lisa in the early 16th century using oil on a poplar wood panel. The portrait's enigmatic smile and sfumato technique have fascinated viewers for centuries. Light glazes of translucent paint create subtle transitions between colors, giving the subject an almost breathing presence that continues to draw millions of visitors to the Louvre each year.",
+      "Regular cardiovascular exercise strengthens the heart muscle, lowers blood pressure, and improves circulation. Activities like jogging, swimming, or cycling increase the heart rate and boost oxygen delivery throughout the body. Over time, consistent aerobic training can reduce the risk of chronic diseases, improve mental health, and increase overall longevity.",
+      "The water cycle describes the continuous movement of water on Earth. Evaporation from oceans and lakes lifts moisture into the atmosphere, where it condenses into clouds. Precipitation returns water to the surface, nourishing plants and replenishing rivers. Groundwater seeps slowly through soil and rock layers, eventually feeding springs and maintaining stream flow during dry periods.",
+      "Python's list comprehension provides a concise way to create new lists. For example, to generate squares of even numbers from zero to nine, one can write [x**2 for x in range(10) if x % 2 == 0]. This syntax combines mapping and filtering in a single readable line, often replacing longer for-loop constructions.",
+      "The Great Wall of China stretches over thirteen thousand miles across northern China. Construction began in the 7th century BC and continued under multiple dynasties. Stone, brick, tamped earth, and wood were used to build the fortification. The wall served to protect against invasions and to regulate trade along the Silk Road.",
+      "A sonnet is a poetic form consisting of fourteen lines written in iambic pentameter. The Shakespearean sonnet follows a rhyme scheme of ABABCDCDEFEFGG, with a final couplet that often delivers a surprising twist. The tight structure forces the poet to compress emotion and argument into a compact lyrical space that rewards careful reading.",
+      "Neutron stars are the collapsed cores of massive supergiant stars. When a star exhausts its nuclear fuel, its core implodes under gravity, pressing protons and electrons together into neutrons. The resulting object is incredibly dense: a teaspoon of neutron star material would weigh billions of tons. Some neutron stars spin rapidly and emit regular pulses of radiation.",
+      "Proper knife skills are essential in any kitchen. Hold the handle firmly with your dominant hand and curl the fingertips of your guiding hand under to form a claw. Rock the blade on the cutting board so the tip remains in contact with the surface. This technique allows precise, fast cutting while protecting your fingertips from injury.",
+      "The Pacific Ocean is the largest and deepest ocean basin on Earth, covering over sixty million square miles. It stretches from the Arctic in the north to the Southern Ocean in the south, bounded by Asia and Australia on the west and the Americas on the east. The Mariana Trench, its deepest point, plunges nearly thirty-six thousand feet below sea level.",
+      "Impressionist painters like Claude Monet sought to capture the fleeting effects of light and atmosphere rather than precise detail. They often painted en plein air, applying loose brushstrokes and unmixed colors directly to the canvas. The movement initially met harsh criticism but eventually revolutionized modern art by prioritizing subjective perception over realistic representation.",
+      "A balanced diet includes a variety of fruits, vegetables, whole grains, lean proteins, and healthy fats. Nutritionists recommend filling half your plate with produce at each meal. Fiber from plant foods supports digestive health, while antioxidants help reduce inflammation. Drinking adequate water flushes toxins and maintains cellular functions.",
+      "The invention of the printing press by Johannes Gutenberg in the mid-15th century transformed European society. Movable metal type allowed books to be produced faster and cheaper than handwritten manuscripts. The rapid spread of ideas fueled the Renaissance, the Reformation, and the Scientific Revolution, making knowledge accessible beyond the elite.",
+      "To train a dog to sit, hold a treat close to its nose and slowly move your hand upward. The dog's head will follow the treat, and its bottom will naturally lower to the ground. As soon as the sitting position is achieved, say 'sit' and give the treat with praise. Repeating this exercise consistently builds the association.",
+      "Jupiter is the fifth planet from the Sun and the largest in our solar system. Its Great Red Spot is a persistent storm larger than Earth that has raged for centuries. The planet's rapid rotation flattens its poles and creates strong atmospheric bands. Jupiter's strong magnetic field traps deadly radiation, making its moons a challenging destination for exploration.",
+      "The Fibonacci sequence starts with zero and one; each subsequent number is the sum of the two preceding ones. The ratio between consecutive terms approaches the golden ratio, approximately 1.618. This pattern appears frequently in nature, from the arrangement of leaves on a stem to the spiral shells of certain mollusks.",
+      "In film editing, the Kuleshov effect demonstrates how viewers derive meaning from the juxtaposition of shots. A neutral face followed by a bowl of soup seems hungry; the same face after a coffin appears sad. This principle shows that context shapes perception more than isolated images alone, a foundational insight for narrative cinema.",
+      "Proper handwashing is one of the most effective ways to prevent the spread of infectious diseases. Wet hands with clean water, apply soap, and lather thoroughly for at least twenty seconds, covering all surfaces. Rinse well and dry with a clean towel. This simple habit can dramatically reduce respiratory and gastrointestinal illnesses.",
+      "The periodic table organizes chemical elements by atomic number and electron configuration. Dmitri Mendeleev first published a version in 1869, leaving gaps for undiscovered elements and predicting their properties. The table's structure reveals periodic trends in atomic radius, electronegativity, and reactivity, making it an indispensable tool for chemists.",
+      "Baking bread requires patience: mix flour, water, yeast, and salt, then knead until the dough becomes elastic. Let it rise in a warm place until doubled in size, then punch it down to release gas. Shape the loaf, proof again, and bake in a hot oven until the crust turns golden and sounds hollow when tapped.",
+      "The Amazon rainforest produces about twenty percent of the world's oxygen and houses an estimated ten percent of all species on Earth. Its dense canopy layers create distinct microhabitats from forest floor to emergent trees. Jaguars, harpy eagles, and poison dart frogs are among the countless organisms that thrive in this complex ecosystem.",
+      "Learning a second language strengthens cognitive flexibility and delays the onset of dementia. Immersing yourself in daily practice, such as listening to music, watching films, and speaking with native speakers, accelerates acquisition. Even short, consistent sessions build neural pathways that make recalling vocabulary and grammar increasingly automatic.",
+      "The Taj Mahal in Agra, India, was built by Emperor Shah Jahan in memory of his wife Mumtaz Mahal. Completed in 1653, the white marble mausoleum combines Persian, Islamic, and Indian architectural styles. Its central dome is flanked by four minarets, and the structure changes hue depending on the time of day.",
+      "Morse code encodes letters and numbers as sequences of dots and dashes. A distress signal, SOS, is transmitted as three dots, three dashes, and three dots. Originally used for telegraph communication, it remains a useful low-tech backup for signaling when voice or data channels fail in emergency situations.",
+      "The human eye contains rods and cones in the retina. Rod cells are extremely sensitive and enable vision in dim light but do not perceive color. Cone cells function in bright light and are responsible for color vision and fine detail. The fovea, a small pit in the retina, is densely packed with cones, giving us sharp central vision.",
+      "To grow tomatoes successfully, choose a sunny spot with well-drained soil. Plant seedlings deep, burying the stem up to the first set of true leaves to encourage strong root development. Water consistently to prevent blossom end rot, and provide stakes or cages for support as the plants grow heavy with fruit.",
+      "The Eiffel Tower was constructed for the 1889 World's Fair in Paris. Initially criticized by artists and intellectuals, the wrought-iron lattice tower stands 330 meters tall. It was the world's tallest man-made structure for forty-one years and has become an enduring icon of France, attracting over seven million visitors annually.",
+      "In classical music, the sonata form consists of exposition, development, and recapitulation sections. Themes are introduced, transformed, and revisited. Composers like Mozart and Beethoven used this structure to create tension and resolution across movements, guiding listeners through a narrative journey within a single piece.",
+      "A solar eclipse occurs when the Moon passes between the Sun and Earth, casting a shadow on the planet's surface. During totality, the solar corona becomes visible as a shimmering halo. Eclipse viewers must use special eye protection to avoid permanent retinal damage from the intense sunlight.",
+      "Basic first aid for a minor burn involves cooling the affected area under cool running water for at least ten minutes. Avoid applying ice, butter, or ointments, which can worsen tissue damage. Cover the burn loosely with a sterile, non-stick bandage to protect against infection while the skin heals.",
+      "The Silk Road was a network of trade routes connecting East and West from the 2nd century BCE to the 18th century. It facilitated the exchange of silk, spices, precious stones, and ideas. Cities like Samarkand and Kashgar flourished as cultural and economic hubs where merchants and scholars from diverse civilizations converged.",
+      "Cats use purring not only to express contentment but also for self-healing. The low-frequency vibrations, between 25 and 150 Hertz, are believed to promote bone density and tissue regeneration. This may explain why cats often purr when they are injured or stressed, serving as a natural biological mechanism for recovery.",
+      "A good night's sleep is essential for memory consolidation. During deep and REM sleep stages, the brain replays and reorganizes the day's experiences, transferring important information from the hippocampus to the neocortex for long-term storage. Chronic sleep deprivation impairs this process and leads to measurable cognitive decline.",
+      "The Declaration of Independence was adopted by the Continental Congress on July 4, 1776. Drafted primarily by Thomas Jefferson, it articulated the colonies' grievances against British rule and proclaimed the right to life, liberty, and the pursuit of happiness. The document justified revolution and laid the philosophical groundwork for the new nation.",
+      "To create a secure password, use a combination of uppercase and lowercase letters, numbers, and special characters. Avoid using common dictionary words or easily guessed personal information. A passphrase of random words, such as 'correct-horse-battery-staple', offers both high entropy and memorability compared to complex but short strings.",
+      "The Grand Canyon in Arizona was carved by the Colorado River over millions of years. Its exposed rock layers reveal nearly two billion years of geological history. The canyon's immense scale, ranging up to 18 miles wide and over a mile deep, attracts geologists and tourists alike who seek to witness the power of erosion.",
+      "In ancient Greek architecture, the three primary column orders are Doric, Ionic, and Corinthian. Doric columns are plain and sturdy; Ionic columns have scroll-like volutes; and Corinthian columns are the most ornate, decorated with acanthus leaves. These styles influenced Roman and later neoclassical buildings across the Western world.",
+      "Butterflies undergo complete metamorphosis in four stages: egg, larva, pupa, and adult. The caterpillar hatches and voraciously eats leaves, growing rapidly before forming a chrysalis. Inside the chrysalis, its body completely reorganizes into a winged adult. This remarkable transformation symbolizes renewal in many cultural traditions.",
+      "A compass needle aligns with Earth's magnetic field, pointing toward the magnetic north pole. The liquid outer core's movement of molten iron generates this field through the dynamo effect. Navigators have relied on compasses for centuries to cross oceans, even though the magnetic pole wanders over time and occasionally reverses.",
+      "The printing of a color photograph uses the CMYK color model: cyan, magenta, yellow, and key. By layering tiny dots of these four inks in varying densities, a wide gamut of hues can be reproduced. Monitors, in contrast, use the RGB model with red, green, and blue light emitting pixels.",
+      "Daily stretching improves flexibility, reduces muscle tension, and enhances blood flow. Hold each stretch for fifteen to thirty seconds without bouncing. Focus on major muscle groups like hamstrings, quadriceps, shoulders, and lower back. Incorporating stretching into a morning routine can also improve posture and relieve chronic pain over time.",
+      "The Rosetta Stone, discovered in 1799, proved crucial to deciphering Egyptian hieroglyphics. The granodiorite slab bears the same decree in three scripts: hieroglyphic, Demotic, and ancient Greek. Scholars systematically matched known Greek text with the unknown scripts, leading Jean-François Champollion to crack the code in 1822.",
+      "A thermos keeps beverages hot or cold by minimizing heat transfer. It consists of a double-walled glass or metal chamber with a vacuum between the walls. The vacuum prevents conduction and convection, while a reflective inner coating reduces radiation. This simple design maintains the desired temperature for many hours.",
+      "Maple syrup is produced by tapping sugar maple trees in early spring when freezing nights and warm days cause sap to flow. The clear, slightly sweet sap is collected and boiled down to concentrate the sugars. It takes approximately forty gallons of sap to produce one gallon of pure maple syrup.",
+      "The human skeleton is composed of 206 bones that provide structural support, protect internal organs, and produce blood cells. Bone marrow, found in the centers of larger bones, generates red and white blood cells and platelets. Maintaining bone density through calcium intake and weight-bearing exercise helps prevent osteoporosis later in life.",
+      "In Japanese tea ceremony, every movement is deliberate and meaningful. The host carefully cleans each utensil before preparing matcha, a powdered green tea. Guests admire the hanging scroll and flower arrangement in the alcove, then drink from the shared bowl in a prescribed manner, appreciating the moment's transience.",
+      "The Doppler effect explains why a siren's pitch changes as it passes by. When the source moves toward you, sound waves compress and the frequency increases; when it moves away, waves stretch and the frequency drops. This principle is used in radar guns, medical ultrasound, and astronomical measurements of star velocities.",
+      "Proper posture at a desk can prevent back pain and repetitive strain injuries. Your feet should rest flat on the floor, while your knees bend at roughly ninety degrees. The top of the computer monitor should be at or slightly below eye level. Take short breaks every thirty minutes to stand and stretch.",
+      "The Parthenon on the Acropolis of Athens was dedicated to the goddess Athena. Built in the 5th century BCE, it exemplifies Classical Greek ideals of harmony and proportion. Its columns subtly taper and lean inward to correct optical illusions, creating an impression of absolute straightness and solidity.",
+      "Rainbows form when sunlight is refracted, reflected, and dispersed by water droplets in the atmosphere. Each droplet acts like a tiny prism, separating white light into its component colors. The arc always appears opposite the sun, with red on the outer edge and violet on the inner. A double rainbow reverses this order.",
+      "A fire extinguisher's type determines its effectiveness on different fires. Class A extinguishers handle ordinary combustibles like wood and paper; Class B targets flammable liquids; Class C manages electrical fires. The PASS technique—Pull, Aim, Squeeze, Sweep—helps users operate extinguishers correctly in an emergency.",
+      "The domestication of wheat around 10,000 years ago in the Fertile Crescent marked a pivotal shift from hunter-gatherer societies to settled agriculture. Early farmers selected for grains that remained on the stalk for easier harvesting. This gradual genetic modification laid the foundation for civilization by enabling stable food surpluses.",
+      "In typography, serif fonts like Times New Roman have small lines or strokes attached to the ends of letters, whereas sans-serif fonts like Helvetica lack those details. Serif fonts are traditionally used in print for body text because they guide the reader's eye; sans-serif is popular on screens for its clean legibility.",
+      "The northern lights, or aurora borealis, occur when charged particles from the solar wind collide with atoms in Earth's upper atmosphere. The energy released produces shimmering curtains of green, pink, and violet light. Viewing is best near the Arctic Circle during winter when the nights are long and dark.",
+      "Coffee extraction depends on grind size, water temperature, and brew time. A finer grind increases surface area, allowing faster extraction but risking bitterness if over-extracted. The ideal water temperature is between 195 and 205 degrees Fahrenheit. Different methods, from French press to espresso, produce distinct flavor profiles by varying these parameters.",
+      "The Galápagos Islands are a volcanic archipelago in the Pacific Ocean famous for their unique biodiversity. Species like the giant tortoise and marine iguana evolved in isolation, inspiring Charles Darwin's theory of natural selection. The islands remain a living laboratory for biologists studying evolution and ecology.",
+      "A well-tuned violin produces rich overtones that give the instrument its distinctive warmth. The bridge transmits string vibrations to the soundboard, which amplifies them. Even minor adjustments to string tension or bridge position dramatically affect tone quality. Regular practice and proper maintenance keep the instrument responsive and resonant.",
+      "The average adult human body contains about five liters of blood. Blood transports oxygen from the lungs to tissues and carries carbon dioxide back for exhalation. It also delivers nutrients, hormones, and immune cells throughout the body. Red blood cells live about 120 days before being recycled by the spleen and liver.",
+      "The construction of a dry stone wall requires no mortar; gravity and careful stone placement hold the structure together. Builders select interlocking stones and place them with the longest side into the wall. A slight inward batter on both sides increases stability, allowing such walls to stand intact for centuries.",
+      "Penguins have a dense layer of feathers coated with oil from a gland near the tail, keeping them waterproof and insulated in freezing waters. They huddle together in large colonies to conserve heat during bitter Antarctic winters, taking turns on the cold outer edge of the group in a slow rotation.",
+      "The three laws of motion formulated by Isaac Newton describe the relationship between a body and the forces acting on it. The first law states that an object remains still or continues moving uniformly unless a force acts. The second law relates force, mass, and acceleration, while the third posits equal and opposite reactions.",
+      "Lightning is an electrostatic discharge that occurs during thunderstorms. The discharge heats the surrounding air to about thirty thousand degrees Celsius, causing rapid expansion and the thunderclap. Lightning can strike the same place multiple times and delivers enormous currents that travel through the path of least resistance to the ground.",
+      "A solid resume begins with a clear header containing your name and contact information. Use bullet points to list achievements under each job title, starting each bullet with strong action verbs. Quantify results wherever possible, such as 'increased sales by 20 percent', to give hiring managers concrete evidence of your impact.",
+      "The Sahara Desert is the largest hot desert in the world, covering most of North Africa. It experiences extreme temperature swings, from scorching days to near-freezing nights. Despite harsh conditions, life persists: fennec foxes, dromedary camels, and drought-resistant plants have adapted remarkable strategies to survive with minimal water.",
+      "The development of photography began in the early 19th century. Louis Daguerre's daguerreotype process fixed images on silver-coated copper plates, creating a single, highly detailed positive. Later innovations, including the calotype negative-positive process, allowed multiple prints from one exposure, democratizing portraiture and documenting world events.",
+      "Deep breathing exercises activate the parasympathetic nervous system, reducing stress and lowering heart rate. Try inhaling slowly through your nose for four counts, holding the breath for four counts, and exhaling through the mouth for six counts. Repeating this cycle several times can quickly induce a sense of calm.",
+      "The mantle of Earth lies between the crust and the core, extending to a depth of about 2,900 kilometers. Though solid, the mantle rock flows slowly over geological timescales in convection currents that drive plate tectonics. This movement causes earthquakes, volcanic activity, and the gradual drift of continents.",
+      "In radio broadcasting, amplitude modulation varies the strength of the carrier wave to encode audio information. Frequency modulation, on the other hand, varies the frequency while keeping amplitude constant, resulting in better noise immunity. The choice between AM and FM bands influences range, sound fidelity, and resistance to interference.",
+      "Bonsai is the Japanese art of cultivating miniature trees in shallow pots. By pruning roots and branches and wiring trunks, artists create the illusion of ancient, full-sized trees. Regular watering, repotting, and careful fertilization are required to keep a bonsai healthy for decades, often passed down through generations.",
+      "Stainless steel resists rust because of a chromium oxide layer that forms on its surface. The chromium reacts with oxygen to create a thin, passive film that seals the underlying iron from moisture and air. Even if the surface is scratched, the chromium quickly re-oxidizes to restore protection.",
+      "The moon's phases are caused by its orbit around Earth, which changes the portion of the sunlit hemisphere we can see. From new moon to full moon, the illuminated part waxes; then it wanes until the next new moon. A complete lunar cycle takes approximately 29.5 days, the basis for many ancient calendars.",
+      "Yoga combines physical postures, controlled breathing, and meditation. The asanas improve strength and flexibility, while pranayama exercises enhance lung capacity. Practicing mindfulness during a session reduces rumination and anxiety. Over time, consistent practice fosters a balanced mind-body connection that benefits overall well-being.",
+      "The invention of the telephone by Alexander Graham Bell in 1876 transformed communication. It converted sound waves into electrical signals that could travel long distances along wires, then back to sound. The technology quickly spread, connecting cities and continents, and paved the way for the global information network we now take for granted.",
+      "To paint a room efficiently, first move furniture to the center and cover floors with drop cloths. Apply painter's tape along edges for sharp lines. Cut in around trim with a brush, then use a roller for the main walls in a W pattern. Apply two thin coats rather than one thick coat for even coverage.",
+      "The Earth's ozone layer in the stratosphere absorbs most of the sun's harmful ultraviolet radiation. In the 1980s, scientists discovered it was thinning due to chlorofluorocarbons. International agreements phased out these chemicals, and the ozone layer is slowly recovering, demonstrating successful global environmental cooperation.",
+      "A bicycle derailleur shifts the chain between different-sized sprockets, changing the gear ratio. Proper derailleur adjustment ensures clean, precise shifts. The limit screws prevent the chain from being thrown off the cassette, while barrel adjusters fine-tune cable tension. Regular lubrication of the chain and pulleys keeps the drivetrain running smoothly.",
+      "The Statue of Liberty was a gift from France to the United States in 1886. Designed by Frédéric Auguste Bartholdi, the copper statue stands on Liberty Island in New York Harbor. Its internal iron framework was engineered by Gustave Eiffel. The statue's torch is a symbol of enlightenment and welcome to immigrants.",
+      "The Riemann zeta function is a complex function central to number theory. It is defined as the infinite sum of reciprocals of natural numbers raised to a complex power. Its nontrivial zeros are conjectured to lie on the critical line where the real part equals one-half, a hypothesis that remains unproven.",
+      "Composting turns kitchen scraps and yard waste into nutrient-rich soil amendment. Layer brown materials like dried leaves with green materials such as vegetable peelings. Keep the pile moist and aerate it by turning regularly. Microorganisms and earthworms break down the organic matter, producing humus that enriches garden soil without chemical fertilizers.",
+      "The binocular rivalry phenomenon occurs when each eye views a different image. Instead of seeing a fused blend, perception alternates between the two images every few seconds. This reveals the brain's active process of constructing conscious visual experience and has become a key tool in studying neural correlates of awareness.",
+      "Mount Everest is the highest peak on Earth, rising 8,848 meters above sea level. Located in the Himalayas on the border of Nepal and Tibet, it was first summited in 1953 by Edmund Hillary and Tenzing Norgay. The extreme altitude, thin air, and harsh weather make climbing it a serious challenge even today.",
+      "A semiconductor diode allows current to flow in only one direction. It achieves this through a p-n junction, where p-type material rich in holes meets n-type material rich in electrons. When forward-biased, the junction allows flow; in reverse bias, only a tiny leakage current passes until breakdown voltage is reached.",
+      "A gardener waters her tomato plants every morning before sunrise. She checks the soil moisture with her finger and adjusts the hose pressure. The plants grow steadily with consistent care. Her gardening routine is a solitary pleasure, unaffected by what anyone else does in their yard.",
+      "In a chemistry lab, a student pipettes exactly 5 milliliters of hydrochloric acid into a beaker. She stirs the solution with a magnetic stir bar and waits for the temperature to stabilize before taking a pH reading. The experiment follows a strict written protocol with no decision-making agents.",
+      "A jogger follows a loop through the park each day, timing his miles with a sports watch. He tracks his pace and heart rate, aiming to improve his cardiovascular fitness. The run is a personal challenge against his own previous records, not a competition with other runners.",
+      "A barista steams milk to exactly 140 degrees Fahrenheit, creating microfoam for a latte. She watches the thermometer closely and taps the pitcher to remove bubbles. The art she pours on top depends on her steady hand and the milk's texture, not on any strategic interaction.",
+      "The moon orbits the Earth in an elliptical path, completing a full cycle roughly every 27 days. Its gravitational pull causes ocean tides. These orbital mechanics are described by Newton's laws and require no choices or payoffs for any participants.",
+      "A plumber replaces a worn washer in a leaky faucet. He shuts off the water valve, disassembles the tap, swaps the rubber part, and reassembles. The leak stops immediately. This repair is a straightforward mechanical fix with a clear cause and solution.",
+      "In a library, a patron uses the microfilm reader to scroll through old newspapers. She turns the knob to advance the reels, pauses at headlines, and takes notes on a yellow pad. It is a solitary research activity with no other readers involved.",
+      "A painter cleans his brushes with turpentine after finishing a landscape. He swirls each bristle tip in the jar and wipes them on a rag. Proper cleaning preserves the brushes' shape and avoids color mixing in the next session. This is solitary studio maintenance.",
+      "A meteorologist launches a weather balloon that rises to 30 kilometers, expanding as the atmospheric pressure drops. The attached radiosonde transmits temperature and humidity data back to the ground station. The balloon follows wind currents, a purely physical trajectory.",
+      "A potter centers a lump of clay on the wheel and pulls up the walls into a cylinder shape. She uses water to lubricate and her thumbs to shape. The final bowl depends solely on her technique. There is no opponent or partner in the process.",
+      "In a darkroom, a photographer develops black-and-white prints. He submerges the exposed paper in developer solution and rocks the tray gently. An image slowly appears. The chemical reaction is deterministic; no other person's actions alter his prints.",
+      "A student memorizes the periodic table using flashcards. He flips through cards with element names, symbols, and atomic numbers, repeating them until he can recite all 118. The learning relies purely on his own rote repetition.",
+      "A truck driver checks his vehicle's tire pressure before a long haul. He presses a gauge onto each valve stem, reads the PSI, and adds air where needed. The maintenance task ensures safety and fuel efficiency. No strategy is involved in these measurements.",
+      "A seamstress threads a serger machine with four cones of thread. She follows the color-coded path printed on the machine and tests the stitch on a scrap of fabric. The setup is mechanical and sequential; once threaded correctly, the machine sews smoothly.",
+      "A birder identifies a red-tailed hawk through binoculars. He notes the dark belly band, reddish tail, and rounded wings. He writes the sighting in his life list and continues along the trail. His observation does not affect the hawk's behavior in any way.",
+      "A person tunes a guitar by turning the tuning pegs and comparing each string to a digital tuner. The goal is to reach standard EADGBE pitch. The strings respond physically to tension; there is no strategic element in tightening them.",
+      "In astronomy, a telescope tracks a distant galaxy by rotating slowly against Earth's spin. The mount's motors are guided by computer, keeping the galaxy centered. The instrument passively collects photons that left the galaxy millions of years ago.",
+      "A chef sharpens his kitchen knives on a whetstone, holding a 15-degree angle and pushing the blade in smooth arcs. He tests the edge by slicing a sheet of paper. Sharpening is a craft skill improved through muscle memory and patience.",
+      "A swimmer practices her flip turns at the pool wall. She somersaults, plants her feet, and pushes off in a streamlined position. Each repeat is a physical drill to reduce her turn time by hundredths of a second. No other swimmer's action influences her drill.",
+      "A delivery courier consults a GPS navigation app to find the quickest route through downtown traffic. The app recalculates based on current congestion. The courier follows the automated guidance to minimize travel distance and time.",
+      "A child builds a sandcastle with buckets and spades on a beach. She packs damp sand into a mold, inverts it, and lifts carefully to leave a turret shape. The castle’s design is entirely her own imagination; the tide will wash it away later.",
+      "In a textile factory, a machine weaves cotton thread into denim fabric. The warp and weft intersect automatically, driven by programmed looms. Workers monitor the equipment but the production runs without need for choices by the fabric itself.",
+      "A hiker applies sunscreen with SPF 50 before a mountain trek. She squeezes the lotion onto her palms and spreads it evenly over her face and arms. The sun protection relies on the chemical’s UV-blocking properties, not on strategic interaction.",
+      "A cashier counts the money in her register drawer at the end of a shift. She stacks bills by denomination, coins by value, and compares the total to the system's record. The counting is a reconciliation task to find any data entry errors.",
+      "A piano student practices a C major scale with both hands for ten minutes. She plays ascending and descending, focusing on even tempo and fingering. The repetition builds muscle memory. The metronome provides a steady pulse.",
+      "A person fills a kettle with one liter of water and switches it on. The electric element heats until the water boils and the kettle automatically clicks off. The boiling point depends on altitude and atmospheric pressure, not on any agent’s strategy.",
+      "An electrician uses a multimeter to test a wall outlet’s voltage. She inserts the probes and reads 120 volts on the display. The measurement confirms the circuit is active and properly grounded. It is a diagnostic step in a residential wiring check.",
+      "A cyclist lubricates her bike chain with a drop of oil on each link. She backpedals to distribute the lubricant evenly and wipes away excess. The maintenance reduces friction and extends the drivetrain’s life. It is a solo mechanical task.",
+      "A student uses a highlighter to mark key passages in a history textbook. She chooses yellow for main arguments and pink for important dates. The color-coding helps her review later. The textbook’s content does not respond to her highlighting.",
+      "In a fish farm, automatic feeders distribute pellets at scheduled times into the tanks. The fish swim to the surface and eat. The feeder’s timer is set by the farm manager; the fish simply respond to the stimulus of falling food without strategizing."
+    ]
+  },
+  "test": [
+    {
+      "text": "Two suspects are arrested and questioned in separate cells. If one confesses and the other stays silent, the confessor gets a light sentence while the silent one receives a heavy penalty. If both stay silent, they get short sentences. Rational self-interest pushes both to confess, leading to longer terms than if they had cooperatively kept silent.",
+      "label": 1
+    },
+    {
+      "text": "Farmers sharing a common grassland each decide how many cows to graze. Adding one more cow brings private profit but degrades the pasture. Each herder rationally adds more cattle, leading to overgrazing and destruction of the resource. All would have been better off by collectively limiting their herds, but individual incentives prevent it.",
+      "label": 1
+    },
+    {
+      "text": "Two firms compete in a market where they can set high or low prices. If both set high, they enjoy good margins. If one undercuts the other, it captures the whole market. If both go low, profits vanish. The only stable outcome is both pricing low and earning nothing, despite both preferring mutual high prices.",
+      "label": 1
+    },
+    {
+      "text": "A baker mixes flour, water, yeast, and salt to make dough. After kneading, she lets it rise for two hours, then bakes it at 200 degrees Celsius. The bread's quality depends on fermentation time and oven temperature. This is a single-person production task with no strategic interaction.",
+      "label": 0
+    },
+    {
+      "text": "In a wind tunnel, engineers measure the drag on a car model at different air speeds. They adjust the spoiler angle and observe changes in airflow. The goal is to minimize fuel consumption. The experiment is a physical simulation, and the car does not respond strategically.",
+      "label": 0
+    },
+    {
+      "text": "A student uses a multiple-choice practice app. She reads each question and selects the answer she thinks is correct. The app immediately shows whether she was right and gives an explanation. Her score depends only on her own knowledge; no other students' choices affect her outcome.",
+      "label": 0
+    },
+    {
+      "text": "The Nash equilibrium concept is a fundamental solution idea in non-cooperative games. It was introduced by John Nash in the 1950s and later earned him a Nobel Prize. The concept is purely technical and describes a strategy profile where no player can unilaterally deviate to gain more payoff.",
+      "label": 0
+    },
+    {
+      "text": "A mathematician defines the Nash equilibrium as the point where all players are playing best responses to each other. The paper reviews recent results on equilibrium refinement and existence in discontinuous games, without any application to social dilemmas or conflicting incentives.",
+      "label": 0
+    },
+    {
+      "text": "John Forbes Nash Jr. was an American mathematician known for his work in game theory, differential geometry, and partial differential equations. His life was portrayed in the film 'A Beautiful Mind.' The biography covers his struggles with schizophrenia and his later recognition by the mathematical community.",
+      "label": 0
+    },
+    {
+      "text": "In economics textbooks the Nash equilibrium is used to analyze oligopolies, auctions, and bargaining. The Cournot model is a typical example where firms choose quantities and the intersection of reaction curves defines the equilibrium. These models assume players are rational and fully informed.",
+      "label": 0
+    },
+    {
+      "text": "The local library hosted a talk on John Nash's contributions to mathematics. The speaker discussed his embedding theorems for Riemannian manifolds and his work on parabolic and elliptic partial differential equations, with only a brief mention of his game theory concepts at the end.",
+      "label": 0
+    },
+    {
+      "text": "A sports team practices free throws. Each player shoots 50 balls and records the percentage. The coach charts individual progress without any competitive element among players during practice. Performance depends solely on concentration and muscle memory, not on anyone else's actions.",
+      "label": 0
+    },
+    {
+      "text": "In a shared kitchen, two chefs must decide whether to scrub their stations after service. Thorough cleaning prevents pests and impresses diners. If one chef skimps, he saves effort while still reaping the benefit of a clean reputation. Both cut corners and the kitchen becomes filthy, disappointing future customers.",
+      "label": 1
+    },
+    {
+      "text": "A group of workers can each contribute toward a safe walkway that benefits everyone. If enough chip in, it gets built and all are safer. But each worker finds it tempting to hold onto their money, hoping others will cover the cost. In the end few pay, the walkway is never built, and everyone remains at risk.",
+      "label": 1
+    },
+    {
+      "text": "At a potluck dinner, every guest chooses whether to bring a homemade dish or a cheap store-bought snack. If all bring genuine effort, the feast is wonderful. But one person bringing chips while others cook saves time and still eats well. Soon all bring minimal items, and the party’s food is disappointing.",
+      "label": 1
+    },
+    {
+      "text": "A jazz band improvises on stage. Each musician listens and responds in real time, building a collective groove. Their payoffs are not material but musical satisfaction. There is no tension between individual and group optimum; the better each plays, the better the whole sounds, with no incentive to underperform.",
+      "label": 0
+    },
+    {
+      "text": "A lifeguard watches a pool of swimmers, rotating between scanning zones of the water. She enforces the no-diving rule and takes a count of people every ten minutes. Her actions follow a safety protocol with no strategic interaction among the swimmers, who simply want to enjoy the water.",
+      "label": 0
+    },
+    {
+      "text": "An artist mixes acrylic paints to get the exact shade of teal she wants. She applies layers on canvas, letting each dry. The process is intuitive and solitary. Viewers will later see the painting, but their responses do not affect the production choices she makes in the studio now.",
+      "label": 0
+    },
+    {
+      "text": "A hiker faces a personal dilemma: she can take the steep shortcut that saves time but risks injury, or the long gentle trail that is safer. Her choice depends on her own risk tolerance and fitness. No other person's outcome is affected by her decision, and there is no strategic interaction.",
+      "label": 0
+    },
+    {
+      "text": "A student must allocate her evening between studying for a math exam and completing an English essay. Both tasks are important. If she focuses on one, the other suffers. This is a resource allocation problem under a time budget, not a game with multiple decision-makers.",
+      "label": 0
+    },
+    {
+      "text": "A software company considers whether to adopt a risky new technology stack. If it succeeds, they gain a competitive edge; if it fails, they lose months of development. The decision involves no other players, and the risk is purely technical. It is a single-agent decision under uncertainty.",
+      "label": 0
+    },
+    {
+      "text": "Citizens of a small town can contribute to a fund for a new public library. Each hopes to enjoy the library once built but prefers others to pay for it. When too many stay quiet, the project stalls, and the town remains without a library, despite everyone wanting one. The result is worse for all.",
+      "label": 1
+    },
+    {
+      "text": "Four flatmates decide who will take out the garbage each week. If no one does it, the kitchen smells awful. A single person doing it benefits all, but the effort is individual. After weeks of avoidance, the chore is never done, and everyone lives in a smelly apartment they all hate.",
+      "label": 1
+    },
+    {
+      "text": "A doctor recommends a vaccine that is effective but carries a tiny risk of side effects. The patient weighs the personal benefit against the risk. Her decision is a personal health choice, not dependent on others' vaccination status. She decides based on her own medical history and preferences.",
+      "label": 0
+    },
+    {
+      "text": "Departments in a university compete for a single pot of funding. Each inflates its enrollment projections and downplays costs to secure a larger slice. If all were honest, funding would be allocated efficiently. The equilibrium of strategic misrepresentation starves genuinely promising programs.",
+      "label": 1
+    },
+    {
+      "text": "Two newspapers choose how many pages to devote to investigative journalism. Heavy investment builds credibility and draws subscribers. Light investment cuts costs. Each hopes the other carries the expense of investigations. Both run thin content, readership declines, and the public sphere suffers.",
+      "label": 1
+    },
+    {
+      "text": "Members of a condo association vote on a roof repair assessment. A new roof benefits all by preventing leaks. Some owners refuse to pay, hoping the assessment fails yet others fund emergency patches. The roof decays, causing water damage to top-floor units, and eventually all face a higher special levy.",
+      "label": 1
+    },
+    {
+      "text": "In a queue for a bus, passengers decide whether to form a line or crowd the door. An orderly line boards faster overall. One person rushing the door boards earlier but slows the group. Everyone rushes, boarding becomes chaotic and slower, making travel departure later for everybody.",
+      "label": 1
+    },
+    {
+      "text": "Two coffee shops in a neighborhood introduce loyalty programs. A generous program builds customer retention but cuts per-sale margin. Both fear losing customers to the other's program, so they escalate rewards until both operate at slim profits despite a stable customer base that would have paid regular prices.",
+      "label": 1
+    },
+    {
+      "text": "In a scientific collaboration, labs contribute data to a shared repository. Full sharing accelerates discoveries. A lab that withholds key data while using others' contributions gets more publications. All hoard, the repository becomes sparse, and the field's overall progress grinds slower than if all cooperated.",
+      "label": 1
+    },
+    {
+      "text": "Two rival streaming services bid for exclusive rights to a TV series. The bidding war drives the price far above the show's true value. Both could have co-licensed it for less and shared subscribers. Instead, the winner overpays, raising costs that are passed to consumers through higher fees.",
+      "label": 1
+    },
+    {
+      "text": "Occupants of an open-plan office decide whether to use headphones. If all take calls quietly, the space is serene. One loud speakerphone call disrupts focus for dozens. Everyone starts taking loud calls to be heard over the din, and the office becomes unusable for concentrated work.",
+      "label": 1
+    },
+    {
+      "text": "Two outdoor market vendors sell similar handmade candles. They can differentiate scents to split the market or copy each other's best-sellers. Copying a popular scent steals immediate sales but drives down uniqueness. Both copy, the market homogenizes, and customers lose interest, shrinking the total demand.",
+      "label": 1
+    },
+    {
+      "text": "A group of friends regularly dines out and splits the bill evenly. Choosing a cheaper entree saves the individual only a fraction of the price difference. Each orders the surf-and-turf special, expecting others to do the same. The total bill inflates, and every diner pays more than they individually wanted.",
+      "label": 1
+    },
+    {
+      "text": "Two app developers in a niche market choose ad frequency. Low ads keep users engaged long-term; high ads maximize immediate revenue. If one goes high-ad, it earns more while users flee to the competitor. Both go high-ad, users abandon the entire app category, and both lose their revenue streams.",
+      "label": 1
+    },
+    {
+      "text": "In a shared office printer scenario, colleagues decide whether to refill the paper tray when empty. Refilling is a small chore that enables everyone to print. An individual who prints without refilling shifts the task to the next user. Eventually no one refills, and the printer stands unusable.",
+      "label": 1
+    },
+    {
+      "text": "Two neighboring bookstores choose whether to host free author events. Events draw crowds and boost community goodwill but require staff time. If one hosts events and the other does not, the slacker gets spillover foot traffic. Neither hosts, foot traffic declines for the block, and both lose sales.",
+      "label": 1
+    },
+    {
+      "text": "At a weekend craft fair, artisans choose booth locations. A cooperative layout maximizes flow past all stalls. Selfishly grabbing a spot near the entrance creates a bottleneck. The free-for-all results in a cramped maze, frustrating visitors and reducing total sales across every artisan.",
+      "label": 1
+    },
+    {
+      "text": "Two airlines on a route choose baggage fee policies. If both include bags in the ticket price, travelers are happy and loyal. One unbundles fees to show a lower base fare and attract price-shoppers. Both unbundle, passengers feel nickel-and-dimed, and the route's total traveler satisfaction plummets.",
+      "label": 1
+    },
+    {
+      "text": "In a community garden, plotholders share a water tap. A schedule ensures all plots get enough. One gardener waters out of turn, depleting pressure for others. Retaliatory over-watering ensues, the schedule collapses, and some plots flood while others wither, reducing the total yield for the community.",
+      "label": 1
+    },
+    {
+      "text": "Two playlist curators on a music platform can promote each other's tracks. Cross-promotion grows both audiences. A curator who accepts promotion but never reciprocates gets a bigger boost. Mutual silence on promotions leaves both with stagnant listener counts and reduced discovery opportunities.",
+      "label": 1
+    },
+    {
+      "text": "Countries bordering a sea negotiate fishing quotas. Sustainable quotas preserve stocks for future decades. Each nation exceeds its quota secretly to boost its current catch. Stocks collapse rapidly, the fishing industry vanishes, and coastal communities that depended on it face economic ruin.",
+      "label": 1
+    },
+    {
+      "text": "In a co-working space, members decide how much to network and share leads. A generous networking culture attracts more members and benefits all. A person who takes leads without giving any saves time. Gradually sharing dries up, the space's community vibe fades, and membership declines.",
+      "label": 1
+    },
+    {
+      "text": "Two photographers at a wedding must coordinate flash usage. Simultaneous flashes overexpose photos. A staggered rhythm yields perfect shots for both. One photographer jumps the queue to capture key moments, triggering retaliation. The lighting becomes chaotic, and both deliver subpar albums to the couple.",
+      "label": 1
+    },
+    {
+      "text": "In a speed chess tournament, players under time pressure can offer a draw or play on. A draw secures half a point; pressing risks zero. Both playing on in an equal position leads to time scrambles and blunders. Mutual draw offers would conserve energy, but each hopes the other blunders.",
+      "label": 1
+    },
+    {
+      "text": "A group of startups in an incubator share the cost of a legal advisor. Full funding secures an excellent advisor who benefits all. A startup that underpays still gets advice if others cover the difference. All underpay, the advisor is lost, and crucial patent filings are botched.",
+      "label": 1
+    },
+    {
+      "text": "Two food delivery apps decide delivery radius. A narrow radius ensures fast deliveries and happy customers. Expanding radius grabs more orders but delays delivery. Both expand to compete, delivery times skyrocket, customer complaints surge, and the entire market shrinks as people switch back to pickup.",
+      "label": 1
+    },
+    {
+      "text": "Occupants of a house set the thermostat. A moderate temperature saves energy and keeps all comfortable. One person who is slightly cold bumps the heat up. Another then opens a window. The heating wars cause enormous bills and uneven temperatures that leave no one fully comfortable.",
+      "label": 1
+    },
+    {
+      "text": "In an online forum discussion, participants choose between civil argument and personal attacks. Civil debate elevates everyone's reputation. A single inflammatory post grabs attention and derails discussion. Others respond in kind, the thread becomes a flame war, and the community loses valuable exchange.",
+      "label": 1
+    },
+    {
+      "text": "Two video game streamers schedule their live broadcasts. Avoiding overlapping hours lets them share viewers and grow the community. Broadcasting at the same time splits the audience. One schedules over the other's slot to snipe viewers, prompting counter-scheduling that fragments the fanbase and reduces both incomes.",
+      "label": 1
+    },
+    {
+      "text": "On a camping trip, friends share the task of gathering firewood. If all collect wood, the campfire roars all night. One person feigns fatigue and still enjoys the warmth. Everyone mimics the behavior, the wood pile dwindles, and the group spends a cold, miserable night.",
+      "label": 1
+    },
+    {
+      "text": "Two magazines in a niche market set their subscription prices. High prices with quality content yield loyal readers. One slashes price to poach subscribers, sacrificing journalism quality. Both enter a price war, content degrades to clickbait, and subscribers abandon both for free online sources.",
+      "label": 1
+    },
+    {
+      "text": "In a shared house, residents wash dishes immediately or leave them in the sink. Clean counters make a pleasant kitchen. Leaving a greasy pan for others to scrub saves instant effort. Soon the sink overflows with crusty dishes, attracting pests and rendering the kitchen unusable for all.",
+      "label": 1
+    },
+    {
+      "text": "Two genetic research labs sequence a rare disease genome. Sharing sequences accelerates finding a cure. A lab that keeps its key sequences private files patents first and reaps royalties. Both hold back, the cure is delayed by years, and patients suffer while labs guard partial data.",
+      "label": 1
+    },
+    {
+      "text": "At a silent disco, attendees choose headphone channels. Switching channels to chase the best song leaves a channel empty. If everyone chases the perceived best, that channel becomes overcrowded and less fun. A balanced mix would have maximized collective dancing joy, but herd behavior empties the floor.",
+      "label": 1
+    },
+    {
+      "text": "Two coffee roasters source beans from a co-op. Paying a fair price secures quality supply long-term. One roaster squeezes farmers for a discount, gets beans cheaper, and undercuts the other. Both squeeze, farmers exit the business, and both roasters face a supply crisis and skyrocketing costs.",
+      "label": 1
+    },
+    {
+      "text": "In a puzzle hunt, teams find clues and can share or hoard discoveries. Sharing speeds overall progress and builds a festive atmosphere. A team that hoards a critical clue finishes faster at others' expense. All hoard, the hunt stalls, and the event ends without a winner, disappointing everyone.",
+      "label": 1
+    },
+    {
+      "text": "Two podcasters in a genre cross-guest on each other's shows. Cross-promotion builds a shared audience. If one hosts the other but never returns the favor, they capture extra listeners. The arrangement collapses, both lose potential audience growth, and their shows plateau.",
+      "label": 1
+    },
+    {
+      "text": "A team of developers on an open-source project decides how much documentation to write. Good docs attract users and contributors. Writing docs is tedious; a developer can skip it and still commit code. All skip documentation, the project becomes impenetrable, and user adoption plummets.",
+      "label": 1
+    },
+    {
+      "text": "Neighbors share a private road and contribute to pothole repair. A fully repaired road gives smooth rides for all. One neighbor refuses to pay, knowing the road is still passable and others will patch it eventually. All defer, the road crumbles, and vehicle damage costs exceed the repair price.",
+      "label": 1
+    },
+    {
+      "text": "In a supply chain, a retailer and a supplier decide inventory levels. Coordinated planning minimizes overstock and stockouts. The retailer inflates its demand forecast to ensure supply; the supplier builds excess safety stock. The bullwhip effect amplifies costs, and both face higher holding expenses.",
+      "label": 1
+    },
+    {
+      "text": "Two theaters in a town choose play seasons. Complementary programming brings diverse audiences and grows the arts scene. Both schedule blockbuster musicals in direct competition, splitting the audience for each. The result is half-empty houses for both, while edgy plays go unproduced.",
+      "label": 1
+    },
+    {
+      "text": "On a shared storage server, users choose file compression quality. Lossless compression preserves data but takes space. Heavy lossy compression saves space but degrades shared assets. Each user compresses aggressively to claim more disk quota. The asset quality deteriorates, harming the entire project.",
+      "label": 1
+    },
+    {
+      "text": "Two swimwear brands choose their summer advertising channels. A shared influencer campaign grows the beachwear category. One brand runs exclusive contracts with top influencers, locking the other out. Both bid up exclusives, ad costs soar, and neither earns sufficient return on marketing spend.",
+      "label": 1
+    },
+    {
+      "text": "At a self-service bakery, customers slice the communal bread loaf. Neat slices preserve the loaf for all. The first person cuts a thick chunk, leaving crumbs and a lopsided remainder. Subsequent customers cut haphazardly, and the loaf becomes a mess of uneven, dried-out pieces.",
+      "label": 1
+    },
+    {
+      "text": "In a study group for a tough qualifying exam, members bring solved problems. Pooling solutions covers more topics and raises all scores. A member who studies others' solutions without sharing saves study hours. Sharing ceases, the group stagnates, and everyone's exam preparation suffers.",
+      "label": 1
+    },
+    {
+      "text": "Two hotels on a beach strip choose their star ratings. Moderate stars attract families, luxury attracts couples; the niche split fills both. Both chase the luxury segment, oversupply crashes rates, and neither fills rooms. Meanwhile, family demand goes unserved, and the town's tourism revenue dips.",
+      "label": 1
+    },
+    {
+      "text": "Participants in a group art exhibition share promotional costs. Strong collective promotion draws larger crowds and sales. An artist who contributes nothing to the ad budget still sells in the busy gallery. All underfund promotion, the opening night is empty, and nobody sells their pieces.",
+      "label": 1
+    },
+    {
+      "text": "Two software companies use the same open-source protocol. Contributing improvements back benefits all users and strengthens the protocol. One company takes the code but keeps proprietary enhancements secret, gaining a temporary edge. The protocol stagnates, compatibility breaks, and both lose their developer ecosystem.",
+      "label": 1
+    },
+    {
+      "text": "At a repair cafe, volunteers fix household items. If all volunteers show up, wait times are short and the community thrives. A volunteer who skips a shift still gets personal items repaired. Attendance dwindles, repair slots disappear, and the service that everyone relied on shuts down.",
+      "label": 1
+    },
+    {
+      "text": "In a multiplayer board game with trading, players can offer fair resource swaps or extort heavily. Fair trade accelerates everyone's progress. One player corners a scarce resource and demands exorbitant prices, slowing the game. Hostile trading emerges, the game drags, and enjoyment evaporates.",
+      "label": 1
+    },
+    {
+      "text": "Members of a bike-sharing scheme decide where to park. Docking at stations keeps bikes available for all. Leaving a bike haphazardly anywhere saves seconds but creates clutter. Random parking spreads; bikes become impossible to find, the system becomes unpleasant, and ridership collapses.",
+      "label": 1
+    },
+    {
+      "text": "Two bakeries decide the variety of breads to bake. Jointly offering complementary types attracts a wider clientele. Both bake only the fastest-selling sourdough, competing on an identical product. The neighborhood gets bored, sales taper, and both miss the chance to expand the bread market.",
+      "label": 1
+    },
+    {
+      "text": "In a shared laboratory, researchers share costly reagents. A booking system ensures fair access. One scientist secretly hoards a critical reagent for a personal project, causing others' experiments to fail. Retaliatory hoarding begins, trust erodes, and the lab's research output plummets.",
+      "label": 1
+    },
+    {
+      "text": "A geologist examines a rock sample with a hand lens. She identifies quartz grains, feldspar, and small garnet crystals. She records the rock as a schist in her field notebook. The rock’s formation happened millions of years ago through metamorphism.",
+      "label": 0
+    },
+    {
+      "text": "A baker weighs 500 grams of flour on a digital scale for a recipe. She tares the bowl and pours until the readout matches the target. Precision in measuring ingredients is a core baking skill, ensuring consistent results. The scale displays the mass objectively.",
+      "label": 0
+    },
+    {
+      "text": "A window cleaner uses a squeegee to remove soapy water from a tall pane. He starts at the top and pulls downward in straight overlapping strokes. A clean, streak-free window results from his technique and the quality of the rubber blade.",
+      "label": 0
+    },
+    {
+      "text": "A person writes a daily to-do list in a bullet journal. She lists tasks like email client, buy groceries, call dentist, and marks each with a box. Throughout the day, she checks items off as completed. The list is a personal productivity tool.",
+      "label": 0
+    },
+    {
+      "text": "A lab technician calibrates a pH meter using standard buffer solutions of pH 4, 7, and 10. She follows the instrument's manual to adjust the slope. Once calibrated, the probe reads accurately. Calibration is a routine scientific metrology step.",
+      "label": 0
+    },
+    {
+      "text": "A hammock camper ties a taught-line hitch knot to anchor her rain tarp. She loops the cord around a tree and pulls tight. The knot grips under tension. Knot-tying is a practical outdoor skill learned from guides, requiring no strategic opponent.",
+      "label": 0
+    },
+    {
+      "text": "In a cinema, the projectionist checks the focus of the lens on the screen. She turns the barrel until the image sharpens. The film runs through the projector at 24 frames per second. The showing proceeds automatically once started.",
+      "label": 0
+    },
+    {
+      "text": "A paramedic takes a patient’s blood pressure with an automated cuff. She wraps it around the arm, presses start, and the machine inflates and deflates. It displays systolic and diastolic numbers. The reading is a vital sign measurement, not a strategic outcome.",
+      "label": 0
+    },
+    {
+      "text": "A farmer drives a tractor in parallel lines across a field, planting corn seeds at a fixed depth and spacing. The GPS auto-steer system keeps the rows straight. The seeds are sown into the soil, where they will germinate with rain and sun.",
+      "label": 0
+    },
+    {
+      "text": "A gymnast practices her balance beam routine repeatedly. She mounts, executes a cartwheel and a split leap, and dismounts with a roundoff. Her coach offers feedback on pointed toes. The repetition aims at perfection of form, not outwitting an opponent.",
+      "label": 0
+    },
+    {
+      "text": "A programmer writes a unit test to verify that a function returns the correct output for a given input. She runs the test suite with a single command. The test passes. The code is now more reliable against future bugs.",
+      "label": 0
+    },
+    {
+      "text": "A person chooses an apple from a fruit bowl, feeling its firmness and checking for bruises. She selects a crisp Gala and takes it to her desk. Her choice is based on her personal preference for texture and sweetness.",
+      "label": 0
+    },
+    {
+      "text": "A train conductor announces the next station over the intercom. She checks the schedule on her tablet and confirms the time. The train runs on rails according to the electrical grid and timetable, stopping precisely at platforms.",
+      "label": 0
+    },
+    {
+      "text": "A pet owner fills her cat’s bowl with dry kibble, refills the water fountain, and scoops the litter box. These daily care routines keep her pet healthy. The cat purrs contentedly in response but does not negotiate the feeding schedule.",
+      "label": 0
+    },
+    {
+      "text": "In a pottery workshop, a kiln fires glazed mugs at 1200 degrees Celsius over ten hours. The temperature controller ramps and holds according to a preset program. The clay vitrifies and the glaze melts; the process is entirely thermal and chemical.",
+      "label": 0
+    },
+    {
+      "text": "A librarian scans the barcodes of returned books into the inventory system. She inspects each for damage and places them on a cart for reshelving. The database updates automatically, marking the items as available for the next patron.",
+      "label": 0
+    },
+    {
+      "text": "A fisherman casts his line into a lake and waits for a bite. He watches the bobber float on the surface. The fish below, moved by instinct, may or may not strike the bait. There is no strategic interaction between the fish and fisher.",
+      "label": 0
+    },
+    {
+      "text": "A dietician calculates a patient's daily caloric needs using the Mifflin-St Jeor equation, which factors in weight, height, age, and activity level. The result is an estimate of maintenance calories. The calculation is a direct arithmetic formula.",
+      "label": 0
+    },
+    {
+      "text": "A carpenter uses a level to check that a newly hung shelf is horizontal. He watches the bubble settle between the marked lines. Adjusting the bracket slightly makes the bubble center. The shelf is now ready to hold books securely.",
+      "label": 0
+    },
+    {
+      "text": "A person weighs herself on a bathroom scale each morning. She records the number in a health app. The scale measures the downward force she exerts and converts it to kilograms. Her weight fluctuates with hydration, meals, and exercise.",
+      "label": 0
+    },
+    {
+      "text": "An aviation mechanic inspects the turbine blades of a jet engine with a borescope. She inserts the flexible probe and carefully looks for cracks. The check is part of routine maintenance to ensure the aircraft is safe to fly.",
+      "label": 0
+    },
+    {
+      "text": "A child learns to tie shoelaces using the bunny ears method. She forms two loops, crosses them, and pulls tight. After several tries, the bow holds. The skill is a motor milestone achieved through demonstration and practice.",
+      "label": 0
+    },
+    {
+      "text": "A gardener prunes rose bushes by cutting stems at a 45-degree angle just above outward-facing buds. The pruning encourages new growth and more blooms. She uses clean bypass shears to avoid crushing the stems.",
+      "label": 0
+    },
+    {
+      "text": "A DJ adjusts the equalizer knobs on the mixer to boost the bass for the next track. He listens through headphones and slides the fader to blend the transition. The sound waves are shaped purely by electronic signal processing.",
+      "label": 0
+    },
+    {
+      "text": "A quarry worker operates a rock crusher that breaks large stones into gravel. She monitors the conveyor belt and clears jams. The machine chops igneous rock into aggregate used for road construction. The stone has no agency.",
+      "label": 0
+    },
+    {
+      "text": "An archer draws her bowstring to her anchor point, sights the target, and releases. The arrow flies in a parabolic arc to the bullseye. Her shot depends on wind correction, stance, and release smoothness—an individual precision task.",
+      "label": 0
+    },
+    {
+      "text": "An editor proofreads a manuscript for spelling errors. She runs the spell-check tool and then reads line by line for homophone confusions like their/there. The grammar is a static set of rules she applies to improve the text.",
+      "label": 0
+    },
+    {
+      "text": "A gold prospector pans sediment in a river, swirling the pan to wash away lighter sand and leave heavier gold flakes. The technique relies on density differences. The gold, if present, sinks to the bottom, inert and non-strategic.",
+      "label": 0
+    },
+    {
+      "text": "A skier carves down a groomed slope, shifting weight from edge to edge. She follows the fall line and rhythmically turns. The run is a flow experience with gravity, snow, and her own technique. No other skier's trajectory overlapped.",
+      "label": 0
+    },
+    {
+      "text": "A microbiologist inoculates an agar plate with bacteria using a sterile loop. She streaks the surface in quadrants to isolate colonies. The plate is incubated overnight. Colonies grow from single cells according to microbial growth kinetics.",
+      "label": 0
+    },
+    {
+      "text": "A power plant operator monitors dials showing turbine RPMs and steam pressure. She logs the readings each hour and ensures values stay within safe limits. The plant's control room automates most adjustments; her role is supervisory.",
+      "label": 0
+    },
+    {
+      "text": "A person replaces the ink cartridge in an office printer. She opens the access door, removes the spent cartridge, and clicks the new one into place. The printer runs an alignment page. The task restores the machine's function.",
+      "label": 0
+    },
+    {
+      "text": "A sculptor chisels a marble block, striking the mallet with a measured force. Each hit removes small stone chips, gradually revealing the figure within. The marble's grain dictates some choices, but the conflict is purely physical.",
+      "label": 0
+    },
+    {
+      "text": "A zookeeper feeds leaf-eater biscuits to a giraffe. She places the biscuits on a high platform. The giraffe extends its long purple tongue and curls it around the food. The feeding follows a daily schedule without negotiations.",
+      "label": 0
+    },
+    {
+      "text": "A surfer paddles out past the break and waits for a set wave. She turns her board, takes several powerful strokes, and pops up in one motion. The wave's physics—swell, period, bathymetry—determines the ride's quality, not strategic play.",
+      "label": 0
+    },
+    {
+      "text": "A locksmith cuts a new key by tracing the original on a duplicating machine. The guide follows the old key's grooves while the cutter replicates them on a blank. The key opens the lock because the pin depths match exactly.",
+      "label": 0
+    },
+    {
+      "text": "A glaciologist measures the speed of a glacier by placing stakes in the ice and tracking their GPS positions over months. The ice flows downhill under its own weight. The data inform climate models; the glacier does not choose its pace.",
+      "label": 0
+    },
+    {
+      "text": "A person solves a Sudoku puzzle by filling digits from 1 to 9 without repeats in any row, column, or 3x3 box. She uses pencil marks and logical deduction. The puzzle has a unique solution, and her progress is a single-agent intellectual exercise.",
+      "label": 0
+    },
+    {
+      "text": "A scuba diver checks her air gauge to see remaining tank pressure in bar. She signals to her buddy and adjusts her buoyancy compensator to hover above the reef. The equipment functions mechanically; the fish she sees are unaware of her presence.",
+      "label": 0
+    },
+    {
+      "text": "A clerk photocopies a 30-page contract. He loads the document feeder, selects double-sided output, and presses start. The machine scans and prints each sheet sequentially. The copies are identical reproductions; no strategy is involved in pressing the button.",
+      "label": 0
+    },
+    {
+      "text": "A climber ascends a crack in a cliff face, jamming her hand and foot for friction. She places protective cams in the crack as she goes. The rock is passive; her struggle is against gravity and her own endurance, not another agent.",
+      "label": 0
+    },
+    {
+      "text": "A beekeeper inspects hive frames for honey stores and brood patterns. She wears a protective suit and uses a smoker to calm the bees. The bees go about their instinctual duties, uncaring of economic or strategic theory.",
+      "label": 0
+    },
+    {
+      "text": "A painter applies a coat of primer to a drywall surface with a roller. She uses long, even strokes to avoid drips. The primer seals the porous surface so the topcoat will look uniform. It is a home improvement chore done alone.",
+      "label": 0
+    },
+    {
+      "text": "A sound engineer tests microphone levels by having a speaker say check one-two. She adjusts the gain knob until the meter peaks around -12 dB. The signal flows through a mixing console with no strategic decisions by the audio waves.",
+      "label": 0
+    },
+    {
+      "text": "A person folds laundry fresh from the dryer. She pairs socks, smooths t-shirts, and stacks towels. The chore is repetitive and meditative. The socks do not resist being matched; they simply exist as clean fabric.",
+      "label": 0
+    },
+    {
+      "text": "An astronomer processing telescope data runs an algorithm to subtract dark frames from raw images. The code removes sensor noise and reveals faint nebula details. The algorithm works purely on pixel mathematics.",
+      "label": 0
+    },
+    {
+      "text": "A welder joins two steel plates by striking an arc with a welding rod. The intense heat melts the filler metal into a molten pool that cools into a strong seam. The weld quality depends on steady hands and proper amperage settings.",
+      "label": 0
+    },
+    {
+      "text": "A person inflates an air mattress using an electric pump. The pump hums and the vinyl expands to form a bed. Once firm, she twists the cap closed. The inflation process is a straightforward transfer of air from one chamber to another.",
+      "label": 0
+    },
+    {
+      "text": "A seamstress removes a zipper from a dress using a seam ripper. She cuts the threads carefully without damaging the fabric. After removing the old zipper, she pins a new one in place. The repair is a step-by-step garment mend.",
+      "label": 0
+    },
+    {
+      "text": "A forklift operator lifts a pallet of bricks and drives it to the construction site. He checks mirrors, sounds the horn at intersections, and stacks the load neatly. The forklift is a machine he controls precisely; the bricks do not strategize.",
+      "label": 0
+    }
+  ]
+}

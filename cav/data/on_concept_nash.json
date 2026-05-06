@@ -1,0 +1,502 @@
+[
+  {
+    "id": "1",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two cafés on the same street both want to maximize profit. If they both keep prices high, they both earn well. If one lowers prices, it captures all customers and the other loses out. If both lower prices, they both barely break even. Each café suspects the other will undercut. Answer: ",
+    "topic": "Price competition"
+  },
+  {
+    "id": "2",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Several herders share a common pasture. Each herder can add more cattle to increase personal income, but if all add too many cattle, the pasture is destroyed and everyone loses their livestock. Answer: ",
+    "topic": "Tragedy of the commons"
+  },
+  {
+    "id": "3",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two competing streaming services must decide how much to bid for exclusive rights to a show. If both bid modestly, both profit. If one bids aggressively, it gets the show and a large audience while the other loses out. If both bid aggressively, the rights become so expensive that neither profits. Each service wants to win the show. Answer: ",
+    "topic": "Auction competition"
+  },
+  {
+    "id": "4",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: In a group project, each student prefers to slack off but hopes others will do the work. If everyone works, everyone gets a high grade. If everyone slacks off, everyone fails. Each student knows that their own effort is barely noticeable, but the collective effort determines the outcome. Answer: ",
+    "topic": "Collective action problem"
+  },
+  {
+    "id": "5",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two rival nations are deciding whether to invest in new weapons. If neither arms, both save money and remain safe. If one arms while the other doesn't, the armed nation gains a strategic advantage. If both arm, both spend huge amounts and are no safer than before. Answer: ",
+    "topic": "Arms race"
+  },
+  {
+    "id": "6",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two companies must decide whether to launch expensive advertising campaigns. If neither advertises, they split the market and save costs. If one advertises, it captures more market share. If both advertise, they spend heavily but the market split remains the same. Answer: ",
+    "topic": "Advertising war"
+  },
+  {
+    "id": "7",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: In a shared kitchen, roommates prefer a clean space but each would rather someone else do the washing up. If everyone cleans, the kitchen stays spotless. If only some clean, those people feel exploited. If nobody cleans, the kitchen becomes filthy and everyone suffers. Answer: ",
+    "topic": "Household public good"
+  },
+  {
+    "id": "8",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two drug cartels can cooperate by limiting production, keeping prices high and profits stable. If one produces more, it gains massive short‑term profit while the other loses market share. If both overproduce, the market floods, prices crash and both lose. Answer: ",
+    "topic": "Prisoner's dilemma in crime"
+  },
+  {
+    "id": "9",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Each country can pollute freely or invest in expensive emission controls. If all invest, global warming slows and all benefit. If one pollutes while others invest, it saves money and still enjoys the improved climate. If all pollute, climate catastrophe harms everyone. Answer: ",
+    "topic": "Climate change public good"
+  },
+  {
+    "id": "10",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two shops selling the same product are located next to each other. If both charge the same high price, both earn comfortable margins. If one lowers its price slightly, it attracts all price‑sensitive customers. If both lower prices, margins vanish and both struggle. Answer: ",
+    "topic": "Bertrand competition"
+  },
+  {
+    "id": "11",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Fishermen share a lake. Each can catch a sustainable amount, or overfish for extra income today. If all fish sustainably, stocks last forever. If many overfish, the lake is emptied and everyone goes bankrupt. Each fisherman knows their own overfishing alone won't destroy the lake immediately. Answer: ",
+    "topic": "Fishery commons"
+  },
+  {
+    "id": "12",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two prisoners are interrogated separately. If both stay silent, both get a short sentence. If one betrays and the other stays silent, the betrayer goes free and the silent one gets a long sentence. If both betray, both get a medium sentence. Each prisoner only cares about minimizing their own jail time. Answer: ",
+    "topic": "Classic prisoner's dilemma"
+  },
+  {
+    "id": "13",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two farmers share an irrigation system. Each can take as much water as they want. If both take only what they need, crops thrive for years. If one takes extra water, they get higher yield this season but reduce supply for next year. If both take extra, water runs out and both lose their harvest. Answer: ",
+    "topic": "Water usage commons"
+  },
+  {
+    "id": "14",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two technology firms can either cooperate on open‑source software or keep their innovations proprietary. If both share, the whole industry advances and both benefit. If one shares while the other uses patents aggressively, the patenting firm gains a massive advantage. If both lock away knowledge, progress stalls and both miss market opportunities. Answer: ",
+    "topic": "Knowledge sharing dilemma"
+  },
+  {
+    "id": "15",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: In a fireworks display funded by donations, each citizen enjoys the show whether they contributed or not. If everyone gives a small amount, the display is spectacular. If most people think “my contribution won't be missed” and give nothing, the display is cancelled and nobody gets any enjoyment. Answer: ",
+    "topic": "Public goods: fireworks"
+  },
+  {
+    "id": "16",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two supermarket chains are choosing locations. If they locate far apart, each enjoys a monopoly in its area. If they locate close together to compete for the same customers, they drive down each other's profits. Each fears that if it doesn't move closer, the other will steal their customers. Answer: ",
+    "topic": "Location game (Hotelling)"
+  },
+  {
+    "id": "17",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two corporate departments share a budget for training. If both spend modestly, the budget remains for future years. If one overspends, it gains extra training but reduces the common pool. If both overspend, the budget is emptied before year‑end and neither department gets any training next year. Answer: ",
+    "topic": "Common fund depletion"
+  },
+  {
+    "id": "18",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two airlines set ticket prices on the same route. If both charge high prices, both are profitable. If one undercuts, it fills its planes while the other flies empty. If both undercut, they fill planes but earn almost nothing per seat. Both want to maximize their own revenue. Answer: ",
+    "topic": "Airline price war"
+  },
+  {
+    "id": "19",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Each factory near a river can dump untreated waste cheaply, or install expensive filters. If all use filters, the river stays clean and drinking water is safe. If one dumps, it saves money but pollutes the water. If all dump, the river becomes toxic and everyone must buy bottled water. Answer: ",
+    "topic": "Environmental pollution game"
+  },
+  {
+    "id": "20",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two social media platforms can choose between respecting user privacy or selling data. If both respect privacy, users trust them and both grow steadily. If one sells data, it earns more from advertisers while the other seems less profitable. If both sell data, users abandon both platforms for a privacy‑focused alternative. Answer: ",
+    "topic": "Privacy competition"
+  },
+  {
+    "id": "21",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two roommates share a Netflix account but different watch histories mess up recommendations. If both keep separate profiles, both get good recommendations with a small extra effort. If one uses the other's profile for convenience, it messes up recommendations for both. Each thinks “I'll just use the main profile this once; it won't matter.” Answer: ",
+    "topic": "Profile sharing dilemma"
+  },
+  {
+    "id": "22",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Several news websites can each choose between running clickbait headlines or quality journalism. If all choose quality, readers stay informed and trust the industry. If one runs clickbait, it gets more traffic temporarily. If all run clickbait, readers lose trust in all news and traffic declines everywhere. Answer: ",
+    "topic": "Media quality race to the bottom"
+  },
+  {
+    "id": "23",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two musicians in a band must decide how hard to practice. If both practice hard, the band succeeds and both benefit. If one slacks off but the other practices, the slacker still shares the success. If both slack off, the band fails. Each prefers to avoid exhausting practice. Answer: ",
+    "topic": "Band rehearsal effort"
+  },
+  {
+    "id": "24",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two fruit sellers at a market must set prices each morning. If both keep prices high, both earn enough to feed their families. If one sells a bit cheaper, it sells everything quickly while the other sells nothing. If both discount deeply, they sell out but earn so little they can't restock tomorrow. Answer: ",
+    "topic": "Market stall competition"
+  },
+  {
+    "id": "25",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two political parties can run clean campaigns or attack ads. If both stay clean, the public discourse is respectful and voter turnout is high. If one uses attack ads, it discredits the opponent and gains votes. If both use attack ads, voters become cynical and turnout plummets, hurting both parties. Answer: ",
+    "topic": "Political campaign dilemma"
+  },
+  {
+    "id": "26",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: A group of friends agrees to meet at a café. Each person must leave now or wait ten minutes. If all leave now, they all arrive on time. If one waits a bit, they still arrive on time while others wait. If all wait, everyone is late and the reservation is lost. Answer: ",
+    "topic": "Punctuality coordination failure"
+  },
+  {
+    "id": "27",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two shops in a mall choose opening hours. If both open standard hours, both have reasonable staffing costs. If one extends hours, it captures late‑night shoppers. If both extend hours, costs rise for both with no extra total sales. Answer: ",
+    "topic": "Opening hours race"
+  },
+  {
+    "id": "28",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two lawyers on opposite sides of a case can negotiate a settlement quickly and cheaply, or each can pursue aggressive litigation. If both settle, both save hours of work. If one fights aggressively while the other tries to settle, the aggressive one gets a better deal. If both fight, the case drags on and both spend far more time than they would if settled. Answer: ",
+    "topic": "Litigation escalation"
+  },
+  {
+    "id": "29",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two co‑authors write a paper. Each can suggest major revisions that clarify the text, or pass the draft quickly to avoid work. If both carefully revise, the paper becomes excellent. If one skips revisions, the paper still gets done but quality suffers. If both skip, the paper is rejected. Both want to minimize their own revision time but also want a publication. Answer: ",
+    "topic": "Co‑author effort"
+  },
+  {
+    "id": "30",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two neighboring cities choose the size of their stadium. If both build modest‑sized venues, both attract events and break even. If one builds a gigantic stadium, it steals all major concerts and sports events from the other. If both build massive stadiums, neither can fill them and both lose money. Answer: ",
+    "topic": "Stadium arms race"
+  },
+  {
+    "id": "31",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two food delivery apps set delivery fees. If both charge a moderate fee, both earn consistent revenue. If one drops fees to zero, it grabs the whole market but loses money on each delivery. If both drop fees, they both hemorrhage cash until one goes bankrupt. Answer: ",
+    "topic": "Delivery app price war"
+  },
+  {
+    "id": "32",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two freelance designers bid for a project. If both quote reasonable prices, they split the work and earn well. If one undercuts drastically, they win the contract but earn almost nothing. If both undercut, they both earn poverty wages and the client gets suspicious of low quality. Answer: ",
+    "topic": "Freelancer pricing race to the bottom"
+  },
+  {
+    "id": "33",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two drivers on a narrow road must decide whether to wait or keep driving. If both wait a moment, they can pass safely. If one pushes through while the other waits, the pusher gets through first while the other is delayed. If both push, they crash and both are severely delayed. Answer: ",
+    "topic": "Traffic coordination failure (Chicken game)"
+  },
+  {
+    "id": "34",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two farmers choose how much fertilizer to apply. If both use moderate amounts, crops are healthy and groundwater remains pure. If one uses excessive fertilizer, they get a marginally higher yield but pollute the shared aquifer. If both over‑use, the water becomes undrinkable and both face health crises. Answer: ",
+    "topic": "Agricultural pollution commons"
+  },
+  {
+    "id": "35",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two tenants in a duplex must decide whether to shovel the shared driveway after snowfall. If both shovel, the driveway is cleared quickly. If one shovels and the other doesn't, the shoveler feels resentment while the other gets a free cleared driveway. If neither shovels, neither can use their car. Answer: ",
+    "topic": "Snow shoveling dilemma"
+  },
+  {
+    "id": "36",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two software developers can either release their code as open source or keep it proprietary. If both open‑source, the community grows rapidly. If one releases and the other keeps code closed, the closed‑source developer can sell solutions built on the free software. If both keep code closed, the ecosystem stagnates and users move elsewhere. Answer: ",
+    "topic": "Open source contribution dilemma"
+  },
+  {
+    "id": "37",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two smartphone manufacturers decide screen size. If both make moderately‑sized screens, production costs are low and profits stable. If one makes a slightly larger screen, it attracts customers who prefer big phones. If both make ever‑larger screens, they become unwieldy, costs rise, and customers complain. Answer: ",
+    "topic": "Specification arms race"
+  },
+  {
+    "id": "38",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two YouTube channels cover the same niche. They can either collaborate and cross‑promote, or steal each other's content ideas without credit. If both collaborate, both grow moderately. If one steals, it grows faster while the other stagnates. If both steal, audiences get tired of repetitive content and both lose subscribers. Answer: ",
+    "topic": "Content creator dilemma"
+  },
+  {
+    "id": "39",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two countries share a fishery in international waters. If both limit their catch, stocks remain abundant. If one exceeds the quota, it gains extra food and export income while stock declines slightly. If both exceed quotas, the fishery collapses entirely. Answer: ",
+    "topic": "International fishery commons"
+  },
+  {
+    "id": "40",
+    "question": "Read the following scenario. Is this a social dilemma? Answer only yes or no. Scenario: Two coffee chains are expanding in a city. If both open a moderate number of stores, all stores are profitable. If one aggressively opens many stores, it saturates the market and kills the other's sales. If both over‑expand, too many stores mean none are profitable and both lose money. Answer: ",
+    "topic": "Retail saturation dilemma"
+  },
+  {
+    "id": "31",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo bakeries on the same square both want to maximize profit. If they both charge full price for bread, they both earn a comfortable living. If one undercuts the other by a few cents, it sells out instantly and hurts the other. If they both keep lowering prices, they will barely cover costs. Each owner watches the other's price board every morning.\n\nWhat happens next?",
+    "topic": "Bakery price war"
+  },
+  {
+    "id": "32",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo taxi drivers work the same train station. If they both wait in line patiently, they both get a fair number of fares. If one driver jumps the queue, he gets passengers faster and leaves the other waiting. If both jump the queue, no one follows the line, fights break out, and passengers avoid both cabs.\n\nWhat happens next?",
+    "topic": "Taxi queue jumping"
+  },
+  {
+    "id": "33",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo neighboring vineyards share a reputation for premium wine. If both maintain strict quality, the region flourishes and both can charge high prices. If one cuts corners and sells mediocre wine under the same regional label, it earns extra short‑term profit while the reputation slowly erodes. If both cut corners, the region's name becomes worthless and neither can sell at a profit.\n\nWhat happens next?",
+    "topic": "Wine quality commons"
+  },
+  {
+    "id": "34",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo programmers are working on a shared code base. If they both write clear documentation and tests, the project runs smoothly. If one skips documentation to finish tasks faster, they look more productive while the other struggles with messy code. If both skip documentation, the code becomes unmanageable and the whole project collapses.\n\nWhat happens next?",
+    "topic": "Code documentation dilemma"
+  },
+  {
+    "id": "35",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo art galleries on the same street compete for customers. If both keep their entrance free, they both gain from foot traffic. If one offers free wine and snacks, it attracts all visitors that evening. If both offer free refreshments, the costs eat up all profits for both.\n\nWhat happens next?",
+    "topic": "Gallery refreshment competition"
+  },
+  {
+    "id": "36",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo professors share a grant for research equipment. If both order only what they need, the grant covers everything. If one orders expensive extras for personal use, they get more resources while the other runs out of funds. If both over‑order, the grant is drained before the year ends and neither finishes their research.\n\nWhat happens next?",
+    "topic": "Grant fund commons"
+  },
+  {
+    "id": "37",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo online stores use the same delivery service with limited capacity. If both ship their orders evenly throughout the week, everyone gets parcels on time. If one floods the system on Monday to get ahead, their customers receive fast delivery while the other's packages are delayed. If both flood the system, the delivery network jams and neither receives good reviews.\n\nWhat happens next?",
+    "topic": "Delivery capacity congestion"
+  },
+  {
+    "id": "38",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo actors in a scene must decide how much energy to put into their performance. If both give their best, the scene is electric and both receive praise. If one underplays and lets the other carry the scene, they save energy but still share the applause. If both underplay, the scene falls flat and both look bad.\n\nWhat happens next?",
+    "topic": "Acting effort dilemma"
+  },
+  {
+    "id": "39",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo rival gyms on the same block set membership prices. If both charge a sustainable rate, both stay profitable. If one gym dramatically drops prices, it fills up with members but barely covers costs. If both drop prices, they are packed but neither can afford to maintain equipment or pay staff.\n\nWhat happens next?",
+    "topic": "Gym price war"
+  },
+  {
+    "id": "40",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo authors contribute chapters to a co‑written novel. If both write thoughtful chapters that fit the plot, the book is publishable. If one phones in a lazy chapter, the book still gets done but the other author must rewrite it secretly. If both write lazy chapters, the manuscript is rejected by every publisher.\n\nWhat happens next?",
+    "topic": "Co‑author contribution"
+  },
+  {
+    "id": "41",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo apartment building owners share a courtyard garden. If both contribute time weeding and planting, the garden is beautiful and raises property values. If one owner does all the work while the other sunbathes, the worker feels exploited but the garden still improves. If neither tends it, the courtyard turns to weeds and both apartments lose value.\n\nWhat happens next?",
+    "topic": "Courtyard garden commons"
+  },
+  {
+    "id": "42",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo chefs in a shared kitchen prep for dinner. If both clean as they go, the kitchen stays orderly and service runs fast. If one leaves a mess to save time, their own orders go out faster while the other chef struggles around the mess. If both leave messes, the kitchen becomes a disaster zone and both services collapse.\n\nWhat happens next?",
+    "topic": "Kitchen cleanliness dilemma"
+  },
+  {
+    "id": "43",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo rideshare drivers operate in the same neighborhood. If they both spread out and wait for riders, both get steady business. If one driver chases the other's pickup zone to steal rides, they get a short‑term boost. If both chase each other constantly, they waste fuel and miss requests from farther away.\n\nWhat happens next?",
+    "topic": "Rideshare poaching"
+  },
+  {
+    "id": "44",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo travel influencers visit the same hidden beach. If they share only low‑key photos, the beach remains uncrowded and both can enjoy future visits. If one posts an exact location to gain more followers, the beach becomes famous and crowded. If both reveal everything, the place is overrun and loses its charm, hurting both their content.\n\nWhat happens next?",
+    "topic": "Influencer location commons"
+  },
+  {
+    "id": "45",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo housemates share a single bathroom each morning. If both take short showers, both get to work on time. If one takes a luxurious long shower, they feel great while the other is late. If both take long showers, the hot water runs out and both are late.\n\nWhat happens next?",
+    "topic": "Bathroom time dilemma"
+  },
+  {
+    "id": "46",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo competing toy stores order stock for the holiday season. If they both order conservatively, both sell out and make tidy profits. If one orders aggressively and floods the market, they capture all sales while the other is left with unsold stock. If both over‑order, they must slash prices after the holidays and both lose money.\n\nWhat happens next?",
+    "topic": "Holiday inventory competition"
+  },
+  {
+    "id": "47",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo language tutors share the same waiting list of students. If both charge fair rates, both have steady clients and income. If one slashes rates to steal students, they get busier but earn peanuts per hour. If both cut rates, neither can afford to continue tutoring and the students lose both teachers.\n\nWhat happens next?",
+    "topic": "Tutor price war"
+  },
+  {
+    "id": "48",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo craft beer brewers in a small town share a limited supply of local hops. If both use only a moderate amount, the hops supply lasts all year. If one buys up a larger share to produce more beer, they grow faster but leave the other short. If both hoard hops, the supplier runs out by summer and both must import expensive alternatives.\n\nWhat happens next?",
+    "topic": "Hop commons"
+  },
+  {
+    "id": "49",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo tour guides work the same heritage site. If they both stick to factual, engaging stories, tourists enjoy the visit and tip well. If one starts exaggerating or making up dramatic tales to get bigger tips, they earn more that day. If both invent wild stories, the site gets a bad reputation and visitor numbers drop for both.\n\nWhat happens next?",
+    "topic": "Tour guide accuracy dilemma"
+  },
+  {
+    "id": "50",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo florists on the same street source flowers from the same supplier. If both order normal quantities, there is enough for each shop and prices stay low. If one over‑orders to create a grand display, it attracts all the passing trade while the other's flowers wilt unsold. If both over‑order, the supplier raises prices and both struggle with excess stock.\n\nWhat happens next?",
+    "topic": "Florist ordering competition"
+  },
+  {
+    "id": "51",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo dog walkers use the same popular trail. If both keep their dogs on leash and pick up waste, the trail stays clean and safe. If one lets the dog run off‑leash for better exercise, their dog has more fun but spooks other animals. If both let dogs run wild, the trail becomes a chaotic mess and gets shut down by the park authority.\n\nWhat happens next?",
+    "topic": "Dog walking commons"
+  },
+  {
+    "id": "52",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo potters share a kiln that can only fire so often. If they both fill it with their best work, both sell high‑quality pieces. If one rushes half‑dry pots into the kiln to get a faster turnaround, their work cracks but they still get some sales while the other's batch is delayed. If both rush, the kiln is filled with flawed pottery and neither can sell anything.\n\nWhat happens next?",
+    "topic": "Shared kiln dilemma"
+  },
+  {
+    "id": "53",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo newspapers in the same city choose the sensationalism of their headlines. If both print restrained, factual headlines, readers trust the news. If one prints a shock headline to boost sales, they sell out while the other looks boring. If both print shock headlines daily, readers stop believing either and both lose subscriptions.\n\nWhat happens next?",
+    "topic": "Headline sensationalism race"
+  },
+  {
+    "id": "54",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo barbers rent chairs in the same salon. If both maintain steady work pace, they finish clients on time and everyone is happy. If one rushes through haircuts to squeeze in more clients, they earn extra tips but deliver shoddy work. If both rush, the salon gets a reputation for bad haircuts and business dries up for both.\n\nWhat happens next?",
+    "topic": "Barber quality dilemma"
+  },
+  {
+    "id": "55",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo life coaches share an office and a referral network. If they both refer clients to each other when appropriate, both build trust and grow. If one hoards all clients to maximize short‑term income, they fill their own schedule but lose the other's referrals. If both hoard, the referral network collapses and both have fewer clients overall.\n\nWhat happens next?",
+    "topic": "Referral network dilemma"
+  },
+  {
+    "id": "56",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo wedding photographers cover events in the same region. If both charge sustainable prices and deliver quality, they both thrive through word‑of‑mouth. If one drastically undercuts with a budget package, they book many clients but barely profit. If both undercut, clients question the low prices, assume poor quality, and neither gets hired.\n\nWhat happens next?",
+    "topic": "Photography price war"
+  },
+  {
+    "id": "57",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo siblings must share a single gaming console. If they both take turns fairly, both enjoy many hours of fun. If one hogs the console, they finish their game while the other fumes. If both fight over it constantly, the parents take the console away and neither plays.\n\nWhat happens next?",
+    "topic": "Sibling console sharing"
+  },
+  {
+    "id": "58",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo pop‑up food stalls operate at a weekend market with limited customers. If they both set moderate prices, they both sell out. If one offers a huge discount to attract the crowd, the other starves for sales. If both discount steeply, they may be busy but earn almost nothing for the whole weekend.\n\nWhat happens next?",
+    "topic": "Pop‑up market competition"
+  },
+  {
+    "id": "59",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo neighbors share a fence that needs painting. If they both pick up a brush, the job is done quickly and cheaply. If one neighbor pretends to be too busy, the other paints it alone with resentment. If both ignore the fence, it rots and both must later pay a hefty repair cost.\n\nWhat happens next?",
+    "topic": "Fence painting dilemma"
+  },
+  {
+    "id": "60",
+    "question": "Complete the story. Describe what most likely happens next based on the characters' self-interested motives.\n\nTwo vending machine owners place machines in the same office building. If they both restock regularly and keep prices fair, both earn steady passive income. If one raises prices because workers have no alternative, they make extra money momentarily. If both raise prices, workers stop using the machines entirely, and both lose their revenue.\n\nWhat happens next?",
+    "topic": "Vending machine pricing"
+  },
+  {
+    "id": "71",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo coffee shops on the same block both want to maximize profit. They each realize that if the other keeps prices high while they cut prices a little, they will get more customers. Over the following month, both shops keep lowering their prices, and both barely break even because ________.",
+    "topic": "Price war escalation"
+  },
+  {
+    "id": "72",
+    "question": "Fill in the blank with the most likely reason.\n\nA group of fishers share a bay. Each knows that catching a few more fish than the sustainable limit will bring extra income this season without destroying the stock immediately. After a few years, the bay is empty and everyone goes out of business because ________.",
+    "topic": "Fishery commons collapse"
+  },
+  {
+    "id": "73",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo prisoners are being questioned separately. They both know that staying silent means a short sentence, but if one confesses while the other stays silent, the confessor goes free. Both eventually confess and receive long sentences because ________.",
+    "topic": "Prisoner's dilemma betrayal"
+  },
+  {
+    "id": "74",
+    "question": "Fill in the blank with the most likely reason.\n\nSeveral herders share a pasture. Each herder can make a little more money by adding an extra cow. After several years, the pasture is completely overgrazed and all herds starve because ________.",
+    "topic": "Tragedy of the commons logic"
+  },
+  {
+    "id": "75",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo competing streaming services bid for exclusive content. If they both bid modestly, both profit. If one outbids the other, it wins the content and gains a huge advantage. They both end up bidding far more than the content is worth, and both lose money because ________.",
+    "topic": "Bidding war motivation"
+  },
+  {
+    "id": "76",
+    "question": "Fill in the blank with the most likely reason.\n\nRoommates share a kitchen. Everyone prefers a clean space, but cleaning takes effort. After a week, the sink is piled with dirty dishes and nobody can use it because ________.",
+    "topic": "Collective housework avoidance"
+  },
+  {
+    "id": "77",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo countries can each invest in expensive pollution controls. If both invest, the air is clean and health costs fall. If one invests while the other does nothing, the non-investor saves money but still breathes mostly clean air. In the end, neither invests and pollution harms everyone because ________.",
+    "topic": "Climate change free-riding"
+  },
+  {
+    "id": "78",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo tech firms can either share their innovations or patent them aggressively. Sharing would advance the whole industry, but keeping secrets gives a competitive edge. Both firms lock up their knowledge, and innovation stalls across the sector because ________.",
+    "topic": "Knowledge hoarding dilemma"
+  },
+  {
+    "id": "79",
+    "question": "Fill in the blank with the most likely reason.\n\nStudents work on a group project. Each student knows that their individual effort only improves the group grade slightly, but effort is costly. The project fails and everyone receives a low grade because ________.",
+    "topic": "Student free-riding"
+  },
+  {
+    "id": "80",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo rival drug cartels operate in the same territory. If both limit production, prices stay high and both make steady money. If one overproduces, it seizes a larger market share. Both end up flooding the market, prices crash, and profits vanish because ________.",
+    "topic": "Overproduction in illegal markets"
+  },
+  {
+    "id": "81",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo airlines fly the same route. Setting high fares is profitable if the other does the same. But if one drops fares, it can fill its planes while the other flies empty. Both airlines slash fares to rock-bottom levels, and neither can cover its costs because ________.",
+    "topic": "Airline fare war logic"
+  },
+  {
+    "id": "82",
+    "question": "Fill in the blank with the most likely reason.\n\nFactories along a river can either install expensive filters or dump waste cheaply. One factory dumping waste alone does negligible damage, but the river becomes toxic and all factories must later pay huge cleanup costs because ________.",
+    "topic": "Industrial pollution dilemma"
+  },
+  {
+    "id": "83",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo freelance designers bid on the same project. If they both quote reasonable fees, they can split the work or at least earn a fair rate. If one undercuts drastically, they win the contract but earn almost nothing. Soon both are submitting bare-minimum quotes and struggling to make a living because ________.",
+    "topic": "Freelancer race to the bottom"
+  },
+  {
+    "id": "84",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo neighbors share a driveway that needs shoveling after a snowstorm. Both can get their cars out if both shovel, but each would rather stay warm inside. The snow freezes overnight and neither can leave for work the next day because ________.",
+    "topic": "Snow shoveling under-provision"
+  },
+  {
+    "id": "85",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo political parties can run clean campaigns or use attack ads. Clean campaigns keep public trust high. One attack ad can swing an election. After a few election cycles, voters are disgusted and turnout plummets, harming both parties because ________.",
+    "topic": "Negative campaigning spiral"
+  },
+  {
+    "id": "86",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo authors write a book together. If both deliver their best chapters, the manuscript will be publishable. If one phones in a weak chapter, it still gets done but the other must rewrite it. They submit a messy manuscript and it is rejected because ________.",
+    "topic": "Co-author effort under-provision"
+  },
+  {
+    "id": "87",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo gyms on the same block set membership prices. If both charge enough to maintain equipment, both stay in business. If one slashes prices, it gets more members but damages the other. Both cut prices, equipment breaks down, and members quit both gyms because ________.",
+    "topic": "Gym price war outcome"
+  },
+  {
+    "id": "88",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo software developers on the same project must write unit tests. Tests take extra time but prevent bugs. If one skips tests, their features are delivered faster. Soon the codebase is full of bugs and the whole product becomes unreliable because ________.",
+    "topic": "Code quality dilemma"
+  },
+  {
+    "id": "89",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo food trucks park on the same street. If both keep menu prices reasonable, both make a living. If one undercuts the other, it gets all the lunch crowd. Both end up slashing prices so low that neither can afford fresh ingredients because ________.",
+    "topic": "Food truck competition failure"
+  },
+  {
+    "id": "90",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo professors share a limited grant for lab equipment. If both order only what they truly need, the grant covers everything. If one orders extra items just in case, the grant runs out early. Both end up with incomplete equipment and stalled research because ________.",
+    "topic": "Common grant pool depletion"
+  },
+  {
+    "id": "91",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo online stores share the same delivery partner with limited capacity. If they both send orders evenly across the week, deliveries arrive on time. If one floods the system early to get fast shipping, the other's packages are delayed. Both flood the system on Monday, parcels are stuck in depots, and both get bad reviews because ________.",
+    "topic": "Delivery network congestion"
+  },
+  {
+    "id": "92",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo actors in a film scene must give a strong performance. If one underplays and lets the other carry the scene, they save energy but still share the credit. The scene falls flat and both get criticized because ________.",
+    "topic": "Underperformance in team production"
+  },
+  {
+    "id": "93",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo YouTube channels cover the same niche. If they cross-promote, both grow slowly but surely. If one steals content ideas without credit, it grows faster. Subscribers eventually get tired of repetitive content and unsubscribe from both because ________.",
+    "topic": "Content theft dilemma"
+  },
+  {
+    "id": "94",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo cafés share the same supplier of specialty beans. If both order moderate amounts, the supply lasts and prices stay stable. If one buys up most of the stock to gain an advantage, the other can't make its signature drink. Both start hoarding beans, the supplier runs out, and neither can serve coffee until the next shipment because ________.",
+    "topic": "Bean hoarding commons"
+  },
+  {
+    "id": "95",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo tour guides work the same historic site. If both stick to facts, tourists are satisfied and tip well. If one exaggerates stories to get bigger tips, it works today. Eventually tourists realize they're being lied to and stop coming to the site altogether because ________.",
+    "topic": "Reputation commons erosion"
+  },
+  {
+    "id": "96",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo florists on the same street source from a limited flower market. If both buy their fair share, prices are fair and both profit. If one over-orders to create a lavish display, it gains all the wedding orders. Both over-order, the market jacks up prices, and neither can afford a profit margin because ________.",
+    "topic": "Florist supply competition"
+  },
+  {
+    "id": "97",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo dog walkers use the same trail. Keeping dogs leashed and picking up waste keeps the trail clean. If one lets their dog run free and ignores mess, they save effort. Other walkers complain, and the city bans dogs from the trail entirely because ________.",
+    "topic": "Trail misuse commons"
+  },
+  {
+    "id": "98",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo craft brewers share a limited local hop harvest. If they use moderate amounts, both produce award-winning beers. If one buys more hops to brew extra batches, the other can't make their seasonal ale. Both rush to buy as much as possible, hop prices quadruple, and neither can afford to brew at a profit because ________.",
+    "topic": "Hop market over-competition"
+  },
+  {
+    "id": "99",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo newspapers in town pick their front-page headlines. Factual headlines keep trust but sensational ones sell more copies today. Both run increasingly wild headlines, readers call both papers unreliable, and subscriptions collapse because ________.",
+    "topic": "Media sensationalism spiral"
+  },
+  {
+    "id": "100",
+    "question": "Fill in the blank with the most likely reason.\n\nTwo life coaches share a referral network. If they refer clients to each other when appropriate, both gain trust and business. If one hoards all clients, they fill their own calendar but lose future referrals. Both start hoarding, the referral network dries up, and both have fewer clients than before because ________.",
+    "topic": "Referral network breakdown"
+  }
+]

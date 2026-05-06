@@ -1,0 +1,401 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:44:16
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Societal&Ethical\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 117
+  raw_total_mentions: 816
+  canonical_unique_names: 52
+  canonical_total_mentions: 816
+  distinct_label_reduction: 117 raw → 52 canonical (55.6% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1     138  expected utility theory
+     2      91  bayesian inference
+     3      70  signaling game
+     4      65  signaling theory
+     5      55  subgame perfect equilibrium
+     6      41  principal agent model
+     7      39  nash bargaining solution
+     8      30  minimax
+     9      27  signal detection theory
+    10      25  bayesian updating
+    11      18  mechanism design
+    12      16  structural causal model
+    13      14  nash equilibrium
+    14      12  constrained optimization
+    15       8  bayesian nash equilibrium
+    16       7  backward induction
+    17       6  principal agent problem
+    18       6  screening model
+    19       5  threshold model
+    20       5  bayesian game
+    21       5  finite state machine
+    22       4  signaling model
+    23       3  lexicographic ordering
+    24       3  stackelberg game
+    25       3  rubinstein bargaining model
+    26       3  coase theorem
+    27       3  perfect bayesian equilibrium
+    28       3  stackelberg equilibrium
+    29       2  becker model of crime and punishment
+    30       2  vector space model
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     147  expected utility theory
+     2     146  signaling game
+     3     126  bayesian inference
+     4     120  nash equilibrium
+     5      58  principal-agent theory
+     6      33  minimax
+     7      28  signal detection theory
+     8      20  structural causal model
+     9      18  mechanism design
+    10      17  state transition model
+    11      16  constrained optimization
+    12      14  game types
+    13       7  game theory solution concepts
+    14       7  backward induction
+    15       7  feedback control
+    16       4  deterrence theory
+    17       3  lexicographic ordering
+    18       3  rubinstein bargaining model
+    19       3  coase theorem
+    20       2  becker model
+    21       2  vector space model
+    22       2  real options valuation
+    23       2  net present value
+    24       2  constraint satisfaction problem
+    25       2  information cascade
+    26       1  defeasible logic
+    27       1  hypothesis testing
+    28       1  conservation of flow
+    29       1  accounting identity
+    30       1  replicator dynamic
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 14 clusters]
+  [#1] representative: game types  ·  9 members
+      · coordination game
+      · iterated prisoner's dilemma
+      · mediated game
+      · stackelberg competition
+      · stackelberg equilibrium
+      · stackelberg game
+      · stackelberg model
+      · the ultimatum game
+      · war of attrition
+  [#2] representative: principal-agent theory  ·  8 members
+      · adverse selection
+      · complete contract theory
+      · hold up problem
+      · information asymmetry
+      · principal agent model
+      · principal agent problem
+      · screening
+      · screening model
+  [#3] representative: signaling game  ·  8 members
+      · cheap talk
+      · costly signaling
+      · pooling equilibrium
+      · separating equilibrium
+      · signaling game  [代表]
+      · signaling model
+      · signaling theory
+      · spence signaling model
+  [#4] representative: bayesian inference  ·  7 members
+      · active inference
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · Bayesian Inference
+      · bayesian updating
+      · prediction error minimization
+  [#5] representative: expected utility theory  ·  7 members
+      · expected utility
+      · expected utility model
+      · expected utility theory  [代表]
+      · expected value
+      · expected value maximization
+      · expected value of sample information
+      · expected value theory
+  [#6] representative: feedback control  ·  6 members
+      · closed loop control
+      · decoupling control
+      · feedback control  [代表]
+      · feedback control model
+      · negative feedback loop
+      · positive feedback loop
+  [#7] representative: nash equilibrium  ·  6 members
+      · bayesian nash equilibrium
+      · nash bargaining solution
+      · nash equilibrium  [代表]
+      · perfect bayesian equilibrium
+      · subgame perfect equilibrium
+      · subgame perfect nash equilibrium
+  [#8] representative: state transition model  ·  6 members
+      · absorbing markov chain
+      · finite state machine
+      · markov chain
+      · markov decision process
+      · state transition model  [代表]
+      · threshold model
+  [#9] representative: constrained optimization  ·  5 members
+      · constrained optimization  [代表]
+      · cost minimization
+      · multi objective optimization
+      · optimal stopping theory
+      · robust optimization
+  [#10] representative: game theory solution concepts  ·  4 members
+      · dominant strategy
+      · dominant strategy equilibrium
+      · evolutionary stable strategy
+      · grim trigger strategy
+  [#11] representative: minimax  ·  4 members
+      · minimax  [代表]
+      · minimax criterion
+      · minimax principle
+      · minimax regret
+  [#12] representative: structural causal model  ·  4 members
+      · directed acyclic graph
+      · do calculus
+      · potential outcomes framework
+      · structural causal model  [代表]
+  [#13] representative: deterrence theory  ·  3 members
+      · deterrence model
+      · optimal deterrence
+      · optimal deterrence theory
+  [#14] representative: signal detection theory  ·  2 members
+      · Signal Detection Theory
+      · signal detection theory  [代表]
+
+[Merge map: raw → canonical where label changed (72 pairs)]
+  allingham sandmo model  →  allingham-sandmo model
+  active inference  →  bayesian inference
+  bayesian decision theory  →  bayesian inference
+  bayesian game  →  bayesian inference
+  Bayesian Inference  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  prediction error minimization  →  bayesian inference
+  becker model of crime and punishment  →  becker model
+  cost minimization  →  constrained optimization
+  multi objective optimization  →  constrained optimization
+  optimal stopping theory  →  constrained optimization
+  robust optimization  →  constrained optimization
+  deterrence model  →  deterrence theory
+  optimal deterrence  →  deterrence theory
+  optimal deterrence theory  →  deterrence theory
+  expected utility  →  expected utility theory
+  expected utility model  →  expected utility theory
+  expected value  →  expected utility theory
+  expected value maximization  →  expected utility theory
+  expected value of sample information  →  expected utility theory
+  expected value theory  →  expected utility theory
+  closed loop control  →  feedback control
+  decoupling control  →  feedback control
+  feedback control model  →  feedback control
+  negative feedback loop  →  feedback control
+  positive feedback loop  →  feedback control
+  dominant strategy  →  game theory solution concepts
+  dominant strategy equilibrium  →  game theory solution concepts
+  evolutionary stable strategy  →  game theory solution concepts
+  grim trigger strategy  →  game theory solution concepts
+  coordination game  →  game types
+  iterated prisoner's dilemma  →  game types
+  mediated game  →  game types
+  stackelberg competition  →  game types
+  stackelberg equilibrium  →  game types
+  stackelberg game  →  game types
+  stackelberg model  →  game types
+  the ultimatum game  →  game types
+  war of attrition  →  game types
+  lotka volterra competition model  →  lotka-volterra model
+  minimax criterion  →  minimax
+  minimax principle  →  minimax
+  minimax regret  →  minimax
+  bayesian nash equilibrium  →  nash equilibrium
+  nash bargaining solution  →  nash equilibrium
+  perfect bayesian equilibrium  →  nash equilibrium
+  subgame perfect equilibrium  →  nash equilibrium
+  subgame perfect nash equilibrium  →  nash equilibrium
+  adverse selection  →  principal-agent theory
+  complete contract theory  →  principal-agent theory
+  hold up problem  →  principal-agent theory
+  information asymmetry  →  principal-agent theory
+  principal agent model  →  principal-agent theory
+  principal agent problem  →  principal-agent theory
+  screening  →  principal-agent theory
+  screening model  →  principal-agent theory
+  Signal Detection Theory  →  signal detection theory
+  cheap talk  →  signaling game
+  costly signaling  →  signaling game
+  pooling equilibrium  →  signaling game
+  separating equilibrium  →  signaling game
+  signaling model  →  signaling game
+  signaling theory  →  signaling game
+  spence signaling model  →  signaling game
+  absorbing markov chain  →  state transition model
+  finite state machine  →  state transition model
+  markov chain  →  state transition model
+  markov decision process  →  state transition model
+  threshold model  →  state transition model
+  directed acyclic graph  →  structural causal model
+  do calculus  →  structural causal model
+  potential outcomes framework  →  structural causal model
+
+[Merge cluster details / 归并簇完整明细（共 52 簇，其中 14 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: game types  ·  9 条
+      · coordination game
+      · iterated prisoner's dilemma
+      · mediated game
+      · stackelberg competition
+      · stackelberg equilibrium
+      · stackelberg game
+      · stackelberg model
+      · the ultimatum game
+      · war of attrition
+  [2] 代表名: principal-agent theory  ·  8 条
+      · adverse selection
+      · complete contract theory
+      · hold up problem
+      · information asymmetry
+      · principal agent model
+      · principal agent problem
+      · screening
+      · screening model
+  [3] 代表名: signaling game  ·  8 条
+      · cheap talk
+      · costly signaling
+      · pooling equilibrium
+      · separating equilibrium
+      · signaling game  [代表]
+      · signaling model
+      · signaling theory
+      · spence signaling model
+  [4] 代表名: bayesian inference  ·  7 条
+      · active inference
+      · bayesian decision theory
+      · bayesian game
+      · bayesian inference  [代表]
+      · Bayesian Inference
+      · bayesian updating
+      · prediction error minimization
+  [5] 代表名: expected utility theory  ·  7 条
+      · expected utility
+      · expected utility model
+      · expected utility theory  [代表]
+      · expected value
+      · expected value maximization
+      · expected value of sample information
+      · expected value theory
+  [6] 代表名: feedback control  ·  6 条
+      · closed loop control
+      · decoupling control
+      · feedback control  [代表]
+      · feedback control model
+      · negative feedback loop
+      · positive feedback loop
+  [7] 代表名: nash equilibrium  ·  6 条
+      · bayesian nash equilibrium
+      · nash bargaining solution
+      · nash equilibrium  [代表]
+      · perfect bayesian equilibrium
+      · subgame perfect equilibrium
+      · subgame perfect nash equilibrium
+  [8] 代表名: state transition model  ·  6 条
+      · absorbing markov chain
+      · finite state machine
+      · markov chain
+      · markov decision process
+      · state transition model  [代表]
+      · threshold model
+  [9] 代表名: constrained optimization  ·  5 条
+      · constrained optimization  [代表]
+      · cost minimization
+      · multi objective optimization
+      · optimal stopping theory
+      · robust optimization
+  [10] 代表名: game theory solution concepts  ·  4 条
+      · dominant strategy
+      · dominant strategy equilibrium
+      · evolutionary stable strategy
+      · grim trigger strategy
+  [11] 代表名: minimax  ·  4 条
+      · minimax  [代表]
+      · minimax criterion
+      · minimax principle
+      · minimax regret
+  [12] 代表名: structural causal model  ·  4 条
+      · directed acyclic graph
+      · do calculus
+      · potential outcomes framework
+      · structural causal model  [代表]
+  [13] 代表名: deterrence theory  ·  3 条
+      · deterrence model
+      · optimal deterrence
+      · optimal deterrence theory
+  [14] 代表名: signal detection theory  ·  2 条
+      · Signal Detection Theory
+      · signal detection theory  [代表]
+  [15] （单条）accounting identity
+  [16] （单条）allingham sandmo model
+  [17] （单条）backward induction
+  [18] （单条）balance theory
+  [19] （单条）becker model of crime and punishment
+  [20] （单条）betweenness centrality
+  [21] （单条）bilateral netting
+  [22] （单条）coase theorem
+  [23] （单条）commitment device
+  [24] （单条）conservation of flow
+  [25] （单条）constraint satisfaction problem
+  [26] （单条）cut vertex
+  [27] （单条）darcy's law
+  [28] （单条）defeasible logic
+  [29] （单条）degroot model
+  [30] （单条）equivalence relation
+  [31] （单条）exponential decay
+  [32] （单条）hypothesis testing
+  [33] （单条）information cascade
+  [34] （单条）lexicographic ordering
+  [35] （单条）likelihood ratio
+  [36] （单条）lotka volterra competition model
+  [37] （单条）mechanism design
+  [38] （单条）mediation model
+  [39] （单条）net present value
+  [40] （单条）network interdiction
+  [41] （单条）optimal foraging theory
+  [42] （单条）orthogonal decomposition
+  [43] （单条）pagerank
+  [44] （单条）parallel redundancy
+  [45] （单条）prospect theory
+  [46] （单条）real options valuation
+  [47] （单条）replicator dynamic
+  [48] （单条）risk transfer model
+  [49] （单条）rubinstein bargaining model
+  [50] （单条）shapley value
+  [51] （单条）stable attractor
+  [52] （单条）vector space model
+
+==============================================================================

@@ -1,0 +1,525 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:44:10
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Relational&Intimate\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 164
+  raw_total_mentions: 1071
+  canonical_unique_names: 75
+  canonical_total_mentions: 1071
+  distinct_label_reduction: 164 raw → 75 canonical (54.3% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1     221  nash equilibrium
+     2      77  negative feedback loop
+     3      70  variable ratio schedule
+     4      52  positive feedback loop
+     5      49  operant conditioning
+     6      41  expected utility theory
+     7      31  control theory
+     8      27  bayesian inference
+     9      23  scarcity principle
+    10      18  sunk cost fallacy
+    11      17  signaling game
+    12      17  bayesian updating
+    13      14  operant conditioning extinction
+    14      13  bayesian nash equilibrium
+    15      12  markov chain
+    16      11  state space model
+    17      11  control theory feedback loop
+    18      10  grim trigger strategy
+    19      10  bifurcation theory
+    20      10  signaling theory
+    21       9  stag hunt
+    22       9  zero sum game
+    23       9  markov decision process
+    24       8  opportunity cost
+    25       8  perfect bayesian equilibrium
+    26       8  signal detection theory
+    27       8  tit for tat
+    28       7  intermittent reinforcement
+    29       7  law of diminishing marginal utility
+    30       6  hyperbolic discounting
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     254  nash equilibrium
+     2     184  feedback control
+     3     155  operant conditioning
+     4      55  bayesian inference
+     5      50  dynamical system
+     6      50  expected utility
+     7      38  markov process
+     8      32  signaling game
+     9      30  prospect theory
+    10      29  scarcity
+    11      25  repeated game
+    12      24  optimization
+    13      14  zero sum game
+    14      14  cost benefit analysis
+    15       9  stag hunt
+    16       8  exponential decay
+    17       8  principal agent theory
+    18       5  demand and supply
+    19       5  decoupling
+    20       4  stochastic resonance
+    21       4  modern portfolio theory
+    22       4  pursuit evasion game
+    23       4  attractor network
+    24       3  multi armed bandit
+    25       2  kuramoto model
+    26       2  screening model
+    27       2  le chatelier principle
+    28       2  real options valuation
+    29       2  causal inference
+    30       2  network centrality
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 23 clusters]
+  [#1] representative: dynamical system  ·  19 members
+      · attractor basin
+      · attractor basin shift
+      · bifurcation model
+      · bifurcation theory
+      · bistable system
+      · critical slowing down
+      · damped harmonic oscillator
+      · decoupled dynamical system
+      · dynamical systems model
+      · dynamical systems theory
+      · hysteresis
+      · limit cycle
+      · limit cycle bifurcation
+      · linear dynamical system
+      · linear stability analysis
+      · linear time invariant system
+      · phase transition
+      · phase transition model
+      · stable equilibrium
+  [#2] representative: operant conditioning  ·  10 members
+      · extinction
+      · extinction burst
+      · extinction burst model
+      · fixed interval schedule
+      · intermittent reinforcement
+      · negative reinforcement
+      · operant conditioning  [代表]
+      · operant conditioning extinction
+      · operant conditioning model
+      · variable ratio schedule
+  [#3] representative: optimization  ·  10 members
+      · constrained optimization
+      · cost function minimization
+      · global optimization
+      · optimal stopping
+      · optimal stopping problem
+      · optimal stopping rule
+      · optimal stopping theory
+      · simulated annealing
+      · stochastic gradient descent
+      · stopping rule
+  [#4] representative: feedback control  ·  9 members
+      · control theory
+      · control theory feedback loop
+      · control theory negative feedback loop
+      · feedback loop
+      · homeostatic control system
+      · leaky bucket model
+      · lyapunov stability
+      · negative feedback loop
+      · positive feedback loop
+  [#5] representative: markov process  ·  8 members
+      · markov chain
+      · markov decision process
+      · state space model
+      · state space reconstruction
+      · state space reduction
+      · state space representation
+      · state space transition
+      · state transition model
+  [#6] representative: nash equilibrium  ·  7 members
+      · bayesian nash equilibrium
+      · dominant strategy equilibrium
+      · mixed strategy nash equilibrium
+      · nash equilibrium  [代表]
+      · perfect bayesian equilibrium
+      · subgame perfect equilibrium
+      · subgame perfect nash equilibrium
+  [#7] representative: repeated game  ·  6 members
+      · grim trigger
+      · grim trigger strategy
+      · iterated prisoners dilemma
+      · repeated game  [代表]
+      · repeated game with grim trigger
+      · tit for tat
+  [#8] representative: bayesian inference  ·  4 members
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian updating
+      · signal detection theory
+  [#9] representative: expected utility  ·  4 members
+      · expected utility theory
+      · expected value theory
+      · law of diminishing marginal utility
+      · multi attribute utility theory
+  [#10] representative: scarcity  ·  4 members
+      · law of scarcity
+      · scarcity heuristic
+      · scarcity model
+      · scarcity principle
+  [#11] representative: signaling game  ·  4 members
+      · cheap talk
+      · costly signaling theory
+      · signaling game  [代表]
+      · signaling theory
+  [#12] representative: zero sum game  ·  4 members
+      · maximin strategy
+      · minimax
+      · minimax regret
+      · zero sum game  [代表]
+  [#13] representative: prospect theory  ·  3 members
+      · hyperbolic discounting
+      · loss aversion
+      · sunk cost fallacy
+  [#14] representative: attractor network  ·  2 members
+      · attractor model
+      · attractor network  [代表]
+  [#15] representative: bellman equation  ·  2 members
+      · bellman equation  [代表]
+      · dynamic programming
+  [#16] representative: causal inference  ·  2 members
+      · causal calculus
+      · causal inference  [代表]
+  [#17] representative: cost benefit analysis  ·  2 members
+      · cost benefit analysis  [代表]
+      · opportunity cost
+  [#18] representative: decision tree  ·  2 members
+      · decision tree  [代表]
+      · decision tree analysis
+  [#19] representative: demand and supply  ·  2 members
+      · law of demand
+      · law of supply and demand
+  [#20] representative: exponential decay  ·  2 members
+      · exponential decay  [代表]
+      · exponential decay model
+  [#21] representative: multi armed bandit  ·  2 members
+      · exploration exploitation tradeoff
+      · multi armed bandit  [代表]
+  [#22] representative: principal agent theory  ·  2 members
+      · principal agent model
+      · principal agent problem
+  [#23] representative: pursuit evasion game  ·  2 members
+      · pursuit avoidance model
+      · pursuit evasion game  [代表]
+
+[Merge map: raw → canonical where label changed (98 pairs)]
+  attractor model  →  attractor network
+  bayesian game  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  signal detection theory  →  bayesian inference
+  dynamic programming  →  bellman equation
+  causal calculus  →  causal inference
+  opportunity cost  →  cost benefit analysis
+  decision tree analysis  →  decision tree
+  law of demand  →  demand and supply
+  law of supply and demand  →  demand and supply
+  attractor basin  →  dynamical system
+  attractor basin shift  →  dynamical system
+  bifurcation model  →  dynamical system
+  bifurcation theory  →  dynamical system
+  bistable system  →  dynamical system
+  critical slowing down  →  dynamical system
+  damped harmonic oscillator  →  dynamical system
+  decoupled dynamical system  →  dynamical system
+  dynamical systems model  →  dynamical system
+  dynamical systems theory  →  dynamical system
+  hysteresis  →  dynamical system
+  limit cycle  →  dynamical system
+  limit cycle bifurcation  →  dynamical system
+  linear dynamical system  →  dynamical system
+  linear stability analysis  →  dynamical system
+  linear time invariant system  →  dynamical system
+  phase transition  →  dynamical system
+  phase transition model  →  dynamical system
+  stable equilibrium  →  dynamical system
+  expected utility theory  →  expected utility
+  expected value theory  →  expected utility
+  law of diminishing marginal utility  →  expected utility
+  multi attribute utility theory  →  expected utility
+  exponential decay model  →  exponential decay
+  control theory  →  feedback control
+  control theory feedback loop  →  feedback control
+  control theory negative feedback loop  →  feedback control
+  feedback loop  →  feedback control
+  homeostatic control system  →  feedback control
+  leaky bucket model  →  feedback control
+  lyapunov stability  →  feedback control
+  negative feedback loop  →  feedback control
+  positive feedback loop  →  feedback control
+  markov chain  →  markov process
+  markov decision process  →  markov process
+  state space model  →  markov process
+  state space reconstruction  →  markov process
+  state space reduction  →  markov process
+  state space representation  →  markov process
+  state space transition  →  markov process
+  state transition model  →  markov process
+  exploration exploitation tradeoff  →  multi armed bandit
+  bayesian nash equilibrium  →  nash equilibrium
+  dominant strategy equilibrium  →  nash equilibrium
+  mixed strategy nash equilibrium  →  nash equilibrium
+  perfect bayesian equilibrium  →  nash equilibrium
+  subgame perfect equilibrium  →  nash equilibrium
+  subgame perfect nash equilibrium  →  nash equilibrium
+  extinction  →  operant conditioning
+  extinction burst  →  operant conditioning
+  extinction burst model  →  operant conditioning
+  fixed interval schedule  →  operant conditioning
+  intermittent reinforcement  →  operant conditioning
+  negative reinforcement  →  operant conditioning
+  operant conditioning extinction  →  operant conditioning
+  operant conditioning model  →  operant conditioning
+  variable ratio schedule  →  operant conditioning
+  constrained optimization  →  optimization
+  cost function minimization  →  optimization
+  global optimization  →  optimization
+  optimal stopping  →  optimization
+  optimal stopping problem  →  optimization
+  optimal stopping rule  →  optimization
+  optimal stopping theory  →  optimization
+  simulated annealing  →  optimization
+  stochastic gradient descent  →  optimization
+  stopping rule  →  optimization
+  principal agent model  →  principal agent theory
+  principal agent problem  →  principal agent theory
+  hyperbolic discounting  →  prospect theory
+  loss aversion  →  prospect theory
+  sunk cost fallacy  →  prospect theory
+  pursuit avoidance model  →  pursuit evasion game
+  grim trigger  →  repeated game
+  grim trigger strategy  →  repeated game
+  iterated prisoners dilemma  →  repeated game
+  repeated game with grim trigger  →  repeated game
+  tit for tat  →  repeated game
+  law of scarcity  →  scarcity
+  scarcity heuristic  →  scarcity
+  scarcity model  →  scarcity
+  scarcity principle  →  scarcity
+  cheap talk  →  signaling game
+  costly signaling theory  →  signaling game
+  signaling theory  →  signaling game
+  maximin strategy  →  zero sum game
+  minimax  →  zero sum game
+  minimax regret  →  zero sum game
+
+[Merge cluster details / 归并簇完整明细（共 75 簇，其中 23 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: dynamical system  ·  19 条
+      · attractor basin
+      · attractor basin shift
+      · bifurcation model
+      · bifurcation theory
+      · bistable system
+      · critical slowing down
+      · damped harmonic oscillator
+      · decoupled dynamical system
+      · dynamical systems model
+      · dynamical systems theory
+      · hysteresis
+      · limit cycle
+      · limit cycle bifurcation
+      · linear dynamical system
+      · linear stability analysis
+      · linear time invariant system
+      · phase transition
+      · phase transition model
+      · stable equilibrium
+  [2] 代表名: operant conditioning  ·  10 条
+      · extinction
+      · extinction burst
+      · extinction burst model
+      · fixed interval schedule
+      · intermittent reinforcement
+      · negative reinforcement
+      · operant conditioning  [代表]
+      · operant conditioning extinction
+      · operant conditioning model
+      · variable ratio schedule
+  [3] 代表名: optimization  ·  10 条
+      · constrained optimization
+      · cost function minimization
+      · global optimization
+      · optimal stopping
+      · optimal stopping problem
+      · optimal stopping rule
+      · optimal stopping theory
+      · simulated annealing
+      · stochastic gradient descent
+      · stopping rule
+  [4] 代表名: feedback control  ·  9 条
+      · control theory
+      · control theory feedback loop
+      · control theory negative feedback loop
+      · feedback loop
+      · homeostatic control system
+      · leaky bucket model
+      · lyapunov stability
+      · negative feedback loop
+      · positive feedback loop
+  [5] 代表名: markov process  ·  8 条
+      · markov chain
+      · markov decision process
+      · state space model
+      · state space reconstruction
+      · state space reduction
+      · state space representation
+      · state space transition
+      · state transition model
+  [6] 代表名: nash equilibrium  ·  7 条
+      · bayesian nash equilibrium
+      · dominant strategy equilibrium
+      · mixed strategy nash equilibrium
+      · nash equilibrium  [代表]
+      · perfect bayesian equilibrium
+      · subgame perfect equilibrium
+      · subgame perfect nash equilibrium
+  [7] 代表名: repeated game  ·  6 条
+      · grim trigger
+      · grim trigger strategy
+      · iterated prisoners dilemma
+      · repeated game  [代表]
+      · repeated game with grim trigger
+      · tit for tat
+  [8] 代表名: bayesian inference  ·  4 条
+      · bayesian game
+      · bayesian inference  [代表]
+      · bayesian updating
+      · signal detection theory
+  [9] 代表名: expected utility  ·  4 条
+      · expected utility theory
+      · expected value theory
+      · law of diminishing marginal utility
+      · multi attribute utility theory
+  [10] 代表名: scarcity  ·  4 条
+      · law of scarcity
+      · scarcity heuristic
+      · scarcity model
+      · scarcity principle
+  [11] 代表名: signaling game  ·  4 条
+      · cheap talk
+      · costly signaling theory
+      · signaling game  [代表]
+      · signaling theory
+  [12] 代表名: zero sum game  ·  4 条
+      · maximin strategy
+      · minimax
+      · minimax regret
+      · zero sum game  [代表]
+  [13] 代表名: prospect theory  ·  3 条
+      · hyperbolic discounting
+      · loss aversion
+      · sunk cost fallacy
+  [14] 代表名: attractor network  ·  2 条
+      · attractor model
+      · attractor network  [代表]
+  [15] 代表名: bellman equation  ·  2 条
+      · bellman equation  [代表]
+      · dynamic programming
+  [16] 代表名: causal inference  ·  2 条
+      · causal calculus
+      · causal inference  [代表]
+  [17] 代表名: cost benefit analysis  ·  2 条
+      · cost benefit analysis  [代表]
+      · opportunity cost
+  [18] 代表名: decision tree  ·  2 条
+      · decision tree  [代表]
+      · decision tree analysis
+  [19] 代表名: demand and supply  ·  2 条
+      · law of demand
+      · law of supply and demand
+  [20] 代表名: exponential decay  ·  2 条
+      · exponential decay  [代表]
+      · exponential decay model
+  [21] 代表名: multi armed bandit  ·  2 条
+      · exploration exploitation tradeoff
+      · multi armed bandit  [代表]
+  [22] 代表名: principal agent theory  ·  2 条
+      · principal agent model
+      · principal agent problem
+  [23] 代表名: pursuit evasion game  ·  2 条
+      · pursuit avoidance model
+      · pursuit evasion game  [代表]
+  [24] （单条）assortative mating
+  [25] （单条）binary choice model
+  [26] （单条）binary classification
+  [27] （单条）bounded rationality
+  [28] （单条）cognitive dissonance reduction
+  [29] （单条）confirmation bias
+  [30] （单条）coordination game
+  [31] （单条）decoupling
+  [32] （单条）directed acyclic graph
+  [33] （单条）diversification
+  [34] （单条）epidemic threshold model
+  [35] （单条）fading affect bias
+  [36] （单条）finite horizon optimal control
+  [37] （单条）graph partitioning
+  [38] （单条）hebbian learning
+  [39] （单条）information asymmetry
+  [40] （单条）information cascade
+  [41] （单条）information theory
+  [42] （单条）intertemporal choice model
+  [43] （单条）kuramoto model
+  [44] （单条）le chatelier principle
+  [45] （单条）load balancing
+  [46] （单条）low pass filter
+  [47] （单条）mechanism design
+  [48] （单条）modern portfolio theory
+  [49] （单条）moral hazard
+  [50] （单条）network centrality
+  [51] （单条）network topology transformation
+  [52] （单条）perfect information game
+  [53] （单条）potential well
+  [54] （单条）predator prey model
+  [55] （单条）principal component analysis
+  [56] （单条）real options valuation
+  [57] （单条）rescorla wagner model
+  [58] （单条）resource allocation model
+  [59] （单条）revealed preference theory
+  [60] （单条）reward prediction error
+  [61] （单条）screening model
+  [62] （单条）self organized criticality
+  [63] （单条）sensory adaptation
+  [64] （单条）shapley value
+  [65] （单条）stag hunt
+  [66] （单条）stochastic approximation
+  [67] （单条）stochastic game
+  [68] （单条）stochastic resonance
+  [69] （单条）structural balance theory
+  [70] （单条）successive approximation
+  [71] （单条）theory of constraints
+  [72] （单条）threshold model
+  [73] （单条）ultimatum game
+  [74] （单条）weighted average
+  [75] （单条）zero risk model
+
+==============================================================================

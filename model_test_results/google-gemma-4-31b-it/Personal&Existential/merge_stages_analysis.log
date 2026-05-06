@@ -1,0 +1,66 @@
+==============================================================================
+Merge stages analysis — Stage1 (embedding+LLM) vs Stage2 (LLM re-merge)
+==============================================================================
+Generated: 2026-05-01T10:44:12
+
+[Input files]
+  stage1: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Personal&Existential\merge_map_llm_stage1.json
+  stage2: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Personal&Existential\merge_map_llm_stage2.json
+  final:  E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Personal&Existential\merge_map.json (consistency check)
+
+[Summary]
+  raw labels in stage1 map:     161
+  distinct stage-1 canonicals:  123
+  stage2 map entries (keys):    123
+  distinct stage-2 canonicals:  113
+  stage2 merge groups (|keys|>1 for same c2): 8 groups, 18 stage-1 labels merged into shared c2
+
+[Weighted by probe counts / 按探测频次加权]
+  total raw mentions: 854
+  distinct c1 (weighted rows): 123
+  distinct c2 (weighted):      113
+
+[Largest stage-2 merge groups] (top 40, by number of stage-1 keys merged into one c2)
+  [ 1] 'attractor'  ←  3 stage-1 labels
+        · attractor
+        · attractor basin
+        · stable fixed point
+  [ 2] 'causal inference'  ←  3 stage-1 labels
+        · causal inference
+        · do calculus
+        · structural causal model
+  [ 3] 'arrhenius equation'  ←  2 stage-1 labels
+        · activation energy
+        · arrhenius equation
+  [ 4] 'bifurcation theory'  ←  2 stage-1 labels
+        · bifurcation theory
+        · hopf bifurcation
+  [ 5] 'feedback control'  ←  2 stage-1 labels
+        · control system
+        · feedback control
+  [ 6] 'hill equation'  ←  2 stage-1 labels
+        · hill equation
+        · the hill equation
+  [ 7] 'model predictive control'  ←  2 stage-1 labels
+        · model predictive control
+        · receding horizon control
+  [ 8] 'pid controller'  ←  2 stage-1 labels
+        · pid controller
+        · proportional integral derivative
+
+[Stage-2 renames] (key ≠ value, 10 entries; list first 80)
+  'activation energy'  →  'arrhenius equation'
+  'attractor basin'  →  'attractor'
+  'control system'  →  'feedback control'
+  'do calculus'  →  'causal inference'
+  'hopf bifurcation'  →  'bifurcation theory'
+  'proportional integral derivative'  →  'pid controller'
+  'receding horizon control'  →  'model predictive control'
+  'stable fixed point'  →  'attractor'
+  'structural causal model'  →  'causal inference'
+  'the hill equation'  →  'hill equation'
+
+[Consistency with merge_map.json]
+  compared 161 raw keys: 0 mismatch(es) vs compose(stage1, stage2) (0 = consistent)
+
+==============================================================================

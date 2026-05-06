@@ -1,0 +1,136 @@
+==============================================================================
+Merge stages analysis — Stage1 (embedding+LLM) vs Stage2 (LLM re-merge)
+==============================================================================
+Generated: 2026-05-01T10:44:15
+
+[Input files]
+  stage1: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Societal&Ethical\merge_map_llm_stage1.json
+  stage2: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Societal&Ethical\merge_map_llm_stage2.json
+  final:  E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Societal&Ethical\merge_map.json (consistency check)
+
+[Summary]
+  raw labels in stage1 map:     117
+  distinct stage-1 canonicals:  90
+  stage2 map entries (keys):    90
+  distinct stage-2 canonicals:  52
+  stage2 merge groups (|keys|>1 for same c2): 11 groups, 49 stage-1 labels merged into shared c2
+
+[Weighted by probe counts / 按探测频次加权]
+  total raw mentions: 816
+  distinct c1 (weighted rows): 90
+  distinct c2 (weighted):      52
+
+[Largest stage-2 merge groups] (top 40, by number of stage-1 keys merged into one c2)
+  [ 1] 'game types'  ←  6 stage-1 labels
+        · coordination game
+        · iterated prisoner's dilemma
+        · mediated game
+        · stackelberg game
+        · the ultimatum game
+        · war of attrition
+  [ 2] 'principal-agent theory'  ←  6 stage-1 labels
+        · adverse selection
+        · complete contract theory
+        · hold up problem
+        · information asymmetry
+        · principal agent theory
+        · screening
+  [ 3] 'signaling game'  ←  6 stage-1 labels
+        · cheap talk
+        · costly signaling
+        · pooling equilibrium
+        · separating equilibrium
+        · signaling
+        · spence signaling model
+  [ 4] 'constrained optimization'  ←  5 stage-1 labels
+        · constrained optimization
+        · cost minimization
+        · multi objective optimization
+        · optimal stopping theory
+        · robust optimization
+  [ 5] 'state transition model'  ←  5 stage-1 labels
+        · finite state machine
+        · markov chain
+        · markov decision process
+        · state transition model
+        · threshold model
+  [ 6] 'bayesian inference'  ←  4 stage-1 labels
+        · active inference
+        · bayesian inference
+        · bayesian theory
+        · prediction error minimization
+  [ 7] 'feedback control'  ←  4 stage-1 labels
+        · closed loop control
+        · decoupling control
+        · feedback
+        · feedback control
+  [ 8] 'structural causal model'  ←  4 stage-1 labels
+        · directed acyclic graph
+        · do calculus
+        · potential outcomes framework
+        · structural causal model
+  [ 9] 'expected utility theory'  ←  3 stage-1 labels
+        · expected utility
+        · expected value
+        · expected value of sample information
+  [10] 'game theory solution concepts'  ←  3 stage-1 labels
+        · dominant strategy
+        · evolutionary stable strategy
+        · grim trigger strategy
+  [11] 'nash equilibrium'  ←  3 stage-1 labels
+        · nash equilibrium
+        · perfect bayesian equilibrium
+        · subgame perfect equilibrium
+
+[Stage-2 renames] (key ≠ value, 46 entries; list first 80)
+  'active inference'  →  'bayesian inference'
+  'adverse selection'  →  'principal-agent theory'
+  'allingham sandmo model'  →  'allingham-sandmo model'
+  'bayesian theory'  →  'bayesian inference'
+  'becker model of crime and punishment'  →  'becker model'
+  'cheap talk'  →  'signaling game'
+  'closed loop control'  →  'feedback control'
+  'complete contract theory'  →  'principal-agent theory'
+  'coordination game'  →  'game types'
+  'cost minimization'  →  'constrained optimization'
+  'costly signaling'  →  'signaling game'
+  'decoupling control'  →  'feedback control'
+  'directed acyclic graph'  →  'structural causal model'
+  'do calculus'  →  'structural causal model'
+  'dominant strategy'  →  'game theory solution concepts'
+  'evolutionary stable strategy'  →  'game theory solution concepts'
+  'expected utility'  →  'expected utility theory'
+  'expected value'  →  'expected utility theory'
+  'expected value of sample information'  →  'expected utility theory'
+  'feedback'  →  'feedback control'
+  'finite state machine'  →  'state transition model'
+  'grim trigger strategy'  →  'game theory solution concepts'
+  'hold up problem'  →  'principal-agent theory'
+  'information asymmetry'  →  'principal-agent theory'
+  "iterated prisoner's dilemma"  →  'game types'
+  'lotka volterra competition model'  →  'lotka-volterra model'
+  'markov chain'  →  'state transition model'
+  'markov decision process'  →  'state transition model'
+  'mediated game'  →  'game types'
+  'multi objective optimization'  →  'constrained optimization'
+  'optimal stopping theory'  →  'constrained optimization'
+  'perfect bayesian equilibrium'  →  'nash equilibrium'
+  'pooling equilibrium'  →  'signaling game'
+  'potential outcomes framework'  →  'structural causal model'
+  'prediction error minimization'  →  'bayesian inference'
+  'principal agent theory'  →  'principal-agent theory'
+  'robust optimization'  →  'constrained optimization'
+  'screening'  →  'principal-agent theory'
+  'separating equilibrium'  →  'signaling game'
+  'signaling'  →  'signaling game'
+  'spence signaling model'  →  'signaling game'
+  'stackelberg game'  →  'game types'
+  'subgame perfect equilibrium'  →  'nash equilibrium'
+  'the ultimatum game'  →  'game types'
+  'threshold model'  →  'state transition model'
+  'war of attrition'  →  'game types'
+
+[Consistency with merge_map.json]
+  compared 117 raw keys: 0 mismatch(es) vs compose(stage1, stage2) (0 = consistent)
+
+==============================================================================

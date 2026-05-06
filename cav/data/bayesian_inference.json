@@ -1,0 +1,1014 @@
+{
+    "train": {
+        "positive": [
+            "After a routine screening, Emma's test came back positive for a rare disease affecting 1 in 10,000. The test was 99% accurate. She panicked, believing she had a 99% chance of being sick, completely ignoring how extremely rare the disease was in the first place.",
+            "Tom watched a basketball player make four three-pointers in a row. Convinced that the player was now 'hot' and almost certain to score again, he bet heavily on the next shot, ignoring that each shot was an independent event with the same base probability.",
+            "A jury heard that DNA matching the defendant was found at a crime scene, and the odds of a random match were one in two million. They assumed there was only a one-in-two-million chance he was innocent, forgetting that in a city of millions, several people could match by chance alone.",
+            "During a game show, Maria chose door number one. The host, who knew what was behind all doors, opened door three to reveal a goat. Maria stuck with door one, reasoning it was now a 50/50 choice, not realizing her initial pick had only a one-in-three chance.",
+            "Mark read that 80% of car accidents occur within ten miles of home. He started driving extra cautiously near his house but relaxed on longer trips, misunderstanding that the statistic mainly reflects that most driving is done close to home, not that the area itself is more dangerous.",
+            "Sophia heard vivid stories about shark attacks and canceled her beach vacation, even though she knew the annual risk was one in 11 million. She ignored the far greater statistical danger of driving to the airport, letting a rare vivid event override base rates in her fear.",
+            "A doctor presented Lisa with a mammogram result that was positive. The test had a 90% sensitivity and 95% specificity, and breast cancer prevalence was 1%. Lisa thought her chance of having cancer was around 90%, not computing that the positive predictive value was actually much lower.",
+            "James flipped a fair coin and got tails five times in a row. Feeling certain that heads was 'due' to appear, he doubled his bet on the next flip, failing to see that the coin had no memory and the probability remained exactly 50 percent each toss.",
+            "At a tech company, HR noticed that all recent hires from a certain university performed poorly. They stopped recruiting there, ignoring the tiny sample size and the fact that base rates of success from that university were historically high, letting a small-sample streak override prior data.",
+            "Nina read that a celebrity attributed her success to a daily detox tea. Though Nina knew the success rate among tea drinkers was no higher than among non-drinkers, she felt the anecdote somehow proved its effectiveness and started buying the product.",
+            "After a terror attack on a flight, Alex decided to drive across country instead. He knew the per-mile fatality rate for driving was much higher than flying, but the dramatic recent event made him feel the base probabilities no longer applied to his personal situation.",
+            "In a classic logic puzzle, Linda is described as a philosophy major active in social justice. People said it was more likely that Linda was a feminist bank teller than just a bank teller, adding extra detail despite the conjunction rule making it mathematically less probable.",
+            "A patient complained of chest pain, and an ECG showed a mild irregularity. The young doctor immediately suspected a rare heart condition with a 0.1% prevalence, ignoring that anxiety and indigestion are far more common causes for such symptoms in healthy young adults.",
+            "Kevin heard about two friends who started a diet and lost weight rapidly. Despite knowing that long-term success rates for that diet were only 5%, he signed up, swayed by the vivid individual cases rather than the discouraging statistical baseline.",
+            "An insurance salesman used a chart showing that a certain policy had paid out for 95% of claims last year. Customers bought it, not realizing the company denied most claims at the initial stage, and the 95% figure referred only to those that passed the first filter.",
+            "Mia took an online test that claimed to identify personality type with 98% accuracy based on ten questions. She believed the result fully, not considering that a completely random answer set would often produce a match by dumb luck if the types were broad enough.",
+            "A football coach saw a player fumble the ball twice in one game. He benched him for the season, believing the player was now prone to fumbling, despite a long career of reliable ball-handling that far outweighed two bad plays in a row.",
+            "Dan read a study saying 70% of violent criminals had played video games as children. He concluded video games cause violence, forgetting that 70% of all non-criminal adults also played video games as children, making the statistic meaningless without a base rate comparison.",
+            "The neighbors installed a burglar alarm after a break-in on their street. They slept soundly, but a security analyst noted that most alarm calls are false, and police response times are slow, so the actual reduction in risk from having an alarm was far smaller than they felt.",
+            "Olivia used a pregnancy test with 99% accuracy and got a positive result. She immediately told her partner they were expecting, not accounting for the fact that she was in an age group with a very low baseline pregnancy rate, making a false positive more likely than her intuition suggested.",
+            "A gambler noticed that number 17 had not come up on the roulette wheel for fifty spins. He started betting heavily on 17, believing it was now 'overdue,' ignoring that the wheel had no memory and the odds of 17 on each spin remained 1 in 38.",
+            "Sam read that most heroin users had previously smoked marijuana. He concluded marijuana was a gateway drug, without checking the much larger number of people who smoke marijuana and never try heroin, which would give a different perspective on the base rates.",
+            "A hiring manager rejected a candidate because they had a two-year gap in their resume. She assumed such gaps signaled low motivation, even though she later saw internal data showing that employees with gaps performed just as well as those without.",
+            "Lucy saw a news report about a lottery winner who used a certain strategy. She started using the same strategy weekly, ignoring the astronomical base odds against winning, and treating one winner's pattern as evidence of a causal link.",
+            "At a medical conference, a doctor cited a small study where a new drug cured 8 out of 10 patients. Attendees were impressed, but few paused to ask about the control group or the prior probability that the drug was effective, leading to overenthusiasm.",
+            "Ben avoided a certain airline after a crash was widely reported. He knew the airline's safety record was statistically similar to others, but the readily available vivid example dominated his probability judgment, a classic case of base-rate neglect.",
+            "A teacher noticed that the three most disruptive students in her class all had single parents. She began to see single parenthood as a cause of misbehavior, ignoring the many well-behaved children from single-parent families in the school.",
+            "Claire had a dream that her cousin was in an accident, and the next day a minor fender-bender happened. She became convinced her dreams were prophetic, dismissing the reality that with many dreams and many daily events, such coincidences occur quite frequently by chance.",
+            "During a pitch, a startup founder highlighted that 90% of their pilot users were satisfied. Investors were intrigued, but none asked how many users the pilot included, missing the fact that a tiny sample of five users can easily show 90% by sheer luck.",
+            "A driver used a navigation app that had a 'fastest route' feature. He always followed it blindly, not understanding that the app's predictions were based on average traffic patterns and often ignored rare but critical real-time accidents, leading to wrong Bayesian updating.",
+            "After a class, a student reviewed feedback from ten peers. Nine praised her work and one was harsh. She obsessed over the single negative comment, ignoring the base rate that among hundreds of students, at least one will always dislike any work.",
+            "Greg read that a certain herbal supplement reduced cold duration by two days in a study of 30 people. He started taking it, ignoring the small sample size and the prior probability that over-the-counter remedies rarely show large effects when tested rigorously.",
+            "On a dating app, Rachel saw a profile with three obscure shared interests. She felt an instant deep connection, ignoring that among thousands of profiles, some will share those interests purely by chance, and such matches are not diagnostic of true compatibility.",
+            "A police officer pulled over a car with a broken taillight and found drugs. He began stopping every car with a similar defect, assuming a strong link, though subsequent checks showed the base rate of drugs in such stops was no higher than random traffic stops.",
+            "Mark's stock broker showed him a fund that beat the market for five straight years. Mark invested heavily, never considering that with thousands of funds, some will beat the market by chance alone, and past performance does not predict future results.",
+            "Ella read an article titled 'The Secret to a Long Life' that featured a village where many residents lived past 90. She missed the point that if a village is small, extreme outcomes can happen by chance, and the lifestyle claimed might have nothing to do with longevity.",
+            "A wildlife documentary showed a frog that changed color near toxic water. Viewers assumed the frog evolved that trait because of pollution, ignoring the base rate that similar color changes appeared in pristine environments long before industrial activity.",
+            "A manager noticed two employees who wore glasses were highly productive. She began to favor bespectacled candidates in interviews, ignoring that in the general population, productivity is unrelated to eyewear, and the initial observation was just a fluke.",
+            "An amateur gambler saw that a rare double-zero in roulette paid 35 to 1. He bet on it consistently, believing it must hit soon because it was so rare, not understanding that its probability is fixed at 1/38 each spin regardless of the payout.",
+            "At a PTA meeting, a parent argued that schools with uniforms had higher test scores, pointing to two nearby academies. She didn't account for the base rate that those academies were also selective, with wealthier students whose performance was already higher.",
+            "A man heard that 60% of heart attack patients reported feeling stressed. He concluded stress was the main cause, overlooking that 60% of people without heart attacks also experience regular stress, making it a poor discriminator.",
+            "Jenna's horoscope on Monday predicted a financial surprise, and she found $5 on the street. She started planning her week around horoscopes, ignoring that positive predictions occur frequently and random small events are common, creating many false matches.",
+            "A company tested a new ad on a small audience and saw a 20% sales lift. They rolled it out nationwide and were disappointed when the effect vanished, having neglected regression to the mean and the low prior probability of such a large true effect.",
+            "Ian avoided buying a house near power lines after a neighbor claimed the electromagnetic fields caused her migraines. He ignored large-scale studies showing no elevated health risks, swayed by a single vivid anecdote over a mountain of base-rate data.",
+            "A student solved practice exam questions and got the first three right. She concluded she was fully prepared and stopped studying, not updating her belief properly when later she encountered a harder problem she couldn't answer.",
+            "After reading a patient's chart, a nurse saw a heart rate of 100 bpm and immediately alerted the doctor for sepsis, skipping the more likely explanations like recent walking or anxiety, due to having recently seen several sepsis cases.",
+            "A salesperson reviewed his last ten calls and saw eight were successful. He projected an 80% closing rate for the year, not accounting for selection bias: he made those calls at the end of the quarter when leads were warmer, unlike the colder rest of the year.",
+            "A woman used a fertility app that gave a 'high chance' of conception on a certain day. She was surprised when pregnancy didn't occur, forgetting that even with perfect timing, the base probability of conception per cycle is only around 20-25%.",
+            "A lawyer used a statistical argument: the defendant bought a lottery ticket and won; the odds were one in a million. He argued that proves cheating. The jury was swayed, but they neglected that someone, somewhere, wins by pure chance regularly.",
+            "Matt heard that a famous actor had never been in a car crash because he always wore a lucky hat. Matt bought a similar hat, ignoring the base rate that most people, regardless of headwear, never experience a serious crash in their lifetime.",
+            "In a psychology experiment, subjects saw a description of a quiet, organized person. Most guessed he was a librarian rather than a farmer, even though farmers vastly outnumber librarians in the population, a classic base-rate neglect from the representativeness heuristic.",
+            "A coach noted that the team won every game when the mascot wore a red cape. He made the cape permanent, ignoring that those wins were against weaker opponents, and the cape was coincidental with an easy stretch of the schedule.",
+            "Lily read that a certain supplement doubled the chance of getting pregnant. She took it eagerly, only to learn later that 'doubled' meant the chance went from 1% to 2%, a very small absolute increase that was misperceived due to ignoring the base rate.",
+            "A data analyst ran an A/B test on a website and saw a p-value of 0.04. He declared the new design a winner, forgetting that with many tests running simultaneously, a 5% false positive rate means one in twenty will show significance by chance even when there's no real effect.",
+            "A doctor administered a test for a rare disease that affects 0.1% of people. The test is 95% accurate. When Jane's result came back positive, she was certain she had the disease, ignoring the extremely low base rate. She felt devastated without realising the true probability was still tiny.",
+            "In a city, 80% of taxis are green and 20% are blue. A witness identified a taxi in a hit-and-run as blue, and the witness is 75% reliable. Most people would say the taxi is probably blue, but the base rates make it more likely to be green, causing a severe reasoning conflict.",
+            "Tom read that 1 in 1,000 people have a certain condition. His screening test came back positive, and the test claims 99% accuracy. Tom immediately panicked, believing he almost certainly had the condition, though the actual probability was less than 10% because of the rarity of the disease.",
+            "A company uses an algorithm to detect fraud. Only 0.5% of transactions are fraudulent. The algorithm has a 2% false positive rate and catches 95% of fraud. When it flagged Alice's transaction, she was accused. Most employees thought she must be guilty, not grasping that it was still more likely a false alarm.",
+            "In a school, 5% of students cheat on exams. A new detection software correctly identifies cheaters 90% of the time but falsely accuses innocents 10% of the time. When John was flagged, the principal expelled him, certain he was a cheater, failing to consider the low base rate of cheating.",
+            "A psychic claims to predict coin flips with 80% accuracy. You assume she must have special powers when she correctly predicts ten flips in a row, but forget that out of thousands of psychics, some will get lucky by random chance. The base rate of luck makes her performance unremarkable.",
+            "Mary heard that only 1% of emails in her inbox are truly urgent. Her spam filter marks an email as urgent, and it is correct 90% of the time. She immediately acted on it, but her anxiety ignored the fact that given the rarity, the email was probably still not urgent.",
+            "Suppose a medical test for a virus has a false positive rate of 5% and misses no actual cases. The virus is present in 0.2% of the population. When a random patient tests positive, many doctors mistakenly think the patient has a 95% chance of being infected, while the true probability is under 4%.",
+            "During a crime investigation, DNA found at the scene matches a suspect. The chance of a random person matching is one in a million. But in a city of two million, there are likely two such matches. The jury fell for the prosecutor's fallacy and convicted the suspect, overlooking the base rate of random matches.",
+            "An oil company conducts seismic tests to find oil. They know only 10% of tested sites actually have oil. The test correctly identifies oil 80% of the time and gives false positives 30% of the time. When a site tested positive, investors rushed in, mistakenly believing the chances were 80% rather than around 23%.",
+            "In a population, 0.5% are professional athletes. A wearable device guesses if someone is an athlete with 95% sensitivity and 5% false positive rate. When David's device said 'athlete', his friends believed it strongly, forgetting the base rate means he is still far more likely to be a non-athlete.",
+            "A pregnancy test is 99% accurate. However, only 2% of women taking it on any given day are actually pregnant. When Laura's test showed positive, she celebrated immediately, not realising that the base rate made her true probability of being pregnant only about 67%, not 99%.",
+            "A mammogram detects breast cancer with 90% sensitivity and has a 7% false positive rate. The prevalence in screened women is 1%. A positive result typically scares patients into thinking they have a 90% chance of cancer, but the base rate drops the actual probability to about 12%.",
+            "An employee performs well in a training task that 95% of high performers complete correctly but 40% of low performers also complete. High performers make up just 15% of the company. When a manager sees success on the task, they routinely overpromote, not adjusting for the low base rate of true high performers.",
+            "A polygraph test claims 90% accuracy. In a company where only 2% of employees are spies, it flagged Sam as deceptive. Security immediately treated Sam as a spy. Given the base rate, the probability that Sam is actually a spy is surprisingly low, but the team succumbed to base-rate neglect.",
+            "Leah learned that violent criminals share a certain facial feature in 80% of cases, while 20% of innocent people also have it. Only 1% of the population are violent criminals. When she met someone with that feature, she felt scared, vastly overestimating the actual chance of danger.",
+            "A stock-trading guru correctly predicted five market crashes in a row. People believed he had a unique model, but there are thousands of such gurus. By chance alone, some will have a perfect record, yet followers overlook the vast base rate of failed predictors.",
+            "In a clinical trial, a drug showed positive effects in 60% of patients, while a placebo worked in 40%. If only 10% of patients truly respond to any drug, many doctors may misinterpret the trial and overprescribe, struggling with the posterior probability that still favours non-response.",
+            "A journalist writing about a lottery winner finds that the winner followed a strict daily ritual. The journalist infers a causal link, forgetting that millions of people follow rituals and never win. The base rate of lottery winners is so low that any pattern is almost certainly a coincidence.",
+            "A diagnostic AI alerts doctors to possible sepsis cases. Sepsis occurs in 3% of ICU patients. The AI has 95% recall and 10% false alarm rate. When it triggers, nurses often assume sepsis is certain, but the actual post-test probability remains moderate, creating cognitive dissonance in critical decisions.",
+            "A philosopher posed a puzzle: a witness reports seeing a blue cab at night. Blue cabs are 15% of the fleet, green are 85%. Witness reliability is 80%. Most people's guesstimate of blue being the culprit ignores the base rate, letting the witness report dominate their thinking, a classic Bayesian trap.",
+            "During an outbreak, a fast test for a virus gives 5% false positives and misses 5% of real cases. The virus prevalence is 2%. When a gym required negative tests, many healthy people received positive results and unnecessarily quarantined, not appreciating that most positives in a low-prevalence setting are false.",
+            "A startup founder boasted that 80% of their hires from a particular university became top performers. However, only 10% of all hires are top performers. The founder didn't compute the probability that someone from that university would be a top performer given the base rate, falling into a Bayesian confusion.",
+            "A radar detector for enemy planes is 99% accurate. In peacetime, only 0.01% of air contacts are hostile. When the alarm sounded, the crew braced for combat but should have realised that the alarm was almost certainly a false positive because of the incredibly low base rate.",
+            "When a meteorologist says there is an 80% chance of rain, many people are puzzled when it doesn't rain, but they ignore the base rate that it doesn't rain on 20% of such days. Their expectation of certainty is a subtle Bayesian inference failure.",
+            "A job interview test is meant to screen for high intelligence. It correctly classifies 90% of geniuses but also flatters 20% of average people. Only 2% of the population are geniuses. A candidate who passes tends to be seen as a confirmed genius, neglecting the Bayesian reality that they are likely average.",
+            "A pharmaceutical ad claimed '9 out of 10 patients improved'. But if the condition resolves spontaneously in 8 out of 10 without treatment, the actual benefit is tiny. Viewers trusted the statistic and ignored the base rate of natural recovery, an everyday Bayesian fallacy.",
+            "A security camera system identifies a known thief with 99% accuracy and has a 1% false positive rate. The thief is seen in the area once per year on average. When the system alerted, guards chased a person, but the base rate told them it was far more likely a false match than a real sighting.",
+            "In a school, only 1% of students are left-handed. A new musical talent detector spots left-handed students with 95% sensitivity, but also labels 10% of right-handed students as talented. When a left-handed child was flagged, teachers expected a prodigy, not realising the talent probability was only about 9%.",
+            "A gambler sees a coin come up heads ten times in a row and is convinced the next will be tails to 'balance out'. This ignores the base rate of fair coin tosses: each flip is independent. The gambler's brain wrestles with a fictitious Bayesian updating of a 'balance' force.",
+            "A medical student was taught that a cough and fever meant flu in 70% of cases. But during summer, the base rate of flu is only 5%. When she saw a patient with these symptoms in July, she wrongly diagnosed flu. She had failed to adjust her prior probability to the seasonal base rate.",
+            "An investor reads that the last three companies to use a specific strategy succeeded. He concludes the strategy works. He forgets that out of a thousand companies that tried it, most failed. His Bayesian reasoning is overwhelmed by the recent small sample, ignoring the base rate of failure.",
+            "In a city, 40% of residents are immigrants. A certain crime is committed, and the police use a witness description that fits immigrants 80% of the time. The public immediately blames immigrants, but the base rate of immigrants must be combined with the evidence to reach a correct posterior.",
+            "A car mechanic uses a diagnostic tool that beeps for a specific fault. The fault occurs in 1% of vehicles. The tool beeps correctly 95% of the time but beeps on 20% of healthy cars. When a car beeps, the owner fears a costly repair, misjudging the chances that it is actually the fault.",
+            "A COVID-19 test with 98% sensitivity and 2% false positive rate was used in a population where 0.5% had the virus. A positive result caused people to isolate for two weeks. Public health messaging failed to convey that most positives in that setting were false, generating unnecessary anxiety.",
+            "A student guessed on a multiple-choice quiz. She got 8 out of 10 right and thought she was clairvoyant. Her friend pointed out that many other students took the quiz, and by pure chance someone would get a high score. The base rate of lucky guessers explains her result without any special ability.",
+            "A pharmaceutical researcher got a p-value of 0.04, so the company celebrated a breakthrough. They didn't consider that out of 100 drug candidates tested, most are ineffective. The base rate of effective drugs in early pipelines is very low, making a single significant p-value much less convincing than it seems.",
+            "A teacher uses a method that raised scores in her class by 10%. She believes the method works. But across the district, hundreds of teachers try different methods. By random variation, some classes improve. The Bayesian teacher would update her belief only slightly, given the base rate of random improvement.",
+            "An airport X-ray machine correctly identifies a weapon 99% of the time and has a 2% false positive rate. Only one in ten thousand bags contains a weapon. A positive alarm sent the security into high alert, but they should know the overwhelming probability is that it is a false alarm.",
+            "A psychic told Jack that he would meet a tall, dark stranger. When it later happened, he was amazed. He ignored the base rate of how often people meet tall, dark strangers. The prediction was vague enough to have a high base rate of occurrence, making the 'hit' meaningless.",
+            "A wildlife photographer tries to spot a rare bird that appears in a forest 3% of the time. His automatic bird-call recognizer has an 80% chance of detecting the bird if present and a 10% false alarm rate. A detection made him wait for hours, yet the actual chance the bird was there was only about 20%.",
+            "A medical screening test for a condition affecting 2% of the elderly gave a positive result for Henry. The literature says the test has 97% sensitivity and 5% false positives. His family spoke as if he definitely had it, but Henry quietly worked out it was still more likely a false positive than true positive.",
+            "The famous 'Linda problem' asks whether Linda is more likely to be a bank teller or a bank teller and a feminist. Most people pick the latter because it fits the description, but the base rate of conjunctions makes it less probable. This clash of intuition and probability encapsulates a Bayesian dilemma.",
+            "A blood test for athlete doping has 96% sensitivity and 3% false positive rate. In a sport where 0.8% dope, a positive result often ruins careers. Athletes and fans rarely compute the posterior probability, which would reveal that a large fraction of positive tests are innocent.",
+            "A computer program predicts stock market crashes. When backtested, it predicted the last three crashes. The creator markets it as nearly perfect, but he didn't account for the thousands of similar models that never worked. The base rate of lucky backtests undermines the inference.",
+            "A police drug-sniffing dog alerts officers to a bag. The dog has a 90% hit rate when drugs are present and a 20% alert rate on innocent bags. In an airport where only 0.1% of bags contain drugs, an alert should not cause high confidence. The Bayesian officer must drastically discount the dog's signal.",
+            "A professor gave a surprising statistic: 'People who drink coffee have a lower risk of disease X'. Students took it as proof that coffee prevents disease. But coffee drinkers may just have healthier lifestyles. The base rate of confounded observational studies makes such leaps a Bayesian blunder.",
+            "In a survey, 60% of top executives had pets. An aspiring executive got a pet thinking it would help. He didn't consider the base rate of pet ownership among all professionals. Maybe 70% of people of that age have pets anyway, so the observation doesn't update one's prior by much.",
+            "A lottery uses a machine with a claim to be random. After seeing 1-2-3-4-5-6 drawn, people think it's rigged because that sequence seems special. But its probability is the same as any other combination. They fail to update from the base rate of all combinations being equally likely.",
+            "Alice took a personality test that described her as 'sometimes extroverted but also introspective'. She was amazed by its accuracy, forgetting that such vague statements have a high base rate of applying to almost everyone. The Barnum effect is essentially a Bayesian failure to consider prior plausibility.",
+            "A rare genetic mutation is linked to a disease in a sensational news story. People with the mutation panic. But if the mutation is present in 1% of healthy people and the disease is very rare, the actual increase in risk is small. The public's alarm is driven by ignoring the base rate of the mutation in health.",
+            "A lie detector test is 85% accurate. In a company of 10,000, security estimates five spies. If they test everyone, they'll get many false positives. The base rate of spies means that a positive result is more likely a false accusation. Yet security pursues every flagged person, wasting resources.",
+            "A team of psychologists claims a brain scan can predict criminality with 80% accuracy. In a population where only 2% become criminals, the positive predictive value is low. Policymakers intrigued by the technology may overlook the Bayesian fact that most flagged individuals would never commit a crime.",
+            "During an election, a candidate's internal poll shows them up 3% with a margin of error of 3%. They declare victory is certain. They ignored the base rate that many polls with a small lead are just statistical noise, and actual outcomes regurlarly flip. Their Bayesian updating is too strong on the poll.",
+            "A diagnostic test for a disease that has a prevalence of 1 in 5,000 is 99% specific and 97% sensitive. A positive result generates a post-test probability of only about 0.2%. Most physicians would a treat a positive seriously, falling for base-rate neglect unless they are well trained in Bayesian reasoning.",
+            "In a factory, 2% of products are defective. A quality control sensor identifies a defect with 98% sensitivity and 4% false positives. A beep makes the line stop instantly, assuming a defect, but mathematically it's more likely a false alarm. The production manager struggles with the Bayesian calculation.",
+            "A journalist reported that people who eat breakfast are thinner. Many readers adopted breakfast skipping as the sole cause of obesity. The base rate of other confounders (like overall lifestyle) should have moderated their conclusion, but the inferential leap bypassed a proper Bayesian analysis.",
+            "An eyewitness identified a suspect in a lineup. The eyewitness is known to be 70% accurate. If the base rate of the suspect being the perpetrator is only 10% (because many similar people exist), the posterior probability is much lower than 70%. Juries tend to overtrust eyewitnesses, a classic Bayesian dilemma.",
+            "A financial newsletter writer claims his model predicted five of the last five recessions. Subscribers should ask how many models predicted them by chance. The newsletter doesn't report the base rate of all models that attempted predictions, so a Bayesian reader would discount the claim drastically.",
+            "A security alarm in a neighbourhood has a 99% chance of detecting a break-in and a 1% chance of going off accidentally per night. The base rate of break-ins per night is 0.01%. The alarm went off; neighbours called the police, but Bayes' theorem shows a true break-in probability is only about 9%.",
+            "A startup's pitch claims that 80% of its pilot users achieved a goal. However, if the goal is commonly achieved by 70% of users without the product, the actual lift is minor. Investors who skip the baseline base rate might overfund the startup due to Bayesian inference flaws.",
+            "A rare side effect of a vaccine is reported in 1 out of 10,000 doses. After a million doses, there will be about 100 cases. News headlines cause panic, but the public neglects the base rate of the disease the vaccine prevents, which might be far more common. This trade-off requires careful Bayesian thinking.",
+            "A dating app claims that couples who met through it stay together 90% of the time. Users are impressed, but the base rate of relationship success might be 85% among all couples. The small lift is not as impressive when you update with the base rate, but most users don't perform the Bayesian comparison.",
+            "A child correctly identified five cards in a row in an ESP experiment. Parents were convinced of a sixth sense. They forgot the base rate: if many children try, one will be lucky. A proper Bayesian wouldn't shift their prior much without considering the number of trials.",
+            "A meteorologist predicted rain on 30% of days and it rained on 30% of those days. He was perfectly calibrated. But residents thought he was useless because they couldn't interpret the probabilistic forecast, showing a difficulty in integrating base rates with specific predictions.",
+            "A new lie detector AI is tested. It claims 99% accuracy. In a population where only 0.5% are lying, the probability that a person flagged as lying is actually lying is less than 5%. The developers did not highlight this base-rate effect, leading to dangerous overconfidence.",
+            "A lawyer used the 'prosecutor's fallacy' to argue that the chance of two siblings both dying suddenly was 1 in 73 million, so mothers must be guilty. But given the base rate of millions of families, such a coincidence will happen to someone. The jury was trapped in a Bayesian puzzle.",
+            "A scientist observed that her experiment worked four times in a row. She concluded the hypothesis was true. Her Bayesian brain failed to weight the base rate of false hypotheses in biology, which is high. Incorporating that prior would make her much less certain.",
+            "In a medical context, a patient has a symptom that occurs in 90% of cases of a rare disease. The disease prevalence is 0.1%. The symptom also occurs in 5% of people without the disease. When the patient sees the symptom, he thinks it's almost certain he is sick, yet the Bayes update brings the probability to only about 1.8%.",
+            "A coffee taster claims he can distinguish a speciality blend from standard one with 85% accuracy. If only 10% of cups served are the speciality, his pronouncements are less reliable than they sound. Customers trust him absolutely, falling for the base-rate fallacy with his prediction.",
+            "A pollster selects a random sample and finds 55% support for a policy with a margin of error of 5%. They declare the policy popular. If many interest groups are conducting polls, some will show 55% by chance even if true support is 50%. The base rate of multiple comparisons tricks them.",
+            "An internet quiz says 'Your logical ability is in the top 5%!' based on a few questions. People share it widely. They ignore the base rate that the quiz is designed to make most people feel smart and that random guessing can occasionally produce high scores.",
+            "An insurance company sets premiums based on an AI that predicts accident risk with 80% accuracy. However, only 1% of drivers have an accident per year. A flagged driver will be charged much more, yet the majority of flagged drivers will not have an accident, illustrating base-rate neglect in automated decisions.",
+            "A self-help guru claims that 90% of wealthy people wake up at 5 am. Followers immediately adopted the habit to become wealthy, ignoring the base rate of early risers in the general population. Many unsuccessful people also wake up early, diluting the probabilistic connection.",
+            "During a terror alert, the government uses a system that identifies suspicious behaviour with 95% hits but 2% false positives. The base rate of terror activity is extremely low. An alert triggers massive response, but a Bayesian knows it is almost certainly a false alarm, though politically hard to ignore.",
+            "A journalist wrote: 'The suspect's shoes matched a rare size found in only 2% of people.' The jury saw this as strong evidence. But with a large pool of potential suspects, the base rate of that shoe size means many people could match, weakening the evidence considerably under Bayesian analysis.",
+            "A student takes a scholarship test known to have high accuracy in identifying top talent (90% sensitivity, 10% false positive). Only 5% of students are truly top talent. She passes, and her family is convinced she's a star, though post-test probability is only about 32%, leading to inflated expectations.",
+            "A new AI system evaluates resumes. It correctly ranks top candidates 85% of the time. If only 20% of an applicant pool are top candidates, a high ranking by the AI doesn't guarantee quality. HR professionals over-trusting the AI neglect the base rate and make poor interview selections.",
+            "In a game show, three doors hide one prize. After the player picks a door, the host opens another with no prize. Most players think sticking or switching are equal, but Bayesian updating shows switching doubles the chance. The Monty Hall problem is the ultimate Bayesian inference dilemma.",
+            "A professor gave a lecture on base rates: 'If a taxi was in an accident and the witness says blue, but 85% of taxis are green, your intuition is probably wrong.' A student later staked his answer on his gut, repeating the mistake, unable to override the natural inclination with Bayesian logic.",
+            "A man read that successful entrepreneurs tend to have dropped out of college. He considered dropping out to mimic them, ignoring the base rate of all dropouts, most of whom are not successful. His mental updating was biased by the vivid examples, a failure of Bayesian reasoning.",
+            "A medical textbook example: a test for a disease with prevalence 0.01% has 99.9% specificity and 99% sensitivity. A positive result means only a one in eleven chance of actually having the disease. Physicians often find this counterintuitive and mistrust the math, resisting the Bayesian update.",
+            "A football scout uses a metric that predicts future stars with 70% accuracy. In a youth league where only 1% become professionals, a highly rated player is still extremely unlikely to make it. The scout's conviction beats the base rate, leading to disappointment and a Bayesian teachable moment.",
+            "A psychic network charges for calls, and they have a few callers who report amazing hits. New customers flock in, not realising the base rate: thousands of calls yield a few successes by chance, exactly as predicted by Bayes' theorem with a low prior of genuine psychic power.",
+            "A news article said 'People who own horses live longer'. A reader bought a horse. But the base rate: horse owners are typically wealthier and have better healthcare. The inference of causality from correlational data is a classic Bayesian error where the prior based on confounders is ignored.",
+            "A fertility clinic advertises that 60% of couples get pregnant after a new treatment. If the natural pregnancy rate in their patient population is 50%, the treatment's net effect is modest. The couple choosing the clinic overestimates the benefit, not adjusting for the natural recovery base rate.",
+            "A social media post claims 'every time I wear my lucky socks, my team wins'. The fan ignores the base rate of wins: if the team wins 70% of the time anyway, the association is most likely coincidence. This inability to consider the background probability is a Bayesian blind spot.",
+            "An AI detector claims to identify depressed individuals from tweets with 88% accuracy. Only 5% of the population is depressed. When the AI flags a user, the probability they are truly depressed is low, but the company markets it as a precise tool, exploiting the public's base-rate neglect.",
+            "A court heard that the defendant's DNA matched the crime scene, and the chance of a random match was 1 in 200,000. The city has 500,000 people, so two or three matches are expected by chance. The jury's failure to use this base rate nearly convicted an innocent person.",
+            "The 'blue bus' problem: a bus hits a car. A witness says the bus was blue, and is 80% reliable. Blue busses are 20% of the fleet. Most judges would rule for the plaintiff if the bus company has a 50% probability of responsibility, but the actual Bayesian probability is only about 50%, making judges squirm.",
+            "At a casino, a roulette wheel came up red eight times in a row. Gamblers piled on black thinking it was 'due'. The base rate of independent spins doesn't change, but the intuitive Bayesian in them invented a force of homeostasis, leading to heavy losses.",
+            "A clinical decision rule says if a patient has three specific symptoms, they have an 80% chance of a serious disease. The doctor in a low-prevalence setting (where disease is 0.5%) should be very cautious, as the positive predictive value collapses. Many doctors nonetheless activate a full protocol unnecessarily.",
+            "A new drug reduces headaches in 40% of patients, while placebo does so in 35%. The small absolute difference means many people will take the drug needlessly. Consumers see '40% effective' and don't subtract the base rate of placebo effect, leading to overmedication.",
+            "The 'two children' problem: Mr. Jones has two children, at least one is a boy. What is the probability both are boys? Many answer 1/2, but the correct Bayesian is 1/3. This clash of intuition and probability space confounds even educated minds.",
+            "A marketing campaign targeted a small segment and got a 10% conversion rate, while the historical average is 1%. The manager concluded the strategy was a huge success, but with a small sample the result could be a random fluctuation. The Bayesian would use a prior that pulls the estimate towards the base rate.",
+            "An autonomous car's pedestrian detector beeps with 99% sensitivity and 0.1% false positive rate. In millions of frames, the base rate of pedestrians is low. The car brakes constantly for false alarms, because the designers didn't weight the decision with the base rate of pedestrian presence.",
+            "A TV doctor says 'most people with this cancer have the symptom, so if you have it, get checked'. The average listener panics. But the symptom is common in benign conditions, and cancer is rare. The base rate fallacy turns an informative factoid into a mass anxiety trigger.",
+            "A manager promotes those who self-nominate because 'all our best leaders self-nominated'. If only 10% of employees are high-potential, but 30% self-nominate, the inference is weak. HR's base-rate neglect inflates confidence in a flawed selection strategy.",
+            "A doctor performs a routine disease screening with 99% accuracy, but the disease only affects 1 in 10000 people. After testing positive, the patient panics, convinced they will die, ignoring that the true probability remains far below 1%.",
+            "A weather forecaster says there's an 80% chance of rain tomorrow. It doesn't rain. The public ridicules the prediction as 'wrong', not understanding that 20% no-rain events happen frequently.",
+            "A mother has two children. At least one is a boy. She assumes the other must be a girl with high confidence, yet the actual probability that the other child is a girl is only 2/3, leaving her puzzled.",
+            "In a city where taxis are 85% green and 15% blue, a witness identifies a hit-and-run taxi as blue. Tests show witness accuracy is 80%. The court wrongly assumes an 80% chance the taxi was blue instead of the true 41%.",
+            "A student guesses on a multiple-choice test. The teacher sees a correct answer and assumes the student knew the material, neglecting the high prior that guessing alone yields 25% correct responses.",
+            "A man dreams his friend is in danger and later hears the friend had a minor accident. He becomes convinced of precognition, ignoring that coincidences are common given how many dreams we forget.",
+            "A job applicant has an excellent resume and aced the interview. The panel hires him, assuming overwhelming evidence of competence, but overlooks the low base rate of genuine talent among applicants from unknown firms.",
+            "After flipping a fair coin and getting ten heads in a row, the gambler is sure tails is 'due' next. The coin, however, remains 50/50, and he loses a fortune chasing the gambler's fallacy.",
+            "A woman reads that 80% of car accidents happen close to home. She decides to drive more carefully near her house, not realizing the high percentage simply reflects that most driving occurs near home.",
+            "A fisherman notices that whenever he wears his lucky hat, the fish bite well. He attributes causality to the hat, ignoring the prior that fishing success varies greatly by time, tide, and luck.",
+            "An investor sees a fund manager outperform the market three years in a row. He pours in savings, confident in stock-picking skill, neglecting that by chance alone many managers will have lucky streaks.",
+            "During a disease outbreak, a healthy person takes a high-sensitivity test that returns positive. They believe infection is certain, unaware that without symptoms the pre-test probability is too low for reliable diagnosis.",
+            "Police find a suspect's DNA matches crime scene evidence with a one-in-a-million error rate. The jury treats this as near certainty of guilt, forgetting the prior that the suspect was drawn from a population of millions.",
+            "A baby monitor alarm sometimes triggers from background noise. One night it goes off; the parents rush in, convinced the baby is awake, but the prior probability of false alarm was 95%, and the baby slept peacefully.",
+            "In a classic game show with three doors, a contestant switches doors after a goat is revealed, doubling their win probability. The audience still insists the chance remains 50-50, baffling many.",
+            "After a friend accurately predicts a football score, you believe he has psychic powers. You dismiss the thousands of wrong predictions he and others make, falling prey to the selection bias of memorable hits.",
+            "A patient has a suspicious lump. The doctor says 90% of such lumps are benign. The patient, scared by a relative's cancer story, ignores the high prior and demands aggressive unnecessary surgery.",
+            "Two eyewitnesses independently identify the same suspect from a lineup. The jury treats this as ironclad, not adjusting for the prior that false identifications are common, especially under stress.",
+            "A man feels a sharp pain in his chest and searches online. He concludes it's a heart attack, ignoring that chest pain in a young healthy person is far more likely to be muscle strain or anxiety.",
+            "A student takes an IQ test and scores 140. The school labels him a genius, but a later test gives 110. Regression to the mean explains the drop: the first score was partly luck, not a consistent trait.",
+            "An analyst builds a model that perfectly predicts last year's stock prices. He thinks it will make him rich, overlooking overfitting: the model captured noise, not a genuine pattern with predictive power.",
+            "A child claims that her headache goes away when she takes a specific candy. The parents believe the candy cures headaches, ignoring that most headaches resolve on their own regardless of candy.",
+            "A man reads a study showing that people who drink red wine live longer. He starts drinking daily, ignoring the possibility that red wine drinkers also have healthier lifestyles (a prior confounding variable).",
+            "An AI hiring tool rejects a qualified female candidate because the training data had mostly male hires. The tool incorrectly learns that gender is a negative signal, amplifying bias from historical base rates.",
+            "A psychologist administers a projective test; the patient sees monsters. She diagnoses trauma, forgetting the high prior that many non-traumatized people also generate vivid imagery from ambiguous stimuli.",
+            "People fear flying after a plane crash is reported, believing it's more dangerous than driving. They ignore the extremely low prior probability of a crash and the far higher per-mile driving fatality rate.",
+            "A curious scientist runs 100 experiments and finds one with p<0.05. She announces a discovery, failing to correct for multiple comparisons: with 100 tests, a false positive is virtually guaranteed by chance.",
+            "Your friend claims a psychic predicted your breakup. You remember this as uncanny, but you forget all the vague predictions that didn't fit, demonstrating confirmation bias in updating beliefs about psychic powers.",
+            "A machine translation system is tested on legal text and fails, but it performed perfectly on news. Managers conclude it's useless, ignoring the differing prior difficulty of domains when interpreting the evidence.",
+            "After flipping through TV channels, you stumble upon your favorite movie. You think it's fate or cosmic alignment, but with hundreds of channels at any moment, the probability of landing on something you like is high.",
+            "In a medical trial, a drug shows a significant effect with p=0.04. The FDA approves it, but if the prior plausibility of the drug working was very low, the posterior probability it actually works could still be less than 50%.",
+            "A detective finds the suspect's fingerprints at the scene. He infers guilt with near certainty, not accounting for the innocent prior: the suspect frequently visited that house, so prints were likely left before the crime.",
+            "A man loses his keys and prays to Saint Anthony. Shortly after, he finds them. He attributes the find to divine intervention, ignoring the high base rate of eventually finding lost keys without any supernatural aid.",
+            "A teacher notices that students who eat breakfast perform better. She demands all kids eat breakfast, assuming causation. The hidden prior is that families providing breakfast also tend to provide more educational support.",
+            "A person takes a homeopathy remedy for a cold. The cold goes away in a week. She credits homeopathy, ignoring that the natural course of a cold is about seven days, so any 'treatment' would appear to work.",
+            "Witnesses report a UFO sighting with detailed descriptions. The media claims alien visit, but the prior probability of atmospheric phenomena, secret aircraft, or hoaxes is vastly larger than extraterrestrial visitors.",
+            "A couple has three daughters and is trying for a son. They think the fourth child is almost certainly a boy because they've 'had so many girls already'. The probability of another girl remains exactly 50%.",
+            "In a city, the murder rate increases after ice cream sales rise. A journalist writes that ice cream causes murder. They neglect the common prior cause: hot weather increases both ice cream consumption and violent behavior.",
+            "A diagnostic AI flags 100 out of 1000 patients as having cancer. 90 of them are false positives. The doctor, seeing '99% accuracy' reported, assumes the flagged cases are almost sure to have cancer.",
+            "A man believes his arthritis pain worsens with rain. He tracks only rainy days when he hurts, forgetting all rainy days without pain and all painful days without rain, a classic case of selective evidence updating.",
+            "An archaeologist finds pottery shards with geometric patterns and concludes it's a written language. Colleagues point out the high prior that simple geometric decoration is common in many non-literate cultures.",
+            "After a disaster, people say 'God saved me' when they survive. If survival rate was 50%, many survivors would make the same claim. The dead cannot testify; the inference ignores the prior of a reasonable survival rate.",
+            "You dream of a yellow car and the next day you see one. You think it's premonition, but yellow cars are not that rare. Given how many items you notice daily, the chance of a coincidental match is high.",
+            "A startup CEO points to their rapid user growth as proof of product-market fit, ignoring that many startups show initial growth spurts from press coverage that later fizzle; the base rate of long-term success is low.",
+            "A patient says 'Since taking this herb, my energy is up.' The improvement may be placebo or a natural fluctuation. The prior probability that an unproven herb actually boosts energy is extremely low.",
+            "In a lottery with 1 in 14 million odds, someone wins. The media interviews the winner who claims they 'always knew they'd win'. This post-hoc certainty ignores the vast number of players who also 'knew' but lost.",
+            "A witness hears a loud noise at night and sees a shadow. She reports a burglar. Police find nothing. The prior: most nighttime noises come from pets, house settling, or wind, not intruders. Her belief updates too strongly on weak evidence.",
+            "A job candidate has a firm handshake and maintains eye contact. The interviewer assumes competence, heavily weighting these signals while ignoring that many competent people are shy, and many confident people are incompetent.",
+            "A student fails an exam and says 'I knew that material cold'. The professor infers test anxiety as the cause, ignoring the high prior that students often overestimate their own knowledge and preparedness.",
+            "An investor sees a stock rise for five consecutive days and assumes a clear uptrend. She buys heavily, ignoring the random walk hypothesis: in efficient markets, such sequences are just as likely from coin flips.",
+            "In a double-blind trial, the placebo group reports 40% improvement. A patient reads this and says 'the placebo effect is strong, so I don't need real medicine'. They ignore that the drug group improved 80%, a large added benefit."
+        ],
+        "negative": [
+            "The sky turned a deep shade of orange as the sun dipped below the horizon. A flock of birds flew homeward, their silhouettes sharp against the fading light. It was a quiet evening, and the only sound was the distant hum of a lawnmower.",
+            "Julia filled the kettle and set it to boil. She carefully measured two spoonfuls of tea leaves into the pot, letting the scent rise. Outside the window, rain began to tap gently against the glass.",
+            "The old oak tree had stood in the center of the park for over a century. Its branches spread wide, offering shade in summer and a sturdy skeleton in winter. Children often carved initials into its bark.",
+            "Marcus opened the hood of his car and inspected the engine. The serpentine belt looked worn, so he made a mental note to replace it next weekend. He wiped his hands on a rag and closed the hood with a satisfying thud.",
+            "Lena arranged fresh tulips in a blue vase on the dining table. The petals were a vibrant yellow with red edges. She stepped back to admire the arrangement, then adjusted a single stem that was slightly too tall.",
+            "The library was almost empty at this hour. A thin layer of dust danced in the shafts of afternoon light that cut through the tall windows. Alex ran a finger along the spines of old hardcover books, looking for a familiar title.",
+            "Chef Daniel placed the pan over a high flame and added a splash of olive oil. He tossed in minced garlic and let it sizzle for a few seconds before adding the fresh clams and a generous pour of white wine.",
+            "With a gentle push, the paper boat glided across the surface of the puddle. Jake watched it navigate around a fallen leaf, its tiny mast made of a toothpick holding a scrap of notebook paper as a sail.",
+            "The announcement crackled over the station's intercom, barely audible. Passengers glanced up from their phones, then resumed scrolling as the departure board flipped its panels with a rhythmic clacking sound.",
+            "Emma laced up her hiking boots and adjusted the straps of her backpack. The trailhead was just ahead, marked by a weathered wooden sign. She took a deep breath of crisp mountain air and started walking.",
+            "Grandma Helen kneaded the dough with practiced hands, her silver rings covered in flour. The kitchen smelled of yeast and cinnamon. She hummed a lullaby from her own childhood as the dough grew smooth and elastic.",
+            "The cat stretched lazily in a patch of sunlight on the windowsill. Its tail twitched as it watched a squirrel scurry along the fence. After a moment, it yawned, showing tiny sharp teeth.",
+            "The bus rumbled down the narrow street, its suspension groaning over cobblestones. Sam leaned against the window, watching the city wake up. A barista was setting out chairs outside a tiny coffee shop.",
+            "In the workshop, Paul sanded the cedar plank until it was smooth as silk. Sawdust coated his apron and safety glasses. He ran a palm over the wood, satisfied with its readiness for the first coat of varnish.",
+            "The river ran high after a week of heavy rain. White water churned around rocks in the middle of the channel. A kingfisher darted from its perch, a flash of electric blue against the muddy brown current.",
+            "Claire dipped her brush into the watercolor palette, mixing a soft lavender hue. She applied it carefully to the paper, watching the pigment bleed into the wet edges of the previous stroke.",
+            "The basketball echoed through the empty gymnasium. Michael practiced free throws, his sneakers squeaking on the polished floor. Each shot arced cleanly through the net with a satisfying swoosh.",
+            "On the radio, a jazz station played a slow, bluesy number with a muted trumpet. The music drifted through the open window into the night air, blending with the chirp of crickets in the grass.",
+            "The gardener pruned the rose bushes with sharp shears, removing dead blooms and crossing branches. She wore thick gloves but still handled the stems with care, mindful of the thorns hidden beneath the leaves.",
+            "A lighthouse beam swept across the dark sea in a steady rhythm. Miles away, a sailor noted its familiar pattern on the horizon and adjusted the wheel a few degrees, comforted by the silent guidance.",
+            "Tomas polished his grandfather's pocket watch with a soft cloth. The brass case gleamed in the lamplight, revealing intricate engravings of ivy and constellations that had worn smooth over decades.",
+            "The bakery case was filled with golden croissants, fruit tarts, and crusty baguettes. A young boy pressed his nose against the glass, eyeing a chocolate éclair with a swirl of cream on top.",
+            "It was the first snow of the season. Heavy flakes fell silently, blanketing the street in white. Children rushed outside in puffy jackets, their laughter loud and clouds of breath hanging in the icy air.",
+            "Diana wound the old film camera, feeling the mechanical click. She framed the shot through the viewfinder, capturing the way the light fell on the abandoned farmhouse, and pressed the shutter.",
+            "The train conductor announced the next stop in a calm, practiced voice. The car rocked gently on the tracks as fields of sunflowers blurred past the windows, their bright faces turned toward the midday sun.",
+            "At the pottery wheel, clay spun beneath Maria's fingertips. She kept her hands steady and wet, slowly pulling the walls up into the shape of a bowl. The wheel hummed, splattering bits of slip onto her apron.",
+            "The campfire crackled and popped, sending sparks spiraling into the starry sky. Everyone gathered around, toasting marshmallows on long sticks and sharing stories as the flames painted warmth on their faces.",
+            "The old clock on the mantelpiece chimed twelve times. Its pendulum swung back and forth with a quiet, relentless tick. Dust motes floated in the thin beam of moonlight that slanted through the curtains.",
+            "After a long rain, earthworms wriggled up onto the wet sidewalk. Lea carefully stepped around them on her way to school, her yellow rain boots splashing in the shallow puddles that mirrored the grey sky.",
+            "The mechanic carefully aligned the chain on the bicycle's gears. He spun the pedal with one hand and listened for any grinding. Satisfied, he squeezed a drop of lubricant onto each link.",
+            "A hot air balloon drifted slowly over the patchwork fields. Its red and yellow stripes glowed in the early morning sun. The pilot pulled the cord, sending a burst of flame up into the canopy.",
+            "Sophia sorted through a box of old photographs. Black-and-white images of strangers in formal clothes stared back at her. She turned one over and read a faded date written in cursive: August 1943.",
+            "The concrete was cool under Carlos's bare feet as he watered the garden. The hose sprayed a fine mist that created tiny rainbows. A ladybug landed on a tomato leaf, its tiny red shell dotted with black spots.",
+            "Mr. Thompson adjusted his bow tie in the hallway mirror. He ran a comb through his white hair and picked a speck of lint from his jacket before opening the front door to greet his guests.",
+            "The aquarium bubbled softly in the corner of the room, its blue glow casting wavering light patterns on the wall. Neon tetras darted between green plants, their iridescent stripes flashing like tiny mirrors.",
+            "At the harbor, fishermen mended their nets in the afternoon sun. The air smelled of salt and diesel. Gulls circled overhead, their cries echoing against the warehouses as a boat chugged into the dock.",
+            "The seamstress threaded a needle with blue silk and drew it through the fabric. Her stitches were even and precise, following a chalk line she had drawn earlier. The garment was slowly taking shape.",
+            "Miguel packed a picnic basket with sandwiches, cold lemonade, and a checkered tablecloth. He walked to the meadow at the top of the hill where the grass was long and wildflowers dotted the landscape in yellow and purple.",
+            "The rain pounded against the tin roof of the cabin. Inside, the fire crackled and a kettle of soup simmered on the stove. A dog lay curled by the hearth, its ears twitching slightly with each thunderclap.",
+            "A dragonfly hovered over the still pond, its wings a blur of gossamer. It darted left, then right, before landing on the tip of a reed. The water reflected the blue sky and the motionless clouds above.",
+            "Diane kneaded the clay into a flat slab, then cut out shapes with cookie cutters for her kindergarten class. She placed the stars and hearts on a tray, ready to be baked and painted by small hands.",
+            "The escalator carried passengers upward through the atrium in a slow, mechanical ascent. Sunlight streamed through the geodesic glass ceiling, casting geometric shadows on the marble floor below.",
+            "Oliver picked up his guitar and strummed a few chords. The strings were slightly out of tune, so he twisted the tuning pegs until each note rang true. He began to play a soft, meandering melody.",
+            "The sailboat listed gently as the wind filled its canvas. Ropes creaked and the hull sliced through the water with a soft hiss. On the horizon, a pod of dolphins broke the surface in synchronized arcs.",
+            "The blacksmith heated a bar of iron until it glowed orange. He placed it on the anvil and struck it with his hammer, sending a shower of sparks across the dimly lit forge. The metal rang with each blow.",
+            "The manuscript was yellowed and brittle. The archivist turned the pages with cotton gloves, revealing an illuminated initial letter painted with gold leaf and lapis lazuli from a medieval scriptorium.",
+            "A row of red mailboxes stood at the end of the lane. Ella flipped open the lid of hers, retrieving a postcard showing a beach sunset. She smiled at the cursive message from a friend traveling abroad.",
+            "The waiter placed a steaming plate of pasta in front of Nina, the aroma of basil and roasted tomatoes filling the air. She twirled the linguini around her fork, careful to capture a bit of the sauce.",
+            "Zachary peeled an orange in one long, curly strip. The citrus spray misted the air, and his fingers grew sticky. He separated the segments and offered half to his sister, who was reading under the apple tree.",
+            "The violin maker selected a piece of maple with a fine, straight grain. He traced a template onto the wood, envisioning the instrument it would become after months of carving, gluing, and varnishing.",
+            "The subway platform was crowded with commuters. A street musician played a melancholic tune on an accordion while trains rattled through the tunnels, the warm air pushing ahead of each arriving car.",
+            "An elderly man fed breadcrumbs to pigeons in the town square. The birds cooed and clustered around his feet, their iridescent necks catching the light. He chuckled as one brave pigeon perched on his shoe.",
+            "The museum gallery was quiet except for soft footsteps on the marble floors. A security guard stood motionless beside a marble statue of a winged figure. Tourists whispered, as if afraid to disturb the ancient silence.",
+            "Natalie wrote the final paragraph of her letter with a fountain pen. She blotted the ink carefully, folded the paper into precise thirds, and sealed the envelope with a wax stamp bearing her initials.",
+            "The carpenter measured the board twice before cutting. The saw blade spun with a high whine, chewing through the pine and leaving a fine layer of sawdust on the workbench. The smell of fresh-cut wood filled the garage.",
+            "A kettle of water came to a rolling boil on the camp stove. Lily poured it into a French press, and the dark coffee grounds bloomed and swirled. She pressed the plunger down slowly, breathing in the rich aroma.",
+            "The escalator stopped without warning, and a quiet groan rippled through the crowd. People simply continued climbing the still steps as if it were a normal staircase, adjusting their bags and continuing conversations.",
+            "Bees buzzed lazily around the lavender bushes in the garden. Their tiny legs were dusted with pollen as they moved from bloom to bloom. The air was thick with sweetness and the warmth of a summer afternoon.",
+            "Leo practiced his calligraphy strokes on a sheet of rice paper. The ink brush glided, leaving behind bold black lines. He dipped the brush again, focusing on maintaining the perfect pressure for the next character.",
+            "A stack of freshly laundered towels sat on the bed, still warm from the dryer. Sarah folded them into neat rectangles, inhaling the clean scent of lavender fabric softener as she stacked them in the linen closet.",
+            "The ferry horn blared as it pulled away from the dock. Passengers leaned on the railings, watching the gulls follow the boat. The city skyline shrank in the distance, wrapped in a faint morning haze.",
+            "Amir oiled his baseball glove and wrapped a ball in its pocket, securing it with rubber bands. He set it on the shelf to break in overnight, dreaming of the next day's game under the bright stadium lights.",
+            "Green ferns unfurled along the forest trail, still wet with morning dew. A deer stepped out from behind a large sycamore, froze for a moment, then disappeared silently into the thick underbrush.",
+            "The typewriter's keys clacked as the writer hit each letter with firm, deliberate strikes. The carriage bell dinged, and he pushed the lever to return it to the start. The page was slowly filling with words.",
+            "A street vendor flipped a crepe on a hot griddle with a swift motion of the wooden spatula. He spread Nutella and sliced bananas in a perfect line, then folded it into a triangle and handed it to a tourist.",
+            "Mason sketched the outline of a castle on a large sheet of paper. His pencil moved in short, precise strokes, shading the towers and drawing in the tiny flags that lined the battlements.",
+            "The waterfall cascaded down the cliff face into a clear, emerald pool. Mist rose where the water hit the surface, cooling the air. A wooden walkway allowed visitors to stand almost within arm's reach of the torrent.",
+            "The florist wrapped a bouquet of sunflowers in brown paper and tied it with a raffia ribbon. She trimmed the ends of the stems on a cutting board, leaving them at a uniform length for the customer.",
+            "A toddler stacked wooden blocks on the living room floor, carefully balancing a triangular piece on top. It tumbled down, and she let out a delighted squeal before starting again from the beginning.",
+            "The astronomer adjusted the focus of the telescope, aligning it on a bright point near Andromeda. The eyepiece revealed a smudge of light that had traveled millions of years to reach her retina.",
+            "Maxwell replaced the strings on his tennis racket, threading each one with precision through the grommets. He tightened them with the stringing machine until the racket face had the perfect tension for his style of play.",
+            "The barista steamed milk until it swirled into a velvety microfoam. She poured it into the espresso in a thin stream, expertly wiggling the pitcher to create a delicate fern pattern on the surface of the latte.",
+            "A freight train snaked through the valley, its headlight cutting through the twilight. The rhythmic clatter of wheels on rails echoed off the hills as the long line of container cars slowly wound its way east.",
+            "Celia ironed a silk blouse, setting the iron to the lowest heat. She pressed the fabric smoothly, releasing the wrinkles. A faint floral scent rose from the garment, reminding her of the garden where she had dried it.",
+            "The sushi chef formed a small oblong of rice with wet hands, then draped a slice of salmon over it. A dot of wasabi hidden beneath the fish was his signature, a small surprise for the diner.",
+            "A camel caravan moved slowly across the dunes, their silhouettes dark against a brilliant orange sunset. The sand shifted under their wide feet. Riders wrapped their faces in cloth against the fine, blowing grit.",
+            "Luis carved a wooden bird from a block of basswood. Curls of wood peeled away under his knife, and gradually a wing emerged. He would later paint it to look like the cardinals that visited his feeder.",
+            "The concert hall hushed as the conductor raised the baton. Then the strings began to play a soft, sustained note that swelled into the opening of the symphony, filling the space with an almost physical presence.",
+            "Jasmine scrubbed the old copper pot with a mixture of lemon juice and salt. The tarnish dissolved, revealing a bright, rosy-gold surface. She polished it with a dry cloth until it shone like a mirror.",
+            "The dog retrieved the stick from the waves, shaking saltwater from its coat. It pranced back up the sand and dropped it at its owner's feet, tail wagging, ready to chase again with boundless energy.",
+            "Elara folded an origami crane, her fingers working the paper into sharp creases. She blew gently into a small hole to puff out the body, then set the finished bird on a shelf with dozens of others.",
+            "A tractor trundled through the vineyard, its wheels caked with rich earth. Workers followed, tying vines to trellises under the broad brims of straw hats, their voices carrying in soft songs.",
+            "The locksmith inserted the blank key into the cutting machine, aligning it with the original. He traced the grooves carefully, the cutter whining as it shaved the brass into a precise duplicate.",
+            "Heidi gathered wild mushrooms in a wicker basket, her guidebook open beside her. She turned each fungus over, examining the gills and stem, taking only the ones she recognized as safe and leaving the rest.",
+            "The wind chimes on the porch sang a gentle, random song in the breeze. Hollow bamboo tubes knocked against each other, producing soft, woody tones that blended with the rustle of autumn leaves.",
+            "Derek tested the water temperature with his wrist before stepping into the shower. Steam fogged the glass door, and he lathered soap in his hands, the scent of eucalyptus filling the small room.",
+            "A painter climbed a scaffold to touch up the ceiling of the chapel. Dressed in white coveralls, he examined the faded fresco and carefully mixed pigments to match the original sixteenth-century hues.",
+            "The sushi boat floated gently on the conveyor belt, passing between booths. A young girl pointed at a plate of tamago, and her mother lifted it off, adding it to their growing stack of empty plates.",
+            "Camila spun wool on a wheel, her foot pumping the treadle in a steady rhythm. The raw fleece twisted into a fine strand that wound onto the bobbin, destined to become a warm scarf for the winter.",
+            "A whale's tail emerged from the icy water, hung in the air for a frozen moment, and then slipped silently back beneath the waves. The tourists on the boat gasped, cameras clicking too late to capture it.",
+            "The locks on the canal opened slowly, water levels rising to lift the narrow boat. Grayson leaned on the wooden tiller, steering the vessel into the next chamber as the massive gates closed behind.",
+            "Eva painstakingly pieced together a jigsaw puzzle of a starry night. She sorted the edge pieces first, then filled in the swirling sky, each fragment snapping into place with a satisfying click.",
+            "The tailor chalked marks on the pinstripe fabric and snipped along the lines. The shears glided through the wool with a crisp, clean sound, leaving a raw edge that would soon be sewn into a suit.",
+            "A robot vacuum whirred across the hardwood floor, bumping into chair legs and changing direction. The cat watched from a safe perch on the sofa, eyes tracking the strange round device with intense suspicion.",
+            "Marisol painted a landscape on a tiny canvas no larger than a postcard. She used a single-hair brush to render the distant trees and the reflection of clouds on a miniature lake.",
+            "The gate agent scanned boarding passes with a beeping scanner. Passengers shuffled down the jet bridge, dragging carry-ons behind them. A child waved at a pilot in the cockpit through a small window.",
+            "An astronomer at the observatory adjusted the spectrograph, pointing the telescope at a distant quasar. The data would take hours to collect, recording the faint light that had begun its journey before the Earth existed.",
+            "Lars carved a jack-o-lantern from a round pumpkin. He scooped out the seeds and stringy pulp, then carefully cut triangle eyes and a crooked grin, placing a small candle inside to test the glow.",
+            "The botanist pressed a rare fern specimen between sheets of blotting paper. She placed it into a wooden press and tightened the screws, noting the location and date of collection in her field journal.",
+            "The weather forecast predicted a 70% chance of rain, so Maria took her umbrella when she left for work. The clouds were dark but the rain held off until she reached the office, and she was glad to have prepared despite the uncertain prediction.",
+            "James decided to bake a chocolate cake for his daughter's birthday. He followed the recipe carefully, measuring flour, sugar, and cocoa powder. After mixing the ingredients, he poured the batter into a pan and placed it in the preheated oven for thirty minutes.",
+            "The library was quiet on Tuesday afternoon. A few students studied at wooden tables while a librarian shelved returned books. Sunlight streamed through tall windows, casting patterns on the carpet. Outside, a gardener trimmed the hedges bordering the main entrance.",
+            "Alice enjoys jogging in the park every morning before breakfast. She follows a winding path that loops around a small lake, often spotting ducks and squirrels along the way. After her run, she stretches on a bench and drinks water from her reusable bottle.",
+            "The company released its quarterly earnings report, showing a 12% increase in revenue compared to the same period last year. The CEO attributed the growth to new product launches and expanded distribution channels in overseas markets.",
+            "David spent the afternoon repairing a leaky faucet in the kitchen. He turned off the water supply, disassembled the tap, and replaced a worn rubber washer. After reassembling everything, he tested it and found the drip had stopped completely.",
+            "In astronomy class, the teacher explained how the phases of the moon result from its orbit around Earth. As the moon moves, different portions of its sunlit side become visible from our perspective, creating the cycle from new moon to full moon and back.",
+            "Sarah planted tomatoes, basil, and peppers in her backyard garden. She prepared the soil by adding compost and mulch, then watered the seedlings gently. Every morning she checked for weeds and pests, hoping for a good harvest by late summer.",
+            "The bus arrived at the stop exactly at 8:15 AM, as scheduled. Passengers boarded in an orderly line, tapping their transit cards on the reader. An elderly woman took a seat near the front while a teenager stood, listening to music through headphones.",
+            "Mike repaired his bicycle chain that had slipped off during a ride. He flipped the bike upside down, loosened the rear wheel nuts, and carefully guided the chain back onto the sprockets. After tightening everything, he spun the pedals to ensure smooth movement.",
+            "A documentary on ocean life described how whales communicate over long distances using low-frequency songs. These sounds can travel hundreds of miles underwater, allowing pods to coordinate migration and locate mates across vast stretches of the Pacific.",
+            "The coffee shop on the corner roasts its own beans every Wednesday. The aroma of freshly ground coffee fills the neighborhood, attracting customers who line up for espresso drinks and pastries. Many regulars bring laptops and work there for hours.",
+            "Emma organized her bookshelf by genre and author last name. She dusted each shelf before returning the books, finding a forgotten bookmark in a novel she had read years ago. The room felt tidier, and she could now easily locate any title.",
+            "The soccer team practiced passing drills and shooting exercises for two hours. The coach emphasized teamwork and proper foot placement rather than individual scoring records. By the end of the session, everyone was exhausted but felt they had improved.",
+            "Recently, a new bridge was constructed across the river to ease traffic congestion. The project took three years and involved hundreds of workers. Now commuters save an average of twenty minutes each way during peak hours, according to city planners.",
+            "Claire attended a watercolor painting workshop at the community center. The instructor demonstrated how to layer washes of color to create depth in a landscape. Participants practiced on small canvases, producing serene scenes of hills and lakes.",
+            "After finishing his homework, Jack played a video game where he explored a fantasy kingdom, solving puzzles and battling monsters. He progressed through several levels, collecting virtual coins and items to upgrade his character's armor and abilities.",
+            "The farmer inspected the wheat field, noting that the crop was nearly ready for harvest. The golden stalks swayed in the breeze, and he estimated the yield would be sufficient to meet his contract with the local flour mill without any shortage.",
+            "Rachel wrote a letter to her grandmother, updating her on family news and asking about old recipes. She used a fountain pen and stationery with a floral border. After sealing the envelope, she affixed a stamp and placed it in the mailbox.",
+            "The mechanic changed the oil in the car, drained the old fluid, replaced the filter, and poured in fresh synthetic oil. He also checked the tire pressure and topped up the windshield washer fluid, ensuring the vehicle was ready for a long road trip.",
+            "An airplane flew overhead, leaving a white contrail in the blue sky. The trail gradually spread and faded as the plane moved further away. Passengers inside could see the patchwork of farmland below, with tiny cars moving along distant roads.",
+            "During the weekend, the family went hiking on a forest trail shaded by tall pines. They carried backpacks with water and sandwiches, stopping at a viewpoint overlooking a valley. A hawk circled above, and they identified it using a bird guide app.",
+            "The laptop battery was running low, so Daniel plugged in the charger. A small LED turned orange, indicating it was recharging. He continued writing his report, saving the document frequently to avoid losing any work if the computer unexpectedly shut down.",
+            "A recipe for vegetable soup called for carrots, celery, onions, and potatoes. The cook chopped all ingredients into cubes, sautéed them in olive oil, then added broth and simmered for an hour. The result was a hearty meal perfect for a cold evening.",
+            "The orchestra tuned their instruments before the concert began. The violinist adjusted her strings while the flutist played a few notes. The conductor raised a baton, and the first movement of the symphony filled the ornate hall with rich, layered melodies.",
+            "Every morning, Tom reads the newspaper while eating breakfast. He skims the headlines, then reads the sports section and the editorial page. The habit keeps him informed about current events and helps him start the day with a calm, focused mindset.",
+            "A group of friends met at a restaurant to celebrate a promotion. They ordered pizza and salad, shared stories about work, and laughed about old memories. The evening ended with a dessert of tiramisu and a round of sparkling water.",
+            "The instructions for assembling the bookshelf were straightforward. It required an Allen wrench and twelve screws. The customer laid out all parts on the floor, followed the diagrams step by step, and within an hour had a sturdy new piece of furniture.",
+            "A stray cat sometimes visits the backyard. She has black fur and green eyes and is cautious around people. The homeowner leaves a bowl of water and some dry food, and gradually the cat has grown more comfortable, occasionally allowing a gentle pat.",
+            "The math textbook chapter covered quadratic equations, explaining how to find roots using the quadratic formula. Students practiced with example problems, first checking the discriminant to determine whether the solutions would be real or complex numbers.",
+            "During a power outage, the family lit candles and played board games by the flickering light. They made shadow animals on the wall, told stories, and enjoyed the unusual quiet without electronic devices until the electricity came back two hours later.",
+            "The museum exhibit displayed artifacts from ancient Egypt, including pottery, jewelry, and carved stone tablets. Descriptions explained the daily life along the Nile, religious beliefs, and the significance of the items found in tombs dating back over three thousand years.",
+            "A hiker packed a compass, map, and energy bars before setting out. The trail was marked with blue blazes on trees. She checked her progress at each fork, ensuring she was heading toward the summit where a fire tower offered panoramic views.",
+            "The cat slept curled on a soft blanket in the sunbeam that slanted through the window. Her whiskers twitched occasionally as she dreamed, and her tail flicked lazily against the cushion. She remained undisturbed all afternoon.",
+            "The presentation at the conference covered advances in solar panel efficiency. Researchers showed how new materials could convert more sunlight into electricity. Graphs illustrated a steady improvement over the past decade, with costs dropping as manufacturing scaled up.",
+            "Dan organized his digital photos into folders by year and event. He deleted blurry shots and duplicates, freeing up space on his hard drive. The process took a few hours, but he felt satisfied seeing his memories neatly arranged.",
+            "The city bus route map displayed lines in different colors for each service. Tourists studied the map near the station, trying to figure out which line would take them to the historic district. A transit employee offered assistance with a friendly smile.",
+            "After a thunderstorm, the air smelled fresh and clean. Puddles on the sidewalk reflected the emerging sun. Children in rubber boots jumped in the water, laughing as droplets splashed. A rainbow appeared faintly in the eastern sky.",
+            "The novel had a simple plot: a detective follows clues across several cities to locate a missing painting. Along the way, he meets quirky characters who provide information, and the story ends with the artwork safely returned to a museum.",
+            "A geneticist studied the color variations of butterflies in a rainforest. She noted that wing colors correlated with certain feeding behaviors, but no fitness advantage was apparent. The observations were recorded as part of a long-term ecological survey.",
+            "The mechanic recommended rotating the tires every 6,000 miles to ensure even wear. The car owner agreed and waited in the lounge, reading a magazine and drinking coffee, while the service was completed in about thirty minutes.",
+            "A student wrote an essay on the industrial revolution, describing how steam power and mechanization changed manufacturing. She cited several sources and created a bibliography, then printed the final draft to submit before the afternoon deadline.",
+            "The bakery sold fresh bread, croissants, and muffins every morning. The bakers started work at 4 AM, mixing dough and shaping loaves. By the time the shop opened, the display cases were full, and the scent of baked goods drew in customers.",
+            "A tourist took a photograph of a famous clock tower at noon just as the bells began to chime. The square was crowded with visitors from many countries, all pointing cameras and phones upward to capture the moment.",
+            "To maintain a healthy diet, the nutritionist suggested eating a variety of colorful vegetables, lean proteins, and whole grains. She provided a sample meal plan that included options for breakfast, lunch, dinner, and snacks to avoid monotony.",
+            "The robot vacuum hummed across the floor, navigating around chair legs and rugs using its sensors. It mapped the room as it cleaned, avoiding stairs and returning to its docking station when the battery dropped below 20 percent.",
+            "The geology field trip involved examining rock layers along a cliff face. Students identified sandstone, shale, and limestone, and discussed the ancient environments that produced them, including ancient seas and river deltas that existed millions of years ago.",
+            "The couple planned a vacation to a coastal town, booking a hotel with an ocean view and a balcony. They looked forward to swimming, trying local seafood restaurants, and walking along the pier in the evenings.",
+            "A laptop screen flickered occasionally until the driver update fixed the issue. The user downloaded the latest graphics driver from the manufacturer's website, installed it, and restarted the computer, after which the display remained stable.",
+            "She filled a watering can and tended the houseplants on the windowsill. The ferns, succulents, and spider plants were thriving in the indirect light, and she removed a few yellowed leaves, speaking softly to each one as if they were pets.",
+            "The subways ran on a regular schedule, with trains arriving every five minutes during rush hour. Commuters stood behind the yellow line, waited for doors to open, and found seats or held onto overhead straps as the train accelerated.",
+            "An English teacher assigned a short story by Hemingway and asked the class to analyze its themes of courage and loss. Students worked in groups, underlining key passages and discussing how the sparse prose style contributed to the emotional impact.",
+            "The gym offered a free trial for new members. A woman tried the elliptical machine, then joined a yoga class focused on breathing and flexibility. She felt relaxed by the end and considered signing up for regular sessions.",
+            "The dog fetched a tennis ball thrown across the park, its tail wagging rapidly. It dropped the ball at the owner's feet and barked eagerly for another throw. This game continued until both were tired and ready for a water break.",
+            "An architectural firm designed a modern office building with large glass windows and an open floor plan. The blueprints included a rooftop garden and a rainwater collection system, aiming for sustainability certification from a green building council.",
+            "A student used a dictionary to look up unfamiliar words in a classic novel. She kept a notebook where she wrote definitions and example sentences, gradually building her vocabulary and making the reading experience smoother over time.",
+            "The musicians in the jazz band improvised solos over a familiar chord progression. The drummer kept a steady swing rhythm, the bassist walked a smooth line, and the saxophonist played a melodic phrase that elicited applause from the small audience.",
+            "The flight from London to New York took about seven hours. Passengers watched movies, read books, or tried to sleep. The cabin crew served meals and drinks at regular intervals, and the landing gear deployed smoothly upon arrival.",
+            "A beekeeper inspected the hive, looking for signs of a healthy queen. The frames were covered with worker bees, and honey stores were plentiful. He used a smoker to calm the bees and carefully removed a frame to check for brood cells.",
+            "The photography club organized a trip to a botanical garden to practice macro photography. Members set up tripods and captured close-ups of flowers, experimenting with aperture settings to blur backgrounds and bring details into sharp focus.",
+            "After work, she changed into comfortable clothes and prepared a simple dinner of pasta with tomato sauce and a side salad. She ate while watching an episode of a comedy series, laughing at the absurd situations the characters found themselves in.",
+            "The textbook on logic covered deductive and inductive reasoning, including syllogisms and fallacies. An example demonstrated that if all A are B, and all B are C, then all A are C, a valid inference that students practiced with various sets.",
+            "The river flowed gently under the old stone bridge, reflecting the colors of the sunset. A pair of swans glided downstream, occasionally dipping their heads beneath the surface to forage. Couples strolled along the bank, enjoying the peaceful evening.",
+            "The mechanic's workshop had tools organized on a pegboard: wrenches, screwdrivers, pliers, and sockets. Each had a designated spot outlined in marker, making it easy to find the right tool and notice if anything was missing at the end of the day.",
+            "He adjusted the thermostat to 22 degrees Celsius because the room felt chilly. The furnace kicked on with a soft hum, and within minutes, warm air circulated through the vents, making the living space comfortable for reading a novel.",
+            "The farmer's market offered fresh produce, homemade jams, and artisan bread. A vendor explained how to pick a ripe cantaloupe by smelling the stem end. Shoppers filled their cloth bags with seasonal fruits and vegetables.",
+            "The computer programmer debugged a software error by examining the log files. She identified a null pointer exception, traced it to an uninitialized variable, fixed the code, and ran the test suite again to ensure the patch worked.",
+            "Mountaineers ascended the steep slope using ropes and ice axes. They moved slowly, roped together for safety, and rested at a plateau to acclimatize to the thinning air before continuing toward the summit.",
+            "The postman delivered a package that required a signature. The recipient opened the door, signed the electronic pad, and thanked the carrier. Inside the box was a set of books ordered online during a recent sale.",
+            "During the biology lab, students examined onion cells under a microscope. They prepared slides with a thin layer of tissue and a drop of iodine stain, then sketched the cell walls and nuclei they observed at 100x magnification.",
+            "The barista steamed milk and poured it into a double espresso, creating a leaf pattern on the surface of the latte. The customer took a sip and appreciated the balance of bitter coffee and creamy milk.",
+            "A municipal crew repaired a pothole on Maple Street by first cleaning the hole, filling it with hot asphalt, and compacting it with a roller. Traffic was diverted for an hour, and then the road reopened with a smooth patch.",
+            "The professor's lecture on the solar system covered the formation of planets from a protoplanetary disk. She described how dust and gas coalesced into planetesimals, which collided and grew, ultimately forming the eight planets we know.",
+            "Weeding the flower beds took most of the morning. The gardener knelt on a foam pad, pulling dandelions and crabgrass by the roots. Afterwards, she spread fresh mulch to suppress future weeds and retain soil moisture.",
+            "The toddler stacked colorful blocks into a tall tower, then knocked it down with a delighted squeal. He repeated this game several times, learning about balance and cause and effect while his parents watched from the couch.",
+            "The company's human resources department held a training session on effective communication. Participants practiced active listening and gave feedback in role-playing exercises. The goal was to improve team collaboration and reduce misunderstandings.",
+            "A train traveled through the countryside, passing fields of sunflowers and small villages. Passengers could see church steeples and red-tiled roofs. The conductor announced the next station, and a few travelers gathered their luggage.",
+            "The dentist recommended brushing twice a day with a fluoride toothpaste and flossing regularly to prevent cavities. After a thorough cleaning, the patient's teeth felt smooth, and the hygienist provided a sample of interdental brushes.",
+            "During the chess match, players carefully considered each move. The game began with a standard opening, and after thirty moves, a player resigned when the opponent's advantage became decisive. They then analyzed key positions to learn from the experience.",
+            "The hotel receptionist confirmed the reservation and handed over a key card. She explained the breakfast hours and pointed out the location of the elevator and gym. The guest took the elevator to the fifth floor and settled into the room.",
+            "A gardener pruned the rose bushes, cutting back dead stems and shaping the plant for the next season. She wore thick gloves to protect against thorns and collected the clippings in a yard waste bag to be composted.",
+            "A physics experiment involved dropping objects of different masses from the same height to test gravity. In a vacuum tube, a feather and a hammer fell at the same rate, illustrating that acceleration is independent of mass.",
+            "The office assistant ordered supplies including printer paper, pens, and sticky notes. She checked the inventory list, placed an online order, and the shipment arrived two days later. Everything was stored in the supply cabinet.",
+            "He packed a suitcase with clothes for a week-long trip: shirts, trousers, socks, and a jacket. He added toiletries and a book, then weighed the case to ensure it met the airline limit before heading to the airport.",
+            "The documentary explained how honeybees perform waggle dances to communicate the direction and distance of food sources. Worker bees interpret the dance angle relative to the sun to locate nectar-rich flowers miles from the hive.",
+            "The student council organized a charity concert to raise funds for the local shelter. They sold tickets, arranged for a venue, and invited student bands to perform. The event raised more money than expected and was considered a success.",
+            "The weather station recorded daily temperatures, wind speed, and precipitation. Meteorologists used this data along with satellite imagery to produce forecasts. The afternoon update predicted clear skies for the upcoming weekend, ideal for outdoor events.",
+            "A graphic designer selected a color palette of soft blues and grays for a website redesign. She adjusted the layout, font sizes, and spacing to improve readability and visual flow, then shared the mockups with the client for feedback.",
+            "The cat meowed at the back door, wanting to be let inside. Once the door opened, it trotted directly to its food bowl and sat expectantly. The owner poured kibble into the dish, and the cat purred contentedly.",
+            "The city park featured a playground with swings, a slide, and climbing structures. Children ran around, their parents chatting on nearby benches. A food cart sold ice cream and cold drinks to families enjoying the sunny afternoon.",
+            "A book club discussed the latest historical fiction selection, debating the motivations of the main character. Members compared the fictionalized events with actual history, noting where the author took creative liberties for dramatic effect.",
+            "The phone battery drained quickly due to a background app running continuously. The user checked settings, found the culprit, and adjusted permissions to limit its activity. After that, the battery life returned to normal throughout the day.",
+            "A violinist practiced scales for twenty minutes to warm up her fingers. She then played through a difficult passage in the concerto, repeating it slowly at first and gradually increasing the tempo until the notes flowed smoothly.",
+            "The farmer rotated crops, planting soybeans this season where corn grew last year to replenish soil nitrogen naturally. The field was plowed, seeds were sown in straight rows, and irrigation pipes were positioned for even coverage.",
+            "The sun rose over the hills, casting long golden rays across the dewy meadow. Birds began their morning songs, and a light breeze stirred the leaves on the oak trees.",
+            "Alice packed her lunch in a brown paper bag. She included a sandwich, an apple, and a small carton of milk. Then she zipped up her backpack and walked to school.",
+            "Tom watered the garden every evening after dinner. He aimed the hose at the roots of the tomato plants, making sure the soil was damp but not flooded. The marigolds were blooming.",
+            "For a healthy diet, people should eat at least five portions of fruit and vegetables each day. Whole grains and lean proteins are also recommended by nutritionists globally.",
+            "The bus arrived at the station exactly on schedule. Passengers stepped off one by one, carrying briefcases and shopping bags. The driver announced the next departure time over the intercom.",
+            "Lena decided to knit a scarf for her grandmother. She chose a soft blue yarn and started with a basic knit stitch. By evening, the scarf was already twelve inches long.",
+            "A new coffee shop opened on Maple Street. The owner, a friendly man named George, offered free samples of his dark roast blend. The aroma filled the entire block.",
+            "The library was quiet except for the occasional turning of a page. Students sat at wooden tables, reading textbooks or typing essays on laptops. The clock ticked steadily on the wall."
+        ]
+    },
+    "test": [
+        {
+            "text": "After a rare disease screening with a 1% false positive rate, a healthy person tested positive. He immediately believed he had the disease, ignoring that with such a low prevalence, the result was almost certainly a false alarm.",
+            "label": 1
+        },
+        {
+            "text": "A witness saw a silver sedan flee a hit-and-run at night and was 90% certain of the color. Police sought silver cars, but in that area, only 10% of cars are silver, making the actual probability much lower than 90%.",
+            "label": 1
+        },
+        {
+            "text": "A student read that 80% of accidents happen within 10 miles of home. She moved to a distant neighborhood to be safer, not realizing most driving occurs close to home, so the per-mile risk is similar everywhere.",
+            "label": 1
+        },
+        {
+            "text": "In a lottery with five numbers drawn, Alex picked his birthday digits. After losing for years, he was certain his numbers were 'due' to appear, despite each draw being independent with the same odds.",
+            "label": 1
+        },
+        {
+            "text": "A man had a dream about a plane crash, then heard about one on the news the next week. He became convinced of precognition, ignoring the countless dreams he had that never matched any event.",
+            "label": 1
+        },
+        {
+            "text": "A hiring manager interviewed a candidate with excellent credentials but a quiet personality. He chose a more confident applicant, assuming confidence equals competence, even though past data showed no such correlation.",
+            "label": 1
+        },
+        {
+            "text": "An athlete failed a drug test with a 99% accurate detection rate. The sports authority assumed guilt, but given the extremely low base rate of doping among athletes, the chance of a false positive was substantial.",
+            "label": 1
+        },
+        {
+            "text": "A judge heard that a defendant's DNA matched a crime scene sample with a one-in-a-million random match probability. In a city of ten million, the judge thought this meant near certainty, overlooking the base rate impact.",
+            "label": 1
+        },
+        {
+            "text": "A gambler watched a roulette wheel land on black ten times in a row and bet his savings on red, convinced that red was statistically 'overdue', despite the wheel having no memory of past spins.",
+            "label": 1
+        },
+        {
+            "text": "A patient with a persistent headache read online that a rare brain tumor causes similar symptoms. She panicked and demanded an MRI, not accounting for the very low pre-test probability of such a tumor.",
+            "label": 1
+        },
+        {
+            "text": "A manager saw a single successful project led by a junior employee and declared the person a 'genius', ignoring that even low-performers can occasionally succeed by chance when many projects are attempted.",
+            "label": 1
+        },
+        {
+            "text": "An investor noticed a stock had risen for five consecutive days and bought heavily, assuming the trend would continue. He forgot that in efficient markets, such streaks often reverse due to regression to the mean.",
+            "label": 1
+        },
+        {
+            "text": "A school installed a new teaching method and saw test scores rise. They credited the method, but they had introduced it right after an unusually low-scoring year, when scores were likely to improve anyway.",
+            "label": 1
+        },
+        {
+            "text": "A juror learned the accused had previously committed a similar crime. He concluded, 'once a thief, always a thief,' using this prior as proof, but legally and statistically, character evidence is not that deterministic.",
+            "label": 1
+        },
+        {
+            "text": "A mother blamed a new food for her child's rash that appeared the same day. She ignored that the child had tried many other new things that day and rashes often arise from common viral infections.",
+            "label": 1
+        },
+        {
+            "text": "A programmer ran a test on ten users and got a statistically significant result. She shipped the feature, but the low sample size and low prior probability of a real effect meant it was likely a false positive.",
+            "label": 1
+        },
+        {
+            "text": "A detective found a suspect's call records near a crime scene and made an arrest. He didn't consider that thousands of people pass through that area daily, so proximity alone is weak evidence.",
+            "label": 1
+        },
+        {
+            "text": "After a rainy week, a weather forecaster predicted rain again because 'the pattern suggests it'. A colleague noted that the prior probability of rain in that season was only 15%, and the pattern could be random.",
+            "label": 1
+        },
+        {
+            "text": "A patient took an herbal supplement and her cold lasted only three days instead of a week. She swore by it, forgetting that most colds resolve in a few days without any treatment.",
+            "label": 1
+        },
+        {
+            "text": "A couple noticed they conceived right after adopting a pet. They told friends the pet brought fertility, not accounting for the many months of trying before and the base rate of conception per cycle.",
+            "label": 1
+        },
+        {
+            "text": "A radiology AI flagged a shadow on a lung scan as possible cancer. The radiologist almost called for a biopsy, then recalled that in low-risk populations, such shadows are overwhelmingly benign.",
+            "label": 1
+        },
+        {
+            "text": "A student guessed the answer to a hard question and later felt she 'knew it all along' when told she was right. She misjudged her prior uncertainty, a classic hindsight bias.",
+            "label": 1
+        },
+        {
+            "text": "A company launched a product just as the economy improved, and sales soared. They attributed the success to their strategy, ignoring that overall consumer spending had risen across all competitors.",
+            "label": 1
+        },
+        {
+            "text": "A fisherman claimed a lucky hat made him catch more fish after a successful day. He dismissed the dozens of previous trips with the same hat where he caught nothing, ignoring regression to the mean.",
+            "label": 1
+        },
+        {
+            "text": "Two students from a small town won a national science prize. The town was dubbed a 'genius cluster' by the press, not considering that random small samples can produce extreme outcomes.",
+            "label": 1
+        },
+        {
+            "text": "The autumn leaves turned brilliant red and gold, carpeting the sidewalk. Children kicked through the piles, laughing as the crisp air nipped their cheeks. A dog ran after a rolling ball.",
+            "label": 0
+        },
+        {
+            "text": "At the grocery store, a woman compared two brands of cereal, checking sugar content. She dropped a box in her cart and moved to the dairy aisle to pick up yogurt and cheese.",
+            "label": 0
+        },
+        {
+            "text": "A plumber fixed a clogged drain by removing a clump of hair. He ran hot water to test the flow, then handed the customer an invoice and scheduled another visit for the bathroom renovation.",
+            "label": 0
+        },
+        {
+            "text": "The concert hall filled with eager fans. A rock band took the stage, and the crowd roared. They played their hit songs while lights flashed in time with the bass drum.",
+            "label": 0
+        },
+        {
+            "text": "A gardener planted tulip bulbs in neat rows, covering them with soil and a layer of mulch. She watered them lightly, knowing they would sleep through winter and emerge in spring.",
+            "label": 0
+        },
+        {
+            "text": "The bus was late because of a detour. Passengers grumbled and checked their phones. When it finally arrived, they swiped their cards and found seats near the back.",
+            "label": 0
+        },
+        {
+            "text": "A boy practiced his spelling words for the Friday test. He wrote each word three times, then asked his mom to quiz him. He missed 'necessary' but got the rest right.",
+            "label": 0
+        },
+        {
+            "text": "At the pottery studio, an artist threw clay on the wheel. She shaped a bowl slowly, dipping her hands in water. Afterwards, she etched a simple leaf pattern into the clay.",
+            "label": 0
+        },
+        {
+            "text": "The hotel lobby had marble floors and a large chandelier. Guests checked in at the front desk, while a bellhop carried luggage to the elevator. Soft piano music played in the background.",
+            "label": 0
+        },
+        {
+            "text": "A mechanic replaced the worn brake pads on a sedan. He lifted the car on a hydraulic jack, removed the wheels, and carefully installed the new parts. A test drive confirmed everything worked.",
+            "label": 0
+        },
+        {
+            "text": "A grandmother taught her granddaughter how to bake chocolate chip cookies. They measured flour, mixed butter and sugar, and folded in the chips. The smell of baking filled the kitchen.",
+            "label": 0
+        },
+        {
+            "text": "The film director called 'action' and the actors delivered their lines. They shot the scene three times from different angles. The crew then broke for lunch, ordering sandwiches from a nearby deli.",
+            "label": 0
+        },
+        {
+            "text": "A commuter read a novel on the train, occasionally glancing up to check the station names. The carriage was quiet except for the rhythmic hum of the tracks and distant announcements.",
+            "label": 0
+        },
+        {
+            "text": "The dog park was busy in the afternoon. Dogs of all sizes ran around, chasing tennis balls and sniffing each other. Owners chatted about pet food brands and upcoming vet appointments.",
+            "label": 0
+        },
+        {
+            "text": "A painter prepared her canvas with a thin layer of gesso. She then mixed cobalt blue and titanium white on her palette. With a flat brush, she began blocking in the sky.",
+            "label": 0
+        },
+        {
+            "text": "The restaurant served steaming bowls of ramen. Customers slurped noodles happily, adding extra chili oil and pickled ginger. The chef shouted orders from the open kitchen.",
+            "label": 0
+        },
+        {
+            "text": "A toddler stacked colorful blocks, then knocked them over with a giggle. Her father rebuilt the tower four times, each time adding a funny sound effect when it collapsed.",
+            "label": 0
+        },
+        {
+            "text": "The library held a used book sale in the community room. Tables overflowed with paperbacks and hardcovers. A volunteer stamped prices on the inside covers while patrons browsed.",
+            "label": 0
+        },
+        {
+            "text": "A man replaced the light bulb in the hallway fixture. He climbed a stepladder, unscrewed the old bulb, and twisted in a new LED one. The hallway brightened instantly.",
+            "label": 0
+        },
+        {
+            "text": "At the beach bonfire, friends roasted marshmallows on long sticks. The flames crackled and sparks flew into the night sky. Someone strummed a ukulele and they sang old camp songs.",
+            "label": 0
+        },
+        {
+            "text": "A cyclist adjusted her helmet and pedaled onto the bike path. She followed the winding route along the river, passing families and joggers. After an hour, she stopped for a water break.",
+            "label": 0
+        },
+        {
+            "text": "The cat slept on the warm laptop keyboard. Its owner gently moved it to a cushion, then finally typed up the report. The cat yawned and curled back into a ball.",
+            "label": 0
+        },
+        {
+            "text": "A teacher handed out worksheets on fractions. Students used colored pencils to shade in halves and quarters. She walked around the room, helping those who raised their hands.",
+            "label": 0
+        },
+        {
+            "text": "The flight attendant demonstrated the safety procedures, pointing to the exits. Passengers stowed their bags and fastened seatbelts. The plane taxied toward the runway as the engines hummed.",
+            "label": 0
+        },
+        {
+            "text": "A family visited the zoo, marveling at the elephants. They bought striped bags of popcorn and watched the penguin feeding. The youngest child wanted to take a stuffed panda home.",
+            "label": 0
+        },
+        {
+            "text": "Anna took a routine disease test. It's 99% accurate, but the disease only affects 1 in 10,000 people. Her positive result terrified her. She couldn't accept that she still only had a 0.1% chance of having it.",
+            "label": 1
+        },
+        {
+            "text": "In a game show, you pick a door. The host opens another, revealing a goat. Should you switch? Dave was sure it didn't matter, but then learned switching doubles his win chance. He remained puzzled.",
+            "label": 1
+        },
+        {
+            "text": "A DNA test matched a suspect with a 1-in-a-million probability. The jury ignored that the city has a million people, meaning several could match. They convicted him based on this misleading certainty.",
+            "label": 1
+        },
+        {
+            "text": "Young children get a rare illness at 0.01% rate. A test is 95% specific. Jenny's child tested positive, but the doctor said it's likely a false alarm. She couldn't stop worrying.",
+            "label": 1
+        },
+        {
+            "text": "After a burglary, a neighbor reported seeing a man in a hoodie. Police assumed the one hoodie-wearing man they found was the thief, ignoring how many people wear hoodies in the area.",
+            "label": 1
+        },
+        {
+            "text": "Jim felt a headache and searched online. His symptoms matched a rare tumor. He became convinced he was dying, despite the tumor's extreme rarity and the commonality of stress headaches.",
+            "label": 1
+        },
+        {
+            "text": "A student saw a long streak of red on a roulette wheel. He bet heavily on black, thinking it was 'due.' He lost again, failing to grasp the independence of each spin and his prior misconception.",
+            "label": 1
+        },
+        {
+            "text": "Lisa's mammogram came back abnormal. The clinic said 10% of abnormal results in her age group are cancer. She panicked, believing she certainly had cancer, ignoring the 90% false positive rate.",
+            "label": 1
+        },
+        {
+            "text": "At trial, a forensic expert said the glass fragments on the defendant matched the crime scene with only a 5% chance of coincidence. The prosecutor implied a 95% chance of guilt, which enraged the statistician.",
+            "label": 1
+        },
+        {
+            "text": "A psychic predicted three correct events out of a thousand tries. People credited her powers, ignoring the sheer number of predictions that were wrong. They couldn't see through the base-rate fallacy.",
+            "label": 1
+        },
+        {
+            "text": "Mark read that 0.5% of the population has a mental disorder. A screening test is 90% accurate. His self-test was positive, and he spiraled, not realizing it was more likely a false positive than true.",
+            "label": 1
+        },
+        {
+            "text": "Two cab companies operate: Green (85% of cabs) and Blue (15%). A witness says a hit-and-run cab was Blue. Tests show witnesses are 80% reliable in similar conditions. Most people think it was likely Blue, but it was still more likely Green.",
+            "label": 1
+        },
+        {
+            "text": "Maria heard a loud noise and checked her baby. She later read that most SIDS cases happen at night. Every noise now triggers her to assume the worst, ignoring the incredibly low base rate of SIDS.",
+            "label": 1
+        },
+        {
+            "text": "An airport screening flags 5% of innocent passengers. A rare terrorist profile exists in 0.01% of people. If flagged, security treats you as a suspect, forgetting that you're still almost surely innocent.",
+            "label": 1
+        },
+        {
+            "text": "A company uses a hiring test that is 95% accurate for good employees, but only 20% of applicants are truly good. Most hires fail probation, because the test's false positives swamp the true ones.",
+            "label": 1
+        },
+        {
+            "text": "Tom flipped a coin and got heads ten times. He bet his life savings on tails, swearing it was inevitable. The coin had no memory, but he felt the universe owed him a tails.",
+            "label": 1
+        },
+        {
+            "text": "A study showed that 75% of car accidents happen within 10 miles of home. People became extra cautious near home, ignoring that they simply drive most miles there; the base rate of exposure was the key.",
+            "label": 1
+        },
+        {
+            "text": "Jane's pregnancy test showed positive. She celebrated, but the doctor said chemical pregnancies are common and often result in early loss. She couldn't reconcile the positive line with a failed pregnancy.",
+            "label": 1
+        },
+        {
+            "text": "A lottery website claims '90% of winners used our system.' Buyers think it increases their odds, but they ignore that 90% of losers also used that system because the site is popular. The prior probability is unchanged.",
+            "label": 1
+        },
+        {
+            "text": "A startup founder got funding after three rejections. He believed his idea was finally validated. He ignored that most startups fail and the investor had a high base rate of false positives in early-stage deals.",
+            "label": 1
+        },
+        {
+            "text": "A neurological test for a rare condition is 99% sensitive. Eve's test was positive. She was devastated until she learned the condition's prevalence is 0.002%, making her positive result almost meaningless.",
+            "label": 1
+        },
+        {
+            "text": "In a city, 60% of violent offenders have a tattoo. When a juror sees a tattooed defendant, they think it's strong evidence of guilt, ignoring the 40% of offenders without tattoos and the commonness of tattoos in the general population.",
+            "label": 1
+        },
+        {
+            "text": "A friend dreamed of a plane crash days before a real one. She now believes her dreams predict disasters, ignoring the thousands of unfulfilled dreams she has every year. The prior probability is extremely low.",
+            "label": 1
+        },
+        {
+            "text": "The stock market rose five days in a row. Henry sold all stocks, certain a crash was imminent. He didn't realize the historical base rate shows no connection between short streaks and immediate reversals.",
+            "label": 1
+        },
+        {
+            "text": "A school tested students for a rare learning disability. The test misclassifies 8% of normal children. With only 2% true prevalence, over half of flagged children were false positives, confusing teachers.",
+            "label": 1
+        },
+        {
+            "text": "An MRI found a 'incidentaloma' in 2% of healthy adults. When Paul's scan showed one, he was terrified, but the doctor explained it was likely harmless. Paul couldn't stop thinking about the small chance of cancer.",
+            "label": 1
+        },
+        {
+            "text": "A witness identified a blue sedan fleeing a scene. Police pulled over every blue sedan. The witness was 60% reliable in lineups, but the area had thousands of blue sedans, making the identification almost worthless.",
+            "label": 1
+        },
+        {
+            "text": "Susan's dog barked at 4 AM. The next morning, she heard a neighbor was robbed. Now she believes her dog's bark predicts burglaries, ignoring the base rate of random barking and coincidental crimes.",
+            "label": 1
+        },
+        {
+            "text": "A medical report says a certain sign is present in 90% of patients with disease X. But disease X is very rare. A doctor seeing this sign often assumes it's X, drastically overestimating the probability.",
+            "label": 1
+        },
+        {
+            "text": "At the casino, a slot machine hadn't paid out all evening. A gambler sat down, certain it was 'hot' or 'due.' He didn't understand that the machine's random generator resets every spin, unaffected by history.",
+            "label": 1
+        },
+        {
+            "text": "After a political scandal, a pundit claimed the candidate was corrupt. Voters ignored the candidate's 30-year clean record, because the recent event loomed large, a classic example of ignoring the prior probability.",
+            "label": 1
+        },
+        {
+            "text": "A survey found 70% of top executives enjoy golf. An ambitious intern took up golf, thinking it causes success. He missed that the base rate of executives already predisposed them to golf, reversing causation.",
+            "label": 1
+        },
+        {
+            "text": "Meteorologists predicted a 10% chance of rain. It rained. People called the forecast wrong, not realizing that '10% chance' means it should rain one out of ten such days, and they simply hit that low-probability event.",
+            "label": 1
+        },
+        {
+            "text": "A genetic test revealed a BRCA mutation with 85% lifetime cancer risk. But the test only applies to a specific kind of breast cancer. Mary misunderstood the base risk for everyone else and underwent unnecessary surgery.",
+            "label": 1
+        },
+        {
+            "text": "In a hostage situation, the negotiator believed the captor's threat was 99% credible because of his tone. He ignored the base rate: 99% of captors who make threats don't follow through. The negotiation failed.",
+            "label": 1
+        },
+        {
+            "text": "A publisher sent rejections to 95% of manuscripts. When John got a rejection, he assumed his book was terrible. He couldn't see that even great manuscripts face this high base rate of rejection.",
+            "label": 1
+        },
+        {
+            "text": "A blood test for a rare virus shows positive in 0.1% of uninfected people. The virus infects 0.01%. A positive result means you're about 10 times more likely to be a false positive than truly infected, but patients fear.",
+            "label": 1
+        },
+        {
+            "text": "The police run a facial recognition system that produces a false match 1% of the time. With a database of a million faces, the system generates 10,000 false alarms, making any single match very unreliable.",
+            "label": 1
+        },
+        {
+            "text": "An insurance salesman cites that 1 in 5 men will get heart disease. John is not overweight and exercises daily, but the salesman ignores his low prior risk, selling him expensive coverage anyway.",
+            "label": 1
+        },
+        {
+            "text": "A psychic hotline claims accuracy because some predictions come true. Customers overlook the vast number of vague predictions that don't, and the base rate of events happening by chance.",
+            "label": 1
+        },
+        {
+            "text": "A soccer team won after the manager's lucky tie was worn. The team now insists he wear it. They ignore the long history of losses while wearing it, and the high base rate of wins without it.",
+            "label": 1
+        },
+        {
+            "text": "A stool test for colon cancer returns positive in 20% of patients without cancer. Because only 5% of the population has it, a positive test leads to many unnecessary colonoscopies, causing anxiety.",
+            "label": 1
+        },
+        {
+            "text": "Expert witnesses in court say financial fraud has occurred 1 out of 1000 claims. A law firm brings 100 cases a year, assuming they are all fraud. The base rate means they are likely wrong 99 times out of 100.",
+            "label": 1
+        },
+        {
+            "text": "Alice read that most serial killers have a certain childhood trait. Her quiet neighbor has it, so she suspects him. She ignores that millions of normal people share the trait and serial killers are extremely rare.",
+            "label": 1
+        },
+        {
+            "text": "A young man received a positive HIV test from a mail-in kit. He didn't know the kit warned of a 2% false positive rate and that HIV is rare in his demographic. He became suicidal before confirmatory testing.",
+            "label": 1
+        },
+        {
+            "text": "In a game, you can switch or stay. The host opened a losing door. Carlos believed the odds were now 50-50, not understanding his initial chance of picking right was one-third. He stayed and lost.",
+            "label": 1
+        },
+        {
+            "text": "A teacher noticed a student who normally scores low got a top mark. She suspected cheating because of the one-time result, ignoring the base rate that students occasionally have good days.",
+            "label": 1
+        },
+        {
+            "text": "A restaurant inspection found violations in 10% of high-rated places. After a violation, a food critic declared it unsafe, not considering that 90% of similar places are fine and inspections have random errors.",
+            "label": 1
+        },
+        {
+            "text": "A woman with a family history of Alzheimer's took an online test that said she has the risk gene. She quit her job, ignoring that the variant only explains 2% of cases and isn't deterministic.",
+            "label": 1
+        },
+        {
+            "text": "A computer spam filter correctly flags 99% of spam. But if 50% of all email is spam, a flagged email is 99% likely to be spam. Still, if it were 1% spam, a flagged mail would be a false positive half the time. Users don't adjust their trust.",
+            "label": 1
+        },
+        {
+            "text": "Jogging every morning, rain or shine, helps maintain cardiovascular health. Experts suggest a target of 150 minutes of moderate exercise per week for adults of all ages.",
+            "label": 0
+        },
+        {
+            "text": "The cat curled up on the sunny windowsill and fell asleep. Its tail twitched occasionally as it dreamed. Outside, a squirrel scampered up the trunk of the maple tree.",
+            "label": 0
+        },
+        {
+            "text": "A software update improved the phone's battery life by optimizing background processes. Users were advised to install the update before the end of the week to avoid bugs.",
+            "label": 0
+        },
+        {
+            "text": "Maria harvested ripe strawberries from her garden. She rinsed them under cool water and placed them in a bowl. Later, she planned to bake a pie with the freshest ones.",
+            "label": 0
+        },
+        {
+            "text": "The meeting started at 3 p.m. sharp with a review of the quarterly sales figures. The team discussed marketing strategies and set goals for the next quarter. Coffee and cookies were served.",
+            "label": 0
+        },
+        {
+            "text": "Max practiced scales on the piano for thirty minutes. His fingers moved fluidly over the keys, playing C major, then A minor. The metronome ticked in steady rhythm beside him.",
+            "label": 0
+        },
+        {
+            "text": "A warm bath before bedtime can help people fall asleep faster. The rise in body temperature followed by a rapid cool-down mimics the body's natural sleep preparation process.",
+            "label": 0
+        },
+        {
+            "text": "The children built a sandcastle on the beach, using a plastic bucket and shovels. They decorated it with shells and a small red flag. The tide was still far away.",
+            "label": 0
+        },
+        {
+            "text": "A plumber fixed the leaky faucet in the kitchen. He replaced the old washer and tightened the valve. Now the water no longer dripped, and the sink was dry.",
+            "label": 0
+        },
+        {
+            "text": "Baking a loaf of sourdough requires a starter of flour and water left to ferment. The dough must be kneaded well and given enough time to rise before it goes into the oven.",
+            "label": 0
+        },
+        {
+            "text": "We watched the sunset from the hilltop. The sky turned brilliant shades of orange and pink. A flock of birds flew across the horizon, and gradually the air grew cooler.",
+            "label": 0
+        },
+        {
+            "text": "My alarm clock rang at 7 a.m. I stretched, got out of bed, and opened the curtains. A sunny day greeted me, so I decided to wear a light shirt and jeans.",
+            "label": 0
+        },
+        {
+            "text": "The GPS gave directions in a calm voice, telling us to turn left at the next intersection. We followed the route through narrow streets until we reached the museum.",
+            "label": 0
+        },
+        {
+            "text": "Plants convert carbon dioxide and water into glucose and oxygen using sunlight. This process, photosynthesis, takes place in the chloroplasts of plant cells. It is essential for life on Earth.",
+            "label": 0
+        },
+        {
+            "text": "Anna brushed her dog's coat to remove the loose fur. The golden retriever wagged its tail and sat patiently. Afterward, she filled its bowl with fresh food and water.",
+            "label": 0
+        },
+        {
+            "text": "The concert began with a violin solo. The musician drew the bow across the strings, producing a haunting melody that silenced the entire hall. Applause followed after the final note.",
+            "label": 0
+        },
+        {
+            "text": "We hiked up the mountain trail, stepping over roots and rocks. The path wound through pine trees and offered glimpses of the valley below. I paused to catch my breath and drink water.",
+            "label": 0
+        },
+        {
+            "text": "Inflation occurs when the general price level of goods and services rises over time. Central banks try to control it by adjusting interest rates. A moderate inflation rate is often seen as healthy.",
+            "label": 0
+        },
+        {
+            "text": "A carpenter measured the plank twice before cutting. He sawed carefully along the pencil line and sanded the edges smooth. The shelf fit perfectly into the wall brackets.",
+            "label": 0
+        },
+        {
+            "text": "At the farmer's market, stalls were piled high with apples, pumpkins, and fresh bread. A musician played folk tunes on a guitar. Children ran around, laughing and chasing bubbles.",
+            "label": 0
+        },
+        {
+            "text": "The river flowed gently under the stone bridge. Ducks paddled by, occasionally dipping their heads underwater. On the bank, an elderly man sat on a bench, feeding breadcrumbs to the birds.",
+            "label": 0
+        },
+        {
+            "text": "Computer networks allow devices to share data and resources. Protocols like TCP/IP ensure that packets are delivered reliably. Firewalls protect the network from unauthorized access.",
+            "label": 0
+        },
+        {
+            "text": "Sarah mopped the kitchen floor until it gleamed. She then polished the faucet and wiped down the countertops. A fresh citrus scent filled the room from the cleaning solution.",
+            "label": 0
+        },
+        {
+            "text": "The mooncast silver reflections on the still lake. Frogs croaked from the reeds, and fireflies blinked lazily among the bushes. It was a perfect summer night.",
+            "label": 0
+        },
+        {
+            "text": "A bicycle chain needs regular lubrication to prevent rust. The mechanic turned the bike upside down, applied oil to each link, and spun the pedals to work it in. Then he wiped off the excess.",
+            "label": 0
+        },
+        {
+            "text": "History class covered the ancient Egyptians today. We learned about the construction of the pyramids and the role of the Nile River in supporting agriculture. The teacher showed us artifacts.",
+            "label": 0
+        },
+        {
+            "text": "I peeled a ripe banana and added it to the blender. Then I poured in yogurt and a splash of honey. A minute later, the smoothie was thick and creamy, ready for breakfast.",
+            "label": 0
+        },
+        {
+            "text": "Parking in the city center can be difficult during the weekend. A new multi-story garage opened recently, offering over five hundred spaces and electric vehicle charging stations.",
+            "label": 0
+        },
+        {
+            "text": "She hung the laundry on the line to dry. The white sheets flapped in the breeze, and the towels smelled of lavender detergent. It would all be crisp by the afternoon.",
+            "label": 0
+        },
+        {
+            "text": "Light travels at nearly three hundred thousand kilometers per second in a vacuum. When it passes through glass or water, it slows down and bends, a phenomenon called refraction.",
+            "label": 0
+        },
+        {
+            "text": "A train rumbled past the platform, its whistle echoing. Once it cleared, I crossed the tracks using the pedestrian bridge. The station clock showed it was just past noon.",
+            "label": 0
+        },
+        {
+            "text": "We booked a cabin by the lake for the weekend. It had a fireplace, a kitchenette, and a porch with rocking chairs. The listing said fishing gear was provided for guests.",
+            "label": 0
+        },
+        {
+            "text": "Composting turns kitchen scraps and yard waste into rich soil for gardening. It reduces landfill waste and provides free fertilizer. Turning the pile regularly speeds up the decomposition.",
+            "label": 0
+        },
+        {
+            "text": "The receptionist greeted visitors with a warm smile. She handed them a clipboard to sign in and pointed toward the waiting area. Magazines were arranged neatly on the coffee table.",
+            "label": 0
+        },
+        {
+            "text": "A proper golf swing involves a full rotation of the hips and shoulders. Keep your eye on the ball, and follow through after impact. Practice at the driving range builds consistency.",
+            "label": 0
+        },
+        {
+            "text": "My neighbor painted his fence bright white. He used a roller for the flat panels and a brush for the edges. By sunset, the fence looked brand new against the green lawn.",
+            "label": 0
+        },
+        {
+            "text": "The art gallery featured watercolor landscapes of the local countryside. Frames of pale wood complemented the soft blue and green hues. A small crowd admired a painting of a farm at dawn.",
+            "label": 0
+        },
+        {
+            "text": "Most smartphones today have GPS, high-resolution cameras, and access to cloud storage. Users can download apps for everything from note-taking to video editing in a few taps.",
+            "label": 0
+        },
+        {
+            "text": "After the movie, we grabbed dinner at an Italian restaurant. I ordered spaghetti carbonara, and my friend chose a Margherita pizza. We shared a tiramisu for dessert.",
+            "label": 0
+        },
+        {
+            "text": "The postal service delivers letters and packages six days a week. Stamps can be purchased at the counter or from a self-service kiosk. Tracking numbers let you follow your shipment online.",
+            "label": 0
+        },
+        {
+            "text": "A yoga class starts with deep breathing and light stretching. The instructor guided us through downward dog and warrior pose. By the final relaxation, I felt completely loose and calm.",
+            "label": 0
+        },
+        {
+            "text": "The festival downtown had carnival rides, face painting, and live music. A Ferris wheel lit up the night sky with neon colors. The smell of popcorn and cotton candy drifted through the air.",
+            "label": 0
+        },
+        {
+            "text": "A dictionary defines words and gives their pronunciation. Modern editions also include example sentences and synonyms. Online dictionaries can even pronounce the word aloud for you.",
+            "label": 0
+        },
+        {
+            "text": "We pitched a tent under a tall pine tree. I unrolled the sleeping bags while my friend gathered dry twigs for a campfire. Soon we were roasting marshmallows under the stars.",
+            "label": 0
+        },
+        {
+            "text": "The blueprint showed the floor plan of a house. It included three bedrooms, two bathrooms, and an open kitchen. The architect labeled the dimensions of every room in inches and feet.",
+            "label": 0
+        },
+        {
+            "text": "There was a spelling bee at the school auditorium. Children stepped up to the microphone, clearly enunciating each letter. The audience clapped when a tricky word was spelled correctly.",
+            "label": 0
+        },
+        {
+            "text": "A cup of green tea contains antioxidants that may benefit health. It is made by steeping unoxidized leaves in hot water for about two minutes. The flavor is light and grassy.",
+            "label": 0
+        },
+        {
+            "text": "I laced up my skates and stepped onto the ice rink. The cold air bit my cheeks, but after a few laps I warmed up. I practiced a two-foot glide and a simple crossover.",
+            "label": 0
+        },
+        {
+            "text": "The zoo has a new exhibit for penguins. A large pool with artificial rocks mimics their natural habitat. Visitors can watch them swim underwater through a glass panel.",
+            "label": 0
+        },
+        {
+            "text": "A rainstorm suddenly drenched the city. Pedestrians opened umbrellas or ducked into doorways. Water cascaded down the gutters, and the streets gleamed under the streetlights.",
+            "label": 0
+        }
+    ]
+}

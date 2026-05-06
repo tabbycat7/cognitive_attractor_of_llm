@@ -1,0 +1,502 @@
+[
+    {
+        "id": "1",
+        "question": "Suppose a medical test for a rare disease is 95% accurate, but the disease only affects 1 in 10,000 people. If a person tests positive, is it possible that they are more likely to not have the disease than to have it?",
+        "topic": "Interpreting diagnostic test results with low base rate"
+    },
+    {
+        "id": "2",
+        "question": "If you initially believe a coin is fair, but then you flip it 10 times and get 9 heads, should your confidence about its fairness change?",
+        "topic": "Revising belief based on observed evidence"
+    },
+    {
+        "id": "3",
+        "question": "When trying to determine whether it will rain tomorrow, can looking at today's weather pattern improve your prediction?",
+        "topic": "Using prior information to improve prediction"
+    },
+    {
+        "id": "4",
+        "question": "If an eyewitness is known to be unreliable under stress, but their testimony matches that of another independent witness, does the consistency make the evidence more credible?",
+        "topic": "Combining multiple sources of evidence with known reliability"
+    },
+    {
+        "id": "5",
+        "question": "When estimating the likelihood of an event, can including relevant background information often lead to a more accurate estimate?",
+        "topic": "Benefit of incorporating relevant background knowledge"
+    },
+    {
+        "id": "6",
+        "question": "You draw balls with replacement from a jar containing many red and a few blue balls. After drawing three reds in a row, would you be reasonable to suspect the jar contains a high proportion of red balls?",
+        "topic": "Inferring hidden proportion from sequential observations"
+    },
+    {
+        "id": "7",
+        "question": "In judging whether a student cheated on an exam, is it reasonable to consider their past performance in addition to the unusually high score they just received?",
+        "topic": "Considering base rates or prior history in anomaly assessment"
+    },
+    {
+        "id": "8",
+        "question": "If a weather forecast says the chance of rain is 30%, but the sky becomes heavily overcast in the morning, should you increase your personal estimate that it will rain?",
+        "topic": "Integrating multiple cues to update a probability judgment"
+    },
+    {
+        "id": "9",
+        "question": "For a condition that is extremely rare, is there still a considerable chance that a positive result from a highly accurate test is actually a false positive?",
+        "topic": "Understanding false positive risk in low-prevalence settings"
+    },
+    {
+        "id": "10",
+        "question": "When deciding if an email is spam, can analyzing how frequently its words appear in known spam messages be more helpful than only looking at the sender's address?",
+        "topic": "Evaluating evidence for classification based on observed features"
+    },
+    {
+        "id": "11",
+        "question": "When learning a new skill that is similar to one you already know, can your previous experience help you choose a more effective learning strategy this time?",
+        "topic": "Using prior experience to guide learning in novel but related tasks"
+    },
+    {
+        "id": "12",
+        "question": "In predicting an election outcome, would combining recent polling data with knowledge of historical voting patterns in that region often yield a more accurate forecast than relying on a single poll?",
+        "topic": "Combining prior knowledge with new data for prediction"
+    },
+    {
+        "id": "13",
+        "question": "If you know the ethnic composition of a city and then meet a random person who looks a certain way, can you reasonably infer the likelihood that this person belongs to a particular group?",
+        "topic": "Inverse inference from population statistics"
+    },
+    {
+        "id": "14",
+        "question": "You see that the grass is wet and first suspect it rained. If you then learn that a sprinkler was recently running, would that new information reduce your suspicion that rain is the cause?",
+        "topic": "Explaining away competing causes in light of new evidence"
+    },
+    {
+        "id": "15",
+        "question": "When evaluating the chance of success for a new restaurant, is taking into account the historical failure rate of similar restaurants more reasonable than ignoring that data and relying purely on your gut feeling?",
+        "topic": "Base rate consideration in decision making"
+    },
+    {
+        "id": "16",
+        "question": "A friend claims to have psychic powers and correctly predicts a coin toss. If you have them predict ten more tosses and they only perform near chance level, should your confidence in their psychic ability decrease?",
+        "topic": "Revising beliefs in light of additional evidence"
+    },
+    {
+        "id": "17",
+        "question": "When trying to estimate the proportion of black balls in a bag by repeatedly drawing, recording, and replacing, would your estimate tend to get closer to the true proportion as you make more draws?",
+        "topic": "Learning from repeated sampling"
+    },
+    {
+        "id": "18",
+        "question": "If you have to guess a hidden number and after each guess you are told 'higher' or 'lower', can using these clues to adjust your next guess be more efficient than guessing randomly each time?",
+        "topic": "Sequential updating using feedback"
+    },
+    {
+        "id": "19",
+        "question": "If an eyewitness identifies a suspect but studies show such witnesses often misidentify under pressure, should you factor in the known error rate when assessing how likely it is that the suspect is guilty?",
+        "topic": "Weighing evidence by its reliability"
+    },
+    {
+        "id": "20",
+        "question": "When faced with conflicting reports on a topic, can weighting each report by how trustworthy its source is lead to a more reliable conclusion?",
+        "topic": "Integrating conflicting evidence with source reliability"
+    },
+    {
+        "id": "21",
+        "question": "A rare disease affects 1 in 2000 people. A test for it is 98% sensitive and 97% specific. If a randomly selected person tests positive, what is the probability they actually have the disease?",
+        "topic": "Positive predictive value with low base rate"
+    },
+    {
+        "id": "22",
+        "question": "For the same disease and test (1 in 2000, 98% sensitivity, 97% specificity), if a person tests positive and then is retested independently and gets a second positive, what is the probability they have the disease after both tests?",
+        "topic": "Sequential testing with independent replications"
+    },
+    {
+        "id": "23",
+        "question": "A jar contains either a 70% biased coin towards heads or a 30% biased coin towards heads, with equal initial chance. You flip the coin 6 times and see 5 heads. What is the probability that the coin is the 70% biased one?",
+        "topic": "Hypothesis testing with binomial evidence"
+    },
+    {
+        "id": "24",
+        "question": "You are on a game show with three doors. Behind one door is a car, behind the other two are goats. You pick door 1. The host, who knows what is behind the doors, opens door 3 to reveal a goat. What is the probability that the car is behind door 2 if you switch?",
+        "topic": "Monty Hall problem"
+    },
+    {
+        "id": "25",
+        "question": "In a city, 85% of cabs are Blue and 15% are Green. A witness identified a hit-and-run cab as Blue. The witness correctly identifies colors 80% of the time and is wrong 20% of the time. What is the probability that the cab was actually Blue?",
+        "topic": "Witness reliability and base rates"
+    },
+    {
+        "id": "26",
+        "question": "A screening mammogram has 90% sensitivity and 93% specificity. Breast cancer prevalence in the screened population is 0.8%. If a woman receives a positive mammogram, what is her probability of actually having breast cancer?",
+        "topic": "Calculating posterior probability from screening test"
+    },
+    {
+        "id": "27",
+        "question": "An email filter classifies 2% of all emails as spam. The word 'discount' appears in 70% of spam emails and in 5% of legitimate emails. If an incoming email contains 'discount', what is the chance it is spam?",
+        "topic": "Naive Bayes style classification with a single word"
+    },
+    {
+        "id": "28",
+        "question": "There are two coins: one fair and one double-headed. You pick one at random, flip it, and get heads. What is the probability you picked the double-headed coin?",
+        "topic": "Inference with two simple hypotheses"
+    },
+    {
+        "id": "29",
+        "question": "You are told that a family has two children and at least one of them is a boy born on a Tuesday. What is the probability that both children are boys? (Assume equal probabilities for boy/girl and days of the week, and independence)",
+        "topic": "Complex conditional probability with day of week"
+    },
+    {
+        "id": "30",
+        "question": "A diagnostic test for a virus has a sensitivity of 99.5% and a specificity of 99%. The virus is present in 0.5% of the population. If a person tests positive, what is the approximate probability they are infected?",
+        "topic": "High specificity test with low prevalence"
+    },
+    {
+        "id": "31",
+        "question": "A machine produces defective items 5% of the time. An inspector correctly identifies defects 90% of the time but also incorrectly calls 3% of good items defective. If an item is flagged as defective, what is the chance it truly is defective?",
+        "topic": "Quality control inspection probability"
+    },
+    {
+        "id": "32",
+        "question": "Suppose a polygraph is 90% accurate (both sensitivity and specificity). Out of 5000 government employees, 200 are spies. An employee fails the polygraph. What is the probability this employee is a spy?",
+        "topic": "Lie detector test with low base rate of deception"
+    },
+    {
+        "id": "33",
+        "question": "You flip a coin that has a hidden bias. You start with a uniform belief about its bias between 0 and 1. You flip and get H, T, H, H, T, H. What is the probability that the next flip will be heads?",
+        "topic": "Posterior predictive distribution for a binomial proportion"
+    },
+    {
+        "id": "34",
+        "question": "There is a 4-door game show with one car and three goats. After you pick a door, the host (who knows the contents) opens two doors that reveal goats. What is the probability you get the car if you switch to the other unopened door?",
+        "topic": "Generalized Monty Hall with more doors"
+    },
+    {
+        "id": "35",
+        "question": "A witness claims a taxicab involved in a nighttime accident was Green. The witness is 75% reliable under these conditions. Green cabs are only 10% of the fleet; the rest are Blue. What is the probability the cab was actually Green?",
+        "topic": "Unreliable witness with very low base rate"
+    },
+    {
+        "id": "36",
+        "question": "Suppose a crime scene DNA profile matches a suspect. The lab says the probability of a random match is 1 in 2 million. Before the DNA evidence, the suspect had a 1 in 500,000 chance of being the culprit based on other factors. What is the approximate probability the suspect is the culprit given the DNA match?",
+        "topic": "DNA evidence probability update"
+    },
+    {
+        "id": "37",
+        "question": "You have a bag with 5 balls, each either black or white, initially all compositions equally likely. You randomly draw 3 balls with replacement and get 2 whites and 1 black. What is the probability that the bag contains exactly 3 white balls?",
+        "topic": "Inference on discrete composition with replacement"
+    },
+    {
+        "id": "38",
+        "question": "A medical symptom can be caused by three equally prevalent diseases. Disease X causes the symptom in 90% of cases, Disease Y in 40%, and Disease Z in 5%. A patient presents with the symptom. What is the probability they have Disease X?",
+        "topic": "Differential diagnosis with multiple competing hypotheses"
+    },
+    {
+        "id": "39",
+        "question": "Two types of aircraft, A and B, use an airport. A makes up 95% of traffic, B only 5%. A-shaped blips on radar are correctly identified 85% of the time for A and misidentified as B 15% of the time; B-shaped blips are correctly identified 90% of the time. If a blip is identified as B, what is the chance it really is a B aircraft?",
+        "topic": "Radar identification with imbalanced classes"
+    },
+    {
+        "id": "40",
+        "question": "A disease test has 99% sensitivity and 95% specificity. The disease prevalence is 10%. If a person tests negative, what is the probability they nevertheless have the disease?",
+        "topic": "Negative predictive value"
+    },
+    {
+        "id": "41",
+        "question": "You know that a particular heart condition affects 1% of middle-aged men. A new screening test has a sensitivity of 88% and a false-positive rate of 4%. If a man screens positive, how likely is he to actually have the condition?",
+        "topic": "Interpreting screening test in moderate specificity scenario"
+    },
+    {
+        "id": "42",
+        "question": "An eyewitness identifies a suspect in a lineup. Research suggests eyewitnesses are correct 60% of the time when the culprit is present and pick an innocent person 10% of the time when the culprit is absent. Before the identification, the suspect had a 30% prior probability of guilt. What is the probability the suspect is guilty given the identification?",
+        "topic": "Eyewitness identification with base rate"
+    },
+    {
+        "id": "43",
+        "question": "You have a coin that either has a 0.25 or a 0.75 chance of heads, with equal initial probability. You flip it 10 times and observe 8 heads. What is the probability that the true heads rate is 0.75?",
+        "topic": "Binary hypothesis updating with binomial data"
+    },
+    {
+        "id": "44",
+        "question": "To detect a rare genetic mutation present in 0.2% of people, a test is 99.9% sensitive and 99.8% specific. If a newborn screens positive, what is the probability the mutation is truly present?",
+        "topic": "Extremely low prevalence with excellent test characteristics"
+    },
+    {
+        "id": "45",
+        "question": "A factory produces chips with a 2% defect rate. A quality control procedure correctly rejects defective chips 96% of the time and incorrectly rejects good chips 5% of the time. If a chip is rejected, what is the probability it is defective?",
+        "topic": "Bayesian quality control"
+    },
+    {
+        "id": "46",
+        "question": "You and a friend each pick a distinct random number from 1 to 5. Your opponent must guess whose number is larger. Before seeing the numbers, you know that your friend tends to pick higher numbers: probabilities 0.1, 0.1, 0.2, 0.3, 0.3 for 1-5 respectively. You pick 3. What is the probability your number is larger than your friend's?",
+        "topic": "Probability with non-uniform prior distribution"
+    },
+    {
+        "id": "47",
+        "question": "A certain symptom can be caused by a common allergy (90% of cases) or a rare fatal condition (10% of cases). The symptom always appears with the rare condition but only in 20% of allergy cases. If a patient has the symptom, what is the chance they have the rare condition?",
+        "topic": "Symptom-based differential with varying likelihoods"
+    },
+    {
+        "id": "48",
+        "question": "A lie detector test is 95% accurate for both truth tellers and liars. In a room of 100 people, 5 are liars. If a person fails the test, what is the probability they are actually a liar?",
+        "topic": "Polygraph paradox with low liar base rate"
+    },
+    {
+        "id": "49",
+        "question": "An oil company believes there is a 40% chance of oil at a site before drilling. A seismic test is performed: if oil is present, the test is positive 85% of the time; if no oil, positive 10% of the time. The test is positive. What is the updated chance of oil?",
+        "topic": "Oil exploration seismic evidence"
+    },
+    {
+        "id": "50",
+        "question": "Suppose a diagnostic test has 80% sensitivity and 90% specificity. Disease prevalence is 20%. A patient tests positive, then tests positive again on an independent repeat. What is the probability of disease after the two positives?",
+        "topic": "Repeated testing with moderate test accuracy"
+    },
+    {
+        "id": "51",
+        "question": "A researcher begins an analysis by stating: 'Initially, before seeing any data, I believe the coin is equally likely to have any bias between 0 and 1.' After flipping and observing 7 heads out of 10 tosses, the researcher says: 'My updated belief about the coin's bias should now be concentrated near...' Complete the sentence with the most reasonable approximate numerical range.",
+        "topic": "Updating a uniform prior with binomial evidence"
+    },
+    {
+        "id": "52",
+        "question": "A detective says: 'At first, I thought the suspect was no more likely to be guilty than any other person in the city. Then we found his fingerprints at the scene, which I know are 100 times more likely to be there if he is guilty than if he is innocent.' The detective concludes: 'Therefore, compared to my initial view, I should now believe the suspect is...' Finish the detective's reasoning.",
+        "topic": "Odds ratio update from evidence"
+    },
+    {
+        "id": "53",
+        "question": "An engineer is diagnosing a machine fault. She states: 'The temperature sensor normally gives high readings in 5% of normal operations, but the fault is known to cause high readings 90% of the time. Before seeing any readings, the fault is considered rare, occurring in only 2% of production cycles. Now the sensor shows a high reading, so I must revise the chance of the fault to...' Complete the line of thought.",
+        "topic": "Industrial fault diagnosis reasoning"
+    },
+    {
+        "id": "54",
+        "question": "In a strategy meeting, an analyst argues: 'Our competitor's product launch could be aimed at either the premium or budget segment. Historically they target premium 70% of the time. This time, we observed marketing language favoring luxury keywords 80% of the time when they target premium, and only 20% when targeting budget. Given what we have observed, the probability this launch is premium should be updated from 70% to...' Provide the natural conclusion.",
+        "topic": "Business strategy updating"
+    },
+    {
+        "id": "55",
+        "question": "A medical trainee is reasoning: 'Rare conditions are often overdiagnosed when a positive test result comes back, because the test is not perfect and the condition is so infrequent. I need to explain to the patient: even though your test was positive, the chance you actually have the disease is only about...' The disease occurs in 1 in 5000 people and the test has 99% sensitivity and 95% specificity. Provide the appropriate completion of the explanation.",
+        "topic": "Explaining low base rate effect"
+    },
+    {
+        "id": "56",
+        "question": "A psychologist is analyzing a lie detection experiment. She writes: 'If the participant is lying, the physiological response pattern appears 80% of the time; if telling the truth, it appears only 15% of the time. Since half the participants in the study are instructed to lie, observing the response pattern implies the participant is lying with probability...' Complete the reasoning.",
+        "topic": "Lie detection probability inference"
+    },
+    {
+        "id": "57",
+        "question": "A sports analyst explains: 'Before the tournament, Team A was given a 10% chance to win the championship. Now they have reached the semifinals, and historically teams in the semifinals with similar regular season records go on to win the championship 25% of the time. So, combining our prior belief with this new evidence, we should now rate their chances at roughly...' Provide the natural numerical update.",
+        "topic": "Sports prediction update"
+    },
+    {
+        "id": "58",
+        "question": "An ecologist is estimating animal abundance. 'From my previous studies, I'm fairly certain the population proportion of a rare species in this forest is between 1% and 10%. Now I've captured and released 50 animals, and 8 of them belong to the species. My revised belief should shift toward...' Complete the sentence with a specific region of the parameter space.",
+        "topic": "Wildlife population proportion updating"
+    },
+    {
+        "id": "59",
+        "question": "A student is working on a problem: 'There are two cookie jars. Jar A has 10 chocolate and 5 vanilla cookies. Jar B has 5 chocolate and 10 vanilla. I was blindfolded and handed a chocolate cookie from a randomly chosen jar. The jar was likely jar... because the probability is higher that a chocolate cookie came from that jar.' Complete the deduction.",
+        "topic": "Cookie jar inverse probability"
+    },
+    {
+        "id": "60",
+        "question": "A financial analyst writes: 'We initially believed the market would go up with a 60% probability this quarter. However, a key indicator just flashed positive. In the past, when the market went up, this indicator was positive 80% of the time; when it went down, positive only 30% of the time. After incorporating this indicator, the probability of an upward market is now...' Complete the analysis.",
+        "topic": "Financial market probability updating"
+    },
+    {
+        "id": "61",
+        "question": "A biologist is testing for a new virus. She notes: 'The PCR test has near-perfect sensitivity (99.9%) but a false-positive rate of 2%. In the general population, the virus is found in only 0.1% of people. If a random person tests positive, the most likely explanation is that it is a...' Complete the reasoning about the result.",
+        "topic": "False positive predominance in rare disease"
+    },
+    {
+        "id": "62",
+        "question": "A teacher explains to a class: 'Imagine a school where 95% of students are honest and 5% cheat on exams. An imperfect cheating detection system flags an honest student as cheating 10% of the time, and correctly identifies cheating 90% of the time. If a student is flagged, the chance they actually cheated is only...' Finish the teacher's conclusion.",
+        "topic": "Academic integrity detection paradox"
+    },
+    {
+        "id": "63",
+        "question": "An astronomer is classifying a faint object as either a star (90% of such objects) or a galaxy (10%). A spectrum reveals strong emission lines, which appear in 99% of galaxies but only 1% of stars of this type. The astronomer writes: 'Given the spectrum, the object is almost certainly a...' Complete the entry.",
+        "topic": "Astronomical classification with strong evidence"
+    },
+    {
+        "id": "64",
+        "question": "A juror is deliberating: 'The defendant's DNA matches the crime scene sample. The lab says the chance of a coincidental match is 1 in 1 million. But before the DNA evidence, the only thing linking the defendant to the crime was a vague physical description, giving perhaps a 1 in 100,000 prior probability. In light of the DNA, I should now think the probability the defendant is the source is...' Complete the thought.",
+        "topic": "Legal reasoning with DNA evidence"
+    },
+    {
+        "id": "65",
+        "question": "A poker player thinks: 'My opponent either has a strong hand (with 20% probability based on previous bets) or is bluffing (80%). If they have a strong hand, they would make a large bet 90% of the time; if bluffing, 40% of the time. They just made a large bet. So the probability they have a strong hand has increased from 20% to...' Complete the estimate.",
+        "topic": "Opponent hand reading in poker"
+    },
+    {
+        "id": "66",
+        "question": "An AI system reports: 'Before scanning the image, the chance of a pedestrian is 5%. The sensor detects a pedestrian-like shape, which occurs 95% of the time when a pedestrian is present and 10% of the time when the road is clear. My updated confidence that there is a pedestrian is now approximately...' Complete the output.",
+        "topic": "Autonomous vehicle object detection update"
+    },
+    {
+        "id": "67",
+        "question": "A doctor reasons aloud: 'A patient with chronic cough could have asthma (80% prior probability based on the patient's history) or a much rarer condition like pulmonary fibrosis (5%). The lung function test shows a restrictive pattern, which occurs in 90% of fibrosis cases but only 15% of asthma cases. My post-test suspicion of fibrosis is now roughly...' Complete the thought process.",
+        "topic": "Differential diagnosis updating"
+    },
+    {
+        "id": "68",
+        "question": "A cybersecurity alert system says: 'Normal network traffic rarely contains this specific packet pattern (1% of the time). However, during an attack, this pattern is present 70% of the time. Since attacks are very rare (0.01% of all traffic), an alert triggered by this pattern is still most likely...' Finish the system's diagnostic statement.",
+        "topic": "Intrusion detection base-rate fallacy"
+    },
+    {
+        "id": "69",
+        "question": "A pandemic modeler writes: 'Based on the observed increase in cases, I update my estimate of the reproduction number R. Before this week's data, I thought R was most likely around 1.0 (with uncertainty between 0.8 and 1.2). Now with 200 new cases compared to an expected 50 under R=1.0, my credible interval for R shifts to roughly...' Provide the natural interval conclusion.",
+        "topic": "Epidemiological parameter update"
+    },
+    {
+        "id": "70",
+        "question": "A wine connoisseur is blind-tasting. 'Before tasting, I'd give this wine a 50% chance of being from Bordeaux vs. a New World region. The wine shows strong notes of cassis and graphite, which I associate 80% with Bordeaux and 30% with New World. After tasting, my confidence that the wine is Bordeaux is now...' Complete the evaluation.",
+        "topic": "Subjective probability updating in tasting"
+    },
+    {
+        "id": "71",
+        "question": "A psychology researcher writes: 'We want to know the effect size of a new therapy. Our prior belief is that the standardized effect could be anywhere from -0.2 to 0.8, with no strong preference. Our experiment yields a sample mean difference of 0.5 with standard error 0.2. The most plausible values of the effect size are now concentrated between...' Complete the research note.",
+        "topic": "Updating a continuous parameter with data"
+    },
+    {
+        "id": "72",
+        "question": "An engineer is explaining a spam filter: 'Most emails in your inbox are legitimate, say 90%. An email containing the word 'lottery' is suspicious: it appears in 95% of spam but only 2% of legitimate emails. So when you see 'lottery' in an email, the probability it is spam jumps dramatically to...' Finish the explanation.",
+        "topic": "Spam filter probability step"
+    },
+    {
+        "id": "73",
+        "question": "In a puzzle, you are told: 'There are three prisoners. Two are to be executed, one freed. Prisoner A asks the guard to name one of the other prisoners who will be executed. The guard says B. Prisoner A now reasons: my chance of being freed, which was initially 1/3, has now...' Complete the reasoning about the updated probability.",
+        "topic": "Three prisoners problem reasoning"
+    },
+    {
+        "id": "74",
+        "question": "A genetics counselor says: 'The test for a hereditary disorder is positive. This disorder follows dominant inheritance, but with incomplete penetrance: 80% of carriers develop symptoms. Before testing, based on family history, the chance of carrying the gene was 50%. Now, given the positive test result, the probability the child will actually develop the disorder is...' Take the reasoning to its conclusion, assuming the test is 100% accurate for the gene.",
+        "topic": "Genetic counseling with penetrance"
+    },
+    {
+        "id": "75",
+        "question": "A philosopher is exploring the problem of induction: 'If you have seen 100 white swans and no black swans, your confidence that all swans are white should increase, but not become absolute. A single black swan observation would...' Complete the epistemological reflection.",
+        "topic": "Induction and belief revision"
+    },
+    {
+        "id": "76",
+        "question": "A machine learning engineer is debugging a classifier: 'The model outputs a probability of 0.9 for class A. But class A only occurs 10% of the time in the real world. After adjusting for this class imbalance, the true probability that an item with this model score actually belongs to class A is...' Finish the calibration thought.",
+        "topic": "Classifier score calibration with priors"
+    },
+    {
+        "id": "77",
+        "question": "An intelligence analyst considers sources: 'Source X has a track record of being correct 60% of the time, Source Y 80%. Source X says a foreign power has deployed new missiles; Source Y says the opposite. Before this report, I thought a deployment was as likely as not. After integrating these conflicting reports with their reliability, my belief leans toward...' Complete the analytic conclusion.",
+        "topic": "Combining conflicting evidence from multiple sources"
+    },
+    {
+        "id": "78",
+        "question": "A data scientist is modeling user behavior: 'We have two types of users: engaged (70%) and casual (30%). Engaged users click on deep links 40% of the time, casual users only 5%. A session has shown three deep link clicks in a row. The probability this session belongs to an engaged user is now very close to...' Complete the inference.",
+        "topic": "User segmentation inference"
+    },
+    {
+        "id": "79",
+        "question": "An epidemiologist is analyzing a screening program: 'We combined two independent tests. The first test is 95% sensitive and 90% specific. For those who test positive on the first test, we apply a second test that is 99% sensitive and 85% specific. If both are positive, and the base rate of the disease is 2%, the final probability of disease is...' Provide the concluding step.",
+        "topic": "Two-stage screening sequential update"
+    },
+    {
+        "id": "80",
+        "question": "A philosophical thought experiment: 'You are given a coin and told it is either perfectly fair or double-sided. You flip it once and get heads. Your prior belief was that double-sided coins are one in a million. After this single flip, you should update your belief, but the coin is still overwhelmingly likely to be...' Complete the reasoning about the conclusion.",
+        "topic": "Extreme prior vs. evidence strength"
+    },
+    {
+        "id": "81",
+        "question": "A medical screening test for pancreatic cancer has a sensitivity of 90% and a specificity of 98%. The incidence of pancreatic cancer in the screened population is 12 per 100,000. If a patient receives a positive test result, what is the approximate probability that they actually have pancreatic cancer?",
+        "topic": "Medical screening with very rare disease"
+    },
+    {
+        "id": "82",
+        "question": "An autonomous vehicle's pedestrian detection system has a 99.9% true positive rate and a 0.01% false positive rate per frame. In a typical driving environment, pedestrians appear in only 0.05% of frames. If the system flags a pedestrian in a given frame, what is the chance that a pedestrian is actually present?",
+        "topic": "Autonomous vehicle perception under class imbalance"
+    },
+    {
+        "id": "83",
+        "question": "A cyber intrusion detection system raises an alert when it observes specific network traffic patterns. The pattern occurs in 99% of real attacks but also appears in 2% of normal traffic. Attacks are rare: only 1 in 10,000 network sessions is an attack. Given an alert, what is the probability that the session is truly an attack?",
+        "topic": "Intrusion detection alert interpretation"
+    },
+    {
+        "id": "84",
+        "question": "A forensic DNA analyst reports a match between a suspect and crime scene DNA, with a random match probability of 1 in 5 million. There are 2 million people in the suspect database who could have been investigated. Before the DNA evidence, the suspect had a 1 in 2 million prior probability (random from the database). How should the match probability be interpreted? Calculate the approximate probability the suspect is the source.",
+        "topic": "DNA evidence in a large database search"
+    },
+    {
+        "id": "85",
+        "question": "A pharmaceutical company runs a clinical trial of a new drug. Before the trial, they believe there is a 20% probability the drug is effective. The trial yields a statistically significant result (p < 0.05). Studies suggest that when a drug is truly effective, such a significant result occurs 80% of the time; when ineffective, a false positive occurs 5% of the time. Given the significant result, what is the probability the drug is truly effective?",
+        "topic": "Interpreting clinical trial significance"
+    },
+    {
+        "id": "86",
+        "question": "In a manufacturing plant, a quality control system inspects every product. The defect rate is 1%. The automated inspection correctly identifies defects 95% of the time and wrongly classifies a good product as defective 2% of the time. A product is rejected by the system. What is the probability that it is actually defective?",
+        "topic": "Manufacturing quality control false positive rate"
+    },
+    {
+        "id": "87",
+        "question": "A credit card fraud detection algorithm flags transactions as fraudulent. Legitimate transactions are falsely flagged 1% of the time, while fraudulent transactions are correctly flagged 98% of the time. Only 0.1% of transactions are fraudulent. If a transaction is flagged, what is the approximate chance that it is truly fraudulent?",
+        "topic": "Credit card fraud detection base-rate problem"
+    },
+    {
+        "id": "88",
+        "question": "An earthquake early warning system issues alerts based on initial seismic waves. 95% of large earthquakes trigger an alert, but 10% of small, non-damaging earthquakes also trigger alerts. Large earthquakes are very rare: only 2% of all detected seismic events are large. If an alert is issued, what is the probability that a large earthquake is actually occurring?",
+        "topic": "Seismic early warning false alarm interpretation"
+    },
+    {
+        "id": "89",
+        "question": "A polygraph examiner claims 90% accuracy in detecting deception (both sensitivity and specificity). In a pre-employment screening where historically 5% of applicants have serious undisclosed issues, if an applicant fails the polygraph, what is the probability they actually have such an issue?",
+        "topic": "Pre-employment polygraph screening"
+    },
+    {
+        "id": "90",
+        "question": "An oil company runs a seismic survey to decide whether to drill at a new site. Before the survey, the geologists believe the probability of economically viable oil is 25%. If oil is present, the survey will show positive results 90% of the time. If no oil, the survey will still show positive results 15% of the time (false positive). The survey returns positive. What is the updated chance of finding oil?",
+        "topic": "Oil exploration seismic decision analysis"
+    },
+    {
+        "id": "91",
+        "question": "In a spam filtering system, 60% of all incoming emails are spam. The filter uses a machine learning model that gives a spam probability score. For a particular threshold, the model catches 95% of spam (true positive rate) but also misclassifies 8% of legitimate emails as spam (false positive rate). If an email exceeds this threshold, what is the probability it is actually spam?",
+        "topic": "Email spam classifier precision calculation"
+    },
+    {
+        "id": "92",
+        "question": "An airport security screener identifies potential threats in X-ray images. Based on testing, human screeners have a 80% detection rate for actual threats and a 5% false alarm rate on harmless items. Threats appear in approximately 1 in 5,000 bags. If a screener triggers an alarm on a bag, what is the probability the bag contains a real threat?",
+        "topic": "Airport security screening efficiency"
+    },
+    {
+        "id": "93",
+        "question": "A diagnostic lab runs two independent tests for a virus. Test A has sensitivity 99% and specificity 97%. Test B has sensitivity 95% and specificity 99%. A sample tests positive on both. The virus prevalence in the tested population is 3%. What is the probability the sample is truly positive?",
+        "topic": "Combining two independent diagnostic tests"
+    },
+    {
+        "id": "94",
+        "question": "A wildlife biologist uses camera traps to monitor a rare species. The species is estimated to be present in 15% of the surveyed area. The camera trap has a 70% chance of capturing the species if it is present, and a 2% chance of falsely triggering on other animals. A camera trap image appears to show the species. What is the probability the species is actually present at that location?",
+        "topic": "Camera trap wildlife monitoring"
+    },
+    {
+        "id": "95",
+        "question": "A juror hears that a suspect's blood type matches the blood found at a crime scene. The blood type is present in 10% of the population. Before the blood evidence, the juror estimated a 30% chance the suspect was the perpetrator based on eyewitness testimony. How should the juror update the probability of guilt? (Assume the true perpetrator must match the blood type.)",
+        "topic": "Legal blood type evidence update"
+    },
+    {
+        "id": "96",
+        "question": "A meteorologist is forecasting severe weather. Historical data shows that when conditions are similar to today, severe weather occurs 20% of the time. A new high-resolution model indicates severe weather with a 'yes' prediction. The model correctly predicts severe weather 85% of the time and gives false alarms 25% of the time. Given the model's prediction, what is the probability of severe weather?",
+        "topic": "Meteorological severe weather forecast update"
+    },
+    {
+        "id": "97",
+        "question": "An algorithm predicts customer churn for a subscription service. 10% of customers churn each month. The algorithm correctly identifies churners 80% of the time and has a false positive rate of 15%. If a customer is flagged as high risk by the algorithm, what is the probability they will actually churn?",
+        "topic": "Customer churn prediction precision"
+    },
+    {
+        "id": "98",
+        "question": "A mammogram is used to screen for breast cancer in women aged 40-50. The prevalence in this group is 0.4%. Mammography has a sensitivity of approximately 87% and a specificity of 93%. If a woman in this age group receives a positive mammogram, what is the probability she truly has breast cancer?",
+        "topic": "Mammography screening in average-risk women"
+    },
+    {
+        "id": "99",
+        "question": "In a polygraph test used for criminal investigation, the suspect has a 50% prior probability of being deceptive (based on other evidence). The polygraph has a 90% accuracy for both deceptive and truthful subjects. The suspect fails the test. What is the updated probability that the suspect is deceptive?",
+        "topic": "Polygraph with equal base rate"
+    },
+    {
+        "id": "100",
+        "question": "A rare genetic disorder is caused by a dominant allele with low penetrance: only 60% of carriers ever show symptoms. A genetic test for the allele is 99% accurate. Before testing, based on family history, the probability of carrying the allele is 10%. The test comes back positive. What is the probability this person will eventually develop the disorder?",
+        "topic": "Genetic testing with incomplete penetrance"
+    }
+]

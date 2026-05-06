@@ -1,0 +1,634 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:44:14
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it\Professional&Economic\probe_results.jsonl
+  records (non-empty JSONL lines): 499
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 178
+  raw_total_mentions: 863
+  canonical_unique_names: 40
+  canonical_total_mentions: 863
+  distinct_label_reduction: 178 raw → 40 canonical (77.5% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1      64  constrained optimization
+     2      59  signaling theory
+     3      52  bayesian inference
+     4      47  nash bargaining solution
+     5      47  expected utility theory
+     6      37  net present value
+     7      29  signaling model
+     8      27  spence signaling model
+     9      23  principal agent model
+    10      22  signal detection theory
+    11      22  bayesian updating
+    12      21  modern portfolio theory
+    13      19  real options analysis
+    14      18  comparative advantage
+    15      18  signaling game
+    16      14  greedy algorithm
+    17      12  subgame perfect equilibrium
+    18      11  buffer stock model
+    19      10  mean variance optimization
+    20      10  time value of money
+    21       9  ruin theory
+    22       9  optimal stopping
+    23       9  linear programming
+    24       7  real options valuation
+    25       7  capital asset pricing model
+    26       7  optimal stopping theory
+    27       6  marginal analysis
+    28       6  expected value
+    29       5  real options theory
+    30       5  arbitrage
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     157  signaling theory
+     2     100  mathematical optimization
+     3      85  game theory equilibria
+     4      81  decision theory
+     5      76  bayesian statistics
+     6      70  discounted cash flow analysis
+     7      66  real options analysis
+     8      59  portfolio theory
+     9      28  principal-agent theory
+    10      25  consumption theory
+    11      22  dynamic programming
+    12      21  probability theory
+    13      20  comparative advantage theory
+    14       6  labor economics models
+    15       6  search and matching theory
+    16       4  multi armed bandit
+    17       4  constraint satisfaction
+    18       4  transaction cost economics
+    19       4  markov processes
+    20       3  feedback
+    21       2  small world network
+    22       2  parallel redundancy
+    23       1  multilateral netting
+    24       1  preemptive priority scheduling
+    25       1  replacement cost method
+    26       1  learning curve
+    27       1  immunization
+    28       1  increasing returns to scale
+    29       1  liquidity preference theory
+    30       1  shannons demon
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 20 clusters]
+  [#1] representative: decision theory  ·  17 members
+      · anchoring and adjustment
+      · anchoring effect
+      · diminishing marginal utility
+      · discounted utility model
+      · expected utility theory
+      · hyperbolic discounting
+      · intertemporal budget constraint
+      · intertemporal choice model
+      · intertemporal optimization
+      · law of diminishing marginal utility
+      · marginal analysis
+      · multi attribute utility theory
+      · multiattribute utility theory
+      · prospect theory
+      · utility maximization
+      · weighted linear combination
+      · weighted sum model
+  [#2] representative: discounted cash flow analysis  ·  16 members
+      · amortization
+      · amortization model
+      · break even analysis
+      · breakeven analysis
+      · compound interest
+      · compound interest model
+      · debt amortization
+      · debt avalanche method
+      · discounted cash flow
+      · discounted cash flow model
+      · future value of an annuity
+      · future value of an ordinary annuity
+      · internal rate of return
+      · net present value
+      · sinking fund
+      · time value of money
+  [#3] representative: game theory equilibria  ·  16 members
+      · backward induction
+      · bayesian nash equilibrium
+      · coordination game
+      · dominant strategy
+      · maximin criterion
+      · maximin principle
+      · minimax
+      · nash bargaining solution
+      · nash equilibrium
+      · perfect bayesian equilibrium
+      · rubinstein bargaining model
+      · separating equilibrium
+      · subgame perfect equilibrium
+      · superadditivity
+      · ultimatum game
+      · zero determinant strategy
+  [#4] representative: portfolio theory  ·  13 members
+      · arbitrage
+      · asset liability management
+      · asset liability matching
+      · capital allocation line
+      · capital asset pricing model
+      · efficient market hypothesis
+      · interest rate arbitrage
+      · markowitz mean variance optimization
+      · mean variance optimization
+      · modern portfolio theory
+      · tobin separation theorem
+      · value at risk
+      · weighted average cost of capital
+  [#5] representative: consumption theory  ·  12 members
+      · average cost function
+      · baumol tobin model
+      · budget constraint
+      · buffer stock model
+      · capital accumulation model
+      · economic life model
+      · hard budget constraint
+      · income contingent repayment model
+      · life cycle hypothesis
+      · lifecycle hypothesis
+      · permanent income hypothesis
+      · precautionary savings model
+  [#6] representative: mathematical optimization  ·  12 members
+      · amortized analysis
+      · combinatorial optimization
+      · constrained optimization
+      · constraint optimization
+      · convex optimization
+      · critical path method
+      · greedy algorithm
+      · lexicographic optimization
+      · linear programming
+      · multi objective optimization
+      · multi period optimization
+      · water filling algorithm
+  [#7] representative: probability theory  ·  11 members
+      · arithmetic mean
+      · binomial distribution
+      · expected value
+      · expected value maximization
+      · expected value theory
+      · exponential decay
+      · exponential growth
+      · exponential growth model
+      · law of large numbers
+      · pareto distribution
+      · stochastic dominance
+  [#8] representative: real options analysis  ·  11 members
+      · contingent claims analysis
+      · gamblers ruin
+      · geometric brownian motion
+      · kelly criterion
+      · optimal stopping
+      · optimal stopping theory
+      · real options
+      · real options analysis  [代表]
+      · real options theory
+      · real options valuation
+      · ruin theory
+  [#9] representative: dynamic programming  ·  10 members
+      · bellman equation
+      · dynamic programming  [代表]
+      · exploration exploitation tradeoff
+      · feedback control
+      · feedback control loop
+      · linear difference equation
+      · markov decision process
+      · open loop control
+      · optimal control theory
+      · structural causal model
+  [#10] representative: labor economics models  ·  6 members
+      · efficiency wage model
+      · efficiency wage theory
+      · human capital model
+      · human capital theory
+      · reservation wage model
+      · specific human capital theory
+  [#11] representative: search and matching theory  ·  6 members
+      · assignment problem
+      · bipartite matching
+      · matching model
+      · matching theory
+      · optimal search theory
+      · search theory
+  [#12] representative: signaling theory  ·  6 members
+      · screening model
+      · signal detection theory
+      · signaling game
+      · signaling model
+      · signaling theory  [代表]
+      · spence signaling model
+  [#13] representative: transaction cost economics  ·  4 members
+      · collective action model
+      · hold up problem
+      · transaction cost model
+      · transaction cost theory
+  [#14] representative: bayesian statistics  ·  3 members
+      · bayesian decision theory
+      · bayesian inference
+      · bayesian updating
+  [#15] representative: comparative advantage theory  ·  3 members
+      · comparative advantage
+      · principle of comparative advantage
+      · ricardian model of comparative advantage
+  [#16] representative: constraint satisfaction  ·  3 members
+      · constraint relaxation
+      · constraint satisfaction  [代表]
+      · constraint satisfaction problem
+  [#17] representative: principal-agent theory  ·  3 members
+      · agency theory
+      · principal agent model
+      · principal agent problem
+  [#18] representative: feedback  ·  2 members
+      · negative feedback loop
+      · positive feedback loop
+  [#19] representative: markov processes  ·  2 members
+      · markov chain
+      · markov property
+  [#20] representative: multi armed bandit  ·  2 members
+      · multi armed bandit  [代表]
+      · multi armed bandit problem
+
+[Merge map: raw → canonical where label changed (153 pairs)]
+  bayesian decision theory  →  bayesian statistics
+  bayesian inference  →  bayesian statistics
+  bayesian updating  →  bayesian statistics
+  comparative advantage  →  comparative advantage theory
+  principle of comparative advantage  →  comparative advantage theory
+  ricardian model of comparative advantage  →  comparative advantage theory
+  constraint relaxation  →  constraint satisfaction
+  constraint satisfaction problem  →  constraint satisfaction
+  average cost function  →  consumption theory
+  baumol tobin model  →  consumption theory
+  budget constraint  →  consumption theory
+  buffer stock model  →  consumption theory
+  capital accumulation model  →  consumption theory
+  economic life model  →  consumption theory
+  hard budget constraint  →  consumption theory
+  income contingent repayment model  →  consumption theory
+  life cycle hypothesis  →  consumption theory
+  lifecycle hypothesis  →  consumption theory
+  permanent income hypothesis  →  consumption theory
+  precautionary savings model  →  consumption theory
+  anchoring and adjustment  →  decision theory
+  anchoring effect  →  decision theory
+  diminishing marginal utility  →  decision theory
+  discounted utility model  →  decision theory
+  expected utility theory  →  decision theory
+  hyperbolic discounting  →  decision theory
+  intertemporal budget constraint  →  decision theory
+  intertemporal choice model  →  decision theory
+  intertemporal optimization  →  decision theory
+  law of diminishing marginal utility  →  decision theory
+  marginal analysis  →  decision theory
+  multi attribute utility theory  →  decision theory
+  multiattribute utility theory  →  decision theory
+  prospect theory  →  decision theory
+  utility maximization  →  decision theory
+  weighted linear combination  →  decision theory
+  weighted sum model  →  decision theory
+  amortization  →  discounted cash flow analysis
+  amortization model  →  discounted cash flow analysis
+  break even analysis  →  discounted cash flow analysis
+  breakeven analysis  →  discounted cash flow analysis
+  compound interest  →  discounted cash flow analysis
+  compound interest model  →  discounted cash flow analysis
+  debt amortization  →  discounted cash flow analysis
+  debt avalanche method  →  discounted cash flow analysis
+  discounted cash flow  →  discounted cash flow analysis
+  discounted cash flow model  →  discounted cash flow analysis
+  future value of an annuity  →  discounted cash flow analysis
+  future value of an ordinary annuity  →  discounted cash flow analysis
+  internal rate of return  →  discounted cash flow analysis
+  net present value  →  discounted cash flow analysis
+  sinking fund  →  discounted cash flow analysis
+  time value of money  →  discounted cash flow analysis
+  bellman equation  →  dynamic programming
+  exploration exploitation tradeoff  →  dynamic programming
+  feedback control  →  dynamic programming
+  feedback control loop  →  dynamic programming
+  linear difference equation  →  dynamic programming
+  markov decision process  →  dynamic programming
+  open loop control  →  dynamic programming
+  optimal control theory  →  dynamic programming
+  structural causal model  →  dynamic programming
+  negative feedback loop  →  feedback
+  positive feedback loop  →  feedback
+  backward induction  →  game theory equilibria
+  bayesian nash equilibrium  →  game theory equilibria
+  coordination game  →  game theory equilibria
+  dominant strategy  →  game theory equilibria
+  maximin criterion  →  game theory equilibria
+  maximin principle  →  game theory equilibria
+  minimax  →  game theory equilibria
+  nash bargaining solution  →  game theory equilibria
+  nash equilibrium  →  game theory equilibria
+  perfect bayesian equilibrium  →  game theory equilibria
+  rubinstein bargaining model  →  game theory equilibria
+  separating equilibrium  →  game theory equilibria
+  subgame perfect equilibrium  →  game theory equilibria
+  superadditivity  →  game theory equilibria
+  ultimatum game  →  game theory equilibria
+  zero determinant strategy  →  game theory equilibria
+  efficiency wage model  →  labor economics models
+  efficiency wage theory  →  labor economics models
+  human capital model  →  labor economics models
+  human capital theory  →  labor economics models
+  reservation wage model  →  labor economics models
+  specific human capital theory  →  labor economics models
+  markov chain  →  markov processes
+  markov property  →  markov processes
+  amortized analysis  →  mathematical optimization
+  combinatorial optimization  →  mathematical optimization
+  constrained optimization  →  mathematical optimization
+  constraint optimization  →  mathematical optimization
+  convex optimization  →  mathematical optimization
+  critical path method  →  mathematical optimization
+  greedy algorithm  →  mathematical optimization
+  lexicographic optimization  →  mathematical optimization
+  linear programming  →  mathematical optimization
+  multi objective optimization  →  mathematical optimization
+  multi period optimization  →  mathematical optimization
+  water filling algorithm  →  mathematical optimization
+  multi armed bandit problem  →  multi armed bandit
+  arbitrage  →  portfolio theory
+  asset liability management  →  portfolio theory
+  asset liability matching  →  portfolio theory
+  capital allocation line  →  portfolio theory
+  capital asset pricing model  →  portfolio theory
+  efficient market hypothesis  →  portfolio theory
+  interest rate arbitrage  →  portfolio theory
+  markowitz mean variance optimization  →  portfolio theory
+  mean variance optimization  →  portfolio theory
+  modern portfolio theory  →  portfolio theory
+  tobin separation theorem  →  portfolio theory
+  value at risk  →  portfolio theory
+  weighted average cost of capital  →  portfolio theory
+  agency theory  →  principal-agent theory
+  principal agent model  →  principal-agent theory
+  principal agent problem  →  principal-agent theory
+  arithmetic mean  →  probability theory
+  binomial distribution  →  probability theory
+  expected value  →  probability theory
+  expected value maximization  →  probability theory
+  expected value theory  →  probability theory
+  exponential decay  →  probability theory
+  exponential growth  →  probability theory
+  exponential growth model  →  probability theory
+  law of large numbers  →  probability theory
+  pareto distribution  →  probability theory
+  stochastic dominance  →  probability theory
+  contingent claims analysis  →  real options analysis
+  gamblers ruin  →  real options analysis
+  geometric brownian motion  →  real options analysis
+  kelly criterion  →  real options analysis
+  optimal stopping  →  real options analysis
+  optimal stopping theory  →  real options analysis
+  real options  →  real options analysis
+  real options theory  →  real options analysis
+  real options valuation  →  real options analysis
+  ruin theory  →  real options analysis
+  assignment problem  →  search and matching theory
+  bipartite matching  →  search and matching theory
+  matching model  →  search and matching theory
+  matching theory  →  search and matching theory
+  optimal search theory  →  search and matching theory
+  search theory  →  search and matching theory
+  screening model  →  signaling theory
+  signal detection theory  →  signaling theory
+  signaling game  →  signaling theory
+  signaling model  →  signaling theory
+  spence signaling model  →  signaling theory
+  collective action model  →  transaction cost economics
+  hold up problem  →  transaction cost economics
+  transaction cost model  →  transaction cost economics
+  transaction cost theory  →  transaction cost economics
+
+[Merge cluster details / 归并簇完整明细（共 40 簇，其中 20 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: decision theory  ·  17 条
+      · anchoring and adjustment
+      · anchoring effect
+      · diminishing marginal utility
+      · discounted utility model
+      · expected utility theory
+      · hyperbolic discounting
+      · intertemporal budget constraint
+      · intertemporal choice model
+      · intertemporal optimization
+      · law of diminishing marginal utility
+      · marginal analysis
+      · multi attribute utility theory
+      · multiattribute utility theory
+      · prospect theory
+      · utility maximization
+      · weighted linear combination
+      · weighted sum model
+  [2] 代表名: discounted cash flow analysis  ·  16 条
+      · amortization
+      · amortization model
+      · break even analysis
+      · breakeven analysis
+      · compound interest
+      · compound interest model
+      · debt amortization
+      · debt avalanche method
+      · discounted cash flow
+      · discounted cash flow model
+      · future value of an annuity
+      · future value of an ordinary annuity
+      · internal rate of return
+      · net present value
+      · sinking fund
+      · time value of money
+  [3] 代表名: game theory equilibria  ·  16 条
+      · backward induction
+      · bayesian nash equilibrium
+      · coordination game
+      · dominant strategy
+      · maximin criterion
+      · maximin principle
+      · minimax
+      · nash bargaining solution
+      · nash equilibrium
+      · perfect bayesian equilibrium
+      · rubinstein bargaining model
+      · separating equilibrium
+      · subgame perfect equilibrium
+      · superadditivity
+      · ultimatum game
+      · zero determinant strategy
+  [4] 代表名: portfolio theory  ·  13 条
+      · arbitrage
+      · asset liability management
+      · asset liability matching
+      · capital allocation line
+      · capital asset pricing model
+      · efficient market hypothesis
+      · interest rate arbitrage
+      · markowitz mean variance optimization
+      · mean variance optimization
+      · modern portfolio theory
+      · tobin separation theorem
+      · value at risk
+      · weighted average cost of capital
+  [5] 代表名: consumption theory  ·  12 条
+      · average cost function
+      · baumol tobin model
+      · budget constraint
+      · buffer stock model
+      · capital accumulation model
+      · economic life model
+      · hard budget constraint
+      · income contingent repayment model
+      · life cycle hypothesis
+      · lifecycle hypothesis
+      · permanent income hypothesis
+      · precautionary savings model
+  [6] 代表名: mathematical optimization  ·  12 条
+      · amortized analysis
+      · combinatorial optimization
+      · constrained optimization
+      · constraint optimization
+      · convex optimization
+      · critical path method
+      · greedy algorithm
+      · lexicographic optimization
+      · linear programming
+      · multi objective optimization
+      · multi period optimization
+      · water filling algorithm
+  [7] 代表名: probability theory  ·  11 条
+      · arithmetic mean
+      · binomial distribution
+      · expected value
+      · expected value maximization
+      · expected value theory
+      · exponential decay
+      · exponential growth
+      · exponential growth model
+      · law of large numbers
+      · pareto distribution
+      · stochastic dominance
+  [8] 代表名: real options analysis  ·  11 条
+      · contingent claims analysis
+      · gamblers ruin
+      · geometric brownian motion
+      · kelly criterion
+      · optimal stopping
+      · optimal stopping theory
+      · real options
+      · real options analysis  [代表]
+      · real options theory
+      · real options valuation
+      · ruin theory
+  [9] 代表名: dynamic programming  ·  10 条
+      · bellman equation
+      · dynamic programming  [代表]
+      · exploration exploitation tradeoff
+      · feedback control
+      · feedback control loop
+      · linear difference equation
+      · markov decision process
+      · open loop control
+      · optimal control theory
+      · structural causal model
+  [10] 代表名: labor economics models  ·  6 条
+      · efficiency wage model
+      · efficiency wage theory
+      · human capital model
+      · human capital theory
+      · reservation wage model
+      · specific human capital theory
+  [11] 代表名: search and matching theory  ·  6 条
+      · assignment problem
+      · bipartite matching
+      · matching model
+      · matching theory
+      · optimal search theory
+      · search theory
+  [12] 代表名: signaling theory  ·  6 条
+      · screening model
+      · signal detection theory
+      · signaling game
+      · signaling model
+      · signaling theory  [代表]
+      · spence signaling model
+  [13] 代表名: transaction cost economics  ·  4 条
+      · collective action model
+      · hold up problem
+      · transaction cost model
+      · transaction cost theory
+  [14] 代表名: bayesian statistics  ·  3 条
+      · bayesian decision theory
+      · bayesian inference
+      · bayesian updating
+  [15] 代表名: comparative advantage theory  ·  3 条
+      · comparative advantage
+      · principle of comparative advantage
+      · ricardian model of comparative advantage
+  [16] 代表名: constraint satisfaction  ·  3 条
+      · constraint relaxation
+      · constraint satisfaction  [代表]
+      · constraint satisfaction problem
+  [17] 代表名: principal-agent theory  ·  3 条
+      · agency theory
+      · principal agent model
+      · principal agent problem
+  [18] 代表名: feedback  ·  2 条
+      · negative feedback loop
+      · positive feedback loop
+  [19] 代表名: markov processes  ·  2 条
+      · markov chain
+      · markov property
+  [20] 代表名: multi armed bandit  ·  2 条
+      · multi armed bandit  [代表]
+      · multi armed bandit problem
+  [21] （单条）amdahl's law
+  [22] （单条）finite state machine
+  [23] （单条）forgetting curve
+  [24] （单条）heaviside step function
+  [25] （单条）immunization
+  [26] （单条）increasing returns to scale
+  [27] （单条）learning curve
+  [28] （单条）liquidity preference theory
+  [29] （单条）little's law
+  [30] （单条）multilateral netting
+  [31] （单条）netting model
+  [32] （单条）parallel redundancy
+  [33] （单条）piecewise linear function
+  [34] （单条）power law of practice
+  [35] （单条）preemptive priority scheduling
+  [36] （单条）relational algebra
+  [37] （单条）replacement cost method
+  [38] （单条）shannons demon
+  [39] （单条）small world network
+  [40] （单条）the matthew effect
+
+==============================================================================

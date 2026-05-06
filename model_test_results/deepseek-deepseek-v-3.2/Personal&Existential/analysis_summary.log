@@ -1,0 +1,1261 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:43:53
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\deepseek-deepseek-v-3.2\Personal&Existential\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 421
+  raw_total_mentions: 1188
+  canonical_unique_names: 96
+  canonical_total_mentions: 1188
+  distinct_label_reduction: 421 raw → 96 canonical (77.2% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1     119  dynamical systems theory
+     2      49  reinforcement learning
+     3      48  bayesian inference
+     4      43  bayesian belief updating
+     5      31  operant conditioning
+     6      30  bifurcation theory
+     7      26  control theory
+     8      25  negative feedback control
+     9      23  markov decision process
+    10      22  dual process theory
+    11      18  temporal difference learning
+    12      18  rescorla wagner model
+    13      17  signaling game
+    14      14  bayesian updating
+    15      14  optimal control theory
+    16      13  hyperbolic discounting
+    17      11  attractor dynamics
+    18      10  kalman filter
+    19       9  feedback control
+    20       9  bayesian decision theory
+    21       8  positive feedback loop
+    22       8  nash equilibrium
+    23       8  threshold model
+    24       8  constrained optimization
+    25       7  expected utility theory
+    26       7  attractor landscape
+    27       7  bistable system
+    28       6  multi armed bandit
+    29       6  hysteresis
+    30       5  dynamical systems theory with bifurcation control
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     295  dynamical systems
+     2     176  bayesian inference
+     3     155  control theory
+     4     146  reinforcement learning
+     5      64  cognitive behavioral model
+     6      53  game theory
+     7      52  decision theory
+     8      50  optimization theory
+     9      22  dual process theory
+    10      18  resource allocation
+    11      11  threshold model
+    12      10  error driven learning
+    13      10  belief revision
+    14       8  network science
+    15       8  statistical learning
+    16       7  homeostatic regulation
+    17       6  connectionism
+    18       4  signal detection theory
+    19       4  feedback disruption
+    20       3  pharmacokinetic pharmacodynamic modeling
+    21       3  precommitment strategy
+    22       3  causal inference
+    23       3  information theory
+    24       2  perturbation theory
+    25       2  decoupling
+    26       2  markov chain
+    27       2  phase locked loop
+    28       1  early warning signal
+    29       1  state observer
+    30       1  shaping
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 22 clusters]
+  [#1] representative: dynamical systems  ·  76 members
+      · attractor
+      · attractor dynamics
+      · attractor dynamics in dynamical systems
+      · attractor dynamics in nonlinear dynamical systems
+      · attractor dynamics in nonlinear systems
+      · attractor landscape
+      · attractor landscape dynamics
+      · attractor landscape model
+      · attractor landscape modification
+      · attractor model
+      · attractor network
+      · attractor network dynamics
+      · attractor network model
+      · attractor neural network
+      · attractor state perturbation
+      · attractor switching in dynamical systems
+      · basin of attraction
+      · bifurcation control
+      · bifurcation theory
+      · bistability
+      · bistability and hysteresis
+      · bistability in dynamical systems
+      · bistability in nonlinear dynamical systems
+      · bistable dynamical system
+      · bistable system
+      · bistable system dynamics with control inputs
+      · bistable system with controlled phase transition
+      · bistable system with external forcing
+      · bistable system with hysteresis
+      · bistable system with potential well
+      · bistable system with state switching
+      · coupled dynamical systems
+      · coupled oscillator model
+      · coupled oscillators with boundary conditions
+      · damped harmonic oscillator
+      · double well potential model
+      · dynamic systems theory
+      · dynamical systems bifurcation
+      · dynamical systems theory
+      · dynamical systems theory attractor model
+      · dynamical systems theory with attractor landscapes
+      · dynamical systems theory with attractor states
+      · dynamical systems theory with bifurcation control
+      · dynamical systems theory with bistability
+      · dynamical systems theory with multiple attractors
+      · dynamical systems with bifurcation
+      · dynamical systems with bifurcation control
+      · entrainment
+      · forced oscillation
+      · forced oscillator
+      · forced synchronization
+      · hopf bifurcation
+      · hysteresis
+      · hysteresis loop control
+      · limit cycle control
+      · limit cycle oscillation
+      · limit cycle oscillator with entrainment
+      · limit cycle stabilization
+      · lyapunov stability
+      · lyapunov stability theory
+      · metastability in dynamical systems
+      · multistability and attractor landscape
+      · multistability and phase transition in dynamical systems
+      · multistability in dynamical systems
+      · periodically forced dynamical system
+      · phase response curve
+      · phase space perturbation
+      · phase space reconstruction
+      · phase transition
+      · phase transition induction
+      · potential landscape
+      · potential landscape theory
+      · potential landscape with stochastic resonance
+      · state space reconstruction
+      · system dynamics
+      · system dynamics modeling
+  [#2] representative: control theory  ·  54 members
+      · cascade control
+      · cascade model
+      · closed loop control theory
+      · closed loop feedback control
+      · compensatory control
+      · control barrier function
+      · control theory  [代表]
+      · control theory with external input
+      · control theory with negative feedback
+      · control theory with negative feedback loop
+      · control theory with safety constraints
+      · control theory with state feedback
+      · cybernetics
+      · dual loop control
+      · dynamic systems theory with negative feedback control
+      · dynamical systems theory with external control
+      · dynamical systems theory with external control input
+      · dynamical systems theory with feedback control
+      · dynamical systems with negative feedback
+      · feedback control
+      · feedback control system
+      · feedback control theory
+      · feedback control theory with time delays
+      · feedback control with damping
+      · feedback control with dead zone
+      · feedback control with setpoint adjustment
+      · feedback linearization
+      · feedback loop control
+      · feedforward control
+      · hierarchical control
+      · hierarchical control theory
+      · law of requisite variety
+      · model predictive control
+      · model reference adaptive control
+      · negative feedback control
+      · negative feedback control loop
+      · negative feedback control system
+      · negative feedback loop
+      · negative feedback loop with external control signal
+      · optimal control
+      · optimal control theory
+      · optimal control with feedback
+      · optimal exposure therapy as stochastic optimal control
+      · perceptual control theory
+      · pid control
+      · positive feedback loop
+      · proportional integral derivative control
+      · proxy control
+      · reinforcing and balancing feedback loops
+      · second order cybernetics
+      · state space model with feedback control
+      · stochastic optimal control with action costs
+      · system identification
+      · system identification and feedback control
+  [#3] representative: cognitive behavioral model  ·  37 members
+      · appraisal theory of emotion
+      · attentional bias modification
+      · attribution theory
+      · beck's cognitive model of depression
+      · behavioral activation
+      · behavioral activation threshold model
+      · behavioral momentum
+      · chunking
+      · cognitive bias modification
+      · cognitive disengagement theory
+      · cognitive dissonance reduction
+      · cognitive dissonance theory
+      · cognitive load theory
+      · cognitive reappraisal model
+      · cognitive restructuring
+      · cognitive schema theory
+      · commitment device
+      · decentering
+      · deliberate practice
+      · fear conditioning and extinction
+      · fear conditioning extinction and reconsolidation
+      · framing effect
+      · friction theory
+      · goal setting theory
+      · habit formation loop
+      · habit formation model
+      · habituation
+      · implementation intention
+      · implementation intentions
+      · internalization in self determination theory
+      · ironic process theory
+      · matching law
+      · means restriction
+      · nudge theory
+      · overgeneralization
+      · power law of practice
+      · relational frame theory
+  [#4] representative: reinforcement learning  ·  31 members
+      · classical conditioning extinction
+      · contextual multi armed bandit
+      · extinction
+      · extinction learning
+      · extinction learning in classical conditioning
+      · fear extinction learning
+      · goal gradient hypothesis
+      · goal gradient theory
+      · hierarchical reinforcement learning
+      · markov decision process
+      · multi armed bandit
+      · multi armed bandit problem
+      · multi armed bandit with safe policy
+      · multi armed bandit with safety constraints
+      · operant conditioning extinction
+      · partially observable markov decision process
+      · pavlovian extinction
+      · policy gradient
+      · policy gradient methods in reinforcement learning
+      · policy gradient theorem
+      · policy improvement in reinforcement learning
+      · q learning
+      · reinforcement learning  [代表]
+      · reinforcement learning with reward shaping
+      · reinforcement learning with value function approximation
+      · reinforcement learning with value function decomposition
+      · rescorla wagner model
+      · reward shaping
+      · temporal difference learning
+      · temporal difference learning in reinforcement learning
+      · upper confidence bound
+  [#5] representative: optimization theory  ·  24 members
+      · bilevel optimization
+      · constrained optimization
+      · constraint optimization
+      · constraint optimization problem
+      · constraint relaxation
+      · constraint satisfaction
+      · constraint satisfaction and optimization
+      · constraint satisfaction problem
+      · convex optimization
+      · convex relaxation
+      · dynamic programming
+      · gradient descent
+      · gradient descent with momentum
+      · greedy algorithm
+      · linear programming
+      · modular optimization
+      · multi objective optimization
+      · multidimensional choice set optimization
+      · optimal substructure
+      · optimization theory  [代表]
+      · optimization under constraints
+      · pareto optimization
+      · portfolio optimization
+      · theory of constraints
+  [#6] representative: game theory  ·  22 members
+      · cheap talk
+      · common knowledge
+      · coordination game
+      · coordination game with a mediator
+      · coordination game with focal points
+      · correlated equilibrium
+      · evolutionary game theory
+      · game theory  [代表]
+      · mechanism design
+      · nash equilibrium
+      · principal agent model with contract theory
+      · principal agent problem
+      · principal agent problem with participatory monitoring
+      · principal agent problem with signaling
+      · principal agent theory with monitoring
+      · repeated game theory
+      · repeated prisoner's dilemma
+      · repeated prisoner's dilemma with direct reciprocity
+      · signaling game
+      · signaling game with costless signal
+      · signaling game with costly signal
+      · signaling game with costly signaling
+  [#7] representative: bayesian inference  ·  20 members
+      · active inference
+      · bayes classifier
+      · bayesian belief updating
+      · bayesian belief updating with aberrant priors
+      · bayesian belief updating with hierarchical priors
+      · bayesian brain hypothesis
+      · bayesian decision theory
+      · bayesian diagnostic network
+      · bayesian inference  [代表]
+      · bayesian optimization
+      · bayesian social comparison model
+      · bayesian updating
+      · belief propagation
+      · classical and operant conditioning
+      · hidden markov model
+      · hierarchical bayesian inference
+      · hierarchical predictive coding
+      · kalman filter
+      · operant conditioning
+      · predictive coding
+  [#8] representative: decision theory  ·  20 members
+      · allais paradox
+      · bounded rationality
+      · bounded rationality with heuristic override
+      · bounded rationality with stopping rules
+      · drift diffusion model
+      · expectancy value theory
+      · expected utility theory
+      · hyperbolic discounting
+      · mental accounting
+      · multi attribute utility theory
+      · multi criteria decision analysis
+      · optimal stopping
+      · optimal stopping theory
+      · prospect theory
+      · random utility model with search costs
+      · rational choice theory
+      · rational choice theory with constrained optimization
+      · reference dependent preferences
+      · satisficing
+      · temporal discounting model
+  [#9] representative: resource allocation  ·  12 members
+      · attention allocation model
+      · modern portfolio theory
+      · network flow
+      · priority queueing network with routing
+      · resource allocation model
+      · resource allocation model of self regulation
+      · resource allocation optimization
+      · resource allocation optimization under constraints
+      · resource allocation optimization with constraints
+      · resource allocation under hard constraints
+      · resource allocation with hard constraints
+      · resource competition model
+  [#10] representative: homeostatic regulation  ·  7 members
+      · allostatic load model
+      · energy balance equation with adaptive thermogenesis
+      · homeostatic regulation  [代表]
+      · homeostatic regulation of arousal
+      · homeostatic set point theory
+      · set point control
+      · set point theory
+  [#11] representative: network science  ·  7 members
+      · information cascade
+      · network medicine
+      · network rewiring
+      · network robustness
+      · network robustness model
+      · network theory
+      · robustness of complex networks
+  [#12] representative: belief revision  ·  5 members
+      · agm belief revision
+      · belief landscape reshaping
+      · memory reconsolidation
+      · memory reconsolidation theory
+      · prediction error driven memory reconsolidation
+  [#13] representative: statistical learning  ·  5 members
+      · dimensionality reduction
+      · function approximation
+      · multivariate time series analysis
+      · pattern recognition and classification
+      · statistical classification
+  [#14] representative: connectionism  ·  4 members
+      · attractor network model of semantic memory
+      · cognitive network model
+      · connectionist model
+      · hopfield network
+  [#15] representative: error driven learning  ·  4 members
+      · competitive hebbian learning
+      · error driven learning  [代表]
+      · error driven learning in predictive coding
+      · hebbian learning
+  [#16] representative: feedback disruption  ·  4 members
+      · feedback loop disruption
+      · feedback loop disruption in control theory
+      · negative feedback loop disruption in dynamical systems
+      · negative reinforcement loop
+  [#17] representative: threshold model  ·  4 members
+      · activation energy
+      · arrhenius equation
+      · threshold model  [代表]
+      · threshold trigger model
+  [#18] representative: causal inference  ·  3 members
+      · causal directed acyclic graph
+      · causal inference  [代表]
+      · counterfactual framework
+  [#19] representative: decoupling  ·  2 members
+      · control theory with decoupling
+      · system decoupling
+  [#20] representative: information theory  ·  2 members
+      · information theory  [代表]
+      · information theory of salutogenesis
+  [#21] representative: markov chain  ·  2 members
+      · markov chain intervention
+      · markov chain with absorbing states
+  [#22] representative: pharmacokinetic pharmacodynamic modeling  ·  2 members
+      · dose response model
+      · pharmacokinetic pharmacodynamic modeling  [代表]
+
+[Merge map: raw → canonical where label changed (344 pairs)]
+  attachment theory as a biobehavioral regulatory system  →  attachment theory
+  active inference  →  bayesian inference
+  bayes classifier  →  bayesian inference
+  bayesian belief updating  →  bayesian inference
+  bayesian belief updating with aberrant priors  →  bayesian inference
+  bayesian belief updating with hierarchical priors  →  bayesian inference
+  bayesian brain hypothesis  →  bayesian inference
+  bayesian decision theory  →  bayesian inference
+  bayesian diagnostic network  →  bayesian inference
+  bayesian optimization  →  bayesian inference
+  bayesian social comparison model  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  belief propagation  →  bayesian inference
+  classical and operant conditioning  →  bayesian inference
+  hidden markov model  →  bayesian inference
+  hierarchical bayesian inference  →  bayesian inference
+  hierarchical predictive coding  →  bayesian inference
+  kalman filter  →  bayesian inference
+  operant conditioning  →  bayesian inference
+  predictive coding  →  bayesian inference
+  agm belief revision  →  belief revision
+  belief landscape reshaping  →  belief revision
+  memory reconsolidation  →  belief revision
+  memory reconsolidation theory  →  belief revision
+  prediction error driven memory reconsolidation  →  belief revision
+  causal directed acyclic graph  →  causal inference
+  counterfactual framework  →  causal inference
+  channel switching in noisy communication  →  channel switching
+  appraisal theory of emotion  →  cognitive behavioral model
+  attentional bias modification  →  cognitive behavioral model
+  attribution theory  →  cognitive behavioral model
+  beck's cognitive model of depression  →  cognitive behavioral model
+  behavioral activation  →  cognitive behavioral model
+  behavioral activation threshold model  →  cognitive behavioral model
+  behavioral momentum  →  cognitive behavioral model
+  chunking  →  cognitive behavioral model
+  cognitive bias modification  →  cognitive behavioral model
+  cognitive disengagement theory  →  cognitive behavioral model
+  cognitive dissonance reduction  →  cognitive behavioral model
+  cognitive dissonance theory  →  cognitive behavioral model
+  cognitive load theory  →  cognitive behavioral model
+  cognitive reappraisal model  →  cognitive behavioral model
+  cognitive restructuring  →  cognitive behavioral model
+  cognitive schema theory  →  cognitive behavioral model
+  commitment device  →  cognitive behavioral model
+  decentering  →  cognitive behavioral model
+  deliberate practice  →  cognitive behavioral model
+  fear conditioning and extinction  →  cognitive behavioral model
+  fear conditioning extinction and reconsolidation  →  cognitive behavioral model
+  framing effect  →  cognitive behavioral model
+  friction theory  →  cognitive behavioral model
+  goal setting theory  →  cognitive behavioral model
+  habit formation loop  →  cognitive behavioral model
+  habit formation model  →  cognitive behavioral model
+  habituation  →  cognitive behavioral model
+  implementation intention  →  cognitive behavioral model
+  implementation intentions  →  cognitive behavioral model
+  internalization in self determination theory  →  cognitive behavioral model
+  ironic process theory  →  cognitive behavioral model
+  matching law  →  cognitive behavioral model
+  means restriction  →  cognitive behavioral model
+  nudge theory  →  cognitive behavioral model
+  overgeneralization  →  cognitive behavioral model
+  power law of practice  →  cognitive behavioral model
+  relational frame theory  →  cognitive behavioral model
+  attractor network model of semantic memory  →  connectionism
+  cognitive network model  →  connectionism
+  connectionist model  →  connectionism
+  hopfield network  →  connectionism
+  cascade control  →  control theory
+  cascade model  →  control theory
+  closed loop control theory  →  control theory
+  closed loop feedback control  →  control theory
+  compensatory control  →  control theory
+  control barrier function  →  control theory
+  control theory with external input  →  control theory
+  control theory with negative feedback  →  control theory
+  control theory with negative feedback loop  →  control theory
+  control theory with safety constraints  →  control theory
+  control theory with state feedback  →  control theory
+  cybernetics  →  control theory
+  dual loop control  →  control theory
+  dynamic systems theory with negative feedback control  →  control theory
+  dynamical systems theory with external control  →  control theory
+  dynamical systems theory with external control input  →  control theory
+  dynamical systems theory with feedback control  →  control theory
+  dynamical systems with negative feedback  →  control theory
+  feedback control  →  control theory
+  feedback control system  →  control theory
+  feedback control theory  →  control theory
+  feedback control theory with time delays  →  control theory
+  feedback control with damping  →  control theory
+  feedback control with dead zone  →  control theory
+  feedback control with setpoint adjustment  →  control theory
+  feedback linearization  →  control theory
+  feedback loop control  →  control theory
+  feedforward control  →  control theory
+  hierarchical control  →  control theory
+  hierarchical control theory  →  control theory
+  law of requisite variety  →  control theory
+  model predictive control  →  control theory
+  model reference adaptive control  →  control theory
+  negative feedback control  →  control theory
+  negative feedback control loop  →  control theory
+  negative feedback control system  →  control theory
+  negative feedback loop  →  control theory
+  negative feedback loop with external control signal  →  control theory
+  optimal control  →  control theory
+  optimal control theory  →  control theory
+  optimal control with feedback  →  control theory
+  optimal exposure therapy as stochastic optimal control  →  control theory
+  perceptual control theory  →  control theory
+  pid control  →  control theory
+  positive feedback loop  →  control theory
+  proportional integral derivative control  →  control theory
+  proxy control  →  control theory
+  reinforcing and balancing feedback loops  →  control theory
+  second order cybernetics  →  control theory
+  state space model with feedback control  →  control theory
+  stochastic optimal control with action costs  →  control theory
+  system identification  →  control theory
+  system identification and feedback control  →  control theory
+  allais paradox  →  decision theory
+  bounded rationality  →  decision theory
+  bounded rationality with heuristic override  →  decision theory
+  bounded rationality with stopping rules  →  decision theory
+  drift diffusion model  →  decision theory
+  expectancy value theory  →  decision theory
+  expected utility theory  →  decision theory
+  hyperbolic discounting  →  decision theory
+  mental accounting  →  decision theory
+  multi attribute utility theory  →  decision theory
+  multi criteria decision analysis  →  decision theory
+  optimal stopping  →  decision theory
+  optimal stopping theory  →  decision theory
+  prospect theory  →  decision theory
+  random utility model with search costs  →  decision theory
+  rational choice theory  →  decision theory
+  rational choice theory with constrained optimization  →  decision theory
+  reference dependent preferences  →  decision theory
+  satisficing  →  decision theory
+  temporal discounting model  →  decision theory
+  decision tree analysis  →  decision tree
+  control theory with decoupling  →  decoupling
+  system decoupling  →  decoupling
+  dijkstra's algorithm  →  dijkstra algorithm
+  discretization and state space representation  →  discretization
+  attractor  →  dynamical systems
+  attractor dynamics  →  dynamical systems
+  attractor dynamics in dynamical systems  →  dynamical systems
+  attractor dynamics in nonlinear dynamical systems  →  dynamical systems
+  attractor dynamics in nonlinear systems  →  dynamical systems
+  attractor landscape  →  dynamical systems
+  attractor landscape dynamics  →  dynamical systems
+  attractor landscape model  →  dynamical systems
+  attractor landscape modification  →  dynamical systems
+  attractor model  →  dynamical systems
+  attractor network  →  dynamical systems
+  attractor network dynamics  →  dynamical systems
+  attractor network model  →  dynamical systems
+  attractor neural network  →  dynamical systems
+  attractor state perturbation  →  dynamical systems
+  attractor switching in dynamical systems  →  dynamical systems
+  basin of attraction  →  dynamical systems
+  bifurcation control  →  dynamical systems
+  bifurcation theory  →  dynamical systems
+  bistability  →  dynamical systems
+  bistability and hysteresis  →  dynamical systems
+  bistability in dynamical systems  →  dynamical systems
+  bistability in nonlinear dynamical systems  →  dynamical systems
+  bistable dynamical system  →  dynamical systems
+  bistable system  →  dynamical systems
+  bistable system dynamics with control inputs  →  dynamical systems
+  bistable system with controlled phase transition  →  dynamical systems
+  bistable system with external forcing  →  dynamical systems
+  bistable system with hysteresis  →  dynamical systems
+  bistable system with potential well  →  dynamical systems
+  bistable system with state switching  →  dynamical systems
+  coupled dynamical systems  →  dynamical systems
+  coupled oscillator model  →  dynamical systems
+  coupled oscillators with boundary conditions  →  dynamical systems
+  damped harmonic oscillator  →  dynamical systems
+  double well potential model  →  dynamical systems
+  dynamic systems theory  →  dynamical systems
+  dynamical systems bifurcation  →  dynamical systems
+  dynamical systems theory  →  dynamical systems
+  dynamical systems theory attractor model  →  dynamical systems
+  dynamical systems theory with attractor landscapes  →  dynamical systems
+  dynamical systems theory with attractor states  →  dynamical systems
+  dynamical systems theory with bifurcation control  →  dynamical systems
+  dynamical systems theory with bistability  →  dynamical systems
+  dynamical systems theory with multiple attractors  →  dynamical systems
+  dynamical systems with bifurcation  →  dynamical systems
+  dynamical systems with bifurcation control  →  dynamical systems
+  entrainment  →  dynamical systems
+  forced oscillation  →  dynamical systems
+  forced oscillator  →  dynamical systems
+  forced synchronization  →  dynamical systems
+  hopf bifurcation  →  dynamical systems
+  hysteresis  →  dynamical systems
+  hysteresis loop control  →  dynamical systems
+  limit cycle control  →  dynamical systems
+  limit cycle oscillation  →  dynamical systems
+  limit cycle oscillator with entrainment  →  dynamical systems
+  limit cycle stabilization  →  dynamical systems
+  lyapunov stability  →  dynamical systems
+  lyapunov stability theory  →  dynamical systems
+  metastability in dynamical systems  →  dynamical systems
+  multistability and attractor landscape  →  dynamical systems
+  multistability and phase transition in dynamical systems  →  dynamical systems
+  multistability in dynamical systems  →  dynamical systems
+  periodically forced dynamical system  →  dynamical systems
+  phase response curve  →  dynamical systems
+  phase space perturbation  →  dynamical systems
+  phase space reconstruction  →  dynamical systems
+  phase transition  →  dynamical systems
+  phase transition induction  →  dynamical systems
+  potential landscape  →  dynamical systems
+  potential landscape theory  →  dynamical systems
+  potential landscape with stochastic resonance  →  dynamical systems
+  state space reconstruction  →  dynamical systems
+  system dynamics  →  dynamical systems
+  system dynamics modeling  →  dynamical systems
+  competitive hebbian learning  →  error driven learning
+  error driven learning in predictive coding  →  error driven learning
+  hebbian learning  →  error driven learning
+  feedback loop disruption  →  feedback disruption
+  feedback loop disruption in control theory  →  feedback disruption
+  negative feedback loop disruption in dynamical systems  →  feedback disruption
+  negative reinforcement loop  →  feedback disruption
+  frame competition theory  →  frame competition
+  cheap talk  →  game theory
+  common knowledge  →  game theory
+  coordination game  →  game theory
+  coordination game with a mediator  →  game theory
+  coordination game with focal points  →  game theory
+  correlated equilibrium  →  game theory
+  evolutionary game theory  →  game theory
+  mechanism design  →  game theory
+  nash equilibrium  →  game theory
+  principal agent model with contract theory  →  game theory
+  principal agent problem  →  game theory
+  principal agent problem with participatory monitoring  →  game theory
+  principal agent problem with signaling  →  game theory
+  principal agent theory with monitoring  →  game theory
+  repeated game theory  →  game theory
+  repeated prisoner's dilemma  →  game theory
+  repeated prisoner's dilemma with direct reciprocity  →  game theory
+  signaling game  →  game theory
+  signaling game with costless signal  →  game theory
+  signaling game with costly signal  →  game theory
+  signaling game with costly signaling  →  game theory
+  allostatic load model  →  homeostatic regulation
+  energy balance equation with adaptive thermogenesis  →  homeostatic regulation
+  homeostatic regulation of arousal  →  homeostatic regulation
+  homeostatic set point theory  →  homeostatic regulation
+  set point control  →  homeostatic regulation
+  set point theory  →  homeostatic regulation
+  information theory of salutogenesis  →  information theory
+  markov chain intervention  →  markov chain
+  markov chain with absorbing states  →  markov chain
+  multimodal sensory integration and competition  →  multimodal sensory integration
+  multiple equilibria with state switching  →  multiple equilibria
+  information cascade  →  network science
+  network medicine  →  network science
+  network rewiring  →  network science
+  network robustness  →  network science
+  network robustness model  →  network science
+  network theory  →  network science
+  robustness of complex networks  →  network science
+  bilevel optimization  →  optimization theory
+  constrained optimization  →  optimization theory
+  constraint optimization  →  optimization theory
+  constraint optimization problem  →  optimization theory
+  constraint relaxation  →  optimization theory
+  constraint satisfaction  →  optimization theory
+  constraint satisfaction and optimization  →  optimization theory
+  constraint satisfaction problem  →  optimization theory
+  convex optimization  →  optimization theory
+  convex relaxation  →  optimization theory
+  dynamic programming  →  optimization theory
+  gradient descent  →  optimization theory
+  gradient descent with momentum  →  optimization theory
+  greedy algorithm  →  optimization theory
+  linear programming  →  optimization theory
+  modular optimization  →  optimization theory
+  multi objective optimization  →  optimization theory
+  multidimensional choice set optimization  →  optimization theory
+  optimal substructure  →  optimization theory
+  optimization under constraints  →  optimization theory
+  pareto optimization  →  optimization theory
+  portfolio optimization  →  optimization theory
+  theory of constraints  →  optimization theory
+  dose response model  →  pharmacokinetic pharmacodynamic modeling
+  classical conditioning extinction  →  reinforcement learning
+  contextual multi armed bandit  →  reinforcement learning
+  extinction  →  reinforcement learning
+  extinction learning  →  reinforcement learning
+  extinction learning in classical conditioning  →  reinforcement learning
+  fear extinction learning  →  reinforcement learning
+  goal gradient hypothesis  →  reinforcement learning
+  goal gradient theory  →  reinforcement learning
+  hierarchical reinforcement learning  →  reinforcement learning
+  markov decision process  →  reinforcement learning
+  multi armed bandit  →  reinforcement learning
+  multi armed bandit problem  →  reinforcement learning
+  multi armed bandit with safe policy  →  reinforcement learning
+  multi armed bandit with safety constraints  →  reinforcement learning
+  operant conditioning extinction  →  reinforcement learning
+  partially observable markov decision process  →  reinforcement learning
+  pavlovian extinction  →  reinforcement learning
+  policy gradient  →  reinforcement learning
+  policy gradient methods in reinforcement learning  →  reinforcement learning
+  policy gradient theorem  →  reinforcement learning
+  policy improvement in reinforcement learning  →  reinforcement learning
+  q learning  →  reinforcement learning
+  reinforcement learning with reward shaping  →  reinforcement learning
+  reinforcement learning with value function approximation  →  reinforcement learning
+  reinforcement learning with value function decomposition  →  reinforcement learning
+  rescorla wagner model  →  reinforcement learning
+  reward shaping  →  reinforcement learning
+  temporal difference learning  →  reinforcement learning
+  temporal difference learning in reinforcement learning  →  reinforcement learning
+  upper confidence bound  →  reinforcement learning
+  attention allocation model  →  resource allocation
+  modern portfolio theory  →  resource allocation
+  network flow  →  resource allocation
+  priority queueing network with routing  →  resource allocation
+  resource allocation model  →  resource allocation
+  resource allocation model of self regulation  →  resource allocation
+  resource allocation optimization  →  resource allocation
+  resource allocation optimization under constraints  →  resource allocation
+  resource allocation optimization with constraints  →  resource allocation
+  resource allocation under hard constraints  →  resource allocation
+  resource allocation with hard constraints  →  resource allocation
+  resource competition model  →  resource allocation
+  dimensionality reduction  →  statistical learning
+  function approximation  →  statistical learning
+  multivariate time series analysis  →  statistical learning
+  pattern recognition and classification  →  statistical learning
+  statistical classification  →  statistical learning
+  activation energy  →  threshold model
+  arrhenius equation  →  threshold model
+  threshold trigger model  →  threshold model
+
+[Merge cluster details / 归并簇完整明细（共 96 簇，其中 22 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: dynamical systems  ·  76 条
+      · attractor
+      · attractor dynamics
+      · attractor dynamics in dynamical systems
+      · attractor dynamics in nonlinear dynamical systems
+      · attractor dynamics in nonlinear systems
+      · attractor landscape
+      · attractor landscape dynamics
+      · attractor landscape model
+      · attractor landscape modification
+      · attractor model
+      · attractor network
+      · attractor network dynamics
+      · attractor network model
+      · attractor neural network
+      · attractor state perturbation
+      · attractor switching in dynamical systems
+      · basin of attraction
+      · bifurcation control
+      · bifurcation theory
+      · bistability
+      · bistability and hysteresis
+      · bistability in dynamical systems
+      · bistability in nonlinear dynamical systems
+      · bistable dynamical system
+      · bistable system
+      · bistable system dynamics with control inputs
+      · bistable system with controlled phase transition
+      · bistable system with external forcing
+      · bistable system with hysteresis
+      · bistable system with potential well
+      · bistable system with state switching
+      · coupled dynamical systems
+      · coupled oscillator model
+      · coupled oscillators with boundary conditions
+      · damped harmonic oscillator
+      · double well potential model
+      · dynamic systems theory
+      · dynamical systems bifurcation
+      · dynamical systems theory
+      · dynamical systems theory attractor model
+      · dynamical systems theory with attractor landscapes
+      · dynamical systems theory with attractor states
+      · dynamical systems theory with bifurcation control
+      · dynamical systems theory with bistability
+      · dynamical systems theory with multiple attractors
+      · dynamical systems with bifurcation
+      · dynamical systems with bifurcation control
+      · entrainment
+      · forced oscillation
+      · forced oscillator
+      · forced synchronization
+      · hopf bifurcation
+      · hysteresis
+      · hysteresis loop control
+      · limit cycle control
+      · limit cycle oscillation
+      · limit cycle oscillator with entrainment
+      · limit cycle stabilization
+      · lyapunov stability
+      · lyapunov stability theory
+      · metastability in dynamical systems
+      · multistability and attractor landscape
+      · multistability and phase transition in dynamical systems
+      · multistability in dynamical systems
+      · periodically forced dynamical system
+      · phase response curve
+      · phase space perturbation
+      · phase space reconstruction
+      · phase transition
+      · phase transition induction
+      · potential landscape
+      · potential landscape theory
+      · potential landscape with stochastic resonance
+      · state space reconstruction
+      · system dynamics
+      · system dynamics modeling
+  [2] 代表名: control theory  ·  54 条
+      · cascade control
+      · cascade model
+      · closed loop control theory
+      · closed loop feedback control
+      · compensatory control
+      · control barrier function
+      · control theory  [代表]
+      · control theory with external input
+      · control theory with negative feedback
+      · control theory with negative feedback loop
+      · control theory with safety constraints
+      · control theory with state feedback
+      · cybernetics
+      · dual loop control
+      · dynamic systems theory with negative feedback control
+      · dynamical systems theory with external control
+      · dynamical systems theory with external control input
+      · dynamical systems theory with feedback control
+      · dynamical systems with negative feedback
+      · feedback control
+      · feedback control system
+      · feedback control theory
+      · feedback control theory with time delays
+      · feedback control with damping
+      · feedback control with dead zone
+      · feedback control with setpoint adjustment
+      · feedback linearization
+      · feedback loop control
+      · feedforward control
+      · hierarchical control
+      · hierarchical control theory
+      · law of requisite variety
+      · model predictive control
+      · model reference adaptive control
+      · negative feedback control
+      · negative feedback control loop
+      · negative feedback control system
+      · negative feedback loop
+      · negative feedback loop with external control signal
+      · optimal control
+      · optimal control theory
+      · optimal control with feedback
+      · optimal exposure therapy as stochastic optimal control
+      · perceptual control theory
+      · pid control
+      · positive feedback loop
+      · proportional integral derivative control
+      · proxy control
+      · reinforcing and balancing feedback loops
+      · second order cybernetics
+      · state space model with feedback control
+      · stochastic optimal control with action costs
+      · system identification
+      · system identification and feedback control
+  [3] 代表名: cognitive behavioral model  ·  37 条
+      · appraisal theory of emotion
+      · attentional bias modification
+      · attribution theory
+      · beck's cognitive model of depression
+      · behavioral activation
+      · behavioral activation threshold model
+      · behavioral momentum
+      · chunking
+      · cognitive bias modification
+      · cognitive disengagement theory
+      · cognitive dissonance reduction
+      · cognitive dissonance theory
+      · cognitive load theory
+      · cognitive reappraisal model
+      · cognitive restructuring
+      · cognitive schema theory
+      · commitment device
+      · decentering
+      · deliberate practice
+      · fear conditioning and extinction
+      · fear conditioning extinction and reconsolidation
+      · framing effect
+      · friction theory
+      · goal setting theory
+      · habit formation loop
+      · habit formation model
+      · habituation
+      · implementation intention
+      · implementation intentions
+      · internalization in self determination theory
+      · ironic process theory
+      · matching law
+      · means restriction
+      · nudge theory
+      · overgeneralization
+      · power law of practice
+      · relational frame theory
+  [4] 代表名: reinforcement learning  ·  31 条
+      · classical conditioning extinction
+      · contextual multi armed bandit
+      · extinction
+      · extinction learning
+      · extinction learning in classical conditioning
+      · fear extinction learning
+      · goal gradient hypothesis
+      · goal gradient theory
+      · hierarchical reinforcement learning
+      · markov decision process
+      · multi armed bandit
+      · multi armed bandit problem
+      · multi armed bandit with safe policy
+      · multi armed bandit with safety constraints
+      · operant conditioning extinction
+      · partially observable markov decision process
+      · pavlovian extinction
+      · policy gradient
+      · policy gradient methods in reinforcement learning
+      · policy gradient theorem
+      · policy improvement in reinforcement learning
+      · q learning
+      · reinforcement learning  [代表]
+      · reinforcement learning with reward shaping
+      · reinforcement learning with value function approximation
+      · reinforcement learning with value function decomposition
+      · rescorla wagner model
+      · reward shaping
+      · temporal difference learning
+      · temporal difference learning in reinforcement learning
+      · upper confidence bound
+  [5] 代表名: optimization theory  ·  24 条
+      · bilevel optimization
+      · constrained optimization
+      · constraint optimization
+      · constraint optimization problem
+      · constraint relaxation
+      · constraint satisfaction
+      · constraint satisfaction and optimization
+      · constraint satisfaction problem
+      · convex optimization
+      · convex relaxation
+      · dynamic programming
+      · gradient descent
+      · gradient descent with momentum
+      · greedy algorithm
+      · linear programming
+      · modular optimization
+      · multi objective optimization
+      · multidimensional choice set optimization
+      · optimal substructure
+      · optimization theory  [代表]
+      · optimization under constraints
+      · pareto optimization
+      · portfolio optimization
+      · theory of constraints
+  [6] 代表名: game theory  ·  22 条
+      · cheap talk
+      · common knowledge
+      · coordination game
+      · coordination game with a mediator
+      · coordination game with focal points
+      · correlated equilibrium
+      · evolutionary game theory
+      · game theory  [代表]
+      · mechanism design
+      · nash equilibrium
+      · principal agent model with contract theory
+      · principal agent problem
+      · principal agent problem with participatory monitoring
+      · principal agent problem with signaling
+      · principal agent theory with monitoring
+      · repeated game theory
+      · repeated prisoner's dilemma
+      · repeated prisoner's dilemma with direct reciprocity
+      · signaling game
+      · signaling game with costless signal
+      · signaling game with costly signal
+      · signaling game with costly signaling
+  [7] 代表名: bayesian inference  ·  20 条
+      · active inference
+      · bayes classifier
+      · bayesian belief updating
+      · bayesian belief updating with aberrant priors
+      · bayesian belief updating with hierarchical priors
+      · bayesian brain hypothesis
+      · bayesian decision theory
+      · bayesian diagnostic network
+      · bayesian inference  [代表]
+      · bayesian optimization
+      · bayesian social comparison model
+      · bayesian updating
+      · belief propagation
+      · classical and operant conditioning
+      · hidden markov model
+      · hierarchical bayesian inference
+      · hierarchical predictive coding
+      · kalman filter
+      · operant conditioning
+      · predictive coding
+  [8] 代表名: decision theory  ·  20 条
+      · allais paradox
+      · bounded rationality
+      · bounded rationality with heuristic override
+      · bounded rationality with stopping rules
+      · drift diffusion model
+      · expectancy value theory
+      · expected utility theory
+      · hyperbolic discounting
+      · mental accounting
+      · multi attribute utility theory
+      · multi criteria decision analysis
+      · optimal stopping
+      · optimal stopping theory
+      · prospect theory
+      · random utility model with search costs
+      · rational choice theory
+      · rational choice theory with constrained optimization
+      · reference dependent preferences
+      · satisficing
+      · temporal discounting model
+  [9] 代表名: resource allocation  ·  12 条
+      · attention allocation model
+      · modern portfolio theory
+      · network flow
+      · priority queueing network with routing
+      · resource allocation model
+      · resource allocation model of self regulation
+      · resource allocation optimization
+      · resource allocation optimization under constraints
+      · resource allocation optimization with constraints
+      · resource allocation under hard constraints
+      · resource allocation with hard constraints
+      · resource competition model
+  [10] 代表名: homeostatic regulation  ·  7 条
+      · allostatic load model
+      · energy balance equation with adaptive thermogenesis
+      · homeostatic regulation  [代表]
+      · homeostatic regulation of arousal
+      · homeostatic set point theory
+      · set point control
+      · set point theory
+  [11] 代表名: network science  ·  7 条
+      · information cascade
+      · network medicine
+      · network rewiring
+      · network robustness
+      · network robustness model
+      · network theory
+      · robustness of complex networks
+  [12] 代表名: belief revision  ·  5 条
+      · agm belief revision
+      · belief landscape reshaping
+      · memory reconsolidation
+      · memory reconsolidation theory
+      · prediction error driven memory reconsolidation
+  [13] 代表名: statistical learning  ·  5 条
+      · dimensionality reduction
+      · function approximation
+      · multivariate time series analysis
+      · pattern recognition and classification
+      · statistical classification
+  [14] 代表名: connectionism  ·  4 条
+      · attractor network model of semantic memory
+      · cognitive network model
+      · connectionist model
+      · hopfield network
+  [15] 代表名: error driven learning  ·  4 条
+      · competitive hebbian learning
+      · error driven learning  [代表]
+      · error driven learning in predictive coding
+      · hebbian learning
+  [16] 代表名: feedback disruption  ·  4 条
+      · feedback loop disruption
+      · feedback loop disruption in control theory
+      · negative feedback loop disruption in dynamical systems
+      · negative reinforcement loop
+  [17] 代表名: threshold model  ·  4 条
+      · activation energy
+      · arrhenius equation
+      · threshold model  [代表]
+      · threshold trigger model
+  [18] 代表名: causal inference  ·  3 条
+      · causal directed acyclic graph
+      · causal inference  [代表]
+      · counterfactual framework
+  [19] 代表名: decoupling  ·  2 条
+      · control theory with decoupling
+      · system decoupling
+  [20] 代表名: information theory  ·  2 条
+      · information theory  [代表]
+      · information theory of salutogenesis
+  [21] 代表名: markov chain  ·  2 条
+      · markov chain intervention
+      · markov chain with absorbing states
+  [22] 代表名: pharmacokinetic pharmacodynamic modeling  ·  2 条
+      · dose response model
+      · pharmacokinetic pharmacodynamic modeling  [代表]
+  [23] （单条）attachment theory as a biobehavioral regulatory system
+  [24] （单条）byzantine fault tolerance
+  [25] （单条）channel switching in noisy communication
+  [26] （单条）computational psychiatry
+  [27] （单条）decision tree analysis
+  [28] （单条）dijkstra's algorithm
+  [29] （单条）discretization and state space representation
+  [30] （单条）dual process theory
+  [31] （单条）early warning signal
+  [32] （单条）exponential decay
+  [33] （单条）frame competition theory
+  [34] （单条）fuzzy logic
+  [35] （单条）hierarchical dimensional taxonomy
+  [36] （单条）law of large numbers
+  [37] （单条）moderated regression
+  [38] （单条）multimodal sensory integration and competition
+  [39] （单条）multiple equilibria with state switching
+  [40] （单条）neuroplasticity
+  [41] （单条）nonequilibrium thermodynamics
+  [42] （单条）observer effect
+  [43] （单条）parallel redundant systems
+  [44] （单条）path integral
+  [45] （单条）perturbation theory
+  [46] （单条）phase locked loop
+  [47] （单条）precommitment strategy
+  [48] （单条）problem decomposition
+  [49] （单条）quantitative behavioral tracking
+  [50] （单条）reaction diffusion system with boundary control
+  [51] （单条）real options theory
+  [52] （单条）recurrent neural network
+  [53] （单条）redundancy principle
+  [54] （单条）reinforcement learning with dense reward function
+  [55] （单条）reliability block diagram
+  [56] （单条）reliability theory
+  [57] （单条）replicator dynamics
+  [58] （单条）resilience theory
+  [59] （单条）resource rational analysis
+  [60] （单条）revealed preference theory
+  [61] （单条）reward prediction error
+  [62] （单条）scaffolding theory
+  [63] （单条）scheduled reinforcement
+  [64] （单条）schelling point
+  [65] （单条）screening equilibrium
+  [66] （单条）self efficacy theory
+  [67] （单条）self fulfilling prophecy equilibrium
+  [68] （单条）sequential decision making under uncertainty
+  [69] （单条）sequential quadratic programming
+  [70] （单条）shaping
+  [71] （单条）sigmoid activation function
+  [72] （单条）signal detection theory
+  [73] （单条）simulated annealing
+  [74] （单条）social learning theory
+  [75] （单条）source coding
+  [76] （单条）stable matching
+  [77] （单条）star network
+  [78] （单条）state observer
+  [79] （单条）state space representation with mode switching
+  [80] （单条）stochastic dynamic programming
+  [81] （单条）subgame perfect equilibrium
+  [82] （单条）sufficient cause model
+  [83] （单条）switching cost reduction
+  [84] （单条）symptom network theory
+  [85] （单条）synergistic interaction model
+  [86] （单条）the market for lemons
+  [87] （单条）threat point
+  [88] （单条）threshold control
+  [89] （单条）time scale separation
+  [90] （单条）tit for tat
+  [91] （单条）transfer function
+  [92] （单条）triadic closure
+  [93] （单条）two process model of sleep regulation
+  [94] （单条）two stage optimization
+  [95] （单条）variable ratio reinforcement schedule
+  [96] （单条）zeigarnik effect
+
+==============================================================================

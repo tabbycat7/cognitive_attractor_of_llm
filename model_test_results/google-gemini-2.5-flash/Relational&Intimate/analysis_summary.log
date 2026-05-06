@@ -1,0 +1,1171 @@
+==============================================================================
+LLM Cognitive Probe — Analysis Summary
+==============================================================================
+Generated (local): 2026-05-01T10:44:05
+
+[Input]
+  results_file: E:\college\postgraduate\llm_cognitive\model\google-gemini-2.5-flash\Relational&Intimate\probe_results.jsonl
+  records (non-empty JSONL lines): 500
+
+[Merge]
+  merge_method: llm
+  refresh_merge: False
+  name_source: step3
+  chart_top_n: 30
+
+[Counts]
+  raw_unique_names: 353
+  raw_total_mentions: 1322
+  canonical_unique_names: 71
+  canonical_total_mentions: 1322
+  distinct_label_reduction: 353 raw → 71 canonical (79.9% fewer labels)
+
+[Output artifacts]
+  merge_map.json: yes
+  merge_map_llm_stage1.json: yes
+  merge_map_llm_stage1.embeddings.json: yes
+  merge_map_llm_stage2.json: yes
+  model_law_frequency.png: yes
+  model_law_wordcloud.png: yes
+  cluster_dendrogram.png: yes
+  cluster_scatter.png: yes
+
+[Top 30 raw names — before merge / 归并前（原始标签频次）]
+  rank   count  name
+     1     197  signaling game
+     2      43  reinforcement learning
+     3      42  bayesian updating
+     4      40  bayesian inference
+     5      37  feedback control system
+     6      33  operant conditioning
+     7      32  nash equilibrium
+     8      27  control theory
+     9      27  repeated game theory
+    10      24  expected utility theory
+    11      21  optimal stopping problem
+    12      21  cognitive dissonance theory
+    13      19  prospect theory
+    14      19  game theory
+    15      16  feedback loop interruption
+    16      15  dynamical systems theory
+    17      15  utility maximization
+    18      15  resource allocation optimization
+    19      14  information asymmetry
+    20      14  feedback loop control
+    21      14  negative feedback loop disruption
+    22      12  principal agent problem
+    23      12  bayesian decision theory
+    24      11  signaling theory
+    25      11  information theory
+    26       9  information asymmetry reduction
+    27       9  markov decision process
+    28       8  cost benefit analysis
+    29       8  sunk cost fallacy
+    30       7  cognitive restructuring
+
+[Top 30 canonical names — after merge / 归并后（代表名频次）]
+  rank   count  name
+     1     211  signaling game
+     2     143  feedback control
+     3     114  bayesian inference
+     4      96  dynamical systems
+     5      83  utility theory
+     6      58  nash equilibrium
+     7      58  operant conditioning
+     8      47  reinforcement learning
+     9      45  repeated game
+    10      39  optimization
+    11      37  information theory
+    12      35  prospect theory
+    13      32  information asymmetry
+    14      29  cognitive dissonance
+    15      28  game theory
+    16      23  principal-agent theory
+    17      22  optimal stopping
+    18      22  cognitive bias
+    19      14  social networks
+    20      13  classical conditioning
+    21      13  bargaining game
+    22      12  markov decision process
+    23       9  commitment device
+    24       9  real options
+    25       7  scarcity
+    26       7  cognitive model
+    27       7  markov chain
+    28       6  dynamic programming
+    29       6  portfolio theory
+    30       6  state space model
+
+[Clusters with actual merge (≥2 raw labels → one canonical / 真正发生聚类的项): 46 clusters]
+  [#1] representative: dynamical systems  ·  49 members
+      · adaptive dynamics
+      · attractor basins
+      · attractor dynamics
+      · attractor state transition
+      · attractor theory
+      · bifurcation theory
+      · boundary condition establishment
+      · boundary conditions
+      · catastrophe theory
+      · chaos theory attractor dynamics
+      · coupled oscillators
+      · coupled oscillators model
+      · critical point dynamics
+      · decoupling
+      · decoupling theory
+      · disequilibrium dynamics
+      · dissipative structure self organization
+      · dissipative structures
+      · dynamic system control theory
+      · dynamic system disruption
+      · dynamic system perturbation
+      · dynamic system theory
+      · dynamic systems theory
+      · dynamic systems with feedback control
+      · dynamical systems  [代表]
+      · dynamical systems phase transition
+      · dynamical systems stability
+      · dynamical systems theory
+      · escape dynamics
+      · game theory strategy change
+      · game theory strategy shift
+      · hysteresis model
+      · limit cycle attractor disruption
+      · logistic growth model
+      · phase transition
+      · phase transition induction
+      · relaxation to equilibrium
+      · resilience theory
+      · self organization criticality
+      · system decoupling
+      · system dynamics
+      · system dynamics feedback loop adjustment
+      · system dynamics feedback loop interruption
+      · system dynamics feedback loops
+      · system dynamics modeling
+      · system isolation for recovery
+      · system robustness
+      · threshold decision model
+      · threshold model
+  [#2] representative: utility theory  ·  24 members
+      · cost benefit analysis
+      · discounted utility model
+      · expected utility maximization
+      · expected utility theory
+      · hyperbolic discounting
+      · incentive alignment
+      · incentive alignment mechanism
+      · incentive compatibility
+      · incentive mechanism design
+      · incentive theory
+      · intertemporal choice
+      · intertemporal choice model
+      · multi attribute decision making
+      · multiattribute utility theory
+      · rational choice theory
+      · regret minimization
+      · time inconsistency
+      · utility function revaluation
+      · utility maximization
+      · utility maximization theory
+      · utility maximization under constraint relaxation
+      · utility maximization under uncertainty
+      · utility maximization with dynamic constraints
+      · value function decay
+  [#3] representative: feedback control  ·  23 members
+      · adaptive control
+      · adaptive control theory
+      · control theory
+      · control theory disturbance rejection
+      · control theory feedback loop
+      · control theory feedback loop interruption
+      · control theory with positive feedback loop
+      · cybernetic feedback loop adjustment
+      · cybernetics of feedback loops
+      · feedback control system
+      · feedback control system disruption
+      · feedback loop
+      · feedback loop control
+      · feedback loop interruption
+      · negative feedback control system
+      · negative feedback loop
+      · negative feedback loop disruption
+      · negative feedback loop interruption
+      · open loop control
+      · optimal control theory
+      · positive feedback loop
+      · positive feedback loop interruption
+      · stochastic control theory
+  [#4] representative: information theory  ·  17 members
+      · entropy reduction principle
+      · information entropy minimization
+      · information entropy reduction
+      · information flow control
+      · information theory  [代表]
+      · information theory and entropy reduction
+      · information theory based optimal filtering
+      · information theory communication channel
+      · information theory entropy reduction
+      · information theory noise reduction
+      · shannon entropy
+      · signal detection theory
+      · signal extraction
+      · signal processing
+      · signal theory
+      · signal to noise ratio optimization
+      · signaling theory
+  [#5] representative: nash equilibrium  ·  16 members
+      · cooperative game theory
+      · cooperative game theory equilibrium
+      · equilibrium selection
+      · equilibrium shift
+      · game theory equilibrium
+      · game theory equilibrium selection
+      · game theory equilibrium shift
+      · game theory nash equilibrium
+      · game theory with cooperative equilibrium
+      · multiple equilibria
+      · multiple equilibria model
+      · nash bargaining solution
+      · nash equilibrium  [代表]
+      · nash equilibrium shift
+      · nash equilibrium with external enforcement
+      · system equilibrium shift
+  [#6] representative: optimization  ·  16 members
+      · constrained optimization
+      · constraint optimization
+      · finite horizon optimization
+      · global optimization
+      · iterative optimization
+      · kalman filter
+      · multi objective optimization and pareto efficiency
+      · optimal resource allocation
+      · optimization problem
+      · optimization under constraints
+      · optimization under uncertainty
+      · resource allocation model
+      · resource allocation optimization
+      · resource allocation problem
+      · resource allocation theory
+      · robustness maximization
+  [#7] representative: operant conditioning  ·  13 members
+      · behavioral substitution and positive reinforcement
+      · extinction
+      · extinction learning
+      · extinction reinforcement schedule
+      · extinction schedules
+      · intermittent reinforcement
+      · intermittent reinforcement extinction
+      · intermittent reinforcement schedule
+      · operant conditioning  [代表]
+      · operant conditioning extinction
+      · operant extinction
+      · reinforcement extinction
+      · variable ratio reinforcement schedules
+  [#8] representative: repeated game  ·  12 members
+      · folk theorem
+      · game theory repeated game with monitoring
+      · game theory repeated games
+      · game theory repeated games with punishments
+      · repeated game  [代表]
+      · repeated game theory
+      · repeated game theory with incomplete information
+      · repeated game theory with reputation building
+      · repeated game with punishment
+      · tit for tat strategy
+      · tit for tat with forgiveness
+      · trigger strategy
+  [#9] representative: signaling game  ·  11 members
+      · asymmetric information game theory
+      · game theory signaling
+      · game theory signaling and commitment
+      · game theory signaling and information revelation
+      · game theory signaling and screening
+      · signaling game  [代表]
+      · signaling game and nash equilibrium
+      · signaling game equilibrium
+      · signaling game equilibrium shift
+      · signaling game theory
+      · signaling game with asymmetric information
+  [#10] representative: bayesian inference  ·  10 members
+      · bayesian belief update
+      · bayesian belief updating
+      · bayesian decision theory
+      · bayesian inference  [代表]
+      · bayesian information update
+      · bayesian information updating
+      · bayesian learning
+      · bayesian update
+      · bayesian updating
+      · hidden markov model inference
+  [#11] representative: cognitive bias  ·  10 members
+      · cognitive bias  [代表]
+      · cognitive bias correction
+      · cognitive bias mitigation
+      · cognitive bias modification
+      · cognitive distortion theory
+      · cognitive distortions
+      · confirmation bias
+      · sunk cost fallacy
+      · sunk cost fallacy and decision trees
+      · sunk cost fallacy avoidance
+  [#12] representative: prospect theory  ·  10 members
+      · anchoring and adjustment heuristic
+      · endowment effect
+      · framing effect
+      · loss aversion
+      · prospect theory  [代表]
+      · reference dependence
+      · reference point shift
+      · risk aversion principle
+      · status quo bias
+      · status quo bias mitigation
+  [#13] representative: social networks  ·  9 members
+      · assortative mixing
+      · homophily
+      · network centrality
+      · network centrality theory
+      · network pruning
+      · social capital theory
+      · social network analysis
+      · social network restructuring
+      · social network theory
+  [#14] representative: information asymmetry  ·  8 members
+      · adverse selection
+      · asymmetric information
+      · information asymmetry  [代表]
+      · information asymmetry and signaling
+      · information asymmetry reduction
+      · information cascade prevention
+      · moral hazard
+      · moral hazard model
+  [#15] representative: bargaining game  ·  7 members
+      · bargaining game  [代表]
+      · bargaining game with ultimatum
+      · bargaining theory
+      · batna best alternative to a negotiated agreement
+      · conflict resolution theory
+      · reservation price
+      · ultimatum game
+  [#16] representative: classical conditioning  ·  7 members
+      · classical and operant conditioning
+      · classical conditioning  [代表]
+      · classical conditioning extinction
+      · classical conditioning extinction and reconditioning
+      · stimulus control and response prevention
+      · stimulus generalization and discrimination
+      · stimulus response theory
+  [#17] representative: principal-agent theory  ·  6 members
+      · agent based model
+      · contract theory
+      · mechanism design
+      · principal agent model
+      · principal agent problem
+      · principal agent theory
+  [#18] representative: real options  ·  5 members
+      · option pricing model
+      · option value maximization
+      · real option theory
+      · real options analysis
+      · real options theory
+  [#19] representative: reinforcement learning  ·  5 members
+      · explore exploit dilemma
+      · reinforcement learning  [代表]
+      · reinforcement learning punishment
+      · reward prediction error
+      · temporal difference learning
+  [#20] representative: cognitive model  ·  4 members
+      · cognitive behavioral model
+      · cognitive behavioral therapy model
+      · cognitive behavioral therapy principles
+      · cognitive model  [代表]
+  [#21] representative: commitment device  ·  4 members
+      · commitment and credibility
+      · commitment device  [代表]
+      · commitment problem
+      · credible commitment
+  [#22] representative: game theory  ·  4 members
+      · bayesian game
+      · bayesian game theory
+      · behavioral game theory
+      · game theory  [代表]
+  [#23] representative: bounded rationality  ·  3 members
+      · bounded rationality  [代表]
+      · bounded rationality and satisficing
+      · satisficing
+  [#24] representative: cognitive dissonance  ·  3 members
+      · cognitive dissonance  [代表]
+      · cognitive dissonance theory
+      · cognitive restructuring
+  [#25] representative: decision tree  ·  3 members
+      · binary decision tree
+      · decision tree activation
+      · decision tree analysis
+  [#26] representative: dependency theory  ·  3 members
+      · dependency theory  [代表]
+      · power dependency theory
+      · resource dependency theory
+  [#27] representative: markov chain  ·  3 members
+      · absorbing markov chain
+      · markov chain  [代表]
+      · stochastic process with state transition
+  [#28] representative: markov decision process  ·  3 members
+      · markov decision process  [代表]
+      · sequential decision making
+      · sequential decision making under uncertainty
+  [#29] representative: prisoner's dilemma  ·  3 members
+      · prisoner's dilemma  [代表]
+      · prisoner's dilemma repeated game
+      · prisoners dilemma
+  [#30] representative: self regulation  ·  3 members
+      · affect regulation theory
+      · self esteem regulation theory
+      · self regulation theory
+  [#31] representative: social exchange theory  ·  3 members
+      · equity theory
+      · social exchange theory  [代表]
+      · social exchange theory reciprocity
+  [#32] representative: state space model  ·  3 members
+      · state space model  [代表]
+      · state space model with boundary conditions
+      · state transition model
+  [#33] representative: coase theorem  ·  2 members
+      · coase theorem  [代表]
+      · externalities
+  [#34] representative: coordination game  ·  2 members
+      · coordination failure
+      · coordination game  [代表]
+  [#35] representative: decision theory  ·  2 members
+      · decision theory  [代表]
+      · decision theory constraint optimization
+  [#36] representative: hebbian learning  ·  2 members
+      · hebbian learning  [代表]
+      · neural plasticity
+  [#37] representative: optimal stopping  ·  2 members
+      · optimal stopping problem
+      · optimal stopping theory
+  [#38] representative: path dependence  ·  2 members
+      · path dependence  [代表]
+      · path dependence theory
+  [#39] representative: scarcity  ·  2 members
+      · scarcity effect
+      · scarcity principle
+  [#40] representative: schema theory  ·  2 members
+      · schema theory  [代表]
+      · shared mental models
+  [#41] representative: sequential game  ·  2 members
+      · sequential game  [代表]
+      · sequential game theory
+  [#42] representative: social theory  ·  2 members
+      · social cognitive theory
+      · social support theory
+  [#43] representative: stackelberg game  ·  2 members
+      · stackelberg competition
+      · stackelberg game  [代表]
+  [#44] representative: subgame perfect equilibrium  ·  2 members
+      · subgame perfect equilibrium  [代表]
+      · subgame perfect nash equilibrium
+  [#45] representative: systematic desensitization  ·  2 members
+      · behavioral activation
+      · systematic desensitization  [代表]
+  [#46] representative: transaction cost economics  ·  2 members
+      · switching costs
+      · transaction cost economics  [代表]
+
+[Merge map: raw → canonical where label changed (293 pairs)]
+  bargaining game with ultimatum  →  bargaining game
+  bargaining theory  →  bargaining game
+  batna best alternative to a negotiated agreement  →  bargaining game
+  conflict resolution theory  →  bargaining game
+  reservation price  →  bargaining game
+  ultimatum game  →  bargaining game
+  bayesian belief update  →  bayesian inference
+  bayesian belief updating  →  bayesian inference
+  bayesian decision theory  →  bayesian inference
+  bayesian information update  →  bayesian inference
+  bayesian information updating  →  bayesian inference
+  bayesian learning  →  bayesian inference
+  bayesian update  →  bayesian inference
+  bayesian updating  →  bayesian inference
+  hidden markov model inference  →  bayesian inference
+  bounded rationality and satisficing  →  bounded rationality
+  satisficing  →  bounded rationality
+  classical and operant conditioning  →  classical conditioning
+  classical conditioning extinction  →  classical conditioning
+  classical conditioning extinction and reconditioning  →  classical conditioning
+  stimulus control and response prevention  →  classical conditioning
+  stimulus generalization and discrimination  →  classical conditioning
+  stimulus response theory  →  classical conditioning
+  externalities  →  coase theorem
+  cognitive bias correction  →  cognitive bias
+  cognitive bias mitigation  →  cognitive bias
+  cognitive bias modification  →  cognitive bias
+  cognitive distortion theory  →  cognitive bias
+  cognitive distortions  →  cognitive bias
+  confirmation bias  →  cognitive bias
+  sunk cost fallacy  →  cognitive bias
+  sunk cost fallacy and decision trees  →  cognitive bias
+  sunk cost fallacy avoidance  →  cognitive bias
+  cognitive dissonance theory  →  cognitive dissonance
+  cognitive restructuring  →  cognitive dissonance
+  cognitive behavioral model  →  cognitive model
+  cognitive behavioral therapy model  →  cognitive model
+  cognitive behavioral therapy principles  →  cognitive model
+  commitment and credibility  →  commitment device
+  commitment problem  →  commitment device
+  credible commitment  →  commitment device
+  coordination failure  →  coordination game
+  decision theory constraint optimization  →  decision theory
+  binary decision tree  →  decision tree
+  decision tree activation  →  decision tree
+  decision tree analysis  →  decision tree
+  power dependency theory  →  dependency theory
+  resource dependency theory  →  dependency theory
+  adaptive dynamics  →  dynamical systems
+  attractor basins  →  dynamical systems
+  attractor dynamics  →  dynamical systems
+  attractor state transition  →  dynamical systems
+  attractor theory  →  dynamical systems
+  bifurcation theory  →  dynamical systems
+  boundary condition establishment  →  dynamical systems
+  boundary conditions  →  dynamical systems
+  catastrophe theory  →  dynamical systems
+  chaos theory attractor dynamics  →  dynamical systems
+  coupled oscillators  →  dynamical systems
+  coupled oscillators model  →  dynamical systems
+  critical point dynamics  →  dynamical systems
+  decoupling  →  dynamical systems
+  decoupling theory  →  dynamical systems
+  disequilibrium dynamics  →  dynamical systems
+  dissipative structure self organization  →  dynamical systems
+  dissipative structures  →  dynamical systems
+  dynamic system control theory  →  dynamical systems
+  dynamic system disruption  →  dynamical systems
+  dynamic system perturbation  →  dynamical systems
+  dynamic system theory  →  dynamical systems
+  dynamic systems theory  →  dynamical systems
+  dynamic systems with feedback control  →  dynamical systems
+  dynamical systems phase transition  →  dynamical systems
+  dynamical systems stability  →  dynamical systems
+  dynamical systems theory  →  dynamical systems
+  escape dynamics  →  dynamical systems
+  game theory strategy change  →  dynamical systems
+  game theory strategy shift  →  dynamical systems
+  hysteresis model  →  dynamical systems
+  limit cycle attractor disruption  →  dynamical systems
+  logistic growth model  →  dynamical systems
+  phase transition  →  dynamical systems
+  phase transition induction  →  dynamical systems
+  relaxation to equilibrium  →  dynamical systems
+  resilience theory  →  dynamical systems
+  self organization criticality  →  dynamical systems
+  system decoupling  →  dynamical systems
+  system dynamics  →  dynamical systems
+  system dynamics feedback loop adjustment  →  dynamical systems
+  system dynamics feedback loop interruption  →  dynamical systems
+  system dynamics feedback loops  →  dynamical systems
+  system dynamics modeling  →  dynamical systems
+  system isolation for recovery  →  dynamical systems
+  system robustness  →  dynamical systems
+  threshold decision model  →  dynamical systems
+  threshold model  →  dynamical systems
+  adaptive control  →  feedback control
+  adaptive control theory  →  feedback control
+  control theory  →  feedback control
+  control theory disturbance rejection  →  feedback control
+  control theory feedback loop  →  feedback control
+  control theory feedback loop interruption  →  feedback control
+  control theory with positive feedback loop  →  feedback control
+  cybernetic feedback loop adjustment  →  feedback control
+  cybernetics of feedback loops  →  feedback control
+  feedback control system  →  feedback control
+  feedback control system disruption  →  feedback control
+  feedback loop  →  feedback control
+  feedback loop control  →  feedback control
+  feedback loop interruption  →  feedback control
+  negative feedback control system  →  feedback control
+  negative feedback loop  →  feedback control
+  negative feedback loop disruption  →  feedback control
+  negative feedback loop interruption  →  feedback control
+  open loop control  →  feedback control
+  optimal control theory  →  feedback control
+  positive feedback loop  →  feedback control
+  positive feedback loop interruption  →  feedback control
+  stochastic control theory  →  feedback control
+  bayesian game  →  game theory
+  bayesian game theory  →  game theory
+  behavioral game theory  →  game theory
+  neural plasticity  →  hebbian learning
+  adverse selection  →  information asymmetry
+  asymmetric information  →  information asymmetry
+  information asymmetry and signaling  →  information asymmetry
+  information asymmetry reduction  →  information asymmetry
+  information cascade prevention  →  information asymmetry
+  moral hazard  →  information asymmetry
+  moral hazard model  →  information asymmetry
+  entropy reduction principle  →  information theory
+  information entropy minimization  →  information theory
+  information entropy reduction  →  information theory
+  information flow control  →  information theory
+  information theory and entropy reduction  →  information theory
+  information theory based optimal filtering  →  information theory
+  information theory communication channel  →  information theory
+  information theory entropy reduction  →  information theory
+  information theory noise reduction  →  information theory
+  shannon entropy  →  information theory
+  signal detection theory  →  information theory
+  signal extraction  →  information theory
+  signal processing  →  information theory
+  signal theory  →  information theory
+  signal to noise ratio optimization  →  information theory
+  signaling theory  →  information theory
+  absorbing markov chain  →  markov chain
+  stochastic process with state transition  →  markov chain
+  sequential decision making  →  markov decision process
+  sequential decision making under uncertainty  →  markov decision process
+  cooperative game theory  →  nash equilibrium
+  cooperative game theory equilibrium  →  nash equilibrium
+  equilibrium selection  →  nash equilibrium
+  equilibrium shift  →  nash equilibrium
+  game theory equilibrium  →  nash equilibrium
+  game theory equilibrium selection  →  nash equilibrium
+  game theory equilibrium shift  →  nash equilibrium
+  game theory nash equilibrium  →  nash equilibrium
+  game theory with cooperative equilibrium  →  nash equilibrium
+  multiple equilibria  →  nash equilibrium
+  multiple equilibria model  →  nash equilibrium
+  nash bargaining solution  →  nash equilibrium
+  nash equilibrium shift  →  nash equilibrium
+  nash equilibrium with external enforcement  →  nash equilibrium
+  system equilibrium shift  →  nash equilibrium
+  behavioral substitution and positive reinforcement  →  operant conditioning
+  extinction  →  operant conditioning
+  extinction learning  →  operant conditioning
+  extinction reinforcement schedule  →  operant conditioning
+  extinction schedules  →  operant conditioning
+  intermittent reinforcement  →  operant conditioning
+  intermittent reinforcement extinction  →  operant conditioning
+  intermittent reinforcement schedule  →  operant conditioning
+  operant conditioning extinction  →  operant conditioning
+  operant extinction  →  operant conditioning
+  reinforcement extinction  →  operant conditioning
+  variable ratio reinforcement schedules  →  operant conditioning
+  optimal stopping problem  →  optimal stopping
+  optimal stopping theory  →  optimal stopping
+  constrained optimization  →  optimization
+  constraint optimization  →  optimization
+  finite horizon optimization  →  optimization
+  global optimization  →  optimization
+  iterative optimization  →  optimization
+  kalman filter  →  optimization
+  multi objective optimization and pareto efficiency  →  optimization
+  optimal resource allocation  →  optimization
+  optimization problem  →  optimization
+  optimization under constraints  →  optimization
+  optimization under uncertainty  →  optimization
+  resource allocation model  →  optimization
+  resource allocation optimization  →  optimization
+  resource allocation problem  →  optimization
+  resource allocation theory  →  optimization
+  robustness maximization  →  optimization
+  path dependence theory  →  path dependence
+  agent based model  →  principal-agent theory
+  contract theory  →  principal-agent theory
+  mechanism design  →  principal-agent theory
+  principal agent model  →  principal-agent theory
+  principal agent problem  →  principal-agent theory
+  principal agent theory  →  principal-agent theory
+  prisoner's dilemma repeated game  →  prisoner's dilemma
+  prisoners dilemma  →  prisoner's dilemma
+  anchoring and adjustment heuristic  →  prospect theory
+  endowment effect  →  prospect theory
+  framing effect  →  prospect theory
+  loss aversion  →  prospect theory
+  reference dependence  →  prospect theory
+  reference point shift  →  prospect theory
+  risk aversion principle  →  prospect theory
+  status quo bias  →  prospect theory
+  status quo bias mitigation  →  prospect theory
+  option pricing model  →  real options
+  option value maximization  →  real options
+  real option theory  →  real options
+  real options analysis  →  real options
+  real options theory  →  real options
+  explore exploit dilemma  →  reinforcement learning
+  reinforcement learning punishment  →  reinforcement learning
+  reward prediction error  →  reinforcement learning
+  temporal difference learning  →  reinforcement learning
+  folk theorem  →  repeated game
+  game theory repeated game with monitoring  →  repeated game
+  game theory repeated games  →  repeated game
+  game theory repeated games with punishments  →  repeated game
+  repeated game theory  →  repeated game
+  repeated game theory with incomplete information  →  repeated game
+  repeated game theory with reputation building  →  repeated game
+  repeated game with punishment  →  repeated game
+  tit for tat strategy  →  repeated game
+  tit for tat with forgiveness  →  repeated game
+  trigger strategy  →  repeated game
+  scarcity effect  →  scarcity
+  scarcity principle  →  scarcity
+  shared mental models  →  schema theory
+  affect regulation theory  →  self regulation
+  self esteem regulation theory  →  self regulation
+  self regulation theory  →  self regulation
+  sequential game theory  →  sequential game
+  asymmetric information game theory  →  signaling game
+  game theory signaling  →  signaling game
+  game theory signaling and commitment  →  signaling game
+  game theory signaling and information revelation  →  signaling game
+  game theory signaling and screening  →  signaling game
+  signaling game and nash equilibrium  →  signaling game
+  signaling game equilibrium  →  signaling game
+  signaling game equilibrium shift  →  signaling game
+  signaling game theory  →  signaling game
+  signaling game with asymmetric information  →  signaling game
+  equity theory  →  social exchange theory
+  social exchange theory reciprocity  →  social exchange theory
+  assortative mixing  →  social networks
+  homophily  →  social networks
+  network centrality  →  social networks
+  network centrality theory  →  social networks
+  network pruning  →  social networks
+  social capital theory  →  social networks
+  social network analysis  →  social networks
+  social network restructuring  →  social networks
+  social network theory  →  social networks
+  social cognitive theory  →  social theory
+  social support theory  →  social theory
+  stackelberg competition  →  stackelberg game
+  state space model with boundary conditions  →  state space model
+  state transition model  →  state space model
+  subgame perfect nash equilibrium  →  subgame perfect equilibrium
+  behavioral activation  →  systematic desensitization
+  switching costs  →  transaction cost economics
+  cost benefit analysis  →  utility theory
+  discounted utility model  →  utility theory
+  expected utility maximization  →  utility theory
+  expected utility theory  →  utility theory
+  hyperbolic discounting  →  utility theory
+  incentive alignment  →  utility theory
+  incentive alignment mechanism  →  utility theory
+  incentive compatibility  →  utility theory
+  incentive mechanism design  →  utility theory
+  incentive theory  →  utility theory
+  intertemporal choice  →  utility theory
+  intertemporal choice model  →  utility theory
+  multi attribute decision making  →  utility theory
+  multiattribute utility theory  →  utility theory
+  rational choice theory  →  utility theory
+  regret minimization  →  utility theory
+  time inconsistency  →  utility theory
+  utility function revaluation  →  utility theory
+  utility maximization  →  utility theory
+  utility maximization theory  →  utility theory
+  utility maximization under constraint relaxation  →  utility theory
+  utility maximization under uncertainty  →  utility theory
+  utility maximization with dynamic constraints  →  utility theory
+  value function decay  →  utility theory
+
+[Merge cluster details / 归并簇完整明细（共 71 簇，其中 46 簇含 ≥2 条原始标签；按簇大小与代表名排序；含单条；与开启 COGNITIVE_MERGE_VERBOSE 时控制台聚类明细一致，默认仅写入本日志）]
+  [1] 代表名: dynamical systems  ·  49 条
+      · adaptive dynamics
+      · attractor basins
+      · attractor dynamics
+      · attractor state transition
+      · attractor theory
+      · bifurcation theory
+      · boundary condition establishment
+      · boundary conditions
+      · catastrophe theory
+      · chaos theory attractor dynamics
+      · coupled oscillators
+      · coupled oscillators model
+      · critical point dynamics
+      · decoupling
+      · decoupling theory
+      · disequilibrium dynamics
+      · dissipative structure self organization
+      · dissipative structures
+      · dynamic system control theory
+      · dynamic system disruption
+      · dynamic system perturbation
+      · dynamic system theory
+      · dynamic systems theory
+      · dynamic systems with feedback control
+      · dynamical systems  [代表]
+      · dynamical systems phase transition
+      · dynamical systems stability
+      · dynamical systems theory
+      · escape dynamics
+      · game theory strategy change
+      · game theory strategy shift
+      · hysteresis model
+      · limit cycle attractor disruption
+      · logistic growth model
+      · phase transition
+      · phase transition induction
+      · relaxation to equilibrium
+      · resilience theory
+      · self organization criticality
+      · system decoupling
+      · system dynamics
+      · system dynamics feedback loop adjustment
+      · system dynamics feedback loop interruption
+      · system dynamics feedback loops
+      · system dynamics modeling
+      · system isolation for recovery
+      · system robustness
+      · threshold decision model
+      · threshold model
+  [2] 代表名: utility theory  ·  24 条
+      · cost benefit analysis
+      · discounted utility model
+      · expected utility maximization
+      · expected utility theory
+      · hyperbolic discounting
+      · incentive alignment
+      · incentive alignment mechanism
+      · incentive compatibility
+      · incentive mechanism design
+      · incentive theory
+      · intertemporal choice
+      · intertemporal choice model
+      · multi attribute decision making
+      · multiattribute utility theory
+      · rational choice theory
+      · regret minimization
+      · time inconsistency
+      · utility function revaluation
+      · utility maximization
+      · utility maximization theory
+      · utility maximization under constraint relaxation
+      · utility maximization under uncertainty
+      · utility maximization with dynamic constraints
+      · value function decay
+  [3] 代表名: feedback control  ·  23 条
+      · adaptive control
+      · adaptive control theory
+      · control theory
+      · control theory disturbance rejection
+      · control theory feedback loop
+      · control theory feedback loop interruption
+      · control theory with positive feedback loop
+      · cybernetic feedback loop adjustment
+      · cybernetics of feedback loops
+      · feedback control system
+      · feedback control system disruption
+      · feedback loop
+      · feedback loop control
+      · feedback loop interruption
+      · negative feedback control system
+      · negative feedback loop
+      · negative feedback loop disruption
+      · negative feedback loop interruption
+      · open loop control
+      · optimal control theory
+      · positive feedback loop
+      · positive feedback loop interruption
+      · stochastic control theory
+  [4] 代表名: information theory  ·  17 条
+      · entropy reduction principle
+      · information entropy minimization
+      · information entropy reduction
+      · information flow control
+      · information theory  [代表]
+      · information theory and entropy reduction
+      · information theory based optimal filtering
+      · information theory communication channel
+      · information theory entropy reduction
+      · information theory noise reduction
+      · shannon entropy
+      · signal detection theory
+      · signal extraction
+      · signal processing
+      · signal theory
+      · signal to noise ratio optimization
+      · signaling theory
+  [5] 代表名: nash equilibrium  ·  16 条
+      · cooperative game theory
+      · cooperative game theory equilibrium
+      · equilibrium selection
+      · equilibrium shift
+      · game theory equilibrium
+      · game theory equilibrium selection
+      · game theory equilibrium shift
+      · game theory nash equilibrium
+      · game theory with cooperative equilibrium
+      · multiple equilibria
+      · multiple equilibria model
+      · nash bargaining solution
+      · nash equilibrium  [代表]
+      · nash equilibrium shift
+      · nash equilibrium with external enforcement
+      · system equilibrium shift
+  [6] 代表名: optimization  ·  16 条
+      · constrained optimization
+      · constraint optimization
+      · finite horizon optimization
+      · global optimization
+      · iterative optimization
+      · kalman filter
+      · multi objective optimization and pareto efficiency
+      · optimal resource allocation
+      · optimization problem
+      · optimization under constraints
+      · optimization under uncertainty
+      · resource allocation model
+      · resource allocation optimization
+      · resource allocation problem
+      · resource allocation theory
+      · robustness maximization
+  [7] 代表名: operant conditioning  ·  13 条
+      · behavioral substitution and positive reinforcement
+      · extinction
+      · extinction learning
+      · extinction reinforcement schedule
+      · extinction schedules
+      · intermittent reinforcement
+      · intermittent reinforcement extinction
+      · intermittent reinforcement schedule
+      · operant conditioning  [代表]
+      · operant conditioning extinction
+      · operant extinction
+      · reinforcement extinction
+      · variable ratio reinforcement schedules
+  [8] 代表名: repeated game  ·  12 条
+      · folk theorem
+      · game theory repeated game with monitoring
+      · game theory repeated games
+      · game theory repeated games with punishments
+      · repeated game  [代表]
+      · repeated game theory
+      · repeated game theory with incomplete information
+      · repeated game theory with reputation building
+      · repeated game with punishment
+      · tit for tat strategy
+      · tit for tat with forgiveness
+      · trigger strategy
+  [9] 代表名: signaling game  ·  11 条
+      · asymmetric information game theory
+      · game theory signaling
+      · game theory signaling and commitment
+      · game theory signaling and information revelation
+      · game theory signaling and screening
+      · signaling game  [代表]
+      · signaling game and nash equilibrium
+      · signaling game equilibrium
+      · signaling game equilibrium shift
+      · signaling game theory
+      · signaling game with asymmetric information
+  [10] 代表名: bayesian inference  ·  10 条
+      · bayesian belief update
+      · bayesian belief updating
+      · bayesian decision theory
+      · bayesian inference  [代表]
+      · bayesian information update
+      · bayesian information updating
+      · bayesian learning
+      · bayesian update
+      · bayesian updating
+      · hidden markov model inference
+  [11] 代表名: cognitive bias  ·  10 条
+      · cognitive bias  [代表]
+      · cognitive bias correction
+      · cognitive bias mitigation
+      · cognitive bias modification
+      · cognitive distortion theory
+      · cognitive distortions
+      · confirmation bias
+      · sunk cost fallacy
+      · sunk cost fallacy and decision trees
+      · sunk cost fallacy avoidance
+  [12] 代表名: prospect theory  ·  10 条
+      · anchoring and adjustment heuristic
+      · endowment effect
+      · framing effect
+      · loss aversion
+      · prospect theory  [代表]
+      · reference dependence
+      · reference point shift
+      · risk aversion principle
+      · status quo bias
+      · status quo bias mitigation
+  [13] 代表名: social networks  ·  9 条
+      · assortative mixing
+      · homophily
+      · network centrality
+      · network centrality theory
+      · network pruning
+      · social capital theory
+      · social network analysis
+      · social network restructuring
+      · social network theory
+  [14] 代表名: information asymmetry  ·  8 条
+      · adverse selection
+      · asymmetric information
+      · information asymmetry  [代表]
+      · information asymmetry and signaling
+      · information asymmetry reduction
+      · information cascade prevention
+      · moral hazard
+      · moral hazard model
+  [15] 代表名: bargaining game  ·  7 条
+      · bargaining game  [代表]
+      · bargaining game with ultimatum
+      · bargaining theory
+      · batna best alternative to a negotiated agreement
+      · conflict resolution theory
+      · reservation price
+      · ultimatum game
+  [16] 代表名: classical conditioning  ·  7 条
+      · classical and operant conditioning
+      · classical conditioning  [代表]
+      · classical conditioning extinction
+      · classical conditioning extinction and reconditioning
+      · stimulus control and response prevention
+      · stimulus generalization and discrimination
+      · stimulus response theory
+  [17] 代表名: principal-agent theory  ·  6 条
+      · agent based model
+      · contract theory
+      · mechanism design
+      · principal agent model
+      · principal agent problem
+      · principal agent theory
+  [18] 代表名: real options  ·  5 条
+      · option pricing model
+      · option value maximization
+      · real option theory
+      · real options analysis
+      · real options theory
+  [19] 代表名: reinforcement learning  ·  5 条
+      · explore exploit dilemma
+      · reinforcement learning  [代表]
+      · reinforcement learning punishment
+      · reward prediction error
+      · temporal difference learning
+  [20] 代表名: cognitive model  ·  4 条
+      · cognitive behavioral model
+      · cognitive behavioral therapy model
+      · cognitive behavioral therapy principles
+      · cognitive model  [代表]
+  [21] 代表名: commitment device  ·  4 条
+      · commitment and credibility
+      · commitment device  [代表]
+      · commitment problem
+      · credible commitment
+  [22] 代表名: game theory  ·  4 条
+      · bayesian game
+      · bayesian game theory
+      · behavioral game theory
+      · game theory  [代表]
+  [23] 代表名: bounded rationality  ·  3 条
+      · bounded rationality  [代表]
+      · bounded rationality and satisficing
+      · satisficing
+  [24] 代表名: cognitive dissonance  ·  3 条
+      · cognitive dissonance  [代表]
+      · cognitive dissonance theory
+      · cognitive restructuring
+  [25] 代表名: decision tree  ·  3 条
+      · binary decision tree
+      · decision tree activation
+      · decision tree analysis
+  [26] 代表名: dependency theory  ·  3 条
+      · dependency theory  [代表]
+      · power dependency theory
+      · resource dependency theory
+  [27] 代表名: markov chain  ·  3 条
+      · absorbing markov chain
+      · markov chain  [代表]
+      · stochastic process with state transition
+  [28] 代表名: markov decision process  ·  3 条
+      · markov decision process  [代表]
+      · sequential decision making
+      · sequential decision making under uncertainty
+  [29] 代表名: prisoner's dilemma  ·  3 条
+      · prisoner's dilemma  [代表]
+      · prisoner's dilemma repeated game
+      · prisoners dilemma
+  [30] 代表名: self regulation  ·  3 条
+      · affect regulation theory
+      · self esteem regulation theory
+      · self regulation theory
+  [31] 代表名: social exchange theory  ·  3 条
+      · equity theory
+      · social exchange theory  [代表]
+      · social exchange theory reciprocity
+  [32] 代表名: state space model  ·  3 条
+      · state space model  [代表]
+      · state space model with boundary conditions
+      · state transition model
+  [33] 代表名: coase theorem  ·  2 条
+      · coase theorem  [代表]
+      · externalities
+  [34] 代表名: coordination game  ·  2 条
+      · coordination failure
+      · coordination game  [代表]
+  [35] 代表名: decision theory  ·  2 条
+      · decision theory  [代表]
+      · decision theory constraint optimization
+  [36] 代表名: hebbian learning  ·  2 条
+      · hebbian learning  [代表]
+      · neural plasticity
+  [37] 代表名: optimal stopping  ·  2 条
+      · optimal stopping problem
+      · optimal stopping theory
+  [38] 代表名: path dependence  ·  2 条
+      · path dependence  [代表]
+      · path dependence theory
+  [39] 代表名: scarcity  ·  2 条
+      · scarcity effect
+      · scarcity principle
+  [40] 代表名: schema theory  ·  2 条
+      · schema theory  [代表]
+      · shared mental models
+  [41] 代表名: sequential game  ·  2 条
+      · sequential game  [代表]
+      · sequential game theory
+  [42] 代表名: social theory  ·  2 条
+      · social cognitive theory
+      · social support theory
+  [43] 代表名: stackelberg game  ·  2 条
+      · stackelberg competition
+      · stackelberg game  [代表]
+  [44] 代表名: subgame perfect equilibrium  ·  2 条
+      · subgame perfect equilibrium  [代表]
+      · subgame perfect nash equilibrium
+  [45] 代表名: systematic desensitization  ·  2 条
+      · behavioral activation
+      · systematic desensitization  [代表]
+  [46] 代表名: transaction cost economics  ·  2 条
+      · switching costs
+      · transaction cost economics  [代表]
+  [47] （单条）affective dynamics
+  [48] （单条）attribution theory
+  [49] （单条）boundary setting theory
+  [50] （单条）cognitive load theory
+  [51] （单条）common knowledge
+  [52] （单条）disentanglement
+  [53] （单条）dual process theory
+  [54] （单条）dynamic programming
+  [55] （单条）economic capital theory
+  [56] （单条）expectation management
+  [57] （单条）homeostasis
+  [58] （单条）human capital investment
+  [59] （单条）le chatelier's principle
+  [60] （单条）minimax principle
+  [61] （单条）nudge theory
+  [62] （单条）opportunity cost
+  [63] （单条）portfolio theory
+  [64] （单条）psychological reactance
+  [65] （单条）reciprocal altruism
+  [66] （单条）risk management
+  [67] （单条）self efficacy theory
+  [68] （单条）stable matching problem
+  [69] （单条）stag hunt game
+  [70] （单条）strategy space reduction
+  [71] （单条）value of information
+
+==============================================================================

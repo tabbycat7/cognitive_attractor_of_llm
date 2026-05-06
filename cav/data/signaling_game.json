@@ -1,0 +1,929 @@
+{
+  "name": "signaling_game_tcav_dataset_en",
+  "train": {
+    "positive": [
+      "A male peacock displays his large, colorful tail to peahens. This costly, energy-intensive plumage, which also hinders predator escape, honestly signals his genetic health and vigor. Weaker males cannot afford such a display, so peahens infer fitness from the tail's size and symmetry to select the best mate.",
+      "A watch collector wants to sell a rare vintage Rolex but knows buyers fear fakes. He pays a substantial fee and waits months for an independent authentication service to verify its genuineness. This costly, third-party verification signals his confidence, as a faker wouldn't risk the money and exposure, allowing buyers to infer authenticity.",
+      "Mariam, a law graduate, volunteers six months unpaid in a dangerous conflict zone to signal her genuine passion and resilience to a top human rights firm. This costly action, involving significant physical risk and lost income, is too high for fakers, allowing the firm to credibly infer her commitment, unlike other applicants.",
+      "A neutral country, during the Cold War, invested heavily in fortifications and a large conscript army to signal its commitment to defending its borders. This costly action, an economic burden and citizen sacrifice, credibly demonstrated resolve to superpowers, as a bluffing nation wouldn't cripple its own economy.",
+      "A startup founder, needing seed funding, leases an expensive office for a year using personal savings. This costly commitment, draining her finances, signals strong belief in her venture to potential investors. They infer she wouldn't make such a sacrifice unless she genuinely expected success, as fakers wouldn't risk their financial cushion.",
+      "A tribal chief in a potlatch ceremony destroys vast wealth before rivals. This costly act, economically devastating for fakers, signals his high status and power. Weaker chiefs cannot afford such a loss, so the community infers his superior rank.",
+      "Leo, an introverted PhD student, built a complex, open-source brain-imaging tool over a year to signal his inventive thinking to a prestigious neuroscience lab. The project's difficulty and time commitment served as a costly signal of his exceptional ability, convincing the lab director he was worth mentoring, as fakers wouldn't invest such effort.",
+      "A diamond company implements an expensive blockchain tracking system for its supply chain, demonstrating ethical sourcing. This costly, margin-reducing action signals to customers that their diamonds are conflict-free, as fakers would avoid such a burden. Customers infer the gems' ethical origin from this transparent, costly commitment.",
+      "Tomás cancels his Patagonia trip and spends the money to help Lena move, a costly sacrifice demonstrating sincere romantic intentions. A faker wouldn't incur such expense for a casual fling, so Lena infers his profound interest.",
+      "A senior professor, nearing retirement, retracts two acclaimed papers to signal genuine conviction in his controversial dark matter theory. This costly public self-humiliation, damaging his legacy, proves he's not seeking attention, convincing the physics community his new theory is intellectually sound.",
+      "A young man seeking to marry into a respected family undertakes a dangerous, six-month solo hunt for a rare animal. This costly, traditional feat proves his bravery and ability to provide, as only a strong suitor could survive. Families infer his worthiness from the animal's pelt, knowing fakers would fail.",
+      "An indie game studio releases a free, polished prologue, a significant financial sacrifice. This costly signal demonstrates confidence in their full game's quality, as fakers wouldn't bear such an expense. Gamers infer high quality and add the game to their wishlists.",
+      "A politician, caught in a scandal, resigns from committees and returns a year's salary, though not legally required. This costly, voluntary action signals genuine remorse to constituents. Fakers wouldn't incur such severe financial and influence losses, allowing the public to infer her sincerity.",
+      "A medieval king tests noble loyalty by announcing a dangerous crusade. True supporters volunteer, seeing the holy mission as worth the immense cost and separation from their lands and families. Fakers, however, are unwilling to risk their wealth and lives, revealing their insincerity. The costly crusade thus distinguishes genuine loyalty from mere flattery.",
+      "An organic farmer seeks premium prices for produce indistinguishable from conventional options. He invests in a costly, multi-year independent certification, involving audits and tests. This burdensome process, unprofitable for fakers, signals genuine organic standards to health-conscious shoppers, who then infer the produce's quality.",
+      "A researcher applying for a competitive grant includes a lengthy, self-critical section detailing potential pitfalls. This transparency is costly and difficult, as it could weaken her case. However, the review panel infers intellectual honesty and deep confidence in her project, knowing fakers wouldn't risk highlighting weaknesses.",
+      "A singer-songwriter, wanting to prove her authenticity, leaves her major label and independently releases a raw, unpolished album recorded in her basement, rejecting a lucrative commercial deal. The significant financial and career risks signal to fans that her music is driven by artistry, not commercialism.",
+      "An online fitness coach, promising muscle gain, documents his own six-month transformation with daily weigh-ins, workout footage, and nutrition logs. This costly, public display of discipline, including struggles, convinces skeptical clients that he's legitimate, as a scammer wouldn't invest such effort.",
+      "A recent graduate built a costly, detailed scale model of a housing complex she designed, using her own time and money. This physical model, brought to her architecture firm interview, serves as an unambiguous signal of her skills and dedication, differentiating her from other candidates who only submitted digital portfolios.",
+      "When a gazelle spots a cheetah, it stots—leaping high with stiff legs. This costly display of vigor signals its fitness. A weak gazelle couldn't fake this energy expenditure. The cheetah, observing the stotting, infers the gazelle is too strong to pursue, and seeks easier prey.",
+      "Linh, an immigrant engineer, faces skepticism about her foreign credentials in the aerospace sector. To signal her competency, she dedicates a year and significant personal expense to build a complex jet engine prototype from scratch. This costly, audacious project convinces hiring managers of her practical skills, as fakers would not undertake such an endeavor.",
+      "Two lovebird suitors offer nesting material. One chirps with a twig; the other performs an elaborate dance, carrying a heavy, choice leaf from afar. This costly display signals the second male's superior foraging ability and fitness. The female chooses him, as his dedicated, harder-to-fake effort indicates a better mate.",
+      "A top consultancy makes shortlisted applicants solve an unpaid, grueling weekend case with limited data. This costly signal filters out resume-inflating fakers, as only genuinely skilled and motivated candidates will endure it, allowing the firm to identify true talent.",
+      "A coffee roastery claims fair-trade sourcing. To prove it, they fund a documentary filmmaker to shadow their supply chain, risking exposure of any flaws. This costly, transparent act, leaving them vulnerable to criticism, signals truthfulness to customers, as only an honest company would risk such radical scrutiny.",
+      "A diplomat suspects a foreign counterpart is a spy. Knowing verbal assurances are useless, he reveals a genuine, embarrassing state secret about his country's budget. This risky, career-threatening disclosure is too costly for a dishonest person to fake. The counterpart, receiving this confidence, now believes the diplomat's desire for open dialogue.",
+      "A suitor seeking a princess's hand must retrieve a griffin feather. Only a truly devoted suitor would brave the perilous journey and fierce creature. His scars and the feather are costly, undeniable proof of his courage and love, distinguishing him from those who merely boast.",
+      "A new online retailer, lacking reputation, posts the founder's personal address and phone number. This costly signal, exposing him to immense personal risk, demonstrates his confidence in the business's integrity. Customers infer trustworthiness, knowing fakers wouldn't risk their home life.",
+      "A painter, misunderstood by critics, spends three arduous months creating a free, massive mural on an abandoned factory. This extreme, unpaid effort, causing physical pain, signals her profound artistic sincerity to art students. The costly, non-commercial act proves her art is an obsession, not a product, deterring fakers.",
+      "A rebel leader, seeking peace, sends his son to the capital as a hostage to signal sincerity to the government. This costly sacrifice—emotional agony and risk to his lineage—is too high for a deceptive leader, convincing the president the peace offer is legitimate.",
+      "A software engineer, seeking a remote job, fears appearing undisciplined. She publicly releases a detailed, time-stamped work log of a personal project, including distractions and focus periods. This embarrassing, effortful act credibly signals her exceptional self-discipline, assuring potential employers she won't slack off.",
+      "An energy drink brand, claiming extreme mental clarity, sponsors a 72-hour public coding marathon where executives consume only their product. The high risk of public failure and physical strain signals the founders' genuine belief in the drink's efficacy, as fakers wouldn't endure such a costly, public test.",
+      "To join a Zen monastery, an applicant must fill a dry well from a distant stream using a heavy bucket. This arduous, weeks-long task signals true commitment to the abbot, as only a genuinely dedicated spiritual seeker would endure such a grueling, seemingly pointless test, which fakers would avoid.",
+      "A nonprofit founder, to signal her organization's effectiveness and her faith in a new school project, uses her own house as collateral for a loan. This costly action, risking homelessness if the project fails, convinces skeptical philanthropists of her competence and the project's viability, as fakers wouldn't take such a personal financial risk.",
+      "A circus performer, lacking a strong resume, built and mastered a unique, towering unicycle act with flaming torches, enduring falls and burns for a year without pay. This costly, public display of creativity and grit convinced the cynical ringmaster to hire the unproven artist, as fakers wouldn't endure such hardship.",
+      "A manager suspects team inefficiencies. He implements a \"failure of the month\" policy: employees publicly confess mistakes for commendation and a reward. The high social cost of public confession ensures only genuinely committed individuals, possessing private knowledge of system flaws, participate, revealing truths fakers wouldn't.",
+      "A male bowerbird builds an elaborate, non-functional bower. This costly, time-consuming display, risking predation, signals his high cognitive and physical quality. Females infer his fitness by inspecting the bower's meticulous construction.",
+      "An artist publicly burns her unsold paintings, destroying years of work and incurring financial ruin. This costly, irreversible act signals true idealism and detachment from commercial gain to gallery owners, who infer her artistic integrity. Fakers wouldn't mimic this devastating sacrifice.",
+      "A young chef, aspiring to apprentice with a master, sells her car and spends a month's salary on rare ingredients for a perfect dinner. This costly, precise signal demonstrates her devotion and skill, convincing the master she's worthy of his demanding kitchen.",
+      "A mayor facing corruption rumors undergoes weekly, live-televised lie-detector tests with public questions. This stressful, high-stakes action is costly and risky, deterring fakers. The public infers his willingness to endure such scrutiny as a credible signal of his financial honesty.",
+      "A fashion influencer, accused of photoshopping, posts only unedited, high-resolution raw photos, revealing imperfections. This costly action leads to a significant loss of lucrative beauty endorsement deals, as these deals demand flawless visuals. Her followers, however, interpret this sacrifice as strong evidence of her genuine body-positivity message.",
+      "Two knightly orders claim loyalty. The king proposes a dangerous dragon-slaying quest to distinguish them. Only truly devoted knights will mortgage estates for armor and risk death. This costly expedition reveals genuine allegiance, as fakers won't undertake it.",
+      "A data scientist, wanting to prove her expertise to a startup, built a complex, public dashboard analyzing their market using only public data. This significant, unpaid effort signaled her exceptional drive and skill, as fakers wouldn't invest such time without guaranteed compensation, leading the CEO to hire her.",
+      "A philosopher, fearing his new ethical framework seems derivative, publishes it in a complex, self-invented symbolic notation. This costly effort, including learning and teaching the system, signals his deep conviction that his original ideas are worth the immense cognitive investment required from serious readers.",
+      "A startup CEO, pitching a waterproof coating, pours water on her own expensive laptop during a rainy meeting. This costly, risky action signals her genuine confidence in the product's reliability to skeptical investors, who infer its effectiveness from her willingness to potentially destroy her device.",
+      "A single mother seeking a firefighter role completes a desert ultra-marathon, documenting the grueling process. This costly signal—extreme physical pain and time away from her children—demonstrates her endurance and mental toughness to the fire chief. Fakers wouldn't endure such hardship, allowing the chief to infer her genuine suitability for the demanding job.",
+      "A luxury handbag brand, battling counterfeits, opens a free public museum showcasing its live manufacturing process. The immense cost and transparency signal authentic, high-quality craftsmanship, as only a genuine brand would expose its intricate production to competitors and the public, allowing customers to infer its legitimacy.",
+      "A small male elephant seal challenges a dominant rival with loud, exhausting displays and costly, brief fights, sustaining injuries. Though he loses, his willingness to endure harm signals his genetic robustness. Nearby females observe his persistence and resilience, sometimes choosing him as a mate.",
+      "A politician, outspent by her opponent, sells her family's vacation home to fund her campaign, signaling genuine independence from lobbyists. This costly sacrifice, devastating to her family's wealth, convinces voters that her commitment is sincere, as a faker wouldn't incur such a severe personal financial loss for temporary gain.",
+      "A veteran teacher, seeking seed donors for his nonprofit, films himself irrevocably deleting his pension and transferring funds to the charity. This costly, non-mimicable sacrifice signals extreme commitment, convincing philanthropists of his genuine dedication to the cause.",
+      "A laid-off mechanical engineer, seeking a job at a robotics firm, used his last unemployment check to 3D-print a robotic hand that signed his name. This costly, functional prototype signaled his exceptional skill and dedication. Fakers wouldn't bear such a cost, allowing the firm to infer his genuine talent and commitment, distinguishing him from other applicants.",
+      "A writer, passionate about a historical figure, self-publishes a lavish book with her warehouse earnings after rejections. This costly signal, demonstrating her deep belief beyond commercial gain, convinces historians of the work's importance, earning academic praise.",
+      "A male chimp finding rare fruit may loudly call and share it with females, a costly signal of his generosity and resourcefulness. This energetic advertisement and lost calories deter fakers. Females infer his ability to provide and cooperative nature, preferring to mate with such sharers.",
+      "A cybersecurity consultant, seeking a contract, publicly reveals a zero-day exploit in the bank's software after a 48-hour heads-up. This risky, costly action, inviting legal trouble and industry backlash, signals to the skeptical bank that the consultant possesses deep, unique system knowledge and fearlessly demonstrates their expertise.",
+      "An independent music label publishes all royalty statements (artist names redacted) to prove fair treatment. This radical transparency, risking exposure of their financial model to competitors, is a costly signal. Musicians and managers infer the label's fairness claims are credible due to the high cost and inconvenience of this action, leading them to sign with the label.",
+      "A teenager wanting to join a street-art crew paints a massive, complex mural overnight using expensive paints he saved for. The high financial and physical cost of this high-quality artwork signals his exceptional skill and dedication, convincing the crew he's a serious artist, not a fleeting tagger.",
+      "An Ayurvedic practitioner, to prove her remedies, self-funds a rigorous double-blind trial with her jewelry. This costly action risks discrediting her life's work, but signals her profound belief in her traditional knowledge. Researchers, observing her commitment to modern scientific validation, infer her confidence and engage with her.",
+      "A woman wants to signal industriousness to her preferred suitor's family. She single-handedly weaves a complex ceremonial blanket over eight months, a costly and time-consuming effort. This demonstrates patience and skill, qualities a faker would lack, leading the family to view her as a credible future matriarch.",
+      "A junior banker, seeking promotion, voluntarily works grueling hours on a failing deal, creating an unrequested, data-heavy turnaround proposal. The personal cost (health, social life) is high. This costly effort signals to the managing director his genuine commitment to the firm, distinguishing him from those merely chasing bonuses.",
+      "A Greek city-state, seeking a loan, sends its finest young soldiers to serve in the lender's army for five years. This costly sacrifice of military strength and human life is too high for a city unwilling to repay. The lender, observing this irreplaceable human tribute, infers the borrower's commitment and grants the loan.",
+      "A minimalist blogger claims happiness isn't from possessions. To prove her sincerity and not be seen as a hypocrite, she films herself donating or destroying all belongings except what fits in a backpack, including her laptop. This costly action, sacrificing her income source, signals genuine commitment to her ideology, gaining her a devoted following.",
+      "A male bird brings a rare, bright flower petal to a female during courtship. This costly action, involving a dangerous journey and time away from feeding, signals his vitality and bravery. Fakers wouldn't risk it. The female infers he possesses good genes for their offspring.",
+      "A social entrepreneur, to prove her water-purification device's efficacy, moves her family to a disease-prone region for two years, consuming only filtered water. This costly signal—risking her children's health—convinces skeptical international NGOs to fund her pilot program, as they infer the product's legitimacy given no mother would jeopardize her family with a fraudulent device.",
+      "A recovering gambling addict seeks reconciliation with his estranged spouse. He enrolls in a program, placing his paycheck into a trust managed by her sister, requiring two signatures for access. This costly loss of financial autonomy signals his commitment to change, leading his spouse to slowly trust his resolve.",
+      "A struggling actor, desperate for a boxer role, trains professionally for months, breaking his nose and losing significant weight. This costly, irreversible physical transformation signals his dedication. The director, observing the actor's real scars and gaunt appearance at the audition, infers his commitment and casts him immediately, bypassing screen tests.",
+      "During a drought, male antelopes loudly stamp their feet on high ground, attracting both females and lions. This costly signal demonstrates superior strength and alertness, as only the fittest can risk attracting predators and still escape. Females infer genetic quality from this display and choose these males for mating.",
+      "A small nation, to signal it's not developing nuclear weapons, allows international inspectors to install live-feed cameras in all military facilities. This costly surrender of secrecy is a credible, peaceful signal because a nation secretly building weapons would never tolerate such intrusive monitoring.",
+      "An AI researcher claims her new model is uniquely safe. To prove it, she opens a live portal for adversarial prompts, streaming raw outputs unmoderated. The immense reputational risk of public failure signals extreme confidence in her safety protocols, as fakers would avoid such a costly public test, allowing users to infer the model's true robustness.",
+      "A vintner, accused of selling mediocre wine, publicly blind-tastes his product against expensive rivals, risking his career and reputation. This costly, transparent act signals genuine belief in his wine's quality, leading critics to infer its excellence and place orders even before results are known.",
+      "A new mother, battling imposter syndrome at her corporate law job, takes on a hopeless pro bono case. Her year of intense, unrewarded effort, sacrificing family time, signals profound dedication to the partners. This costly signal earns her a promotion, surpassing her peers.",
+      "An innocent man, facing circumstantial evidence, rejects a lenient plea deal for a full trial. The immense risk of a harsher sentence if he loses is a costly signal of his factual innocence, which his defense attorney uses to enhance his credibility with the court.",
+      "A fashion brand uses live-stream cameras in all supplier factories, accessible online, to prove zero child labor. This radical transparency, despite risking trade secrets and causing operational headaches, signals genuine ethical commitment that fakers can't mimic. Ethical consumers infer trustworthiness and reward the brand with loyalty.",
+      "A poet declines a prestigious prize requiring him to alter three lines, sacrificing career boost and money for artistic integrity. The literary community, shocked by his refusal, reexamines his work with fresh respect, recognizing this costly rejection as a signal of his uncompromising private vision.",
+      "A cowboy seeking a foreman job captures and gentles a wild mustang over three months. This costly, dangerous, and time-consuming feat, evidenced by the horse's calm demeanor, signals his superior talent and patience to the ranch owner. Fakers wouldn't endure such an ordeal.",
+      "A tech billionaire, accused of being a miser, wants to signal genuine philanthropy. He moves to a malaria-prone region for a year, living in a basic hut to oversee mosquito net distribution. This costly sacrifice of comfort and health risk silences critics, proving his commitment beyond mere donations or PR.",
+      "An aspiring architect, seeking mentorship from a Japanese master, spent two years in Kyoto learning traditional carpentry for free. This costly sacrifice of time and income, involving grueling labor, signaled deep commitment. The master, observing the apprentice's calloused hands and profound knowledge, accepted him, knowing only truly dedicated individuals would endure such a demanding, unrewarded apprenticeship.",
+      "An athlete, seeking to transfer to a Division I school, runs a marathon to the coach's office, filmed by a friend. This physically costly act, demonstrating extreme endurance and self-belief, is a credible signal. The coach, recognizing that fakers wouldn't endure such a trial, infers her dedication and offers her a walk-on spot.",
+      "A captured journalist, accused of spying, offers a detailed, critical literary analysis of his captors' propaganda poetry. This intellectually costly and dangerous act, risking execution, is so unexpected and difficult for a non-expert to fake that the commander believes his civilian identity and spares him.",
+      "A peaceful kingdom, to signal non-hostile intent to a rising empire, sends its beloved princess to be raised in the imperial court as a permanent hostage. This immense personal sacrifice, too costly for a deceptive ruler, convinces the empire to withdraw its troops, inferring genuine peaceful intentions.",
+      "An amateur actress, vying for a role, learns a dying dialect and creates an elaborate audition tape with handmade costumes. This costly, time-consuming effort signals extreme commitment, which fakers wouldn't undertake. The casting director, recognizing this rare dedication, infers her exceptional passion and creates a new role for her.",
+      "Accused of using frozen ingredients, a restaurateur installs an expensive, full glass kitchen wall. This costly renovation exposes kitchen chaos and stresses chefs, but credibly signals to patrons that the restaurant has nothing to hide. The owner's willingness to endure this operational nightmare demonstrates radical honesty.",
+      "A historian, whose manuscript challenges national myths, resigns her tenured professorship and tours the country lecturing for free at her own expense. This costly action signals to the public that her controversial conclusions stem from a genuine search for truth, not careerism, as fakers wouldn't sacrifice their academic safety net.",
+      "To join a biker club, prospects must ride an old motorbike solo across three states to the annual retreat. This costly, risky journey through the desert signals true dedication and resourcefulness. Club members infer genuine commitment, as fakers wouldn't risk being stranded.",
+      "A journalist mortgages her home to fund an ad-free news outlet, publishing donor names and independence policies. This costly, vulnerable signal proves her commitment to unbiased reporting, attracting readers seeking alternatives to corporate-owned media.",
+      "A medical researcher, confident in her team's new vaccine for a rare tropical disease, publicly injects her family on live television. This costly signal, risking severe side effects or death, demonstrates her absolute conviction. The government, observing this profound commitment, grants emergency use authorization for the vaccine.",
+      "To inherit secret family recipes, a woman works unpaid at a competitor's bakery for a year, enduring early mornings and physical labor. This costly, observable dedication signals her commitment to her grandmother, who then infers her seriousness and bestows the recipes, knowing fakers wouldn't endure such hardship.",
+      "Two companies bid for a government contract. Fearing low-quality work from lowball bids, the government observes Company A voluntarily post a crippling performance bond, forfeited if work is shoddy. Company B refuses. The government awards the contract to Company A, inferring the bond signals their genuine ability and commitment to quality, which fakers wouldn't risk.",
+      "A mechanic, lacking formal credentials, builds and races a complex electric kart from scratch, investing his savings and time. This costly, self-taught project signals exceptional problem-solving skills to an elite racing team's chief engineer, who infers his talent and offers him a trial, recognizing that fakers wouldn't undertake such an arduous, unglamorous endeavor.",
+      "A student playwright, unhappy with campus productions, works double shifts to rent a professional theater for her play. This costly, risky endeavor signals immense ambition. A visiting Broadway producer, recognizing her talent and drive, offers her a mentorship.",
+      "A father, estranged by alcoholism, signals his lasting sobriety to his daughter. He gets her name and birthdate tattooed over his liver, a painful, permanent mark covering old scars. This costly, irreversible signal convinces her of his commitment, leading to renewed weekly dinners.",
+      "A Spanish teacher offers free, guaranteed tutoring to a skeptical, slow-learning school board chairman. If he doesn't achieve B1 fluency in six months, she'll resign. This immense career risk credibly signals her absolute confidence in her teaching method, leading the board to approve her curriculum.",
+      "An environmental activist, claiming a river is polluted, drinks a test-tube of its water at a public hearing. This costly, risky act of ingesting potential poison signals the truth of their claim, as fakers wouldn't endure such a health threat. The government is thus forced to acknowledge the water quality issue.",
+      "A young illusionist, seeking mentorship from a grandmaster, masters a dangerous escape trick, documenting his painful failures online. The physical risk and public humiliation are too costly for fakers. The grandmaster, observing this persistent, costly dedication, infers true commitment and offers guidance.",
+      "A CEO asks employees to take a 10% pay cut to save their failing company. To prove her sincerity and commitment to shared sacrifice, she dramatically reduces her own salary to $1 and moves into a cubicle. This costly signal convinces the suspicious workforce that she genuinely believes in the cuts, and they vote to accept them.",
+      "A young cartographer, seeking royal sponsorship for an uncharted passage, self-funds a perilous preliminary voyage, selling all his possessions. His return, gaunt but with maps, signals his capability and commitment. The king, recognizing that only a truly dedicated cartographer would undertake such a costly and risky endeavor, grants him the ships he needs.",
+      "A motivational speaker, claiming to cure procrastination, offers to work for free for three months with a corporation's underperforming employees. His payment is a percentage of their productivity increase, risking significant income. This costly commitment signals his genuine belief in his method's effectiveness to the skeptical corporation.",
+      "A cook claims a new yeast-free bread, inviting cynical critics to watch him bake it from scratch in a transparent kitchen using only flour, water, and a unique, long-fermented starter. This costly act of revealing his entire process signals his innovation's robustness, implying he fears no imitation.",
+      "Employers can't see applicant productivity. High-ability workers find education less costly, so they acquire more schooling as a signal. Low-ability workers don't mimic this costly signal. Employers infer ability from education levels, offering higher wages to those with more schooling, thus separating high and low types.",
+      "Used-car sellers know their car's quality, but buyers don't. Sellers offer warranties as a signal. Lemon owners can't afford long warranties due to high repair costs, so only peach owners offer them. Buyers infer quality from warranty length, leading to high-quality cars having extensive guarantees and lemons being sold as-is.",
+      "A startup founder signals venture quality to investors by retaining a large equity stake. This action is costly for founders of failing ventures, deterring fakers. Investors observe the retained ownership and infer the true probability of success. High equity retention thus separates promising startups from risky ones, allowing for favorable funding despite information asymmetry.",
+      "In a mating ritual, one animal signals genetic fitness through a costly display like elaborate plumage or a loud call. Only healthy individuals can afford this energetic cost, making the signal reliable. The receiver infers fitness from the display and decides whether to mate, illustrating the handicap principle's role in honest signaling.",
+      "A firm's manager, knowing a project's true profitability, signals confidence to investors by issuing high debt. This is a credible signal because default is costly for weak projects, making fakers unwilling to mimic. Investors observe the debt level to infer project quality, allowing good firms to distinguish themselves from bad ones through this capital structure signal.",
+      "In ceasefire talks, a nation with private military strength can signal resolve via a costly public parade. A weak nation wouldn't afford this, making the parade a credible signal. The opponent observes this and infers the nation's strength, leading to potential concessions and avoiding conflict.",
+      "In auto insurance, low-risk drivers signal their type by choosing high-deductible, low-premium policies. High-risk drivers avoid these because they anticipate more accidents, preferring low-deductible, high-premium plans. This self-selection allows the insurer to differentiate between driver types without direct observation.",
+      "An author knows her manuscript's quality, but the publisher doesn't. The author signals confidence by accepting a lower advance for higher royalties. Only authors with groundbreaking books would risk less upfront pay. The publisher observes this, updates its belief about the book's potential, and offers a deal, separating high-quality from low-quality manuscripts.",
+      "A supplier signals low production costs by offering a long-term fixed-price contract. High-cost suppliers avoid this, fearing losses if costs increase. The buyer observes the contract type, inferring the supplier's efficiency. This costly signal credibly separates low-cost suppliers, benefiting both parties.",
+      "A political candidate signals moderation to uncertain voters by choosing a running mate from the opposite party wing. This costly action constrains her future policy choices, making it undesirable for extremist candidates to mimic. Voters observe this signal and infer the candidate's true intentions, allowing moderate candidates to distinguish themselves and gain electoral support.",
+      "An antique dealer signals a painting's authenticity to an uninformed buyer by offering a money-back guarantee. Genuine sellers can afford this costly signal, while sellers of forgeries cannot. Buyers infer authenticity from the guarantee, allowing the market for genuine art to thrive as the signal's cost deters fakers.",
+      "A PhD student's research potential is private. Publishing in top-tier journals is a costly signal of ability, easier for strong candidates. Hiring committees observe publications and adjust salary offers, directing high-ability graduates to research-intensive universities.",
+      "A restaurant owner signals kitchen hygiene by installing an open kitchen. This costly investment is easier for genuinely clean establishments. Customers observe the open kitchen, infer higher hygiene standards, and are willing to pay more. This separates clean restaurants from dirty ones through the observable, costly signal of transparency.",
+      "A bank signals its financial health by increasing dividends. This costly action is credible because a fragile bank, needing to preserve capital, cannot afford it. Investors observe the dividend increase and infer the bank's strong asset quality. This leads to a separating equilibrium where healthy banks pay high dividends, and weak ones do not.",
+      "A general signals troop morale to an enemy by deliberately weakening defenses before an attack. This costly maneuver, suicidal for a weak army, reveals true strength. Observing this, the enemy infers the general's confidence and may retreat, preventing unnecessary combat by separating strong from weak forces.",
+      "A student signals her mathematical ability to a tutor by enrolling in a challenging honors class. This costly action, involving harder work and risk of failure, is avoided by low-ability students due to potential embarrassment. The tutor infers the student's ability from their class choice, allowing for tailored guidance without formal testing.",
+      "An online seller knows product durability. She signals high quality with a long replacement warranty. Fakers with fragile items can't mimic this, as warranty claims would be too costly. Buyers observe the warranty length, infer quality, and pay more for products with extended coverage, leading to a separating equilibrium.",
+      "A country signals economic flexibility to trade partners by unilaterally reducing tariffs before negotiations. A protectionist country would find this action too costly due to domestic backlash, thus fakers won't mimic it. Partners observe the tariff cut, infer a commitment to free trade, and offer better terms, separating genuinely liberalizing economies from reluctant ones.",
+      "A law firm associate signals dedication for partnership by consistently working late, a costly action reducing leisure. Associates with low promotion chances won't mimic this due to the high cost and low expected reward. Partners observe the overtime, infer dedication, and assign high-profile cases, making extra hours a separating signal of work ethic.",
+      "A farmer signals high soil fertility by planting a demanding crop. This costly action, risky for those with poor soil, allows wholesale buyers to infer land quality and adjust their price offers accordingly, resolving information asymmetry.",
+      "A software engineer signals her coding competence to potential employers by contributing to open-source projects. This costly, unpaid effort is easier for highly productive engineers. Employers observe these contributions, inferring true ability, which leads to better job offers. This separates skilled engineers from less capable ones.",
+      "A medieval guild master signals apprentice skill, unobservable to outside employers, by awarding a masterpiece certificate. Only highly skilled apprentices can meet the strict quality and deadline requirements, making the certificate a costly signal that fakers cannot mimic. Employers infer high quality from the certificate and offer premium wages, solving the information asymmetry.",
+      "A pharmaceutical company, confident in its new drug, publishes detailed raw clinical trial data. This costly transparency invites intense scrutiny, which a company with weak results would avoid to hide flaws. Doctors and regulators observe this openness, infer higher credibility, and accelerate approvals, as full disclosure acts as a separating signal.",
+      "A card player signals a strong hand by making a large, costly bet. Fakers are deterred by the high cost of being caught bluffing. Opponents observe the bet, update their beliefs, and may fold. This establishes an equilibrium where large bets reliably indicate strong hands, separating them from weaker ones.",
+      "A talented chef stages costly pop-up dinners for critics to signal her culinary skill to investors. A mediocre chef wouldn't risk the expense and potential bad reviews. Investors observe critic scores, infer the chef's ability, and decide on funding, making the pop-ups a reliable signal of talent.",
+      "A manufacturer signals appliance energy efficiency by voluntarily undergoing costly third-party certification for an 'Energy Star' label. Inefficient models would fail this burdensome test, making fakery unprofitable. Consumers observe the label and pay a premium, allowing them to infer true efficiency and separating genuine products from mere claims.",
+      "An independent bookstore signals its curated collection to passersby through elaborate, weekly-changing window displays. This costly effort in labor and creativity is difficult for stores with dull stock to mimic. Customers, seeing the display, infer high-quality books, making it a separating signal.",
+      "A junior diplomat signals her government's sincerity about a peace plan by moving her family to the negotiating city. This costly action, risky if talks fail, is not mimicked by insincere negotiators. The opposing side observes this commitment, inferring genuine intent and becoming more willing to offer concessions.",
+      "A vineyard knows its grape quality. To signal excellence, it ages wine longer, sacrificing early revenue. Only wineries with exceptional grapes can afford this costly delay. Critics and buyers observe the aging period, infer high quality, and pay premium prices, making aging a reliable signal in the fine wine market.",
+      "In a repeated prisoner's dilemma, patient players signal their type by cooperating initially, foregoing immediate gains. Impatient players wouldn't bear this cost. Observing cooperation, partners infer patience and reciprocate, leading to sustained cooperation among patient types and early defection from impatient ones.",
+      "An architecture firm signals its creativity by entering costly, elaborate international design competitions. Firms lacking true innovation wouldn't waste resources on these low-probability wins. High-profile clients observe competition results, inferring which firms are genuinely creative, and award contracts accordingly, distinguishing top talent before construction begins.",
+      "A diplomat signals his government's true commitment to peace by publicly shaking hands with an enemy leader, a costly action that expends domestic political capital. A government unwilling to compromise would prevent this gesture. The adversary observes this costly signal, infers genuine intent, and reciprocates with concessions, distinguishing sincere from insincere peacemakers.",
+      "An NGO signals its program's true impact by hiring an expensive independent auditor. Ineffective NGOs avoid this costly audit, fearing exposure of poor results. Large donors observe these audit reports, inferring effectiveness, and allocate more funds to audited organizations, thus distinguishing high-impact NGOs.",
+      "A music applicant signals high aptitude by submitting a recording of a technically demanding, unaccompanied piece. This costly signal requires years of practice, less so for truly gifted students. The admissions committee infers talent from the recording and offers a scholarship, as fakers would find the effort too high.",
+      "A baker signals authentic, high-quality bread by publicly milling grain in his shop window. This costly, time-consuming process is too difficult for bakers using low-grade flour to fake without risking exposure. Customers observe the milling, infer superior quality, and are willing to pay a premium.",
+      "A shipping company signals its high punctuality by offering a guaranteed delivery time with a large penalty for lateness. Unreliable companies wouldn't offer this due to prohibitive costs. Retailers observe this costly guarantee and infer reliability, choosing the company for valuable goods. This creates a separating equilibrium, distinguishing punctual from unreliable carriers.",
+      "An economist signals model robustness to journal editors by posting costly, time-consuming replication materials online. Authors with fragile results avoid this effort, as it exposes weaknesses. Editors observe the open materials, infer higher credibility, and are more likely to accept the paper, making the replication package a separating signal.",
+      "A fitness coach signals expertise by offering a free, demanding physical assessment. This is costly in time, and an incompetent coach would risk exposure. Clients observe the detailed feedback, infer competence, and purchase long-term packages, as the assessment differentiates skilled coaches from novices.",
+      "A defendant knows their guilt. They can signal innocence by volunteering for a polygraph, a costly action for the guilty who fear detection, but less so for the innocent. The jury observes this willingness, inferring innocence and potentially delivering a favorable verdict.",
+      "A novelist signals manuscript quality by releasing a free novella, incurring editing and design costs. Only talented writers risk a permanent, poor free sample. Readers download it, and if impressed, pre-order the novel. This costly signal differentiates high-quality authors from those unable to sustain reader interest across two works.",
+      "A CEO, knowing her firm's true prospects, signals optimism by personally buying more company stock. This costly action reduces her consumption and diversification, making it unattractive for fakers. Outside investors observe this insider purchase and infer a genuinely bright outlook, distinguishing it from mere press releases.",
+      "A university signals its online course rigor by offering a costly, proctored exam. This deters universities with lax standards, as their students would fail frequently. Prospective students and employers observe the proctored credential, inferring higher quality and valuing the degree more. The exam thus distinguishes rigorous programs from less demanding ones.",
+      "A gardener signals her seeds are heirloom by hosting an open-day event for inspection and tasting. This costly action deters fakers with inferior plants, who risk negative word-of-mouth. Visitors observe healthy plants, infer seed quality, and place orders, separating genuine heirloom producers from others in the market.",
+      "In poker, a player slow-plays a strong hand by checking, risking free cards for opponents. This costly action signals true strength, as only dominant hands can afford the risk. Opponents observe this check and later fold to large bets, inferring the initial signal indicated hidden power.",
+      "An IT consultant signals expertise by offering a free, detailed penetration test report. Generating a genuine report is costly in skill and time, deterring incompetent consultants who would produce superficial work and damage their reputation. The client, observing the thorough report, infers high competence and awards a long-term security contract.",
+      "A playwright stages a costly reading of her script with professional actors to signal its quality. This expense is wasted if the script is bad, deterring fakers. Producers observe audience reactions at the reading to infer the script's power and bid for production rights, effectively separating strong scripts from weak ones.",
+      "A job candidate signals genuine cooperativeness by voluntarily mentioning he mentors junior colleagues outside work hours. This costly, time-consuming activity would not be undertaken by an individualistic candidate. Interviewers infer higher cultural fit from this pro-social claim, distinguishing truly collaborative workers from pretenders.",
+      "Founders in an IPO know their firm's growth potential. To signal confidence, they agree to a lengthy lock-up period, making their shares illiquid. This is costly, preventing diversification and cash access. Investors interpret a long lock-up as a signal that insiders believe the stock will appreciate, allowing promising firms to achieve higher offer prices.",
+      "A linguistics professor signals confidence in her new theory by publicly challenging a rival to a debate. This costly action, risking demolition if the theory is weak, deters fakers. The academic community observes this challenge, infers the theory's strength, and begins citing the work, distinguishing revolutionary ideas from trivial ones.",
+      "An artisan chocolatier signals ethical sourcing by obtaining a costly fair-trade certification, involving audits and fees. Fakers using exploitative supply chains wouldn't bear these costs, as it would erode their margins. Consumers observe the certification, infer ethical practices, and are willing to pay a premium for the chocolate.",
+      "A young researcher, confident in her reproducible results, preregisters her study and shares all materials publicly. This costly action signals rigor, as it prevents p-hacking and makes null results more apparent. Reviewers, observing this commitment to open science, infer higher credibility and accept her paper.",
+      "An antique watch seller signals quality by inviting buyers to inspect the movement with a loupe. This transparent action is costly for sellers of faulty watches, who would refuse. Buyers infer excellent maintenance from the inspection and agree to a higher price, making it a separating signal.",
+      "A mayor signals competence by implementing a costly public dashboard tracking pothole repairs. An inefficient administration would avoid this transparency due to fear of backlash. Citizens observe the dashboard, infer the mayor's competence, and re-elect her. This costly signal differentiates effective governance from poor performance.",
+      "A vintage car restorer signals an engine's authenticity by documenting the restoration with costly, time-lapse video and detailed photos. Fakers using replica parts avoid this transparency, as experts would spot discrepancies. Collectors, seeing this documentation, trust the authenticity and bid higher, differentiating genuine restorations from cosmetic ones.",
+      "A negotiator signals a high valuation by making a \"final offer\" and publicly destroying his walk-away alternative. This costly action, eliminating his outside option, wouldn't be mimicked by someone with a lower valuation. The opponent observes this sacrifice, infers a genuinely high valuation, and accepts the offer, as the destroyed alternative acts as a separating signal.",
+      "A mathlete signals high problem-solving ability to coaches by solving a very difficult problem publicly on a whiteboard. This stressful, time-pressured task would expose weaker candidates. Coaches observe her successful process, infer high potential, and select her for the national team, as this public test separates truly talented individuals.",
+      "A luxury fashion house burns unsold inventory, a costly action that signals exclusivity. This sacrifice of revenue would be too high for brands with lower quality products. Fashion connoisseurs observe this destruction, infer the brand's premium status, and continue to purchase at full price, demonstrating the inventory burning acts as a separating signal.",
+      "An independent filmmaker signals her documentary's quality to a streaming platform by submitting it to a prestigious festival. The high submission fees and low acceptance rates make this a costly action that fakers with weak films wouldn't undertake. The platform observes the festival's acceptance, infers high quality, and offers a distribution deal.",
+      "A homeowner signals a house's structural integrity by commissioning and repairing an invasive foundation inspection. Fakers with hidden damage avoid this costly inspection, as it would reveal flaws. Buyers infer a sound structure from a clean report, leading to a good offer.",
+      "An anthology compiler signals discernment by writing an extensive, months-long critical introduction analyzing each poem. This costly signal, impossible for shallow collections to fake, allows poetry critics to infer the compiler's deep knowledge and praise the anthology. The rigorous introduction distinguishes expertly curated collections from haphazard ones.",
+      "A job candidate, with a strong competing offer, reveals a redacted offer letter (letterhead visible, salary hidden) during salary negotiation. This costly, ambiguous signal proves her genuine outside value, as only strong candidates would risk it. The employer infers a competitive alternative and increases their offer.",
+      "A brewer signals high-quality craft beer by voluntarily listing all ingredients and their farm sources, exceeding legal requirements. This transparency is costly, inviting verification and limiting sourcing flexibility, which fakers using cheap adjuncts would avoid. Beer enthusiasts infer authenticity from this detailed disclosure and are willing to pay a premium, differentiating true craft from mass-produced beer.",
+      "A martial arts instructor signals genuine fighting ability by posting unedited, full-contact sparring videos, risking exposure of flaws. An unskilled instructor wouldn't dare, as it would reveal their incompetence. Prospective students observe these costly signals, infer true competence, and enroll, separating skilled instructors from fakers.",
+      "A rebel leader signals commitment to disarm by allowing international observers to tour hidden weapon caches, revealing strategic information. Fakers wouldn't expose their arsenals. The government observes this costly transparency, infers sincerity, and agrees to a ceasefire, distinguishing genuine peace-seekers from those using talks for tactical delay.",
+      "A researcher signals a clinical trial's importance by pre-specifying a high minimal clinically important difference. This commitment is costly, reducing publication chances, which fakers wouldn't risk. Journal editors observe this pre-registered threshold, infer the study's ambition, and prioritize it for publication, recognizing the high bar as a signal of scientific seriousness.",
+      "A sommelier signals a young wine's age-worthiness by performing a double-decanting and aeration ritual. This costly, time-consuming process risks exposing flaws in inferior wines, making it a reliable signal of high quality. Diners observe this, infer the wine's excellence, and are willing to pay a premium.",
+      "An IT firm signals superior data privacy by continuously opening its codebase and audit logs to a third-party for public rating. This transparency is costly, preventing firms with lax practices from faking it. Corporate clients observe the live rating, infer secure data handling, and entrust sensitive workloads, making it a separating signal.",
+      "A beekeeper signals pure lavender honey by maintaining a costly live video stream of her hive entrance and surrounding fields. Fakers blending cheaper syrups cannot mimic this continuous geographic proof. Gourmet food buyers observe the stream, infer authenticity, and commit to long-term contracts, making the video a separating signal of provenance.",
+      "A mountaineering guide signals true safety by transparently posting detailed incident reports, including near-misses, despite potentially deterring clients. A reckless guide would avoid such transparency. Experienced climbers infer a strong safety culture from these honest reports, choosing her for challenging ascents, as the log differentiates genuinely safe guides from those who conceal risks.",
+      "A biotech startup, knowing its FDA trial probability, signals confidence to investors by funding an expensive parallel review by ex-FDA consultants and sharing the report. A weak startup wouldn't risk this scrutiny. Venture capitalists, observing the positive review, infer a strong application and invest at a higher valuation, making the review a separating signal in biotech financing.",
+      "A freelance translator signals skill by publishing a detailed side-by-side comparison of a tricky passage, showing her literal gloss and literary rendering with explanations. This costly action reveals her method and would expose a mediocre translator. Publishers infer deep linguistic sensitivity from this sample, distinguishing talented translators from machine-assisted ones, and award book contracts.",
+      "An insurance applicant signals low risk by voluntarily taking a costly medical exam and sharing clean results. A high-risk individual would avoid this test, as a bad outcome would increase premiums. The insurer observes the positive signal, infers good health, and offers a discount, separating healthy applicants from those hiding conditions.",
+      "A principal signals school quality by installing costly glass classroom walls, allowing constant observation. This action is too expensive and exposes poor instruction for principals with weak teachers. The community infers strong pedagogy from the transparent classrooms, leading to increased enrollment.",
+      "A coffee roaster signals bean freshness by stamping bags with the exact roast time and a QR code linking to a log video. This granular, laborious system is too costly for fakers selling stale beans to mimic. Specialty buyers verify freshness via the video and pay a premium, making it a separating signal.",
+      "In a hostile takeover, a target firm's board signals undervaluation by paying a special dividend, financed by selling non-core assets. This costly action, shrinking the firm, is not mimicked by boards who believe the bid is fair. Shareholders observe the dividend, infer the board's high valuation, and vote against the takeover, separating truly undervalued firms.",
+      "A data scientist signals her model's robustness by voluntarily performing a comprehensive sensitivity analysis, varying assumptions and reporting outcome ranges. This costly, time-consuming process could expose fragility, which a data scientist with an overfitted model would avoid. Business stakeholders infer reliability from this transparent test and approve deployment, as it separates high-quality models.",
+      "A pottery studio signals durable glazes by filming the owner dropping a sample plate onto a stone floor. This destructive test is costly and risky; weak glazes would shatter. Online customers infer high durability from the successful drop-test video and place orders, separating robust ceramics from fragile ones.",
+      "A language tutor signals true fluency in a rare dialect by conducting an unscripted 30-minute livestream conversation with a native speaker, answering impromptu questions. This costly cognitive effort prevents less proficient tutors from faking it. Learners watch, infer advanced mastery, and book lessons, as the livestream acts as a separating signal of her skill.",
+      "A wilderness instructor signals his bushcraft skill by filming a solo overnight trip with only a knife, including raw footage of struggles. This costly signal, showing authentic challenge, is difficult for an incompetent instructor to fake. Viewers observe his survival, infer deep knowledge, and enroll in his courses.",
+      "An electronics manufacturer, knowing its battery capacity, partners with a consumer advocacy group for a live, independent test of a retail sample. This costly, transparent action signals honesty, as fakers inflating specs would be exposed. Consumers observe the results, infer truthful labeling, and choose the brand, distinguishing honest claims from exaggerated ones.",
+      "A portrait painter offers a money-back guarantee if the subject's mother doesn't recognize the painting, signaling her attention to detail. This costly guarantee deters painters who take shortcuts, as they'd face frequent refunds. Clients infer extraordinary realism from this unique offer and commission the painter, even at a higher price, distinguishing master portraitists from amateurs.",
+      "A kidnapped victim's family, knowing their true willingness to pay, publicly donates the ransom amount to charity in the kidnapper's name. This costly, irreversible action signals a binding budget constraint, as the money is unrecoverable. Kidnappers observe this, infer the family genuinely cannot pay more, and settle for a lower release fee.",
+      "A physics lecturer signals pedagogical skill by posting a video answering random student questions extemporaneously. This costly action, requiring demanding cognitive effort, differentiates truly skilled educators from those relying on rehearsed material. Enrollment committees observe her unscripted Q&A, inferring high teaching quality, and offer her a permanent position.",
+      "An organic farm signals soil health by publicly filming a random square meter's earthworm count and diversity. This costly action risks exposing poor soil, which fakers with depleted land would fail. Wholesale buyers observe the live worm count, infer fertile soil, and offer premium contracts, making it a separating signal of regenerative farming.",
+      "A strategist, knowing her marketing campaign's true success probability, proposes a bonus-only compensation with no base salary. This costly signal, risky for weak campaigns, demonstrates high conviction. The client observes this \"eat what you kill\" contract, infers a winning strategy, and approves the budget, distinguishing confident strategists from risk-averse ones.",
+      "A violinist, knowing her true musicality, performs a simple, emotionally naked piece for a panel. This costly signal, lacking technical fireworks, reveals profound phrasing and deep musical intelligence. A purely technical player would sound lifeless. The panel infers genuine artistry, distinguishing it from mechanical virtuosity, and awards first prize.",
+      "A submarine cable company signals its network's resilience by publicly sharing live, sensitive data on cable tension and temperature. This costly transparency, sacrificing operational secrecy, deters fakers with unstable infrastructure who would reveal frequent outages. Telecom partners observe this telemetry, infer robust engineering, and are more likely to lease capacity, distinguishing top-tier operators.",
+      "An aging rock star, knowing his vocal stamina, performs a grueling, three-hour live-streamed vocal marathon without auto-tune in a small club. This costly signal, risking voice cracks, demonstrates his enduring fitness. A singer past his prime couldn't sustain it. Concert promoters observe this unedited performance, infer his vocal power, and book him for stadium tours.",
+      "A meditation app developer, knowing her content's true efficacy, commissions a costly, pre-registered randomized controlled trial, committing to publish all results. This signals scientific rigor, as an ineffective app wouldn't risk such scrutiny. Corporate wellness officers infer the app's evidence-based nature from the pre-registration and license it for their employees, distinguishing it from placebo apps.",
+      "An olive oil producer signals high polyphenol content by printing costly, batch-specific chemical assay results on bottles. Fakers with inferior oil won't mimic this, as it would reveal low numbers. Specialty retailers observe the high figures, infer health benefits, and stock the oil at a premium price.",
+      "A male bowerbird signals his genetic fitness and building skill to a female by constructing an elaborate, costly bower. This time-consuming display cannot be faked by weaker males. The female observes the bower's complexity, infers superior genes, and chooses to mate, making the bower a separating signal.",
+      "Two lobsters display claw size to contest territory. This costly signal of strength, metabolically unsustainable for weaker individuals, allows them to avoid a physical fight. The display reliably reveals true fighting ability, leading the weaker lobster to retreat and the stronger to claim the territory.",
+      "A job applicant signals high market value by voluntarily disclosing her past pay stub, despite privacy concerns. Those with lower previous salaries avoid this, fearing it would anchor offers down. Recruiters infer high industry value from a high disclosed salary, offering competitive compensation and distinguishing top talent.",
+      "An international student signals English proficiency to a university by taking the costly and demanding TOEFL. Fakers with weak English face higher costs and risk exposure. The admissions committee infers genuine fluency from a high score, using the test as a separating signal to waive coursework.",
+      "A wealthy philanthropist signals his true generosity and financial capacity to a community by making a large, costly donation for hospital wing naming rights. This significant sacrifice would be prohibitive for less wealthy individuals. Community leaders observe the public naming, infer his deep commitment, and offer him a prestigious advisory role, differentiating him from smaller donors.",
+      "A real estate developer signals high construction quality by building an ornate, costly model unit. Fakers using cheap materials couldn't replicate this flawlessly. Buyers tour the model, inferring superior overall build quality, and commit to purchases, making the model a separating signal in the market.",
+      "An influencer knows her true engagement. To signal value to a skeptical brand, she organizes a costly, self-funded live fan convention. Only genuinely popular creators can fill such an event; fakers would face public embarrassment. The brand observes the packed convention, infers authentic influence, and signs an endorsement deal, distinguishing impactful creators.",
+      "A partner signals lifelong commitment by proposing a voluntary, legally binding waiver of spousal support if they divorce. This costly promise would deter uncommitted individuals. The other partner, observing this self-imposed penalty, infers genuine dedication and reciprocates with deeper trust, distinguishing truly committed spouses from those hedging risk.",
+      "A tech startup signals its patent portfolio's robustness to investors before an IPO by hiring an elite, expensive law firm for its prospectus. Shaky startups avoid this scrutiny, fearing exposure. Investors observe the prestigious firm, infer high patent quality, and bid up the offering price, distinguishing strong innovations from average ones.",
+      "A stable bank builds opulent headquarters and branches to signal financial health to depositors. This costly display is unaffordable for fragile banks. Savers observe the grandeur, infer stability, and deposit funds, using the architecture as a separating signal in a competitive market.",
+      "A magician, to signal genuine skill and in-camera authenticity, posts an uncut, single-take performance video. This costly action, impossible for those relying on editing, demonstrates her extraordinary manual dexterity. The online audience infers her true ability from the continuous shot and buys tickets to her live show.",
+      "A coffee farmer signals authentic single-origin beans to roasters by livestreaming microclimate data from a solar-powered weather station via a QR code. Fakers blending inferior beans cannot replicate this continuous, specific geophysical trace. Roasters infer true purity from the real-time data, leading to premium direct-trade contracts.",
+      "A biologist knows if her method is revolutionary. To signal confidence, she posts raw lab data and failed trials online. Only those with robust results risk such transparency. Other researchers observe this, infer high integrity, and adopt her method, using the open notebook as a separating signal.",
+      "A job candidate for a community-outreach role, fluent in ASL, engages in an unscripted conversation with a Deaf interviewer to signal her linguistic nativeness. A non-native speaker would struggle with the cognitive load. The panel observes her rapid, fluid, and expressive signing, infers deep cultural immersion, and advances her to the final hiring round.",
+      "A male peacock displays his large, colorful tail to peahens. This costly, energy-intensive plumage, which also hinders predator escape, honestly signals his genetic health and vigor. Weaker males cannot afford such a display, so peahens infer fitness from the tail's size and symmetry to select the best mate."
+    ],
+    "negative": [
+      "As the sun descended beneath the horizon, painting the sky a profound shade of orange, a flock of birds winged their way homeward, their forms starkly silhouetted against the diminishing light. The evening was remarkably tranquil, with the sole audible sound being the faint, distant hum of a lawnmower.",
+      "Julia meticulously filled the kettle with water and placed it on the stove, waiting for it to boil. She then precisely measured two spoonfuls of fragrant tea leaves into her teapot, anticipating the comforting brew. Meanwhile, a soft, rhythmic tapping of rain against the windowpane began to sound outside.",
+      "For over a century, the ancient oak tree graced the park's center. Its expansive branches provided summer shade and a strong winter silhouette. Children frequently carved their initials into its enduring bark.",
+      "Marcus lifted the hood of his vehicle and carefully examined the engine components. He noticed that the serpentine belt appeared significantly worn and made a mental reminder to purchase a new one and replace it the following weekend. After wiping his hands clean on a shop rag, he lowered the hood, which closed with a reassuring thud.",
+      "Lena placed vibrant yellow and red-edged tulips in a blue vase on the dining table. She admired the arrangement, then adjusted one stem that was slightly too tall.",
+      "The library was nearly deserted at this time of day, with motes of dust shimmering in the afternoon sunbeams piercing the tall windows. Alex traced a finger across the spines of aged hardcover books, searching for a title he recognized.",
+      "Chef Daniel expertly positioned the sauté pan over a high heat source and introduced a splash of premium olive oil. He then swiftly added the finely minced garlic, allowing it to sizzle and release its aroma for several seconds before incorporating the fresh, live clams and a generous amount of dry white wine into the pan.",
+      "With a gentle push, the paper boat glided across the puddle, navigating around a fallen leaf. Jake watched its tiny toothpick mast, holding a scrap of notebook paper as a sail, propel it forward.",
+      "The station's intercom system crackled to life, broadcasting an announcement that was almost impossible to discern amidst the ambient noise. A few passengers briefly lifted their gazes from their mobile phones, but quickly returned to scrolling through their devices as the departure board mechanically flipped its panels, creating a rhythmic clacking sound that echoed through the terminal.",
+      "Emma, ready for her adventure, secured her hiking boots and adjusted her backpack straps. She stood at the trailhead, marked by an old wooden sign, inhaled the fresh mountain air deeply, and began her trek.",
+      "Grandma Helen, with her silver rings dusted in flour, skillfully kneaded the dough, her movements practiced and rhythmic. The warm kitchen was filled with the comforting aromas of yeast and cinnamon, and she softly hummed a familiar lullaby from her own childhood as the dough transformed, becoming smooth and perfectly elastic under her experienced hands.",
+      "The cat stretched languidly in a sunbeam on the windowsill, its tail twitching as it observed a squirrel scurrying along the fence. After a brief moment, it let out a wide yawn, revealing its tiny, sharp teeth.",
+      "The bus rumbled down the narrow, cobblestone street, its suspension groaning with each bump. Sam leaned against the window, observing the city's awakening as a barista arranged chairs outside a small coffee shop.",
+      "Paul meticulously sanded the cedar plank in the workshop until its surface felt incredibly smooth. Sawdust covered his apron and safety glasses as he worked. He then ran his palm over the wood, satisfied that it was perfectly prepared for its initial coat of varnish.",
+      "After a solid week of heavy rainfall, the river was exceptionally high, its waters churning violently around the rocks that dotted the middle of the channel. Suddenly, a kingfisher, a vibrant flash of electric blue, darted swiftly from its perch, a striking contrast against the muddy brown current.",
+      "Claire, an artist, carefully dipped her brush into the watercolor palette, meticulously mixing a soft lavender hue. She then applied this delicate color to the paper, observing with satisfaction as the pigment gracefully bled into the already wet edges of her previous brushstroke, creating a seamless and beautiful blend.",
+      "The basketball echoed loudly through the vast, empty gymnasium as Michael diligently practiced his free throws, his sneakers squeaking rhythmically on the highly polished wooden floor. With each perfectly executed shot, the ball arced cleanly through the net, producing a consistently satisfying swoosh sound that filled the quiet space.",
+      "A slow, bluesy jazz tune, featuring the melancholic sound of a muted trumpet, emanated from the radio. The music gracefully drifted through the open window, carried on the gentle night air, and harmoniously intertwined with the rhythmic chirping of crickets hidden in the nearby grass.",
+      "The diligent gardener carefully pruned the rose bushes, utilizing sharp shears to meticulously remove any dead blooms and crossing branches. Despite wearing thick gloves for protection, she handled the thorny stems with utmost care, acutely aware of the hidden thorns lurking beneath the lush leaves.",
+      "A lighthouse beam steadily swept across the dark sea. Miles away, a sailor observed its familiar pattern on the horizon, adjusting the ship's wheel a few degrees, reassured by the silent, guiding light.",
+      "Tomas carefully polished his grandfather's antique pocket watch, using a soft cloth to meticulously clean its surface. The polished brass case reflected the lamplight, highlighting the intricate engravings of ivy and constellations that, despite being worn smooth by decades of use, still held a captivating beauty and historical significance.",
+      "The bakery display case showcased golden croissants, fruit tarts, and crusty baguettes. A young boy, with his nose pressed against the glass, intently eyed a chocolate éclair topped with a swirl of cream.",
+      "The season's inaugural snowfall descended gracefully, with large, soft flakes silently transforming the street into a pristine white landscape. Excited children, bundled in their vibrant puffy jackets, eagerly spilled outdoors, their joyous laughter echoing brightly as visible clouds of their breath plumed in the crisp, icy air.",
+      "Diana meticulously wound the antique film camera, a satisfying mechanical click echoing in the quiet air. She carefully composed her shot through the small viewfinder, precisely framing the soft, ethereal way the late afternoon light illuminated the weathered facade of the abandoned farmhouse, before gently pressing the shutter button to capture the fleeting moment on film.",
+      "The train conductor, with a calm and practiced voice, announced the upcoming stop as the car gently rocked. Outside, fields of sunflowers blurred past the windows, their bright faces following the midday sun.",
+      "Maria's hands, wet and steady, guided the spinning clay on the pottery wheel, meticulously shaping it into a bowl. The wheel hummed, splattering her apron with slip as the form slowly emerged.",
+      "The campfire crackled and popped, casting a warm glow on the faces of the assembled group as sparks spiraled upwards into the vast, starry night sky. Everyone gathered closely around the dancing flames, toasting sweet marshmallows on the ends of long sticks and sharing captivating stories, their voices blending with the gentle sounds of the night.",
+      "The antique mantelpiece clock, a venerable timepiece, chimed its twelve strokes, marking the midnight hour. Its brass pendulum maintained a steady, rhythmic swing, producing a soft, persistent tick that echoed in the stillness. Within the slender shaft of moonlight piercing the drawn curtains, countless dust motes danced and shimmered, illuminated in the quiet room.",
+      "Following a prolonged downpour, numerous earthworms emerged from the saturated soil and writhed across the damp sidewalk. Lea, on her morning commute to school, meticulously navigated her path to avoid stepping on them, her vibrant yellow rain boots creating splashes in the shallow puddles that perfectly reflected the overcast grey sky above.",
+      "The mechanic meticulously aligned the bicycle chain on the gears, then spun the pedal with one hand, listening intently for any grinding sounds. Once satisfied, he applied a single drop of lubricant to each individual link.",
+      "A vibrant hot air balloon, adorned with red and yellow stripes, gracefully drifted over the expansive patchwork fields as the early morning sun illuminated its ascent. The pilot skillfully pulled the cord, igniting a powerful burst of flame that surged into the canopy, maintaining its majestic flight.",
+      "Sophia carefully sifted through a dusty cardboard box filled with vintage photographs, her fingers tracing the edges of the brittle paper. Numerous black-and-white images, depicting unfamiliar individuals dressed in formal attire, gazed back at her from the past. She gently flipped one particular photograph over, revealing a faded date meticulously inscribed in elegant cursive script: August 1943.",
+      "Carlos felt the cool concrete beneath his bare feet while watering the garden. The hose created a fine mist, forming tiny rainbows. A ladybug, with its red and black-spotted shell, landed gently on a tomato leaf.",
+      "Mr. Thompson, a man with distinguished white hair, meticulously adjusted his bow tie in the hallway mirror, ensuring every detail was perfect. He then smoothed his hair with a comb and carefully removed a small speck of lint from his jacket, preparing himself impeccably before finally opening the front door to warmly greet his eagerly awaiting guests.",
+      "In the room's corner, the aquarium emitted a soft bubbling sound, and its gentle blue illumination projected shimmering light patterns onto the adjacent wall. Within the tank, vibrant neon tetras swiftly moved among the verdant aquatic plants, their iridescent stripes catching the light and flashing like miniature mirrors as they darted through the water.",
+      "Fishermen mended their nets at the harbor under the afternoon sun, the air thick with the scent of salt and diesel. Gulls circled above, their cries echoing as a boat chugged into the dock.",
+      "The seamstress meticulously threaded her needle with blue silk, then carefully guided it through the fabric. Her stitches, uniform and exact, followed a pre-drawn chalk line, gradually bringing the garment to completion.",
+      "Miguel prepared a picnic, filling a basket with sandwiches, lemonade, and a checkered tablecloth. He then walked to the meadow atop the hill, where long grass and yellow and purple wildflowers awaited him.",
+      "Rain lashed the cabin's tin roof as a fire crackled inside, warming a simmering kettle of soup. A dog, curled by the hearth, twitched its ears with each thunderclap.",
+      "A dragonfly, a blur of gossamer wings, hovered above the still pond. It darted erratically before settling on a reed. The tranquil water mirrored the expansive blue sky and the unmoving clouds overhead.",
+      "Diane flattened the clay into a slab, then used cookie cutters to create star and heart shapes for her kindergarten class. She arranged these cutouts on a tray, preparing them for the children to bake and paint.",
+      "The escalator, a slow-moving mechanical staircase, steadily transported passengers upward through the expansive atrium. Above, sunlight poured in through the intricate geodesic glass ceiling, creating a dynamic interplay of geometric shadows that danced across the polished marble floor below.",
+      "Oliver picked up his guitar and strummed a few chords, noticing the strings were slightly out of tune. He carefully twisted the tuning pegs until each note rang true, then began to play a soft, meandering melody.",
+      "The sailboat listed gently as the wind filled its canvas, causing ropes to creak and the hull to slice through the water with a soft hiss. On the horizon, a pod of dolphins broke the surface in synchronized arcs.",
+      "The blacksmith heated an iron bar until it glowed orange, then placed it on the anvil. He struck it with his hammer, sending sparks flying across the dim forge as the metal rang with each powerful blow.",
+      "The archivist, wearing pristine cotton gloves, carefully turned the yellowed and brittle pages of the ancient manuscript, revealing a stunning illuminated initial letter. This exquisite letter, a testament to medieval artistry, was meticulously painted with shimmering gold leaf and vibrant lapis lazuli, undoubtedly originating from a revered scriptorium of the era.",
+      "At the end of the lane, a row of red mailboxes stood. Ella opened hers, retrieving a postcard depicting a beach sunset. She smiled at the cursive message from a friend traveling abroad.",
+      "The waiter carefully presented Nina with a steaming plate of pasta, its rich aroma of basil and roasted tomatoes instantly filling the air around their table. Nina, eager to begin her meal, meticulously twirled the long strands of linguini around her fork, making sure to gather a generous amount of the delicious sauce with each bite.",
+      "Zachary meticulously peeled an orange, creating one continuous, spiraling strip of rind. The zesty citrus oils atomized into the air, leaving his fingertips feeling tacky. He then carefully divided the fruit into segments and extended half of them to his sister, who was engrossed in a book beneath the shade of the apple tree.",
+      "The skilled violin maker carefully chose a premium piece of maple, noting its exceptionally fine and straight grain, before meticulously tracing a template onto the raw wood. He clearly envisioned the elegant musical instrument it would ultimately transform into after many months of dedicated craftsmanship, involving intricate carving, precise gluing, and a final, lustrous varnishing process.",
+      "The subway platform buzzed with commuters as a street musician played a melancholic accordion tune. Trains rattled through the tunnels, their arrival heralded by warm air pushing ahead of each car.",
+      "An elderly man, seated in the town square, gently tossed breadcrumbs to a flock of pigeons. The birds, with their iridescent necks shimmering, cooed softly as they clustered around his feet, and he chuckled when one bold pigeon perched on his shoe.",
+      "The museum gallery was hushed, with only soft footsteps echoing on the marble. A security guard stood still beside a winged marble statue, as tourists whispered, careful not to break the ancient silence.",
+      "Natalie meticulously completed the final paragraph of her correspondence using an elegant fountain pen. After carefully blotting the fresh ink to prevent smudging, she precisely folded the paper into three equal sections and then sealed the envelope with a personalized wax stamp, prominently displaying her initials.",
+      "The carpenter meticulously measured the wooden board twice, ensuring precision before making the cut. The saw blade then spun to life with a high-pitched whine, efficiently chewing through the pine and leaving a fine, powdery layer of sawdust scattered across the workbench. The distinct, earthy aroma of freshly cut wood soon permeated and filled the entire garage.",
+      "On the camp stove, a kettle of water reached a vigorous rolling boil. Lily carefully poured the steaming water into a French press, observing as the dark coffee grounds expanded and swirled within the carafe. She then slowly depressed the plunger, savoring the rich, aromatic scent that filled the air.",
+      "Without any prior indication, the escalator abruptly ceased its movement, prompting a subdued groan to ripple through the assembled crowd. Despite the unexpected halt, individuals calmly proceeded to ascend the now stationary steps as if they were an ordinary staircase, casually adjusting their belongings and continuing their ongoing conversations without much disruption.",
+      "In the sun-drenched garden, bees meandered among the vibrant lavender bushes, their delicate legs visibly coated with golden pollen as they diligently transferred it from one fragrant bloom to the next. The air, heavy with the intoxicating scent of the flowers, shimmered with the gentle warmth characteristic of a languid summer afternoon.",
+      "Leo meticulously practiced his calligraphy, his ink brush gliding across the rice paper. Bold black lines formed as he dipped the brush again, concentrating on applying the perfect pressure for each character.",
+      "A stack of freshly laundered towels, still radiating warmth from the recent dryer cycle, rested on the bed. Sarah meticulously folded each one into neat, uniform rectangles, savoring the comforting and clean aroma of lavender fabric softener that permeated the fibers before she carefully placed them onto the shelves of the linen closet.",
+      "The ferry's horn blared loudly as it departed from the dock, its passengers leaning on the railings to watch the gulls trailing the vessel. The city skyline, enveloped in a faint morning haze, steadily diminished in the distance.",
+      "Amir carefully oiled his baseball glove and placed a ball inside its pocket, securing both with rubber bands. He then set the glove on a shelf to break in overnight, eagerly anticipating the next day's game under the bright stadium lights.",
+      "Along the winding forest trail, vibrant green ferns unfurled their fronds, still glistening with the morning dew. A graceful deer emerged from behind a towering sycamore tree, pausing momentarily before silently vanishing into the dense underbrush, leaving only the rustling of leaves in its wake.",
+      "The writer's fingers rhythmically struck the typewriter keys, producing a distinct clacking sound with each firm press. A small ding signaled the carriage return, which he promptly reset with the lever, continuing to fill the page with carefully chosen words.",
+      "With a practiced and swift motion, a street vendor expertly flipped a crepe on a hot griddle using a wooden spatula. He then meticulously spread Nutella and arranged sliced bananas in a perfect line across the warm crepe before skillfully folding it into a neat triangle and handing the delicious treat to an eager tourist.",
+      "Mason meticulously sketched the detailed outline of a grand castle onto a large sheet of paper, his pencil moving with short, precise strokes to shade the towering structures and carefully draw in the tiny flags that adorned the battlements, bringing the fortress to life on the page.",
+      "The powerful waterfall cascaded down the rugged cliff face, plunging into a pristine, emerald-green pool below. A fine mist rose from the impact, creating a refreshing coolness in the air, while a sturdy wooden walkway offered visitors a close-up view of the thundering torrent.",
+      "The florist meticulously prepared a vibrant bouquet of sunflowers, carefully encasing them in rustic brown paper and securing the arrangement with a natural raffia ribbon. She then precisely trimmed the stems on a cutting board, ensuring a uniform length for the waiting customer.",
+      "A young toddler, engrossed in play on the living room floor, meticulously stacked wooden blocks, culminating in the careful placement of a triangular piece at the very top. The precarious tower inevitably tumbled down, eliciting a delighted squeal from the child, who then eagerly began the stacking process anew from the beginning.",
+      "The astronomer meticulously adjusted the telescope's focus, centering it on a luminous point near the Andromeda galaxy. Through the eyepiece, a faint, ethereal smudge of light appeared, having journeyed for millions of years to finally reach her eye.",
+      "Maxwell meticulously replaced the worn strings on his tennis racket, carefully threading each new string through the grommets on the frame. He then utilized his stringing machine to precisely tighten them, ensuring the racket face achieved the optimal tension perfectly suited for his aggressive playing style and powerful shots.",
+      "The skilled barista meticulously steamed the milk, transforming it into a luxurious, velvety microfoam. With a steady hand, she then poured the creamy milk into the rich espresso in a precise, thin stream, artfully wiggling the pitcher to craft a delicate and intricate fern pattern on the surface of the freshly prepared latte.",
+      "A long freight train, its powerful headlight piercing the gathering twilight, snaked its way through the winding valley. The rhythmic clatter and rumble of its wheels on the tracks resonated off the surrounding hills as the extensive line of container cars steadily progressed eastward, carrying its cargo into the fading light.",
+      "Celia carefully ironed her silk blouse, using the lowest heat setting to smooth out the wrinkles. A delicate floral scent wafted from the fabric, bringing to mind the garden where it had air-dried.",
+      "With wet hands, the sushi chef meticulously formed an oblong of rice, then draped a fresh slice of salmon over it. A hidden dot of wasabi beneath the fish served as his signature, a subtle surprise for the diner.",
+      "A camel caravan traversed the vast, undulating dunes, their dark forms starkly outlined against a vibrant orange sunset. The soft sand yielded beneath their broad feet as riders, their faces veiled with cloth, protected themselves from the fine, blowing grit.",
+      "Luis meticulously carved a wooden bird from a basswood block, watching curls of wood peel away as a wing gradually emerged under his knife. He planned to paint it, mimicking the cardinals that frequented his feeder.",
+      "As the conductor gracefully lifted the baton, a profound silence descended upon the concert hall, anticipating the musical journey about to unfold. The string section then initiated a delicate, prolonged note, which gradually intensified and blossomed into the majestic opening of the symphony, enveloping the entire venue with its palpable and immersive sound.",
+      "Jasmine meticulously scrubbed the antique copper pot, applying a homemade mixture of lemon juice and salt to its surface. As she worked, the stubborn tarnish gradually dissolved, unveiling the pot's original bright, rosy-gold hue. She then carefully polished the now gleaming pot with a soft, dry cloth until it reflected light like a mirror.",
+      "The dog, having retrieved the stick from the waves and shaken off the saltwater, pranced back up the sandy beach. It dropped the stick at its owner's feet, tail wagging enthusiastically, eager for another round of playful chasing.",
+      "Elara meticulously folded an origami crane, her nimble fingers expertly creasing the paper to form the delicate shape. She carefully blew a gentle puff of air into a small opening to inflate the bird's body, before proudly placing the newly finished creation on a shelf already adorned with dozens of other intricately folded paper birds.",
+      "A tractor slowly trundled through the vineyard, its large wheels heavily caked with rich, dark earth. Following closely behind, workers meticulously tied young vines to trellises, their heads shaded by the broad brims of straw hats, as their soft songs carried gently on the breeze.",
+      "The locksmith carefully positioned the blank key within the cutting machine, ensuring perfect alignment with the original key. With focused precision, he meticulously traced the intricate grooves and unique patterns of the original, as the whirring cutter skillfully shaved the brass, transforming the blank into an exact and functional duplicate.",
+      "Heidi carefully collected wild mushrooms, placing them into a wicker basket she carried. With her guidebook open nearby, she meticulously examined each fungus, turning it over to inspect its gills and stem. She only harvested the mushrooms she confidently identified as safe for consumption, leaving all unfamiliar or questionable specimens undisturbed in their natural habitat.",
+      "On the porch, the wind chimes produced a gentle, random melody as the breeze swept through them. The hollow bamboo tubes softly knocked against one another, creating delicate, woody tones that harmonized with the rustling sound of the autumn leaves as they danced in the wind.",
+      "Derek carefully tested the water temperature with the inside of his wrist, ensuring it was just right before he stepped into the shower. The warm steam quickly began to fog the glass door, creating a cozy atmosphere as he lathered the eucalyptus-scented soap in his hands, the refreshing aroma filling the small bathroom.",
+      "A skilled painter, clad in pristine white coveralls, ascended a sturdy scaffold to meticulously touch up the expansive ceiling of the chapel. He carefully scrutinized the faded fresco, a masterpiece from the sixteenth century, and precisely mixed various pigments to perfectly match the original, delicate hues before beginning his restoration work.",
+      "The sushi boat glided along the conveyor belt, weaving past the restaurant's booths. A young girl excitedly pointed at a plate of tamago, and her mother carefully retrieved it, adding it to their increasing pile of empty dishes.",
+      "Camila skillfully spun wool on a traditional spinning wheel, her foot maintaining a consistent, rhythmic pump on the treadle. The raw fleece was expertly transformed into a delicate, continuous strand, which then neatly wound itself onto the bobbin, intended to be crafted into a cozy scarf for the upcoming winter season.",
+      "A whale's tail dramatically emerged from the frigid water, momentarily suspended in the air before silently disappearing beneath the waves. The tourists on the boat gasped in awe, their cameras clicking just a moment too late to capture the magnificent sight.",
+      "The canal locks began to open gradually, causing the water levels to rise and lift the narrow boat. Grayson, leaning against the wooden tiller, skillfully steered the vessel into the next chamber as the massive gates slowly closed behind them, preparing for the next stage of their journey.",
+      "Eva meticulously assembled a complex jigsaw puzzle depicting a vast, starry night sky. She began by carefully sorting and connecting all the border pieces, then proceeded to fill in the intricate, swirling celestial patterns, experiencing a satisfying click as each individual fragment found its correct position.",
+      "The skilled tailor meticulously chalked precise marks onto the sophisticated pinstripe fabric, then expertly guided the shears along the marked lines. With a crisp, clean sound, the blades glided effortlessly through the fine wool material, creating a perfectly cut raw edge that was destined to be meticulously sewn and transformed into a custom-fitted suit.",
+      "A robotic vacuum cleaner, a disc-shaped device, emitted a low whirring sound as it navigated the polished hardwood floor, repeatedly bumping into the legs of chairs and altering its course. From the elevated safety of the sofa, the household cat observed the peculiar, automated cleaner, its eyes narrowed and intently following the machine's movements with profound suspicion.",
+      "Marisol meticulously painted a detailed landscape scene on an exceptionally small canvas, which was no larger than a standard postcard. She skillfully employed a single-hair brush to precisely render the intricate details of distant trees and the delicate reflection of fluffy clouds shimmering upon a miniature, serene lake.",
+      "The gate agent scanned boarding passes with a beeping device as passengers shuffled down the jet bridge, pulling their carry-on luggage. A child waved at a pilot visible in the cockpit through a small window.",
+      "The astronomer, positioned within the observatory, meticulously adjusted the spectrograph and precisely aimed the powerful telescope toward a distant quasar. The process of collecting the necessary data was anticipated to span several hours, as the instrument began recording the incredibly faint light that had originated its journey through the cosmos long before the formation of Earth itself.",
+      "Lars meticulously carved a jack-o-lantern from a plump, round pumpkin, first scooping out all the seeds and stringy pulp. He then carefully cut out two triangular eyes and a wide, crooked grin, before placing a small candle inside to test its eerie glow in the dim light, preparing it for Halloween.",
+      "The botanist carefully pressed a rare fern specimen between several sheets of absorbent blotting paper. She then meticulously placed the prepared specimen into a sturdy wooden press, tightening the screws to apply even pressure, and subsequently recorded the precise location and date of its collection in her detailed field journal for future reference.",
+      "Maria, anticipating a 70% chance of rain from the forecast, brought her umbrella to work. Dark clouds loomed, but the rain only started after she arrived at the office, making her grateful for her preparedness despite the initial uncertainty.",
+      "James meticulously baked a chocolate cake for his daughter's birthday, carefully measuring flour, sugar, and cocoa powder according to the recipe. He then poured the mixed batter into a pan and placed it in the preheated oven for thirty minutes.",
+      "On a quiet Tuesday afternoon, students studied at wooden tables in the library while a librarian shelved books. Sunlight streamed through tall windows, illuminating the carpet. Outside, a gardener trimmed hedges near the main entrance.",
+      "Alice regularly jogs in the park each morning before breakfast, following a winding path around a small lake where she often sees ducks and squirrels. After her run, she stretches on a bench and rehydrates with water from her reusable bottle.",
+      "The company recently published its quarterly earnings report, revealing a substantial 12% surge in revenue when compared to the corresponding period of the previous year. The Chief Executive Officer credited this impressive financial growth primarily to the successful introduction of several new products and the strategic expansion of distribution channels into various overseas markets.",
+      "David spent the afternoon fixing a leaky kitchen faucet. He shut off the water, took apart the tap, and replaced a worn rubber washer. After reassembly, he tested it, confirming the drip had completely stopped.",
+      "During an astronomy lesson, the teacher elucidated that the moon's orbital path around Earth dictates its phases. As the moon progresses, varying amounts of its sunlit surface are observed from Earth, completing the cycle from new to full moon and back.",
+      "Sarah meticulously planted tomatoes, basil, and peppers in her backyard garden. She enriched the soil with compost and mulch, then carefully watered the young seedlings. Daily, she inspected for weeds and pests, anticipating a bountiful late-summer harvest.",
+      "The bus pulled up to the stop precisely at 8:15 AM, right on schedule. Passengers boarded calmly, scanning their transit cards. An elderly woman found a seat up front, while a teenager stood, engrossed in music.",
+      "Mike fixed his bicycle chain after it slipped during a ride. He inverted the bike, loosened the rear wheel nuts, and carefully repositioned the chain onto the sprockets. After securing everything, he tested the pedals for smooth operation.",
+      "A documentary about ocean life detailed how whales communicate across vast distances using low-frequency songs. These sounds travel hundreds of miles underwater, enabling pods to coordinate migration and locate mates across the Pacific Ocean.",
+      "Every Wednesday, the corner coffee shop roasts its own beans, filling the neighborhood with the aroma of fresh coffee. This draws customers who queue for espresso drinks and pastries, with many regulars staying for hours to work on their laptops.",
+      "Emma meticulously organized her bookshelf by genre and author, dusting each shelf. She discovered a forgotten bookmark in an old novel, and the room now felt tidier, allowing her to easily find any book.",
+      "For two hours, the soccer team practiced passing and shooting drills. The coach prioritized teamwork and proper foot placement over individual scoring. Everyone was exhausted but felt they had improved by the session's end.",
+      "A recently completed bridge, a three-year project involving hundreds of workers, now spans the river. City planners report it has successfully eased traffic congestion, saving commuters an average of twenty minutes during peak hours.",
+      "Claire attended a watercolor workshop at the community center where the instructor demonstrated layering washes for depth. Participants then practiced on small canvases, creating serene landscape scenes of hills and lakes.",
+      "Upon completing his homework, Jack immersed himself in a video game, navigating a fantasy kingdom. He solved puzzles, battled monsters, and advanced through levels, collecting virtual coins and items to enhance his character's armor and abilities.",
+      "The farmer surveyed his wheat field, observing the golden stalks swaying in the breeze and confirming the crop was almost ready for harvest. He estimated the yield would be ample to fulfill his contract with the local flour mill.",
+      "Rachel composed a letter to her grandmother, sharing family updates and inquiring about old recipes. She meticulously wrote it with a fountain pen on floral stationery, then sealed the envelope, affixed a stamp, and placed it in the mailbox for delivery.",
+      "The mechanic performed routine maintenance on the car, changing the oil and filter, checking tire pressure, and refilling the washer fluid, preparing the vehicle for a long journey.",
+      "An airplane soared high above, etching a white contrail across the clear blue sky. As the aircraft receded, the vapor trail slowly diffused and vanished. Passengers observed the patterned farmland below, dotted with minuscule cars on remote roads.",
+      "Over the weekend, the family hiked a pine-shaded forest trail, carrying backpacks with water and sandwiches. They paused at a scenic viewpoint overlooking a valley, where they used a bird guide app to identify a circling hawk.",
+      "With his laptop battery nearly depleted, Daniel connected the charger, observing the orange LED illuminate to confirm it was recharging. He diligently continued drafting his report, saving frequently to prevent data loss in case of an unexpected shutdown.",
+      "A cook prepared vegetable soup by cubing carrots, celery, onions, and potatoes. After sautéing them in olive oil, broth was added and simmered for an hour, creating a hearty meal ideal for a cold evening.",
+      "Before the concert commenced, the orchestra meticulously tuned their instruments, with the violinist carefully adjusting her strings and the flutist practicing a few melodic notes. As the conductor gracefully raised his baton, the opulent hall was instantly filled with the rich, layered melodies of the symphony's captivating first movement, signaling the start of a magnificent performance.",
+      "Each morning, Tom habitually reads the newspaper during breakfast, first skimming headlines, then focusing on the sports section and editorial page. This routine keeps him informed and provides a calm, focused start to his day.",
+      "A group of friends gathered at a restaurant to celebrate a promotion, enjoying pizza, salad, and shared work stories. They laughed over old memories, concluding the evening with tiramisu and sparkling water.",
+      "The customer easily assembled the bookshelf in an hour, using an Allen wrench and twelve screws. They followed the straightforward diagrams, laying out all parts, and successfully built a sturdy new piece of furniture.",
+      "A cautious, black-furred, green-eyed stray cat occasionally visits the backyard. The homeowner leaves water and dry food, and the cat has gradually become comfortable enough to sometimes allow a gentle pat.",
+      "The mathematics textbook chapter provided a comprehensive explanation of quadratic equations, detailing the process of finding their roots through the application of the quadratic formula. Students engaged in practical exercises, initially focusing on calculating the discriminant to ascertain whether the resulting solutions would be real or complex numbers, thereby reinforcing their understanding of the concept.",
+      "During a power outage, the family lit candles and played board games by the flickering light. They made shadow animals on the wall, told stories, and enjoyed the unusual quiet without electronic devices until the electricity came back two hours later, creating an unexpected but memorable evening.",
+      "The museum exhibit showcased ancient Egyptian artifacts like pottery, jewelry, and carved stone tablets. Descriptions detailed daily life along the Nile, religious beliefs, and the significance of tomb items over three millennia old.",
+      "Equipped with a compass, map, and energy bars, a hiker embarked on a trail marked by blue blazes. She meticulously verified her route at every fork, aiming for the summit's fire tower to enjoy panoramic views.",
+      "The cat was sound asleep, curled up on a soft blanket, basking in a sunbeam that streamed through the window. Her whiskers occasionally twitched in her dreams, and her tail idly flicked against the cushion, as she remained undisturbed throughout the afternoon.",
+      "During the recent conference, a compelling presentation highlighted significant advancements in solar panel efficiency, showcasing how innovative new materials are dramatically improving the conversion of sunlight into electricity. Detailed graphs effectively illustrated a consistent upward trend in performance over the last decade, directly correlating with a notable decrease in manufacturing costs as production scales have expanded.",
+      "Dan meticulously organized his digital photos, categorizing them into folders by year and event. He then deleted blurry and duplicate images, successfully freeing up valuable hard drive space. This multi-hour task left him feeling satisfied with his neatly arranged memories.",
+      "Tourists at the station studied a city bus route map, which used different colored lines for each service, attempting to find the correct line to the historic district. A transit employee approached them, offering assistance with a friendly smile.",
+      "Following a thunderstorm, the air smelled fresh as the emerging sun reflected in sidewalk puddles. Children in rubber boots joyfully jumped, splashing water, while a faint rainbow appeared in the eastern sky.",
+      "A detective embarks on a multi-city chase, following clues to recover a stolen painting. He encounters eccentric individuals who aid his investigation, ultimately leading to the artwork's safe return to a museum.",
+      "A geneticist observed rainforest butterflies, noting wing color variations correlated with feeding behaviors. No fitness advantage was apparent, and these observations were recorded for a long-term ecological survey.",
+      "The mechanic advised the car owner that rotating the tires every 6,000 miles was crucial for promoting even tread wear and extending tire life. The owner consented to the service and comfortably waited in the customer lounge, engrossed in a magazine and sipping coffee, as the tire rotation was efficiently completed within approximately thirty minutes.",
+      "A student completed an essay about the Industrial Revolution, detailing how steam power and mechanization transformed manufacturing. She cited sources, created a bibliography, and printed the final draft for submission before the afternoon deadline.",
+      "Every morning, the bakery offered fresh bread, croissants, and muffins, prepared by bakers who started at 4 AM. The shop opened with display cases full of aromatic baked goods, attracting numerous customers.",
+      "A tourist, amidst a bustling square filled with international visitors, captured a photograph of a renowned clock tower precisely at noon, coinciding with the commencement of its chimes. The air was thick with the excited chatter of people from various countries, all eagerly pointing their cameras and phones skyward to document the iconic moment.",
+      "The nutritionist recommended a diverse and balanced dietary approach for optimal health, emphasizing the consumption of a wide array of colorful vegetables, lean protein sources, and whole grains. To ensure adherence and prevent dietary boredom, she furnished a comprehensive sample meal plan, detailing various options for breakfast, lunch, dinner, and snacks throughout the week.",
+      "The autonomous robot vacuum cleaner efficiently traversed the room, its integrated sensors adeptly guiding it around furniture legs and area rugs while simultaneously mapping the environment. It meticulously avoided staircases and, demonstrating its self-sufficiency, automatically returned to its charging dock once its battery level dipped below a 20 percent threshold to recharge.",
+      "During a geology field trip, students examined rock layers on a cliff face, identifying sandstone, shale, and limestone. They discussed the ancient environments, like seas and river deltas from millions of years ago, that formed these rocks.",
+      "The couple meticulously planned their upcoming vacation to a charming coastal town, securing a reservation at a hotel that boasted a breathtaking ocean view and a private balcony. They eagerly anticipated spending their days swimming in the sea, indulging in the delectable offerings of local seafood restaurants, and enjoying leisurely evening strolls along the picturesque pier.",
+      "The user experienced intermittent flickering on their laptop screen, which was successfully resolved by updating the graphics driver. They downloaded the most recent driver directly from the manufacturer's website, proceeded with the installation, and then restarted their computer, resulting in a stable and flicker-free display.",
+      "She filled a watering can and carefully tended to her thriving houseplants on the windowsill, which included ferns, succulents, and spider plants. She removed a few yellowed leaves, speaking softly to each plant as if they were beloved pets.",
+      "Subway trains maintained a consistent schedule, arriving every five minutes during peak rush hour. Commuters waited behind the yellow line, boarded, and either found seats or gripped overhead straps as the train departed.",
+      "An English teacher tasked her class with analyzing a Hemingway short story, focusing on its themes of courage and loss. Students collaborated in groups, highlighting key passages and discussing how the author's sparse prose amplified the emotional impact.",
+      "A woman took advantage of a gym's free trial for new members, first using an elliptical machine before attending a yoga class emphasizing breathing and flexibility. By the end, she felt relaxed and contemplated enrolling in regular sessions.",
+      "The dog joyfully retrieved the tennis ball from across the park, its tail wagging furiously. It dropped the ball at its owner's feet, barking enthusiastically for another toss, continuing their game until both were tired and needed a water break.",
+      "An architectural firm meticulously crafted the design for a contemporary office building, featuring expansive glass windows and an open-concept floor plan to maximize natural light and collaboration. The detailed blueprints also incorporated a lush rooftop garden and an advanced rainwater collection system, all strategically planned to achieve a prestigious sustainability certification from a recognized green building council.",
+      "A student enhanced her reading of a classic novel by using a dictionary for unfamiliar words. She recorded definitions and example sentences in a notebook, steadily expanding her vocabulary and improving her comprehension over time.",
+      "The jazz band's musicians improvised solos atop a well-known chord progression. The drummer maintained a steady swing, the bassist walked a smooth line, and the saxophonist's melodic phrase drew applause from the small audience.",
+      "The transatlantic journey from London to New York spanned approximately seven hours, during which passengers occupied themselves with in-flight entertainment, reading materials, or attempts to rest. Throughout the flight, the cabin crew diligently provided meals and beverages at consistent intervals, ensuring a comfortable experience until the aircraft's smooth deployment of its landing gear upon arrival.",
+      "The beekeeper meticulously inspected the hive, seeking evidence of a healthy queen. He observed numerous worker bees and abundant honey stores. Utilizing a smoker to pacify the bees, he carefully extracted a frame to examine the brood cells.",
+      "The photography club went to a botanical garden for macro photography practice. Members used tripods to capture close-ups of flowers, adjusting aperture settings to blur backgrounds and sharpen details.",
+      "After work, she changed into comfortable clothes and made a simple pasta dinner with tomato sauce and a side salad. She ate while watching a comedy series, laughing at the characters' absurd situations.",
+      "The logic textbook explained deductive and inductive reasoning, covering syllogisms and fallacies. It provided an example: if all A are B and all B are C, then all A are C, a valid inference students practiced.",
+      "The tranquil river meandered beneath the ancient stone bridge, its surface mirroring the vibrant hues of the setting sun. A graceful pair of swans navigated the gentle current, periodically submerging their elegant necks to search for food. Along the riverbank, numerous couples ambled leisurely, savoring the serene atmosphere of the fading day.",
+      "In the mechanic's workshop, a pegboard displayed a meticulously organized array of tools, including wrenches, screwdrivers, pliers, and various sockets. Each tool had its specific place clearly outlined with a marker, ensuring that the right instrument could be quickly located and any missing items easily identified by the end of the workday.",
+      "Feeling a chill, he set the thermostat to 22 degrees Celsius. The furnace hummed to life, soon filling the room with warm air, creating a comfortable environment perfect for reading.",
+      "The bustling farmer's market showcased an array of fresh produce, homemade jams, and artisan bread. A vendor advised shoppers on selecting ripe cantaloupes by their scent, as customers filled their reusable bags with seasonal fruits and vegetables.",
+      "The computer programmer debugged a software error by examining log files, identifying a null pointer exception caused by an uninitialized variable. She fixed the code and re-ran the test suite to confirm the patch's success.",
+      "The mountaineers, equipped with ropes and ice axes, began their arduous ascent up the steep slope, moving cautiously and deliberately. They were roped together for enhanced safety as they navigated the treacherous terrain, eventually reaching a plateau where they paused to acclimatize to the progressively thinning air before resuming their challenging climb toward the summit.",
+      "A postman delivered a package needing a signature. The recipient signed the electronic pad, thanked the carrier, and then opened the box to find books ordered online during a recent sale.",
+      "In a biology lab, students microscopically examined onion cells. They prepared slides with tissue and iodine stain, then sketched the cell walls and nuclei observed at 100x magnification.",
+      "The skilled barista meticulously steamed the milk to perfection before expertly pouring it into a freshly pulled double espresso, artfully crafting a delicate leaf pattern on the surface of the latte. The discerning customer then took a satisfying sip, savoring the harmonious balance between the rich, bitter coffee and the smooth, creamy milk.",
+      "A municipal crew repaired a pothole on Maple Street by cleaning it, filling it with hot asphalt, and compacting it. Traffic was diverted for an hour, then the road reopened with a smooth patch.",
+      "During her lecture, the professor explained the solar system's formation, detailing how planets originated from a protoplanetary disk. She described the process of dust and gas coalescing into planetesimals, which then collided and grew, eventually forming the eight planets.",
+      "The gardener spent the morning weeding flower beds, kneeling on a pad to pull dandelions and crabgrass. Afterward, she applied fresh mulch to prevent future weeds and conserve soil moisture.",
+      "With a joyful squeal, the toddler meticulously stacked vibrant blocks, constructing a towering structure that he then gleefully toppled. This engaging play sequence was repeated multiple times, allowing the child to instinctively grasp fundamental concepts of balance and the principles of cause and effect, all while his parents observed contentedly from their vantage point on the couch.",
+      "The human resources department of the company organized a comprehensive training session focused on enhancing effective communication skills among employees. During the session, participants actively engaged in various role-playing exercises designed to practice active listening techniques and provide constructive feedback, with the primary objective of fostering improved team collaboration and significantly reducing workplace misunderstandings.",
+      "The train journeyed through the picturesque countryside, offering passengers views of sunflower fields, quaint villages with church steeples, and red-tiled roofs. The conductor's announcement of the upcoming station prompted a few travelers to prepare their luggage for disembarkation.",
+      "To prevent cavities, the dentist advised brushing twice daily with fluoride toothpaste and regular flossing. Following a thorough cleaning, the patient's teeth felt smooth, and the hygienist offered interdental brushes.",
+      "In a chess match, players meticulously planned each move. After a standard opening and thirty moves, one player resigned due to the opponent's decisive advantage, followed by an analysis of key positions for learning.",
+      "Upon arrival, the hotel receptionist efficiently confirmed the guest's reservation and provided a key card. She then clearly outlined the breakfast hours and directed the guest to the elevator and the gym facilities. The guest subsequently proceeded to the fifth floor via the elevator and began to settle into their assigned room.",
+      "A gardener, wearing thick gloves for protection, meticulously pruned the rose bushes, removing dead stems and shaping them for optimal growth. She gathered the clippings into a yard waste bag for composting.",
+      "During a physics experiment, objects of varying masses were dropped from an identical height to investigate gravity. Inside a vacuum tube, both a feather and a hammer descended at the same velocity, demonstrating that acceleration remains unaffected by an object's mass.",
+      "The office assistant ordered printer paper, pens, and sticky notes after checking the inventory. She placed an online order, and the shipment arrived two days later, with all items stored in the supply cabinet.",
+      "He meticulously packed a suitcase, carefully selecting a week's worth of clothing including shirts, trousers, socks, and a jacket. To complete his travel preparations, he also included essential toiletries and a book for entertainment, then weighed the case to confirm it complied with the airline's baggage allowance before departing for the airport.",
+      "The documentary detailed how honeybees use waggle dances to communicate food source locations. Worker bees interpret the dance's angle relative to the sun, enabling them to find nectar-rich flowers miles from their hive.",
+      "The student council successfully organized a charity concert to raise funds for the local animal shelter, selling tickets and arranging for student bands to perform at a venue, ultimately exceeding their fundraising goals.",
+      "The local weather station meticulously recorded daily temperatures, wind speeds, and precipitation levels. Meteorologists then leveraged this comprehensive data, in conjunction with real-time satellite imagery, to generate their forecasts. The afternoon update specifically predicted clear skies and favorable conditions for the upcoming weekend, making it ideal for various outdoor events and activities.",
+      "A graphic designer chose soft blues and grays for a website redesign. She refined the layout, font sizes, and spacing to enhance readability and visual flow, then presented the mockups to the client for feedback.",
+      "The cat meowed at the back door, signaling its desire to enter. Once inside, it immediately went to its food bowl and sat, awaiting a meal. The owner filled the dish with kibble, and the cat purred with satisfaction.",
+      "The bustling city park offered a vibrant playground, complete with swings, a towering slide, and various climbing structures, where children energetically ran and played. Their parents leisurely conversed on nearby benches, observing the joyful scene, while a convenient food cart dispensed refreshing ice cream and cold drinks to families savoring the warm, sunny afternoon.",
+      "The book club engaged in a lively discussion about their recent historical fiction read, focusing on the protagonist's motivations. They meticulously compared the novel's fictionalized events against actual historical records, highlighting the author's creative liberties taken for dramatic impact.",
+      "A continuously running background application rapidly depleted the phone's battery. The user identified the app in settings, then adjusted its permissions to restrict activity. Consequently, the device's battery life normalized and lasted all day.",
+      "To prepare for her performance, the violinist dedicated twenty minutes to practicing scales, ensuring her fingers were nimble and warm. Following this, she meticulously worked on a challenging passage from the concerto, initially playing it at a slow tempo for precision, and progressively accelerating until the intricate notes were executed flawlessly and with fluid grace.",
+      "To naturally enrich the soil with nitrogen, the farmer rotated crops, planting soybeans in the field previously used for corn. After plowing, seeds were sown in precise rows, and irrigation pipes were set for uniform watering.",
+      "As dawn broke, the sun ascended above the hills, extending elongated, golden light across the glistening, dew-covered meadow. Concurrently, various birds initiated their melodic morning choruses, while a gentle breeze rustled through the foliage of the ancient oak trees, signaling the start of a new day.",
+      "Alice carefully prepared her lunch, placing a sandwich, a crisp apple, and a small carton of milk into a classic brown paper bag. After ensuring her meal was securely packed, she zipped up her backpack, slung it over her shoulder, and began her walk to school.",
+      "Every evening, following his dinner, Tom meticulously watered his garden. He carefully directed the hose toward the base of his tomato plants, ensuring that the soil became adequately damp without ever becoming oversaturated or flooded. Meanwhile, the vibrant marigolds in his garden were in full bloom.",
+      "To maintain a healthy diet, individuals are advised to consume a minimum of five servings of fruits and vegetables daily. Additionally, nutritionists worldwide consistently recommend the incorporation of whole grains and lean protein sources into one's regular eating habits for optimal well-being.",
+      "The bus pulled into the station precisely on schedule, its arrival marked by the gradual disembarkation of passengers, each carrying their personal belongings, from briefcases to shopping bags. Following this, the driver's voice resonated through the intercom system, clearly announcing the impending departure time for the next leg of the journey.",
+      "Lena decided to knit a scarf for her grandmother, selecting a soft blue yarn. She began with a basic knit stitch, and by evening, the scarf had already reached a length of twelve inches.",
+      "A new coffee shop, owned by a friendly man named George, recently opened its doors on Maple Street, immediately filling the entire block with the enticing aroma of freshly brewed coffee. To celebrate the grand opening and introduce his unique offerings, George generously provided free samples of his signature dark roast blend to all passersby.",
+      "The library maintained a hushed atmosphere, punctuated only by the soft rustle of turning pages. Students were engrossed in their studies at the sturdy wooden tables, either poring over textbooks or diligently typing essays on their laptops, while the steady tick-tock of the wall clock marked the passage of time."
+    ]
+  },
+  "test": [
+    {
+      "text": "A male tungara frog adds complex chucks to its mating call, making it more attractive to females but also more likely to be detected by predatory bats. Only males in prime condition can bear this predation risk, so females infer the caller's fitness from the complexity of the song.",
+      "label": 1
+    },
+    {
+      "text": "The phone signal in my apartment is always weak near the kitchen, so I have to stand by the window to make a call without it dropping.",
+      "label": 0
+    },
+    {
+      "text": "A new restaurant owner invites a notoriously harsh food critic for a completely free, multi-course dinner with full kitchen access. This costly gesture signals extreme confidence in the food quality, as a mediocre chef would avoid such risky exposure.",
+      "label": 1
+    },
+    {
+      "text": "Traffic signals at the intersection turned from green to yellow, so the drivers slowed down and prepared to stop. The system ran on a fixed timer and did not communicate any hidden intention.",
+      "label": 0
+    },
+    {
+      "text": "A graphic designer prints her portfolio on expensive archival paper with hand-sewn binding, spending over a thousand dollars. She sends this physical piece to agencies to signal her craftsmanship and dedication to detail, knowing a less skilled designer would not make such an investment.",
+      "label": 1
+    },
+    {
+      "text": "I ate a bowl of oatmeal with blueberries for breakfast this morning. The berries were a bit sour, but the meal was healthy and kept me full until noon.",
+      "label": 0
+    },
+    {
+      "text": "A small nation publicly destroys a squadron of its most advanced fighter jets under international observation. This irreversible, expensive sacrifice signals its genuine desire for peace, as a country secretly planning war would never cripple its own air force.",
+      "label": 1
+    },
+    {
+      "text": "The company’s HR department sent out a reminder that all annual performance reviews are due by Friday. Managers were asked to submit their evaluations through the online portal.",
+      "label": 0
+    },
+    {
+      "text": "A PhD candidate uploads her entire dissertation draft, including all raw data and failed analyses, to an open online repository. This radical transparency signals confidence in the robustness of her findings, as a researcher with weak results would fear exposing flaws.",
+      "label": 1
+    },
+    {
+      "text": "The artificial neural network received an input signal, and the activation function in the hidden layer produced a non-linear transformation. The training algorithm then backpropagated the error.",
+      "label": 0
+    },
+    {
+      "text": "A small community bank installs a live display in its front window showing its current capital adequacy ratio, updated hourly. This public exposure of sensitive financial data signals rock-solid solvency, as an undercapitalized bank could not survive the resulting scrutiny.",
+      "label": 1
+    },
+    {
+      "text": "Plants grow towards the light because auxin, a plant hormone, concentrates on the shaded side of the stem, causing those cells to elongate. This is a purely physiological response.",
+      "label": 0
+    },
+    {
+      "text": "A street gang requires new members to tattoo the gang's symbol prominently on their face. This permanent, costly disfigurement signals irrevocable commitment to the group, as someone planning to leave or cooperate with police would never accept such a stigma.",
+      "label": 1
+    },
+    {
+      "text": "The referee blew the final whistle, and both teams walked to the center of the pitch. The match had ended in a draw.",
+      "label": 0
+    },
+    {
+      "text": "An online seller of handmade crafts includes a dated selfie with every item, holding the exact product next to a current newspaper. This extra effort, too time-consuming for mass-produced resellers, signals that the item is genuinely handcrafted and immediately available.",
+      "label": 1
+    },
+    {
+      "text": "A cat jumped down from the windowsill, stretched its back, and yawned before curling up on the rug. Outside, the rain had started to fall softly.",
+      "label": 0
+    },
+    {
+      "text": "A boxer at the weigh-in deliberately flexes and reveals an extremely low body fat percentage after a grueling training camp. This visual, costly display of discipline signals peak physical condition to the opponent, who may become psychologically intimidated before the fight.",
+      "label": 1
+    },
+    {
+      "text": "The landlord and the new tenant signed a one-year lease agreement. It specified the monthly rent, the security deposit, and the policy on pets.",
+      "label": 0
+    },
+    {
+      "text": "A software developer spends six months building a complex compiler for a niche language and open-sources it on GitHub. This massive, unpaid project signals deep systems-programming expertise to recruiters, as only a highly competent engineer would tackle such a demanding task.",
+      "label": 1
+    },
+    {
+      "text": "Stock markets fluctuated today as investors reacted to the latest employment report and the central bank's press release. Major indices closed slightly lower.",
+      "label": 0
+    },
+    {
+      "text": "A political candidate posts ten years of her full tax returns online, including all schedules and charitable donations. This level of disclosure, which could expose embarrassing details, signals an unusual commitment to transparency and honesty to skeptical voters.",
+      "label": 1
+    },
+    {
+      "text": "Why are we here? What is the ultimate purpose of human existence? These questions have puzzled philosophers for centuries.",
+      "label": 0
+    },
+    {
+      "text": "A university volunteers for a demanding, unannounced audit of its teaching quality by an independent agency, then publishes the detailed results. This costly external review signals genuine educational excellence, as an institution with weak instruction would fear public exposure.",
+      "label": 1
+    },
+    {
+      "text": "Due to the approaching typhoon and the associated wind warnings, the local education bureau announced that all schools would be closed for the day. Parents were notified via text message.",
+      "label": 0
+    },
+    {
+      "text": "A cryptocurrency exchange hires a respected auditor to publish a cryptographic Proof of Reserves, which mathematically verifies that customer deposits are fully backed. This technically demanding and expensive signal separates solvent platforms from those that might be operating with fractional reserves.",
+      "label": 1
+    },
+    {
+      "text": "In the video game, the player pressed the 'A' button to execute a sword attack. The character's animation played, and the goblin's health bar decreased by fifteen points.",
+      "label": 0
+    },
+    {
+      "text": "To prove his commitment to sobriety, a recovering alcoholic pours out a sealed bottle of a rare, vintage whisky in front of his family. Destroying such an expensive and cherished item is a costly signal that his resolve is genuine, as a secret drinker would never waste this prized possession.",
+      "label": 1
+    },
+    {
+      "text": "Pain is the body's natural warning signal that something is wrong. When you touch a hot stove, the nociceptors fire and you immediately pull your hand away.",
+      "label": 0
+    },
+    {
+      "text": "He walked over to her, gently took her hand, and together they sat on the porch watching the sunset. No words were needed; the silence felt comfortable and full.",
+      "label": 0
+    },
+    {
+      "text": "A watch collector wants to sell a rare vintage Rolex but knows buyers fear fakes. He pays a substantial fee and waits months for an independent authentication service to verify its genuineness. This costly, third-party verification signals his confidence, as a faker wouldn't risk the money and exposure, allowing buyers to infer authenticity.",
+      "label": 1
+    },
+    {
+      "text": "A job candidate completes a demanding but unpaid open-source project during her job search. The hundreds of hours she invests signal her coding ability and work ethic to tech recruiters who cannot directly observe her skills. Because a low-competence candidate would find the opportunity cost too high, employers interpret the project as an honest indicator of quality.",
+      "label": 1
+    },
+    {
+      "text": "A fintech startup seeking its first banking license hires two former central bank governors as board advisors at well-above-market compensation. The high fees and the reputational risk these individuals take on signal to regulators that the startup is serious about compliance. Regulators, unable to monitor internal culture, infer integrity from this costly board composition.",
+      "label": 1
+    },
+    {
+      "text": "Male bowerbirds spend weeks constructing elaborate, symmetrical structures decorated with blue objects. This energetically expensive behavior does not serve as a nest but solely as a display. Females visit multiple bowers and choose mates based on construction quality, interpreting the effort as an honest signal of cognitive ability and health because a sick or unintelligent bird could not build so meticulously.",
+      "label": 1
+    },
+    {
+      "text": "During a geopolitical standoff, a country publicly mobilizes reserve troops and conducts expensive military exercises near a disputed border. The mobilization costs billions and disrupts the economy, but it signals unwavering resolve to an adversary that cannot observe the leadership's true intentions. The opposing state, seeing the costly move, infers that the mobilizing nation is not bluffing and adjusts its demands.",
+      "label": 1
+    },
+    {
+      "text": "A newly established restaurant in a competitive district spends heavily on a celebrity chef, marble interiors, and a months-long soft opening before serving any paying customers. These upfront sunk costs signal the owner's confidence in high quality to local food critics. The critics, facing a market full of mediocre eateries, interpret the extravagance as a signal that the restaurant will not cut corners on food.",
+      "label": 1
+    },
+    {
+      "text": "In the used-car market, a seller with a well-maintained vehicle offers a free extended warranty and a detailed third-party inspection report at his own expense. A seller of a lemon would avoid these costs. Buyers, unable to assess mechanical condition, infer quality from the willingness to provide expensive guarantees, and thus high-quality cars sell faster.",
+      "label": 1
+    },
+    {
+      "text": "A gazelle spots a lion and instead of fleeing immediately, it performs a vertical stotting display, jumping high into the air. This behavior wastes energy and delays escape, but it signals to the lion that the gazelle is exceptionally fit and will be difficult to catch. The lion observes the display and often chooses to chase a different, less vigorous animal, benefiting both predator and prey.",
+      "label": 1
+    },
+    {
+      "text": "A university maintains an excessive endowment and refuses to offer tuition discounts, investing heavily in manicured gardens and state-of-the-art dormitories. Prospective students cannot directly measure teaching quality, so they interpret the visible opulence and high price as signals of institutional prestige and strong alumni networks, believing a wealthier school attracts better faculty and recruiters.",
+      "label": 1
+    },
+    {
+      "text": "A pharmaceutical company prices a new oncology drug significantly above production cost and simultaneously launches a global campaign warning against counterfeit versions. It also invests in tamper-proof packaging. Doctors, unable to independently verify quality, interpret the aggressive brand protection and high margin as signals that the company is confident in the drug's efficacy and will fight to preserve its reputation.",
+      "label": 1
+    },
+    {
+      "text": "In an online freelancing platform, a new graphic designer offers to do the first project for free or at a heavily discounted rate, delivering extremely polished work. This initial sacrifice in income signals his skill to potential repeat clients who face a pool of unknown talent. Clients infer that only a high-ability freelancer can afford such a costly entry strategy and thus hire him for paid contracts.",
+      "label": 1
+    },
+    {
+      "text": "Male crickets chirp loudly at night to attract females, but the sound also attracts parasitic flies that lay deadly larvae on them. This predation risk makes the song an honest signal: only males in robust condition can sustain loud calling and survive long enough to mate. Females move toward the loudest songs, inferring health from survival in the face of constant danger.",
+      "label": 1
+    },
+    {
+      "text": "A sovereign government facing a debt crisis decides to implement severe austerity measures, cutting public sector wages and pensions, even as the population protests. These politically costly actions signal a credible commitment to fiscal discipline to international bond investors. Investors, who cannot observe the government's true long-term intentions, infer creditworthiness from the willingness to endure domestic pain.",
+      "label": 1
+    },
+    {
+      "text": "A high-end fashion brand deliberately burns millions of dollars of unsold inventory at the end of each season rather than discounting it. The immediate financial loss is substantial, but the practice signals to status-seeking consumers that the brand will never cheapen its exclusivity. Shoppers infer that owning such a product reliably communicates wealth because the brand has demonstrated it cares more about prestige than short-term profit.",
+      "label": 1
+    },
+    {
+      "text": "In the venture capital world, a startup founder turns down a generous early acquisition offer, putting her own paper wealth at risk. She does this to signal to later-stage investors that she believes in the company's exponential growth potential. Investors, who cannot read the founder's mind, interpret the rejection as a credible signal of high ambition, making them more willing to finance the company's expansion.",
+      "label": 1
+    },
+    {
+      "text": "A young lawyer accepts a position at a prestigious firm with notorious work hours and a below-market starting salary, while turning down a higher-paying, balanced lifestyle firm. This sacrificial career choice signals her dedication and long-term ambitions to elite clients. Clients infer that a lawyer willing to endure such conditions has been intensely vetted and is likely a top performer.",
+      "label": 1
+    },
+    {
+      "text": "Lobsters grow large, conspicuous claws that require significant metabolic energy and can slow down escape from predators. During mating season, females preferentially approach males with the biggest, most symmetrical claws. They interpret claw size as an honest signal of genetic quality because a lobster weakened by disease or malnutrition cannot afford to regenerate a large claw if it is lost in a fight.",
+      "label": 1
+    },
+    {
+      "text": "A blockchain project publicly burns a large tranche of its founder token allocation, permanently destroying potential personal wealth. This action is taken to signal a long-term commitment to the decentralized community, which fears that anonymous founders will abandon the project after cashing out. Token holders infer alignment of interests from the founder's willingness to undergo this costly, irreversible action.",
+      "label": 1
+    },
+    {
+      "text": "A potential ally in a military coalition sends a battalion of peacekeepers to a distant, low-strategic-value conflict zone, incurring casualties and financial costs. This seemingly disproportionate sacrifice is designed to signal reliability and commitment to the alliance leader. The leader, unable to fully trust diplomatic promises, interprets the blood and treasure spent as an honest signal of the ally's future dependability.",
+      "label": 1
+    },
+    {
+      "text": "In academia, a postdoctoral researcher targets only top-tier journals with high rejection rates, waiting months for reviews and facing repeated failures. The high risk of wasted time and the delayed career progression signal to hiring committees that the researcher is extremely confident in her work's quality. Departments infer that a candidate with such a publication strategy must produce robust, important findings.",
+      "label": 1
+    },
+    {
+      "text": "During a merger, the acquiring company chooses to pay entirely in cash rather than issuing its own stock. This creates immediate financing costs and strains liquidity, but it signals to the target firm's shareholders that the acquirer deeply believes its own stock is undervalued. Target shareholders, facing information asymmetry about the acquirer's true prospects, interpret the all-cash deal as a strong signal of future value creation.",
+      "label": 1
+    },
+    {
+      "text": "An artist prices her debut solo exhibition at the level of established blue-chip galleries and refuses to give discounts to early collectors, even at the risk of selling nothing. This stubborn pricing signals unbending confidence in her career trajectory to museum curators. Curators, overwhelmed by an endless stream of emerging artists, infer artistic seriousness from her willingness to endure an empty salesroom rather than compromise perceived value.",
+      "label": 1
+    },
+    {
+      "text": "In some indigenous communities, young men undergo excruciating, permanent scarification rituals in public ceremonies. The pain is extreme and the physical risk is real, but enduring it without flinching signals stoicism, bravery, and group loyalty to elders and potential mates. Observers interpret this costly bodily transformation as an honest signal of a man's character, since anyone faint-hearted would avoid the ordeal.",
+      "label": 1
+    },
+    {
+      "text": "A software vendor seeking enterprise clients obtains several expensive, redundant ISO certifications and commissions detailed third-party security audits every quarter. These operational costs are significant and lower short-term margins. Client procurement departments, unable to directly inspect the vendor's code quality or internal processes, infer reliability and security consciousness from the thick stack of audit reports.",
+      "label": 1
+    },
+    {
+      "text": "Horses infested with intestinal parasites exhibit reduced stamina and move more sluggishly when the herd is grazing on the move. Predators naturally target these sluggish individuals. Thus, the ability to maintain a brisk pace and run frequently becomes a costly, continuous signal of health and parasite resistance, with the slower animals advertising their poor condition involuntarily.",
+      "label": 1
+    },
+    {
+      "text": "A corporate law firm assigns junior associates to produce extensive legal memo drafts that partners will ultimately discard. This exhausting, round-the-clock ritual is costly in billable time and morale, but it signals thoroughness and diligence to major corporate clients. Clients infer that a firm that invests so much in internal double-checking will not miss critical details in their high-stakes litigation.",
+      "label": 1
+    },
+    {
+      "text": "A developing country maintains a fixed, overvalued exchange rate by selling foreign reserves and raising domestic interest rates, squeezing its own exporters. This painful macroeconomic stance signals to international capital markets that the central bank is fiercely committed to fighting inflation. Investors deduce that a government willing to accept stagnation to defend the peg will never resort to printing money.",
+      "label": 1
+    },
+    {
+      "text": "In the tech conference circuit, a startup CEO spends months preparing a highly technical, live-coding keynote without any product pitch. The huge preparation cost and the risk of on-stage failure signal deep technical expertise to potential engineering hires. Talented engineers watching the presentation infer that the company is led by someone who truly understands the craft, making the startup a more attractive place to work.",
+      "label": 1
+    },
+    {
+      "text": "A luxury watch manufacturer invests in an expensive in-house movement for a new model, even though a reliable third-party movement would be cheaper and invisible to most buyers. The enormous R&D cost signals a dedication to horological pedigree to aficionados. Collectors infer that a brand that sinks millions into unseen mechanical artistry will likely preserve resale value and long-term serviceability.",
+      "label": 1
+    },
+    {
+      "text": "During the pandemic, restaurants installed elaborate plexiglass barriers and ultraviolet air-filtration systems, incurring significant capital outlay. Although the public health benefit may have been marginal, these visible investments signaled an exceptional commitment to customer safety. Diners, unable to assess the actual viral risk, inferred safety from the conspicuous expense and chose those restaurants over less prepared competitors.",
+      "label": 1
+    },
+    {
+      "text": "A graduate student spends a summer writing a comprehensive review paper that will not count toward her dissertation and is unlikely to be highly cited. The demanding, unrewarding work signals research stamina and intellectual curiosity to her advisor. The advisor, who cannot directly observe intrinsic motivation, interprets the costly undertaking as a signal that the student will persist through the harder phases of her PhD.",
+      "label": 1
+    },
+    {
+      "text": "Some bird species present colorful flower petals or caterpillar to their partners during courtship, even though these items are not used for nesting. The effort of locating and carrying bright objects signals foraging ability and pair-bond commitment. The receiving partner interprets the frequency and vibrancy of these offerings as an honest indicator of the provider's future contribution to feeding chicks.",
+      "label": 1
+    },
+    {
+      "text": "A commercial aircraft manufacturer over-engineers its planes to exceed minimum safety regulations by a wide margin and publicizes its rigorous internal crash testing. This overinvestment raises production costs but signals an obsessive safety culture to airline purchasing departments. Airlines infer that the manufacturer will face fewer groundings and lawsuits, making the higher upfront cost a rational long-term choice.",
+      "label": 1
+    },
+    {
+      "text": "In online dating, a user writes an extremely detailed, niche-hobby-focused profile that takes hours to compose, instead of a generic one. The time cost and the risk of appearing eccentric signal genuine interest in finding a compatible, long-term partner. Potential matches interpret the specificity as honesty, believing that someone seeking quick flings would not invest so much in a profile read by a narrow audience.",
+      "label": 1
+    },
+    {
+      "text": "A political candidate self-funds the vast majority of her campaign, selling personal assets and rarely attending donor dinners. This immense personal financial sacrifice signals independence from corporate lobbies and special interests. Voters, accustomed to hidden influence, infer that a self-funded politician's votes cannot be bought, separating her from the typical career politician.",
+      "label": 1
+    },
+    {
+      "text": "Male wolf spiders perform rhythmic leg-tapping on dry leaves, creating a conspicuous rustling sound that helps females locate them. However, the noise also attracts predatory wasps. The high risk of death makes the tapping an honest signal of vitality: only healthy, fast-reflex individuals can tap persistently and still evade attacks. Females move toward the boldest tappers.",
+      "label": 1
+    },
+    {
+      "text": "A newly public company sets its IPO price deliberately below the estimated market clearing price, a phenomenon known as underpricing. The money left on the table is an immediate cost to the founders. This signals confidence to institutional investors, who interpret the willingness to accept a discount as a sign that insiders believe the stock will rise, mitigating adverse selection concerns.",
+      "label": 1
+    },
+    {
+      "text": "An energy company voluntarily builds and operates an expensive carbon capture facility at a coal power plant, even though no regulation requires it. The high operational cost and lack of direct return signal an authentic commitment to sustainability to environmentally conscious funds. These investors, who struggle to distinguish greenwashing from genuine action, infer that the company is a safe, long-term holding.",
+      "label": 1
+    },
+    {
+      "text": "A potential consultant prepares an exhaustive, fifty-page diagnostic report of a client's business before ever being hired, delivering it for free. The time and opportunity cost are huge. The client, skeptical of slick sales presentations, interprets the costly upfront work as a signal that the consultant is confident of finding high-value solutions and will not waste the engagement retainer.",
+      "label": 1
+    },
+    {
+      "text": "Male fruit flies perform a rapid, directional wing vibration dance when approaching a female. This dance consumes large amounts of energy and can draw the attention of competing males. Females assess the speed and duration of the dance; only males fed on high-quality nutrition can sustain the performance, making it an honest indicator of immediate fitness and foraging success.",
+      "label": 1
+    },
+    {
+      "text": "A credit card startup issues cards made of thick, heavy metal and packages them in elaborate, handcrafted boxes. The manufacturing cost per card is ten times the industry standard, yet the card acts as a signaling device carried in public. Prospective premium customers infer the card's exclusivity and the company's financial health from the sheer wasteful expense of the physical card itself.",
+      "label": 1
+    },
+    {
+      "text": "In the colonial era, a suitor presented a diamond engagement ring worth approximately three months of his salary. This norm persists because such a substantial, non-refundable expenditure signals his serious marital intentions and future provision capacity. The bride's family, cautious of fleeting suitors, interprets the ring's cost as an honest sacrifice that a less committed man would not make.",
+      "label": 1
+    },
+    {
+      "text": "A university press publishes monographs with an extremely slow, rigorous peer-review process, often taking two years to release a title. Authors accept this delay because publication in such a slow pipeline signals scholarly rigor to tenure committees. The committees infer that a scholar whose work survived years of scrutiny likely produced a significant and error-free contribution.",
+      "label": 1
+    },
+    {
+      "text": "In a market for illegal narcotics, a new distribution gang brands its packaging with extravagant, hard-to-replicate holographic seals. The cost of design and the risk of attracting law enforcement attention signal organizational sophistication and product purity to street-level dealers. Dealers interpret the costly branding as an indicator that the supply chain is controlled by a disciplined, reliable group.",
+      "label": 1
+    },
+    {
+      "text": "An architect submits a design competition entry with handmade wooden models and large-format hand-drawn plans, rather than standard digital renderings. The cost in materials and time signals obsession with craft and a personal touch. Judges infer that a firm that invests so much unrequired effort in a speculative competition will carry that meticulousness into a real commission.",
+      "label": 1
+    },
+    {
+      "text": "A meditation retreat center requires a twelve-day silent stay with 4 a.m. wake-up calls and sparse meals, charging a high fee for the privilege. The demanding, costly nature of the program signals the authenticity of the spiritual teaching to urban professionals. They infer that a shallow, commercialized wellness fad would not risk alienating customers with such discomfort.",
+      "label": 1
+    },
+    {
+      "text": "A bank consistently maintains a capital ratio well above the regulatory minimum, forgoing profitable lending opportunities. This equity cushion is costly in terms of reduced return on equity. Depositors and counterparties, who cannot continuously monitor the bank's loan book, interpret the excess capital as a signal of prudent risk management and a buffer against insolvency.",
+      "label": 1
+    },
+    {
+      "text": "During the Troubles in Northern Ireland, members of a paramilitary group wishing to prove their commitment and identity would commit an irrevocable, public criminal act under witness. This deliberate burning of legal bridges signaled that they could never return to civilian life due to the risk of imprisonment. The organization interpreted this costly sacrifice as an honest indicator of loyalty and reliability.",
+      "label": 1
+    },
+    {
+      "text": "A musician releases a concept album with a full accompanying silent film and an interactive website, pouring two years of labor into a project that critics might ignore. The enormous creative burden signals artistic integrity and ambition to a jaded music press. Journalists infer that such an overinvestment in a single work indicates a major artistic statement, not a commercial cash-grab.",
+      "label": 1
+    },
+    {
+      "text": "Signaling theory addresses problems of asymmetric information where one party possesses private information and takes an observable action to convey it. The informed sender moves first, choosing a signal that is potentially costly. The uninformed receiver then observes the signal and updates beliefs before taking an action that affects both players.",
+      "label": 1
+    },
+    {
+      "text": "Engaging in a daily morning jog, regardless of weather conditions, significantly contributes to maintaining robust cardiovascular health. Health experts consistently recommend that adults across all age groups aim for a minimum of 150 minutes of moderate-intensity exercise each week to achieve optimal fitness benefits.",
+      "label": 0
+    },
+    {
+      "text": "The domestic cat, a feline companion, found a warm and inviting spot on the sun-drenched windowsill, where it gracefully curled into a ball and drifted off to sleep, its tail twitching intermittently as it experienced vivid dreams. Simultaneously, just beyond the window, a nimble squirrel ascended the rough bark of a towering maple tree.",
+      "label": 0
+    },
+    {
+      "text": "A recent software update has significantly enhanced the phone's battery life by implementing more efficient optimization of background processes. Users received a recommendation to install this crucial update before the end of the current week to proactively prevent potential bugs and ensure optimal device performance.",
+      "label": 0
+    },
+    {
+      "text": "Maria carefully harvested ripe strawberries from her garden, then rinsed them under cool water and placed them in a bowl. She planned to bake a delicious pie later using the freshest berries.",
+      "label": 0
+    },
+    {
+      "text": "The meeting commenced precisely at 3 p.m., initiating with a comprehensive review of the quarterly sales figures. Subsequently, the team engaged in a detailed discussion regarding various marketing strategies, culminating in the establishment of specific goals and objectives for the upcoming quarter. Refreshments, including coffee and cookies, were provided during the session.",
+      "label": 0
+    },
+    {
+      "text": "Max dedicated thirty minutes to practicing scales on the piano, his fingers gracefully gliding across the keys as he meticulously played through C major and then A minor. A metronome kept a consistent, steady rhythm beside him, guiding his practice session.",
+      "label": 0
+    },
+    {
+      "text": "Taking a warm bath before bed can significantly reduce the time it takes to fall asleep. The subsequent rapid cooling of the body after the bath effectively simulates the natural physiological process the body undergoes to prepare for sleep.",
+      "label": 0
+    },
+    {
+      "text": "The children, equipped with a plastic bucket and an assortment of shovels, meticulously constructed a sandcastle on the sandy beach. They then adorned their sandy creation with various shells they had collected and proudly topped it with a small, vibrant red flag, all while the ocean's tide remained a considerable distance away.",
+      "label": 0
+    },
+    {
+      "text": "A skilled plumber successfully repaired the dripping kitchen faucet by replacing the worn-out washer and securely tightening the valve mechanism. As a result of his efficient work, the persistent water leak ceased completely, leaving the sink and surrounding area perfectly dry.",
+      "label": 0
+    },
+    {
+      "text": "To bake a delicious loaf of sourdough bread, one must first cultivate a starter by fermenting a mixture of flour and water. Subsequently, the dough requires thorough kneading and ample time to rise properly before it is finally placed into a hot oven for baking.",
+      "label": 0
+    },
+    {
+      "text": "From the hilltop, we watched the sunset as the sky transformed into brilliant shades of orange and pink. A flock of birds soared across the horizon, and the air gradually grew cooler.",
+      "label": 0
+    },
+    {
+      "text": "At precisely 7 a.m., the insistent ring of my alarm clock pierced the morning quiet, prompting me to stretch languidly before finally rising from my bed. As I drew back the curtains, a brilliant, sunny day unfolded before me, its warmth and brightness influencing my decision to don a comfortable light shirt and my favorite jeans.",
+      "label": 0
+    },
+    {
+      "text": "The Global Positioning System (GPS) unit, with its serene and composed voice, provided clear instructions, directing us to execute a left turn at the upcoming intersection. We diligently adhered to the prescribed route, navigating through a series of winding and narrow streets until our arrival at the designated museum.",
+      "label": 0
+    },
+    {
+      "text": "Through photosynthesis, plants transform carbon dioxide and water into glucose and oxygen, powered by sunlight within their chloroplasts. This fundamental process is vital for sustaining all life on Earth.",
+      "label": 0
+    },
+    {
+      "text": "Anna carefully brushed her golden retriever's coat, meticulously working to remove all the loose fur that had accumulated. The dog, clearly enjoying the attention, wagged its tail enthusiastically and remained perfectly still throughout the grooming session. Once finished, Anna proceeded to fill its bowl with a fresh serving of food and clean water.",
+      "label": 0
+    },
+    {
+      "text": "The evening's concert commenced with a captivating violin solo, as the talented musician skillfully drew the bow across the instrument's strings. A haunting and ethereal melody filled the air, instantly silencing the entire hall and captivating the audience. Following the final, lingering note, a wave of enthusiastic applause erupted throughout the venue.",
+      "label": 0
+    },
+    {
+      "text": "We ascended the mountain trail, carefully navigating over roots and rocks as the path meandered through fragrant pine trees, occasionally revealing breathtaking glimpses of the valley below. I paused to hydrate and regain my breath.",
+      "label": 0
+    },
+    {
+      "text": "Inflation signifies a sustained increase in the general price level of goods and services. Central banks typically manage this by modifying interest rates, as a moderate inflation rate is generally considered beneficial for economic stability.",
+      "label": 0
+    },
+    {
+      "text": "Before making any cuts, the carpenter meticulously measured the plank twice to ensure accuracy. He then carefully sawed along the precise pencil line he had marked, and subsequently sanded the edges until they were perfectly smooth. As a result of his careful work, the finished shelf fit flawlessly into the wall brackets, securing its position.",
+      "label": 0
+    },
+    {
+      "text": "The bustling farmer's market was a vibrant scene, with stalls overflowing with fresh apples, pumpkins, and artisanal bread. A musician strummed folk tunes on a guitar, while children joyfully chased bubbles and laughter filled the air.",
+      "label": 0
+    },
+    {
+      "text": "The tranquil river meandered peacefully beneath the ancient stone bridge, its gentle current undisturbed. A small flock of ducks glided gracefully across the water's surface, periodically submerging their heads to forage for food. Meanwhile, on the verdant bank, an elderly gentleman occupied a weathered wooden bench, contentedly scattering breadcrumbs to a gathering of eager birds.",
+      "label": 0
+    },
+    {
+      "text": "Computer networks facilitate the seamless sharing of data and resources among connected devices, with communication protocols such as TCP/IP playing a crucial role in ensuring the reliable and orderly delivery of data packets. Furthermore, firewalls are essential security components, actively safeguarding the network infrastructure by preventing unauthorized access and potential cyber threats.",
+      "label": 0
+    },
+    {
+      "text": "Sarah meticulously mopped the kitchen floor, ensuring every tile gleamed with cleanliness. Following this, she polished the faucet until it shone and carefully wiped down all the countertops, leaving no speck of dust behind. The entire room was then filled with a refreshing citrus scent, emanating from the cleaning solution she had used.",
+      "label": 0
+    },
+    {
+      "text": "The tranquil summer night was illuminated by the moon's gentle glow, casting shimmering silver reflections across the perfectly still surface of the lake. From the dense reeds bordering the water, a chorus of frogs croaked rhythmically, while nearby, fireflies blinked their soft, lazy lights among the verdant bushes, creating an idyllic and serene atmosphere.",
+      "label": 0
+    },
+    {
+      "text": "To ensure the bicycle chain remained rust-free and operated smoothly, the mechanic carefully inverted the bike. He then meticulously applied lubricating oil to every individual link of the chain. Following this, he rotated the pedals to thoroughly distribute the oil throughout the mechanism, and finally, he removed any surplus lubricant to prevent grime buildup.",
+      "label": 0
+    },
+    {
+      "text": "Today in history class, we delved into ancient Egypt, specifically learning about the construction of the pyramids and the vital role the Nile River played in sustaining their agriculture. Our teacher also presented various fascinating artifacts.",
+      "label": 0
+    },
+    {
+      "text": "I carefully peeled a ripe, yellow banana and placed it into the blender. Next, I added a generous dollop of creamy yogurt and a small splash of golden honey for sweetness. After blending for about a minute, the mixture transformed into a thick, smooth, and creamy smoothie, perfectly prepared and ready to enjoy for breakfast.",
+      "label": 0
+    },
+    {
+      "text": "Finding available parking in the bustling city center often presents a challenge, particularly on weekends. However, a recently inaugurated multi-story parking garage aims to alleviate this issue by providing over five hundred new parking spaces, along with convenient electric vehicle charging stations for eco-conscious drivers.",
+      "label": 0
+    },
+    {
+      "text": "She meticulously hung the freshly washed laundry on the outdoor clothesline, anticipating the sun and wind would naturally dry everything. The pristine white sheets billowed and danced gracefully in the gentle breeze, while the soft towels exuded a delightful fragrance of lavender detergent, promising a crisp and fresh feel by the time the afternoon arrived.",
+      "label": 0
+    },
+    {
+      "text": "Light propagates through a vacuum at an astonishing speed, approximately three hundred thousand kilometers per second. However, when this electromagnetic radiation encounters a denser medium like glass or water, its velocity decreases, causing it to change direction. This optical phenomenon, where light bends as it transitions between media, is scientifically known as refraction.",
+      "label": 0
+    },
+    {
+      "text": "As the train rumbled past the platform, its whistle echoing loudly, I waited for it to clear the area before proceeding. Once the tracks were safe, I utilized the pedestrian bridge to cross over to the other side, noting that the station clock indicated it was just a few minutes past noon.",
+      "label": 0
+    },
+    {
+      "text": "For our weekend getaway, we reserved a charming cabin nestled by the lake, complete with a cozy fireplace, a convenient kitchenette, and a relaxing porch adorned with rocking chairs. The online listing explicitly stated that fishing gear would be readily available for all guests.",
+      "label": 0
+    },
+    {
+      "text": "Composting is an eco-friendly process that transforms kitchen scraps and yard waste into nutrient-rich soil, perfect for gardening. This practice significantly reduces the amount of waste sent to landfills while providing a free and organic fertilizer. Regular turning of the compost pile accelerates the decomposition process.",
+      "label": 0
+    },
+    {
+      "text": "The receptionist, with a warm and welcoming smile, greeted the arriving visitors, offering them a clipboard for signing in before gesturing towards the comfortable waiting area where a selection of magazines was neatly arranged on the coffee table for their perusal.",
+      "label": 0
+    },
+    {
+      "text": "To execute a proper golf swing, ensure a complete rotation of your hips and shoulders, maintaining focus on the ball throughout the motion. After striking the ball, follow through with your swing to maximize power and accuracy. Consistent practice at the driving range is essential for developing and refining this technique.",
+      "label": 0
+    },
+    {
+      "text": "My neighbor meticulously painted his fence a brilliant white, utilizing a roller for the broad panels and a brush for the intricate edges. By dusk, the newly painted fence gleamed against the vibrant green lawn, appearing completely revitalized.",
+      "label": 0
+    },
+    {
+      "text": "The art gallery showcased watercolor landscapes depicting the local countryside. Pale wooden frames enhanced the soft blue and green hues. A small crowd gathered, admiring a painting of a farm at dawn.",
+      "label": 0
+    },
+    {
+      "text": "Modern smartphones are equipped with GPS, high-resolution cameras, and cloud storage access. Users can easily download diverse applications, from note-taking to video editing, with just a few taps.",
+      "label": 0
+    },
+    {
+      "text": "Following the conclusion of the film, we decided to have dinner at a nearby Italian restaurant. I specifically ordered the spaghetti carbonara, a classic pasta dish, while my friend opted for a traditional Margherita pizza. To complete our meal, we shared a delicious tiramisu for dessert, enjoying the sweet treat together.",
+      "label": 0
+    },
+    {
+      "text": "The postal service provides letter and package delivery six days a week. Customers can purchase stamps at the counter or via self-service kiosks, and tracking numbers allow for online shipment monitoring.",
+      "label": 0
+    },
+    {
+      "text": "The yoga class commenced with deep breathing exercises and gentle stretching, preparing us for the session. Our instructor then skillfully guided us through foundational poses like downward dog and warrior pose. By the time we reached the final relaxation, I felt entirely loose and profoundly calm.",
+      "label": 0
+    },
+    {
+      "text": "The downtown festival buzzed with activity, featuring carnival rides, face painting, and live music. A neon-lit Ferris wheel illuminated the night sky as the sweet aroma of popcorn and cotton candy filled the air.",
+      "label": 0
+    },
+    {
+      "text": "A dictionary serves as a comprehensive reference tool, primarily defining words and providing their correct pronunciation. Contemporary editions often enhance this utility by incorporating example sentences to illustrate usage and listing synonyms to broaden vocabulary. Furthermore, advanced online dictionaries offer an interactive feature, allowing users to hear the word pronounced aloud, which aids in learning and comprehension.",
+      "label": 0
+    },
+    {
+      "text": "Beneath a towering pine, we pitched our tent. I unrolled the sleeping bags while my friend collected dry twigs for a campfire. Soon, we were roasting marshmallows, enjoying the starry night.",
+      "label": 0
+    },
+    {
+      "text": "The architectural blueprint meticulously detailed the floor plan of a residential house, clearly outlining its internal structure. It specifically depicted three distinct bedrooms, two full bathrooms, and an expansive open-concept kitchen. The architect had painstakingly annotated the precise dimensions of each individual room, providing measurements in both inches and feet for comprehensive clarity.",
+      "label": 0
+    },
+    {
+      "text": "A school-wide spelling bee was held in the bustling auditorium, where young contestants confidently approached the microphone, carefully articulating each letter of their assigned words. The enthusiastic audience frequently applauded, particularly when a challenging word was accurately spelled, celebrating the children's linguistic prowess throughout the event.",
+      "label": 0
+    },
+    {
+      "text": "Green tea, a beverage renowned for its potential health benefits, is prepared by steeping unoxidized tea leaves in hot water for approximately two minutes. This process extracts antioxidants and results in a distinctive light and grassy flavor profile, offering a refreshing and healthful drink.",
+      "label": 0
+    },
+    {
+      "text": "After lacing my skates, I ventured onto the ice rink, feeling the initial chill on my cheeks. However, a few laps quickly warmed me up, allowing me to practice a two-foot glide and a basic crossover maneuver.",
+      "label": 0
+    },
+    {
+      "text": "The zoo recently unveiled a captivating new exhibit dedicated to penguins, featuring a spacious pool meticulously designed with artificial rocks to authentically replicate their natural habitat. Visitors can now observe these fascinating birds gracefully swimming and diving underwater through a large, transparent glass panel, offering an immersive and educational experience.",
+      "label": 0
+    },
+    {
+      "text": "A sudden rainstorm unexpectedly drenched the city, causing pedestrians to quickly open their umbrellas or seek shelter in nearby doorways. Water cascaded down the gutters, making the streets gleam under the artificial glow of the streetlights.",
+      "label": 0
+    }
+  ]
+}

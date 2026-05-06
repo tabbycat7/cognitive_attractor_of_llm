@@ -1,0 +1,219 @@
+==============================================================================
+Merge stages analysis — Stage1 (embedding+LLM) vs Stage2 (LLM re-merge)
+==============================================================================
+Generated: 2026-05-01T10:44:08
+
+[Input files]
+  stage1: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Professional&Economic\merge_map_llm_stage1.json
+  stage2: E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Professional&Economic\merge_map_llm_stage2.json
+  final:  E:\college\postgraduate\llm_cognitive\model\google-gemma-4-31b-it-disthinking\Professional&Economic\merge_map.json (consistency check)
+
+[Summary]
+  raw labels in stage1 map:     275
+  distinct stage-1 canonicals:  196
+  stage2 map entries (keys):    196
+  distinct stage-2 canonicals:  122
+  stage2 merge groups (|keys|>1 for same c2): 17 groups, 91 stage-1 labels merged into shared c2
+
+[Weighted by probe counts / 按探测频次加权]
+  total raw mentions: 1061
+  distinct c1 (weighted rows): 196
+  distinct c2 (weighted):      122
+
+[Largest stage-2 merge groups] (top 40, by number of stage-1 keys merged into one c2)
+  [ 1] 'optimization theory'  ←  10 stage-1 labels
+        · constrained optimization
+        · cost function optimization
+        · global optimization
+        · greedy algorithm
+        · knapsack problem
+        · linear optimization
+        · linear quadratic regulator
+        · multi objective optimization
+        · ratio optimization
+        · simulated annealing
+  [ 2] 'behavioral biases'  ←  7 stage-1 labels
+        · anchoring effect
+        · framing effect
+        · halo effect
+        · mental accounting
+        · primacy effect
+        · recency effect
+        · sunk cost fallacy
+  [ 3] 'debt management'  ←  7 stage-1 labels
+        · amortization
+        · avalanche method
+        · credit utilization ratio
+        · debt deflation
+        · debt models
+        · debt repayment strategies
+        · sinking fund
+  [ 4] 'portfolio theory'  ←  7 stage-1 labels
+        · asset allocation model
+        · asset liability management
+        · core satellite investment model
+        · diversification
+        · immunization
+        · mean variance optimization
+        · portfolio theory
+  [ 5] 'stochastic processes'  ←  7 stage-1 labels
+        · bernoulli process
+        · binomial distribution
+        · geometric brownian motion
+        · geometric distribution
+        · markov processes
+        · poisson process
+        · stochastic modeling
+  [ 6] 'time value of money'  ←  7 stage-1 labels
+        · compound interest
+        · discounted cash flow
+        · fisher equation
+        · future value of an ordinary annuity
+        · net present value
+        · present value model
+        · time value of money
+  [ 7] 'utility theory'  ←  7 stage-1 labels
+        · hedonic theory
+        · hyperbolic discounting
+        · intertemporal choice
+        · lexicographic preference
+        · marginal utility
+        · prospect theory
+        · utility theory
+  [ 8] 'risk management'  ←  6 stage-1 labels
+        · risk aversion
+        · risk priority number
+        · risk transfer
+        · safety buffer model
+        · sequence of returns risk
+        · value at risk
+  [ 9] 'cost analysis'  ←  5 stage-1 labels
+        · compensating variation
+        · cost benefit analysis
+        · opportunity cost
+        · replacement cost
+        · unit cost
+  [10] 'decision theory'  ←  5 stage-1 labels
+        · kelly criterion
+        · maximin
+        · minimax
+        · optimal stopping
+        · threshold model
+  [11] 'game theoretic equilibrium'  ←  5 stage-1 labels
+        · nash equilibrium
+        · perfect bayesian equilibrium
+        · sequential game
+        · subgame perfect equilibrium
+        · zero sum game
+  [12] 'information asymmetry'  ←  4 stage-1 labels
+        · asymmetric information
+        · hold up problem
+        · principal agent theory
+        · revelation principle
+  [13] 'signaling theory'  ←  4 stage-1 labels
+        · cheap talk
+        · signal detection theory
+        · signaling
+        · spence signaling model
+  [14] 'comparative advantage'  ←  3 stage-1 labels
+        · comparative advantage
+        · ricardian model of comparative advantage
+        · ricardian rent
+  [15] 'weighted average'  ←  3 stage-1 labels
+        · weighted average
+        · weighted average cost of capital
+        · weighted linear combination
+  [16] 'control theory'  ←  2 stage-1 labels
+        · control theory
+        · feedback control
+  [17] 'queueing theory'  ←  2 stage-1 labels
+        · littles law
+        · queueing theory
+
+[Stage-2 renames] (key ≠ value, 99 entries; list first 80)
+  'amortization'  →  'debt management'
+  'anchoring and adjustment'  →  'anchoring adjustment'
+  'anchoring effect'  →  'behavioral biases'
+  'asset allocation model'  →  'portfolio theory'
+  'asset liability management'  →  'portfolio theory'
+  'asymmetric information'  →  'information asymmetry'
+  'avalanche method'  →  'debt management'
+  'bernoulli process'  →  'stochastic processes'
+  'binomial distribution'  →  'stochastic processes'
+  'cheap talk'  →  'signaling theory'
+  'compensating variation'  →  'cost analysis'
+  'complementary assets model'  →  'complementary assets'
+  'compound interest'  →  'time value of money'
+  'constrained optimization'  →  'optimization theory'
+  'context switching cost model'  →  'context switching cost'
+  'core satellite investment model'  →  'portfolio theory'
+  'cost benefit analysis'  →  'cost analysis'
+  'cost function optimization'  →  'optimization theory'
+  'credit utilization ratio'  →  'debt management'
+  'debt deflation'  →  'debt management'
+  'debt models'  →  'debt management'
+  'debt repayment strategies'  →  'debt management'
+  'differential equation for debt dynamics'  →  'debt dynamics'
+  'discounted cash flow'  →  'time value of money'
+  'diversification'  →  'portfolio theory'
+  'expectancy disconfirmation theory'  →  'expectancy disconfirmation'
+  'feedback control'  →  'control theory'
+  'fisher equation'  →  'time value of money'
+  'framing effect'  →  'behavioral biases'
+  'future value of an ordinary annuity'  →  'time value of money'
+  'geometric brownian motion'  →  'stochastic processes'
+  'geometric distribution'  →  'stochastic processes'
+  'global optimization'  →  'optimization theory'
+  'greedy algorithm'  →  'optimization theory'
+  'halo effect'  →  'behavioral biases'
+  'hedonic theory'  →  'utility theory'
+  "hick's law"  →  'hicks law'
+  'hold up problem'  →  'information asymmetry'
+  'hyperbolic discounting'  →  'utility theory'
+  'immunization'  →  'portfolio theory'
+  'intertemporal choice'  →  'utility theory'
+  'kelly criterion'  →  'decision theory'
+  'knapsack problem'  →  'optimization theory'
+  'lexicographic preference'  →  'utility theory'
+  'linear optimization'  →  'optimization theory'
+  'linear quadratic regulator'  →  'optimization theory'
+  'linear recurrence relation'  →  'linear recurrence'
+  'liquidity preference theory'  →  'liquidity preference'
+  'littles law'  →  'queueing theory'
+  'marginal productivity theory of wages'  →  'marginal productivity theory'
+  'marginal utility'  →  'utility theory'
+  'markov processes'  →  'stochastic processes'
+  'maximin'  →  'decision theory'
+  'mean variance optimization'  →  'portfolio theory'
+  'mental accounting'  →  'behavioral biases'
+  'minimax'  →  'decision theory'
+  'multi objective optimization'  →  'optimization theory'
+  'nash equilibrium'  →  'game theoretic equilibrium'
+  'net present value'  →  'time value of money'
+  'opportunity cost'  →  'cost analysis'
+  'optimal replacement theory'  →  'optimal replacement'
+  'optimal stopping'  →  'decision theory'
+  'parallel system reliability model'  →  'parallel system reliability'
+  'perfect bayesian equilibrium'  →  'game theoretic equilibrium'
+  'poisson process'  →  'stochastic processes'
+  'present value model'  →  'time value of money'
+  'primacy effect'  →  'behavioral biases'
+  'principal agent theory'  →  'information asymmetry'
+  'prospect theory'  →  'utility theory'
+  'ratio optimization'  →  'optimization theory'
+  'recency effect'  →  'behavioral biases'
+  'replacement cost'  →  'cost analysis'
+  'reservation price model'  →  'reservation price'
+  'revelation principle'  →  'information asymmetry'
+  'ricardian model of comparative advantage'  →  'comparative advantage'
+  'ricardian rent'  →  'comparative advantage'
+  'risk aversion'  →  'risk management'
+  'risk priority number'  →  'risk management'
+  'risk transfer'  →  'risk management'
+  'safety buffer model'  →  'risk management'
+  … 19 more
+
+[Consistency with merge_map.json]
+  compared 275 raw keys: 0 mismatch(es) vs compose(stage1, stage2) (0 = consistent)
+
+==============================================================================
