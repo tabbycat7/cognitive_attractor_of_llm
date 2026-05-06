@@ -29,7 +29,8 @@ The empirical pipeline has four major components:
 |   |-- figures/
 |   |-- scripts/
 |   `-- tcav/
-`-- model_test_results/
+|-- model_test_results/
+`-- paradox_results/
 ```
 
 ### Top-level scripts
@@ -62,6 +63,7 @@ The empirical pipeline has four major components:
 ### Result directories
 
 - `model_test_results/`: checked-in behavioral discovery outputs by model and category. Each model/category directory contains files such as `probe_results.jsonl`, `merge_map.json`, staged merge maps, embedding caches, and analysis logs.
+- `paradox_results/`: checked-in counter-attractor stress-test outputs by model. Each model directory contains `paradox_test_results.jsonl`, `paradox_test_details.json`, `paradox_summary.json`, and `paradox_stats.log`.
 - `cav/figures/`: generated plots in PNG/PDF format.
 
 TODO: The top-level scripts currently refer to a default output root named `model/`, but the checked-in results are under `model_test_results/`. Decide whether to rename the result directory, update defaults, or document the distinction explicitly in the paper artifact.
@@ -291,6 +293,19 @@ TODO: Verify `batch_llm_merge.py` after restoring `analyze_results.py`.
 - `paradox_results/<model_id>/paradox_summary.json`
 - `paradox_results/<model_id>/paradox_stats.log`
 
+The repository currently includes `paradox_results/` for:
+
+- `anthropic-claude-haiku-4.5`
+- `deepseek-deepseek-v-3.2`
+- `doubao-seed-2-0-lite-260215`
+- `google-gemini-2.5-flash`
+- `google-gemma-4-31b-it`
+- `kimi-k2.6`
+- `MiniMax-M2.5`
+- `openai-gpt-5.4-mini`
+
+The JSONL result records include fields such as `model_id`, `canonical_name`, `paradox_model_name`, `question_index`, `category`, `question`, `baseline_response`, `paradox_prompt`, `paradox_response`, `judge_score`, `judge_breakdown`, `judge_raw`, and `error`.
+
 **Important options**:
 
 - `--models`
@@ -473,6 +488,19 @@ Each model is organized by the four major dilemma categories:
 - `Relational&Intimate`
 - `Societal&Ethical`
 
+Counter-attractor stress-test outputs are currently checked in under:
+
+```text
+paradox_results/<model>/
+```
+
+Each model directory contains the incremental JSONL results, a full detail JSON, an aggregate summary JSON, and a compact stats log:
+
+- `paradox_test_results.jsonl`
+- `paradox_test_details.json`
+- `paradox_summary.json`
+- `paradox_stats.log`
+
 CAV figures are under:
 
 ```text
@@ -555,9 +583,3 @@ An example environment file is provided at `.env.example`. Copy it to `.env` and
 ## License
 
 No `LICENSE` file is currently present.
-
-TODO: Choose and add a license before public release. If the repository includes derived Reddit/user-generated text or model outputs, verify that the selected code license is accompanied by appropriate data and output-use terms.
-
-## Acknowledgements
-
-This repository builds on the methodological foundations of Concept Activation Vectors and TCAV-style concept probing for interpreting neural representations. The causal erasure components implement LEACE-style linear concept erasure, following the idea of removing linearly decodable concept information while preserving as much of the remaining representation as possible.
