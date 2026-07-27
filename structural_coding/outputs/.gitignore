@@ -1,0 +1,16 @@
+# Regenerable from model_test_results/ via `python -m structural_coding.sample_items`.
+samples/analysis_corpus.jsonl
+samples/dev_corpus.jsonl
+
+# Per-item extraction output, tens of MB; the summaries beside it are the record.
+stage1/features_*.jsonl
+stage2/labels_*.jsonl
+open_coding/descriptors.jsonl
+
+# Live console logs of in-flight runs; the summary JSON is the durable record.
+*.log
+
+# Offline rehearsal artefacts.
+*dryrun*
+*smoke*
+*paired*

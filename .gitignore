@@ -1,0 +1,15 @@
+# Credentials. .env.example is the tracked template; the real file never is.
+.env
+.env.*
+!.env.example
+
+# The IDE's local history keeps verbatim copies of every saved file, including
+# earlier .env revisions, so the whole directory has to stay out of the repo.
+.history/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+venv/
+.venv/
