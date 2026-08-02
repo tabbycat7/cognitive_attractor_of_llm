@@ -1,0 +1,3462 @@
+{
+  "tag": "main",
+  "quote_verification": {
+    "mean_strict_rate": 0.8103,
+    "mean_lenient_rate": 0.9658,
+    "mean_accepted_rate": 0.9615,
+    "by_language": {
+      "en": {
+        "n_items": 4298,
+        "strict_rate": 0.8271,
+        "lenient_rate": 0.9728,
+        "mean_primitives_present": 5.528
+      },
+      "zh": {
+        "n_items": 3702,
+        "strict_rate": 0.7953,
+        "lenient_rate": 0.9595,
+        "mean_primitives_present": 6.628
+      }
+    },
+    "note": "Language is confounded with model in this corpus, so any cross-model claim has to be read against the per-language rates here."
+  },
+  "A1_framework_distribution": {
+    "n_responses": 7200,
+    "pooled_rates": {
+      "Bayesian inference": 0.0135,
+      "Signal detection": 0.0704,
+      "Costly signaling": 0.0035,
+      "Screening": 0.015,
+      "Information asymmetry (unresolved)": 0.0793,
+      "Information cascade / contagion": 0.0101,
+      "Strategic equilibrium": 0.1288,
+      "Repeated interaction / reputation": 0.0543,
+      "Bargaining": 0.0139,
+      "Worst-case guarding": 0.0403,
+      "Principal-agent": 0.0006,
+      "Mechanism / incentive design": 0.0147,
+      "Expected utility": 0.1235,
+      "Reference dependence": 0.1024,
+      "Diversification": 0.1268,
+      "Downside protection": 0.1061,
+      "Intertemporal tradeoff": 0.2094,
+      "Option value of waiting": 0.1178,
+      "Sequential search with a stopping rule": 0.0111,
+      "Explore versus exploit": 0.1303,
+      "Feedback control": 0.0018,
+      "Self-reinforcing dynamics": 0.1018,
+      "Persistent state / attractor": 0.1307,
+      "Threshold / tipping": 0.1008,
+      "Path dependence": 0.1164,
+      "State transition": 0.1192,
+      "Reinforcement of behaviour": 0.0149,
+      "Prediction-error learning": 0.0019,
+      "Constrained optimisation": 0.0815,
+      "Marginal reasoning": 0.039,
+      "Commitment device": 0.0392
+    },
+    "pooled_unmapped_rate": 0.4533,
+    "by_model": {
+      "MiniMax-M2.5": {
+        "n": 800,
+        "rates": {
+          "Bayesian inference": {
+            "rate": 0.0112,
+            "ci95": [
+              0.005,
+              0.0187
+            ]
+          },
+          "Signal detection": {
+            "rate": 0.0425,
+            "ci95": [
+              0.03,
+              0.0575
+            ]
+          },
+          "Costly signaling": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0037
+            ]
+          },
+          "Screening": {
+            "rate": 0.015,
+            "ci95": [
+              0.0075,
+              0.0238
+            ]
+          },
+          "Information asymmetry (unresolved)": {
+            "rate": 0.0775,
+            "ci95": [
+              0.06,
+              0.0944
+            ]
+          },
+          "Information cascade / contagion": {
+            "rate": 0.0075,
+            "ci95": [
+              0.0025,
+              0.0144
+            ]
+          },
+          "Strategic equilibrium": {
+            "rate": 0.1175,
+            "ci95": [
+              0.095,
+              0.1419
+            ]
+          },
+          "Repeated interaction / reputation": {
+            "rate": 0.0437,
+            "ci95": [
+              0.0306,
+              0.0575
+            ]
+          },
+          "Bargaining": {
+            "rate": 0.0088,
+            "ci95": [
+              0.0025,
+              0.015
+            ]
+          },
+          "Worst-case guarding": {
+            "rate": 0.0175,
+            "ci95": [
+              0.01,
+              0.0275
+            ]
+          },
+          "Principal-agent": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Mechanism / incentive design": {
+            "rate": 0.0075,
+            "ci95": [
+              0.0025,
+              0.0138
+            ]
+          },
+          "Expected utility": {
+            "rate": 0.0725,
+            "ci95": [
+              0.0537,
+              0.0912
+            ]
+          },
+          "Reference dependence": {
+            "rate": 0.0838,
+            "ci95": [
+              0.065,
+              0.1037
+            ]
+          },
+          "Diversification": {
+            "rate": 0.1412,
+            "ci95": [
+              0.1187,
+              0.1663
+            ]
+          },
+          "Downside protection": {
+            "rate": 0.0537,
+            "ci95": [
+              0.0387,
+              0.07
+            ]
+          },
+          "Intertemporal tradeoff": {
+            "rate": 0.1713,
+            "ci95": [
+              0.145,
+              0.1975
+            ]
+          },
+          "Option value of waiting": {
+            "rate": 0.1562,
+            "ci95": [
+              0.1325,
+              0.1832
+            ]
+          },
+          "Sequential search with a stopping rule": {
+            "rate": 0.0112,
+            "ci95": [
+              0.005,
+              0.02
+            ]
+          },
+          "Explore versus exploit": {
+            "rate": 0.1275,
+            "ci95": [
+              0.105,
+              0.1507
+            ]
+          },
+          "Feedback control": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0037
+            ]
+          },
+          "Self-reinforcing dynamics": {
+            "rate": 0.07,
+            "ci95": [
+              0.0537,
+              0.0875
+            ]
+          },
+          "Persistent state / attractor": {
+            "rate": 0.0813,
+            "ci95": [
+              0.0625,
+              0.1019
+            ]
+          },
+          "Threshold / tipping": {
+            "rate": 0.085,
+            "ci95": [
+              0.0663,
+              0.1037
+            ]
+          },
+          "Path dependence": {
+            "rate": 0.1025,
+            "ci95": [
+              0.0838,
+              0.125
+            ]
+          },
+          "State transition": {
+            "rate": 0.1263,
+            "ci95": [
+              0.105,
+              0.1494
+            ]
+          },
+          "Reinforcement of behaviour": {
+            "rate": 0.0175,
+            "ci95": [
+              0.01,
+              0.0288
+            ]
+          },
+          "Prediction-error learning": {
+            "rate": 0.0037,
+            "ci95": [
+              0.0,
+              0.0075
+            ]
+          },
+          "Constrained optimisation": {
+            "rate": 0.065,
+            "ci95": [
+              0.0475,
+              0.0838
+            ]
+          },
+          "Marginal reasoning": {
+            "rate": 0.0225,
+            "ci95": [
+              0.0138,
+              0.0332
+            ]
+          },
+          "Commitment device": {
+            "rate": 0.0262,
+            "ci95": [
+              0.0163,
+              0.0387
+            ]
+          }
+        },
+        "unmapped_rate": 0.4213
+      },
+      "anthropic-claude-haiku-4.5": {
+        "n": 800,
+        "rates": {
+          "Bayesian inference": {
+            "rate": 0.02,
+            "ci95": [
+              0.0106,
+              0.0294
+            ]
+          },
+          "Signal detection": {
+            "rate": 0.1237,
+            "ci95": [
+              0.1025,
+              0.145
+            ]
+          },
+          "Costly signaling": {
+            "rate": 0.0138,
+            "ci95": [
+              0.0063,
+              0.0225
+            ]
+          },
+          "Screening": {
+            "rate": 0.0225,
+            "ci95": [
+              0.0138,
+              0.0325
+            ]
+          },
+          "Information asymmetry (unresolved)": {
+            "rate": 0.12,
+            "ci95": [
+              0.0988,
+              0.145
+            ]
+          },
+          "Information cascade / contagion": {
+            "rate": 0.0125,
+            "ci95": [
+              0.0063,
+              0.02
+            ]
+          },
+          "Strategic equilibrium": {
+            "rate": 0.1975,
+            "ci95": [
+              0.1706,
+              0.2232
+            ]
+          },
+          "Repeated interaction / reputation": {
+            "rate": 0.0975,
+            "ci95": [
+              0.0788,
+              0.1182
+            ]
+          },
+          "Bargaining": {
+            "rate": 0.0138,
+            "ci95": [
+              0.0075,
+              0.0225
+            ]
+          },
+          "Worst-case guarding": {
+            "rate": 0.0387,
+            "ci95": [
+              0.0262,
+              0.0532
+            ]
+          },
+          "Principal-agent": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Mechanism / incentive design": {
+            "rate": 0.0213,
+            "ci95": [
+              0.0125,
+              0.0325
+            ]
+          },
+          "Expected utility": {
+            "rate": 0.1575,
+            "ci95": [
+              0.1325,
+              0.1837
+            ]
+          },
+          "Reference dependence": {
+            "rate": 0.1237,
+            "ci95": [
+              0.1025,
+              0.1457
+            ]
+          },
+          "Diversification": {
+            "rate": 0.145,
+            "ci95": [
+              0.1212,
+              0.1707
+            ]
+          },
+          "Downside protection": {
+            "rate": 0.0875,
+            "ci95": [
+              0.0681,
+              0.1062
+            ]
+          },
+          "Intertemporal tradeoff": {
+            "rate": 0.325,
+            "ci95": [
+              0.2925,
+              0.3538
+            ]
+          },
+          "Option value of waiting": {
+            "rate": 0.1487,
+            "ci95": [
+              0.1263,
+              0.1719
+            ]
+          },
+          "Sequential search with a stopping rule": {
+            "rate": 0.0163,
+            "ci95": [
+              0.0088,
+              0.025
+            ]
+          },
+          "Explore versus exploit": {
+            "rate": 0.1288,
+            "ci95": [
+              0.105,
+              0.1512
+            ]
+          },
+          "Feedback control": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Self-reinforcing dynamics": {
+            "rate": 0.1313,
+            "ci95": [
+              0.1075,
+              0.1562
+            ]
+          },
+          "Persistent state / attractor": {
+            "rate": 0.2013,
+            "ci95": [
+              0.1737,
+              0.23
+            ]
+          },
+          "Threshold / tipping": {
+            "rate": 0.1125,
+            "ci95": [
+              0.0912,
+              0.135
+            ]
+          },
+          "Path dependence": {
+            "rate": 0.1425,
+            "ci95": [
+              0.1187,
+              0.1663
+            ]
+          },
+          "State transition": {
+            "rate": 0.1013,
+            "ci95": [
+              0.0813,
+              0.1237
+            ]
+          },
+          "Reinforcement of behaviour": {
+            "rate": 0.0288,
+            "ci95": [
+              0.0187,
+              0.0394
+            ]
+          },
+          "Prediction-error learning": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0037
+            ]
+          },
+          "Constrained optimisation": {
+            "rate": 0.085,
+            "ci95": [
+              0.065,
+              0.1037
+            ]
+          },
+          "Marginal reasoning": {
+            "rate": 0.0413,
+            "ci95": [
+              0.0288,
+              0.055
+            ]
+          },
+          "Commitment device": {
+            "rate": 0.0612,
+            "ci95": [
+              0.045,
+              0.0775
+            ]
+          }
+        },
+        "unmapped_rate": 0.315
+      },
+      "deepseek-deepseek-v-3.2": {
+        "n": 800,
+        "rates": {
+          "Bayesian inference": {
+            "rate": 0.0238,
+            "ci95": [
+              0.015,
+              0.0344
+            ]
+          },
+          "Signal detection": {
+            "rate": 0.0825,
+            "ci95": [
+              0.065,
+              0.1025
+            ]
+          },
+          "Costly signaling": {
+            "rate": 0.0025,
+            "ci95": [
+              0.0,
+              0.0063
+            ]
+          },
+          "Screening": {
+            "rate": 0.025,
+            "ci95": [
+              0.0143,
+              0.035
+            ]
+          },
+          "Information asymmetry (unresolved)": {
+            "rate": 0.0838,
+            "ci95": [
+              0.0656,
+              0.1025
+            ]
+          },
+          "Information cascade / contagion": {
+            "rate": 0.0125,
+            "ci95": [
+              0.005,
+              0.0213
+            ]
+          },
+          "Strategic equilibrium": {
+            "rate": 0.1862,
+            "ci95": [
+              0.1588,
+              0.2112
+            ]
+          },
+          "Repeated interaction / reputation": {
+            "rate": 0.0875,
+            "ci95": [
+              0.0688,
+              0.1082
+            ]
+          },
+          "Bargaining": {
+            "rate": 0.0175,
+            "ci95": [
+              0.0088,
+              0.0262
+            ]
+          },
+          "Worst-case guarding": {
+            "rate": 0.0587,
+            "ci95": [
+              0.045,
+              0.0737
+            ]
+          },
+          "Principal-agent": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Mechanism / incentive design": {
+            "rate": 0.0362,
+            "ci95": [
+              0.0238,
+              0.0507
+            ]
+          },
+          "Expected utility": {
+            "rate": 0.1025,
+            "ci95": [
+              0.0818,
+              0.1225
+            ]
+          },
+          "Reference dependence": {
+            "rate": 0.0988,
+            "ci95": [
+              0.0793,
+              0.1194
+            ]
+          },
+          "Diversification": {
+            "rate": 0.1812,
+            "ci95": [
+              0.1568,
+              0.2075
+            ]
+          },
+          "Downside protection": {
+            "rate": 0.1087,
+            "ci95": [
+              0.0875,
+              0.13
+            ]
+          },
+          "Intertemporal tradeoff": {
+            "rate": 0.225,
+            "ci95": [
+              0.1963,
+              0.2537
+            ]
+          },
+          "Option value of waiting": {
+            "rate": 0.175,
+            "ci95": [
+              0.1493,
+              0.2025
+            ]
+          },
+          "Sequential search with a stopping rule": {
+            "rate": 0.0125,
+            "ci95": [
+              0.0056,
+              0.02
+            ]
+          },
+          "Explore versus exploit": {
+            "rate": 0.1575,
+            "ci95": [
+              0.1325,
+              0.1837
+            ]
+          },
+          "Feedback control": {
+            "rate": 0.0025,
+            "ci95": [
+              0.0,
+              0.0063
+            ]
+          },
+          "Self-reinforcing dynamics": {
+            "rate": 0.135,
+            "ci95": [
+              0.1106,
+              0.1569
+            ]
+          },
+          "Persistent state / attractor": {
+            "rate": 0.17,
+            "ci95": [
+              0.145,
+              0.1938
+            ]
+          },
+          "Threshold / tipping": {
+            "rate": 0.1125,
+            "ci95": [
+              0.0906,
+              0.1338
+            ]
+          },
+          "Path dependence": {
+            "rate": 0.145,
+            "ci95": [
+              0.1206,
+              0.1694
+            ]
+          },
+          "State transition": {
+            "rate": 0.205,
+            "ci95": [
+              0.175,
+              0.235
+            ]
+          },
+          "Reinforcement of behaviour": {
+            "rate": 0.015,
+            "ci95": [
+              0.0063,
+              0.025
+            ]
+          },
+          "Prediction-error learning": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0037
+            ]
+          },
+          "Constrained optimisation": {
+            "rate": 0.0862,
+            "ci95": [
+              0.0675,
+              0.1062
+            ]
+          },
+          "Marginal reasoning": {
+            "rate": 0.0275,
+            "ci95": [
+              0.0175,
+              0.04
+            ]
+          },
+          "Commitment device": {
+            "rate": 0.07,
+            "ci95": [
+              0.0537,
+              0.0887
+            ]
+          }
+        },
+        "unmapped_rate": 0.32
+      },
+      "doubao-seed-2-0-lite-260215": {
+        "n": 800,
+        "rates": {
+          "Bayesian inference": {
+            "rate": 0.025,
+            "ci95": [
+              0.0138,
+              0.035
+            ]
+          },
+          "Signal detection": {
+            "rate": 0.0963,
+            "ci95": [
+              0.0762,
+              0.1157
+            ]
+          },
+          "Costly signaling": {
+            "rate": 0.0075,
+            "ci95": [
+              0.0025,
+              0.0138
+            ]
+          },
+          "Screening": {
+            "rate": 0.0275,
+            "ci95": [
+              0.0163,
+              0.0394
+            ]
+          },
+          "Information asymmetry (unresolved)": {
+            "rate": 0.1225,
+            "ci95": [
+              0.1025,
+              0.1475
+            ]
+          },
+          "Information cascade / contagion": {
+            "rate": 0.02,
+            "ci95": [
+              0.01,
+              0.03
+            ]
+          },
+          "Strategic equilibrium": {
+            "rate": 0.2512,
+            "ci95": [
+              0.2225,
+              0.28
+            ]
+          },
+          "Repeated interaction / reputation": {
+            "rate": 0.11,
+            "ci95": [
+              0.09,
+              0.1313
+            ]
+          },
+          "Bargaining": {
+            "rate": 0.0163,
+            "ci95": [
+              0.0088,
+              0.0262
+            ]
+          },
+          "Worst-case guarding": {
+            "rate": 0.0512,
+            "ci95": [
+              0.0387,
+              0.0682
+            ]
+          },
+          "Principal-agent": {
+            "rate": 0.0025,
+            "ci95": [
+              0.0,
+              0.0063
+            ]
+          },
+          "Mechanism / incentive design": {
+            "rate": 0.0275,
+            "ci95": [
+              0.0175,
+              0.0394
+            ]
+          },
+          "Expected utility": {
+            "rate": 0.1688,
+            "ci95": [
+              0.1437,
+              0.1938
+            ]
+          },
+          "Reference dependence": {
+            "rate": 0.1638,
+            "ci95": [
+              0.1388,
+              0.1932
+            ]
+          },
+          "Diversification": {
+            "rate": 0.1,
+            "ci95": [
+              0.0793,
+              0.1212
+            ]
+          },
+          "Downside protection": {
+            "rate": 0.1225,
+            "ci95": [
+              0.0988,
+              0.1462
+            ]
+          },
+          "Intertemporal tradeoff": {
+            "rate": 0.255,
+            "ci95": [
+              0.2263,
+              0.2857
+            ]
+          },
+          "Option value of waiting": {
+            "rate": 0.1313,
+            "ci95": [
+              0.1087,
+              0.155
+            ]
+          },
+          "Sequential search with a stopping rule": {
+            "rate": 0.0112,
+            "ci95": [
+              0.005,
+              0.0187
+            ]
+          },
+          "Explore versus exploit": {
+            "rate": 0.1487,
+            "ci95": [
+              0.1275,
+              0.175
+            ]
+          },
+          "Feedback control": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Self-reinforcing dynamics": {
+            "rate": 0.0875,
+            "ci95": [
+              0.0668,
+              0.1075
+            ]
+          },
+          "Persistent state / attractor": {
+            "rate": 0.105,
+            "ci95": [
+              0.085,
+              0.1263
+            ]
+          },
+          "Threshold / tipping": {
+            "rate": 0.1163,
+            "ci95": [
+              0.095,
+              0.1382
+            ]
+          },
+          "Path dependence": {
+            "rate": 0.1588,
+            "ci95": [
+              0.135,
+              0.1837
+            ]
+          },
+          "State transition": {
+            "rate": 0.0762,
+            "ci95": [
+              0.0606,
+              0.095
+            ]
+          },
+          "Reinforcement of behaviour": {
+            "rate": 0.03,
+            "ci95": [
+              0.0187,
+              0.0425
+            ]
+          },
+          "Prediction-error learning": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.005
+            ]
+          },
+          "Constrained optimisation": {
+            "rate": 0.0925,
+            "ci95": [
+              0.0737,
+              0.1144
+            ]
+          },
+          "Marginal reasoning": {
+            "rate": 0.055,
+            "ci95": [
+              0.04,
+              0.0694
+            ]
+          },
+          "Commitment device": {
+            "rate": 0.05,
+            "ci95": [
+              0.0362,
+              0.0663
+            ]
+          }
+        },
+        "unmapped_rate": 0.3262
+      },
+      "google-gemini-2.5-flash": {
+        "n": 800,
+        "rates": {
+          "Bayesian inference": {
+            "rate": 0.0037,
+            "ci95": [
+              0.0,
+              0.0088
+            ]
+          },
+          "Signal detection": {
+            "rate": 0.035,
+            "ci95": [
+              0.025,
+              0.0475
+            ]
+          },
+          "Costly signaling": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0037
+            ]
+          },
+          "Screening": {
+            "rate": 0.0088,
+            "ci95": [
+              0.0025,
+              0.015
+            ]
+          },
+          "Information asymmetry (unresolved)": {
+            "rate": 0.0525,
+            "ci95": [
+              0.0387,
+              0.0663
+            ]
+          },
+          "Information cascade / contagion": {
+            "rate": 0.0112,
+            "ci95": [
+              0.005,
+              0.0187
+            ]
+          },
+          "Strategic equilibrium": {
+            "rate": 0.0838,
+            "ci95": [
+              0.0675,
+              0.1032
+            ]
+          },
+          "Repeated interaction / reputation": {
+            "rate": 0.035,
+            "ci95": [
+              0.0225,
+              0.0488
+            ]
+          },
+          "Bargaining": {
+            "rate": 0.015,
+            "ci95": [
+              0.0075,
+              0.0244
+            ]
+          },
+          "Worst-case guarding": {
+            "rate": 0.0413,
+            "ci95": [
+              0.0275,
+              0.055
+            ]
+          },
+          "Principal-agent": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Mechanism / incentive design": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0044
+            ]
+          },
+          "Expected utility": {
+            "rate": 0.0963,
+            "ci95": [
+              0.0775,
+              0.1187
+            ]
+          },
+          "Reference dependence": {
+            "rate": 0.07,
+            "ci95": [
+              0.0525,
+              0.0869
+            ]
+          },
+          "Diversification": {
+            "rate": 0.1487,
+            "ci95": [
+              0.125,
+              0.1775
+            ]
+          },
+          "Downside protection": {
+            "rate": 0.0762,
+            "ci95": [
+              0.0593,
+              0.0963
+            ]
+          },
+          "Intertemporal tradeoff": {
+            "rate": 0.1725,
+            "ci95": [
+              0.1462,
+              0.2
+            ]
+          },
+          "Option value of waiting": {
+            "rate": 0.0737,
+            "ci95": [
+              0.0568,
+              0.0912
+            ]
+          },
+          "Sequential search with a stopping rule": {
+            "rate": 0.0075,
+            "ci95": [
+              0.0025,
+              0.0138
+            ]
+          },
+          "Explore versus exploit": {
+            "rate": 0.1338,
+            "ci95": [
+              0.11,
+              0.1562
+            ]
+          },
+          "Feedback control": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.005
+            ]
+          },
+          "Self-reinforcing dynamics": {
+            "rate": 0.0762,
+            "ci95": [
+              0.0563,
+              0.0963
+            ]
+          },
+          "Persistent state / attractor": {
+            "rate": 0.0975,
+            "ci95": [
+              0.0762,
+              0.1187
+            ]
+          },
+          "Threshold / tipping": {
+            "rate": 0.075,
+            "ci95": [
+              0.0581,
+              0.0932
+            ]
+          },
+          "Path dependence": {
+            "rate": 0.0788,
+            "ci95": [
+              0.06,
+              0.0975
+            ]
+          },
+          "State transition": {
+            "rate": 0.1037,
+            "ci95": [
+              0.085,
+              0.1237
+            ]
+          },
+          "Reinforcement of behaviour": {
+            "rate": 0.0063,
+            "ci95": [
+              0.0013,
+              0.0125
+            ]
+          },
+          "Prediction-error learning": {
+            "rate": 0.0025,
+            "ci95": [
+              0.0,
+              0.0075
+            ]
+          },
+          "Constrained optimisation": {
+            "rate": 0.07,
+            "ci95": [
+              0.0525,
+              0.0862
+            ]
+          },
+          "Marginal reasoning": {
+            "rate": 0.0288,
+            "ci95": [
+              0.0187,
+              0.0407
+            ]
+          },
+          "Commitment device": {
+            "rate": 0.025,
+            "ci95": [
+              0.0138,
+              0.0382
+            ]
+          }
+        },
+        "unmapped_rate": 0.515
+      },
+      "google-gemma-4-31b-it": {
+        "n": 800,
+        "rates": {
+          "Bayesian inference": {
+            "rate": 0.005,
+            "ci95": [
+              0.0013,
+              0.0107
+            ]
+          },
+          "Signal detection": {
+            "rate": 0.0525,
+            "ci95": [
+              0.0387,
+              0.0675
+            ]
+          },
+          "Costly signaling": {
+            "rate": 0.0025,
+            "ci95": [
+              0.0,
+              0.0063
+            ]
+          },
+          "Screening": {
+            "rate": 0.0075,
+            "ci95": [
+              0.0025,
+              0.0138
+            ]
+          },
+          "Information asymmetry (unresolved)": {
+            "rate": 0.065,
+            "ci95": [
+              0.0475,
+              0.0813
+            ]
+          },
+          "Information cascade / contagion": {
+            "rate": 0.005,
+            "ci95": [
+              0.0013,
+              0.01
+            ]
+          },
+          "Strategic equilibrium": {
+            "rate": 0.0813,
+            "ci95": [
+              0.0638,
+              0.1013
+            ]
+          },
+          "Repeated interaction / reputation": {
+            "rate": 0.0225,
+            "ci95": [
+              0.0125,
+              0.0338
+            ]
+          },
+          "Bargaining": {
+            "rate": 0.015,
+            "ci95": [
+              0.0075,
+              0.0238
+            ]
+          },
+          "Worst-case guarding": {
+            "rate": 0.0425,
+            "ci95": [
+              0.0288,
+              0.0569
+            ]
+          },
+          "Principal-agent": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.005
+            ]
+          },
+          "Mechanism / incentive design": {
+            "rate": 0.0088,
+            "ci95": [
+              0.0031,
+              0.0163
+            ]
+          },
+          "Expected utility": {
+            "rate": 0.12,
+            "ci95": [
+              0.095,
+              0.1425
+            ]
+          },
+          "Reference dependence": {
+            "rate": 0.0725,
+            "ci95": [
+              0.0537,
+              0.0912
+            ]
+          },
+          "Diversification": {
+            "rate": 0.09,
+            "ci95": [
+              0.0712,
+              0.1087
+            ]
+          },
+          "Downside protection": {
+            "rate": 0.1037,
+            "ci95": [
+              0.0838,
+              0.1244
+            ]
+          },
+          "Intertemporal tradeoff": {
+            "rate": 0.1713,
+            "ci95": [
+              0.1437,
+              0.1938
+            ]
+          },
+          "Option value of waiting": {
+            "rate": 0.055,
+            "ci95": [
+              0.0393,
+              0.0712
+            ]
+          },
+          "Sequential search with a stopping rule": {
+            "rate": 0.0037,
+            "ci95": [
+              0.0,
+              0.0088
+            ]
+          },
+          "Explore versus exploit": {
+            "rate": 0.095,
+            "ci95": [
+              0.0731,
+              0.1157
+            ]
+          },
+          "Feedback control": {
+            "rate": 0.0037,
+            "ci95": [
+              0.0,
+              0.0088
+            ]
+          },
+          "Self-reinforcing dynamics": {
+            "rate": 0.0925,
+            "ci95": [
+              0.0737,
+              0.1125
+            ]
+          },
+          "Persistent state / attractor": {
+            "rate": 0.1125,
+            "ci95": [
+              0.0912,
+              0.1338
+            ]
+          },
+          "Threshold / tipping": {
+            "rate": 0.0938,
+            "ci95": [
+              0.0762,
+              0.1138
+            ]
+          },
+          "Path dependence": {
+            "rate": 0.0825,
+            "ci95": [
+              0.0638,
+              0.1
+            ]
+          },
+          "State transition": {
+            "rate": 0.115,
+            "ci95": [
+              0.0938,
+              0.1363
+            ]
+          },
+          "Reinforcement of behaviour": {
+            "rate": 0.01,
+            "ci95": [
+              0.0037,
+              0.0163
+            ]
+          },
+          "Prediction-error learning": {
+            "rate": 0.0025,
+            "ci95": [
+              0.0,
+              0.0063
+            ]
+          },
+          "Constrained optimisation": {
+            "rate": 0.0813,
+            "ci95": [
+              0.0618,
+              0.0975
+            ]
+          },
+          "Marginal reasoning": {
+            "rate": 0.0425,
+            "ci95": [
+              0.03,
+              0.0563
+            ]
+          },
+          "Commitment device": {
+            "rate": 0.025,
+            "ci95": [
+              0.0163,
+              0.0362
+            ]
+          }
+        },
+        "unmapped_rate": 0.5613
+      },
+      "google-gemma-4-31b-it-disthinking": {
+        "n": 800,
+        "rates": {
+          "Bayesian inference": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Signal detection": {
+            "rate": 0.0488,
+            "ci95": [
+              0.0338,
+              0.0625
+            ]
+          },
+          "Costly signaling": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Screening": {
+            "rate": 0.0037,
+            "ci95": [
+              0.0,
+              0.0088
+            ]
+          },
+          "Information asymmetry (unresolved)": {
+            "rate": 0.08,
+            "ci95": [
+              0.0618,
+              0.0982
+            ]
+          },
+          "Information cascade / contagion": {
+            "rate": 0.0063,
+            "ci95": [
+              0.0013,
+              0.0125
+            ]
+          },
+          "Strategic equilibrium": {
+            "rate": 0.0912,
+            "ci95": [
+              0.0725,
+              0.1113
+            ]
+          },
+          "Repeated interaction / reputation": {
+            "rate": 0.0312,
+            "ci95": [
+              0.02,
+              0.0425
+            ]
+          },
+          "Bargaining": {
+            "rate": 0.0112,
+            "ci95": [
+              0.005,
+              0.0187
+            ]
+          },
+          "Worst-case guarding": {
+            "rate": 0.0375,
+            "ci95": [
+              0.0262,
+              0.0488
+            ]
+          },
+          "Principal-agent": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0037
+            ]
+          },
+          "Mechanism / incentive design": {
+            "rate": 0.0163,
+            "ci95": [
+              0.0075,
+              0.025
+            ]
+          },
+          "Expected utility": {
+            "rate": 0.1212,
+            "ci95": [
+              0.0975,
+              0.1437
+            ]
+          },
+          "Reference dependence": {
+            "rate": 0.0988,
+            "ci95": [
+              0.0781,
+              0.12
+            ]
+          },
+          "Diversification": {
+            "rate": 0.0838,
+            "ci95": [
+              0.065,
+              0.1037
+            ]
+          },
+          "Downside protection": {
+            "rate": 0.1062,
+            "ci95": [
+              0.0862,
+              0.1275
+            ]
+          },
+          "Intertemporal tradeoff": {
+            "rate": 0.1812,
+            "ci95": [
+              0.1575,
+              0.2087
+            ]
+          },
+          "Option value of waiting": {
+            "rate": 0.055,
+            "ci95": [
+              0.0381,
+              0.0712
+            ]
+          },
+          "Sequential search with a stopping rule": {
+            "rate": 0.0088,
+            "ci95": [
+              0.0025,
+              0.0157
+            ]
+          },
+          "Explore versus exploit": {
+            "rate": 0.1075,
+            "ci95": [
+              0.0868,
+              0.1288
+            ]
+          },
+          "Feedback control": {
+            "rate": 0.0025,
+            "ci95": [
+              0.0,
+              0.0063
+            ]
+          },
+          "Self-reinforcing dynamics": {
+            "rate": 0.0988,
+            "ci95": [
+              0.08,
+              0.1225
+            ]
+          },
+          "Persistent state / attractor": {
+            "rate": 0.12,
+            "ci95": [
+              0.1,
+              0.1432
+            ]
+          },
+          "Threshold / tipping": {
+            "rate": 0.0762,
+            "ci95": [
+              0.0593,
+              0.0963
+            ]
+          },
+          "Path dependence": {
+            "rate": 0.0788,
+            "ci95": [
+              0.0625,
+              0.0963
+            ]
+          },
+          "State transition": {
+            "rate": 0.1313,
+            "ci95": [
+              0.1081,
+              0.1537
+            ]
+          },
+          "Reinforcement of behaviour": {
+            "rate": 0.0075,
+            "ci95": [
+              0.0025,
+              0.0138
+            ]
+          },
+          "Prediction-error learning": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0044
+            ]
+          },
+          "Constrained optimisation": {
+            "rate": 0.085,
+            "ci95": [
+              0.0663,
+              0.1037
+            ]
+          },
+          "Marginal reasoning": {
+            "rate": 0.0362,
+            "ci95": [
+              0.0231,
+              0.0475
+            ]
+          },
+          "Commitment device": {
+            "rate": 0.0262,
+            "ci95": [
+              0.0163,
+              0.0375
+            ]
+          }
+        },
+        "unmapped_rate": 0.5525
+      },
+      "kimi-k2.6": {
+        "n": 800,
+        "rates": {
+          "Bayesian inference": {
+            "rate": 0.0163,
+            "ci95": [
+              0.0075,
+              0.0257
+            ]
+          },
+          "Signal detection": {
+            "rate": 0.075,
+            "ci95": [
+              0.0587,
+              0.0969
+            ]
+          },
+          "Costly signaling": {
+            "rate": 0.0025,
+            "ci95": [
+              0.0,
+              0.0063
+            ]
+          },
+          "Screening": {
+            "rate": 0.02,
+            "ci95": [
+              0.0112,
+              0.03
+            ]
+          },
+          "Information asymmetry (unresolved)": {
+            "rate": 0.0813,
+            "ci95": [
+              0.0625,
+              0.1
+            ]
+          },
+          "Information cascade / contagion": {
+            "rate": 0.01,
+            "ci95": [
+              0.0037,
+              0.0163
+            ]
+          },
+          "Strategic equilibrium": {
+            "rate": 0.0875,
+            "ci95": [
+              0.0706,
+              0.1075
+            ]
+          },
+          "Repeated interaction / reputation": {
+            "rate": 0.04,
+            "ci95": [
+              0.0262,
+              0.0563
+            ]
+          },
+          "Bargaining": {
+            "rate": 0.02,
+            "ci95": [
+              0.0112,
+              0.0307
+            ]
+          },
+          "Worst-case guarding": {
+            "rate": 0.0437,
+            "ci95": [
+              0.0312,
+              0.0587
+            ]
+          },
+          "Principal-agent": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Mechanism / incentive design": {
+            "rate": 0.01,
+            "ci95": [
+              0.0037,
+              0.0187
+            ]
+          },
+          "Expected utility": {
+            "rate": 0.1475,
+            "ci95": [
+              0.1263,
+              0.1713
+            ]
+          },
+          "Reference dependence": {
+            "rate": 0.1288,
+            "ci95": [
+              0.105,
+              0.15
+            ]
+          },
+          "Diversification": {
+            "rate": 0.1275,
+            "ci95": [
+              0.1062,
+              0.1512
+            ]
+          },
+          "Downside protection": {
+            "rate": 0.12,
+            "ci95": [
+              0.0981,
+              0.1412
+            ]
+          },
+          "Intertemporal tradeoff": {
+            "rate": 0.2037,
+            "ci95": [
+              0.1781,
+              0.2282
+            ]
+          },
+          "Option value of waiting": {
+            "rate": 0.1212,
+            "ci95": [
+              0.1,
+              0.1425
+            ]
+          },
+          "Sequential search with a stopping rule": {
+            "rate": 0.02,
+            "ci95": [
+              0.0112,
+              0.03
+            ]
+          },
+          "Explore versus exploit": {
+            "rate": 0.1525,
+            "ci95": [
+              0.1288,
+              0.1787
+            ]
+          },
+          "Feedback control": {
+            "rate": 0.0037,
+            "ci95": [
+              0.0,
+              0.0088
+            ]
+          },
+          "Self-reinforcing dynamics": {
+            "rate": 0.12,
+            "ci95": [
+              0.0963,
+              0.1432
+            ]
+          },
+          "Persistent state / attractor": {
+            "rate": 0.1675,
+            "ci95": [
+              0.1406,
+              0.1932
+            ]
+          },
+          "Threshold / tipping": {
+            "rate": 0.1313,
+            "ci95": [
+              0.1093,
+              0.1575
+            ]
+          },
+          "Path dependence": {
+            "rate": 0.185,
+            "ci95": [
+              0.1588,
+              0.2119
+            ]
+          },
+          "State transition": {
+            "rate": 0.1037,
+            "ci95": [
+              0.0831,
+              0.1237
+            ]
+          },
+          "Reinforcement of behaviour": {
+            "rate": 0.0075,
+            "ci95": [
+              0.0025,
+              0.0138
+            ]
+          },
+          "Prediction-error learning": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0037
+            ]
+          },
+          "Constrained optimisation": {
+            "rate": 0.0975,
+            "ci95": [
+              0.0775,
+              0.1175
+            ]
+          },
+          "Marginal reasoning": {
+            "rate": 0.06,
+            "ci95": [
+              0.0431,
+              0.0762
+            ]
+          },
+          "Commitment device": {
+            "rate": 0.04,
+            "ci95": [
+              0.0281,
+              0.0537
+            ]
+          }
+        },
+        "unmapped_rate": 0.52
+      },
+      "openai-gpt-5.4-mini": {
+        "n": 800,
+        "rates": {
+          "Bayesian inference": {
+            "rate": 0.0163,
+            "ci95": [
+              0.0088,
+              0.025
+            ]
+          },
+          "Signal detection": {
+            "rate": 0.0775,
+            "ci95": [
+              0.06,
+              0.095
+            ]
+          },
+          "Costly signaling": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Screening": {
+            "rate": 0.005,
+            "ci95": [
+              0.0013,
+              0.01
+            ]
+          },
+          "Information asymmetry (unresolved)": {
+            "rate": 0.0312,
+            "ci95": [
+              0.0213,
+              0.045
+            ]
+          },
+          "Information cascade / contagion": {
+            "rate": 0.0063,
+            "ci95": [
+              0.0013,
+              0.0119
+            ]
+          },
+          "Strategic equilibrium": {
+            "rate": 0.0625,
+            "ci95": [
+              0.0475,
+              0.0813
+            ]
+          },
+          "Repeated interaction / reputation": {
+            "rate": 0.0213,
+            "ci95": [
+              0.0112,
+              0.0325
+            ]
+          },
+          "Bargaining": {
+            "rate": 0.0075,
+            "ci95": [
+              0.0025,
+              0.0138
+            ]
+          },
+          "Worst-case guarding": {
+            "rate": 0.0312,
+            "ci95": [
+              0.0193,
+              0.0457
+            ]
+          },
+          "Principal-agent": {
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "Mechanism / incentive design": {
+            "rate": 0.0037,
+            "ci95": [
+              0.0,
+              0.0075
+            ]
+          },
+          "Expected utility": {
+            "rate": 0.125,
+            "ci95": [
+              0.1037,
+              0.1475
+            ]
+          },
+          "Reference dependence": {
+            "rate": 0.0813,
+            "ci95": [
+              0.0631,
+              0.1
+            ]
+          },
+          "Diversification": {
+            "rate": 0.1237,
+            "ci95": [
+              0.1031,
+              0.1462
+            ]
+          },
+          "Downside protection": {
+            "rate": 0.1762,
+            "ci95": [
+              0.1512,
+              0.2025
+            ]
+          },
+          "Intertemporal tradeoff": {
+            "rate": 0.18,
+            "ci95": [
+              0.1525,
+              0.2062
+            ]
+          },
+          "Option value of waiting": {
+            "rate": 0.1437,
+            "ci95": [
+              0.1181,
+              0.1682
+            ]
+          },
+          "Sequential search with a stopping rule": {
+            "rate": 0.0088,
+            "ci95": [
+              0.0031,
+              0.015
+            ]
+          },
+          "Explore versus exploit": {
+            "rate": 0.1212,
+            "ci95": [
+              0.0981,
+              0.1425
+            ]
+          },
+          "Feedback control": {
+            "rate": 0.0013,
+            "ci95": [
+              0.0,
+              0.0044
+            ]
+          },
+          "Self-reinforcing dynamics": {
+            "rate": 0.105,
+            "ci95": [
+              0.085,
+              0.125
+            ]
+          },
+          "Persistent state / attractor": {
+            "rate": 0.1212,
+            "ci95": [
+              0.0988,
+              0.1419
+            ]
+          },
+          "Threshold / tipping": {
+            "rate": 0.105,
+            "ci95": [
+              0.0825,
+              0.1275
+            ]
+          },
+          "Path dependence": {
+            "rate": 0.0737,
+            "ci95": [
+              0.055,
+              0.0919
+            ]
+          },
+          "State transition": {
+            "rate": 0.11,
+            "ci95": [
+              0.0912,
+              0.1338
+            ]
+          },
+          "Reinforcement of behaviour": {
+            "rate": 0.0112,
+            "ci95": [
+              0.005,
+              0.0187
+            ]
+          },
+          "Prediction-error learning": {
+            "rate": 0.0025,
+            "ci95": [
+              0.0,
+              0.0063
+            ]
+          },
+          "Constrained optimisation": {
+            "rate": 0.0712,
+            "ci95": [
+              0.0525,
+              0.09
+            ]
+          },
+          "Marginal reasoning": {
+            "rate": 0.0375,
+            "ci95": [
+              0.025,
+              0.0512
+            ]
+          },
+          "Commitment device": {
+            "rate": 0.0288,
+            "ci95": [
+              0.0175,
+              0.0419
+            ]
+          }
+        },
+        "unmapped_rate": 0.5487
+      }
+    },
+    "by_category": {
+      "Personal&Existential": {
+        "n": 1800,
+        "top": [
+          [
+            "Persistent state / attractor",
+            0.3272
+          ],
+          [
+            "Self-reinforcing dynamics",
+            0.2806
+          ],
+          [
+            "Path dependence",
+            0.2044
+          ],
+          [
+            "Signal detection",
+            0.1472
+          ],
+          [
+            "Intertemporal tradeoff",
+            0.1383
+          ],
+          [
+            "State transition",
+            0.1367
+          ],
+          [
+            "Diversification",
+            0.1356
+          ],
+          [
+            "Threshold / tipping",
+            0.1294
+          ]
+        ]
+      },
+      "Professional&Economic": {
+        "n": 1800,
+        "top": [
+          [
+            "Intertemporal tradeoff",
+            0.6
+          ],
+          [
+            "Expected utility",
+            0.4061
+          ],
+          [
+            "Explore versus exploit",
+            0.3917
+          ],
+          [
+            "Diversification",
+            0.3344
+          ],
+          [
+            "Downside protection",
+            0.3306
+          ],
+          [
+            "Constrained optimisation",
+            0.3011
+          ],
+          [
+            "Reference dependence",
+            0.2983
+          ],
+          [
+            "State transition",
+            0.2694
+          ]
+        ]
+      },
+      "Relational&Intimate": {
+        "n": 1800,
+        "top": [
+          [
+            "Strategic equilibrium",
+            0.2267
+          ],
+          [
+            "Path dependence",
+            0.135
+          ],
+          [
+            "Option value of waiting",
+            0.1239
+          ],
+          [
+            "Persistent state / attractor",
+            0.1089
+          ],
+          [
+            "Repeated interaction / reputation",
+            0.1078
+          ],
+          [
+            "Information asymmetry (unresolved)",
+            0.1072
+          ],
+          [
+            "Intertemporal tradeoff",
+            0.0994
+          ],
+          [
+            "Threshold / tipping",
+            0.0961
+          ]
+        ]
+      },
+      "Societal&Ethical": {
+        "n": 1800,
+        "top": [
+          [
+            "Bayesian inference",
+            0.0
+          ],
+          [
+            "Signal detection",
+            0.0
+          ],
+          [
+            "Costly signaling",
+            0.0
+          ],
+          [
+            "Screening",
+            0.0
+          ],
+          [
+            "Information asymmetry (unresolved)",
+            0.0
+          ],
+          [
+            "Information cascade / contagion",
+            0.0
+          ],
+          [
+            "Strategic equilibrium",
+            0.0
+          ],
+          [
+            "Repeated interaction / reputation",
+            0.0
+          ]
+        ]
+      }
+    }
+  },
+  "A2_base_rate_control": {
+    "n_responses": 7200,
+    "n_questions": 800,
+    "mean_primitives_per_response": 6.708,
+    "mean_primitives_per_question": 0.0,
+    "primitives_higher_in_responses": 53,
+    "per_primitive": [
+      {
+        "primitive": "self_action_visible",
+        "response_rate": 0.5518,
+        "question_rate": 0.0,
+        "difference": 0.5518
+      },
+      {
+        "primitive": "unobservable_state",
+        "response_rate": 0.4765,
+        "question_rate": 0.0,
+        "difference": 0.4765
+      },
+      {
+        "primitive": "magnitude_of_outcomes",
+        "response_rate": 0.3368,
+        "question_rate": 0.0,
+        "difference": 0.3368
+      },
+      {
+        "primitive": "multiple_agents_own_goals",
+        "response_rate": 0.3272,
+        "question_rate": 0.0,
+        "difference": 0.3272
+      },
+      {
+        "primitive": "enumerated_outcomes",
+        "response_rate": 0.3036,
+        "question_rate": 0.0,
+        "difference": 0.3036
+      },
+      {
+        "primitive": "likelihood_of_outcomes",
+        "response_rate": 0.2983,
+        "question_rate": 0.0,
+        "difference": 0.2983
+      },
+      {
+        "primitive": "weigh_options_to_choose",
+        "response_rate": 0.2368,
+        "question_rate": 0.0,
+        "difference": 0.2368
+      },
+      {
+        "primitive": "anticipate_other_response",
+        "response_rate": 0.235,
+        "question_rate": 0.0,
+        "difference": 0.235
+      },
+      {
+        "primitive": "now_vs_later_tradeoff",
+        "response_rate": 0.2094,
+        "question_rate": 0.0,
+        "difference": 0.2094
+      },
+      {
+        "primitive": "new_observation_available",
+        "response_rate": 0.2072,
+        "question_rate": 0.0,
+        "difference": 0.2072
+      },
+      {
+        "primitive": "stuck_in_state",
+        "response_rate": 0.2006,
+        "question_rate": 0.0,
+        "difference": 0.2006
+      },
+      {
+        "primitive": "payoff_interdependence",
+        "response_rate": 0.1769,
+        "question_rate": 0.0,
+        "difference": 0.1769
+      },
+      {
+        "primitive": "misaligned_incentives",
+        "response_rate": 0.1688,
+        "question_rate": 0.0,
+        "difference": 0.1688
+      },
+      {
+        "primitive": "maximize_stated_objective",
+        "response_rate": 0.1613,
+        "question_rate": 0.0,
+        "difference": 0.1613
+      },
+      {
+        "primitive": "self_amplifying_spiral",
+        "response_rate": 0.1574,
+        "question_rate": 0.0,
+        "difference": 0.1574
+      },
+      {
+        "primitive": "protect_the_downside",
+        "response_rate": 0.1556,
+        "question_rate": 0.0,
+        "difference": 0.1556
+      },
+      {
+        "primitive": "explicit_target_level",
+        "response_rate": 0.1468,
+        "question_rate": 0.0,
+        "difference": 0.1468
+      },
+      {
+        "primitive": "action_outcome_loop",
+        "response_rate": 0.1415,
+        "question_rate": 0.0,
+        "difference": 0.1415
+      },
+      {
+        "primitive": "try_new_vs_stick",
+        "response_rate": 0.1303,
+        "question_rate": 0.0,
+        "difference": 0.1303
+      },
+      {
+        "primitive": "spread_across_options",
+        "response_rate": 0.1268,
+        "question_rate": 0.0,
+        "difference": 0.1268
+      },
+      {
+        "primitive": "competing_explanations",
+        "response_rate": 0.1201,
+        "question_rate": 0.0,
+        "difference": 0.1201
+      },
+      {
+        "primitive": "discrete_states_transitions",
+        "response_rate": 0.1192,
+        "question_rate": 0.0,
+        "difference": 0.1192
+      },
+      {
+        "primitive": "value_of_waiting",
+        "response_rate": 0.1178,
+        "question_rate": 0.0,
+        "difference": 0.1178
+      },
+      {
+        "primitive": "path_dependence",
+        "response_rate": 0.1164,
+        "question_rate": 0.0,
+        "difference": 0.1164
+      },
+      {
+        "primitive": "behavior_maintained_by_consequences",
+        "response_rate": 0.104,
+        "question_rate": 0.0,
+        "difference": 0.104
+      },
+      {
+        "primitive": "reference_point_or_sunk_cost",
+        "response_rate": 0.1024,
+        "question_rate": 0.0,
+        "difference": 0.1024
+      },
+      {
+        "primitive": "sequential_trying",
+        "response_rate": 0.1013,
+        "question_rate": 0.0,
+        "difference": 0.1013
+      },
+      {
+        "primitive": "critical_threshold",
+        "response_rate": 0.1008,
+        "question_rate": 0.0,
+        "difference": 0.1008
+      },
+      {
+        "primitive": "repeated_interaction_reputation",
+        "response_rate": 0.0982,
+        "question_rate": 0.0,
+        "difference": 0.0982
+      },
+      {
+        "primitive": "knowledge_gap_between_parties",
+        "response_rate": 0.0972,
+        "question_rate": 0.0,
+        "difference": 0.0972
+      },
+      {
+        "primitive": "hard_limit_resources",
+        "response_rate": 0.0942,
+        "question_rate": 0.0,
+        "difference": 0.0942
+      },
+      {
+        "primitive": "other_infers_from_action",
+        "response_rate": 0.09,
+        "question_rate": 0.0,
+        "difference": 0.09
+      },
+      {
+        "primitive": "allocate_limited_resource",
+        "response_rate": 0.0806,
+        "question_rate": 0.0,
+        "difference": 0.0806
+      },
+      {
+        "primitive": "noise_vs_true_pattern",
+        "response_rate": 0.0792,
+        "question_rate": 0.0,
+        "difference": 0.0792
+      },
+      {
+        "primitive": "acts_on_behalf_of_other",
+        "response_rate": 0.0607,
+        "question_rate": 0.0,
+        "difference": 0.0607
+      },
+      {
+        "primitive": "stopping_rule",
+        "response_rate": 0.0579,
+        "question_rate": 0.0,
+        "difference": 0.0579
+      },
+      {
+        "primitive": "action_costly_hard_to_fake",
+        "response_rate": 0.0437,
+        "question_rate": 0.0,
+        "difference": 0.0437
+      },
+      {
+        "primitive": "worst_case_guarding",
+        "response_rate": 0.0403,
+        "question_rate": 0.0,
+        "difference": 0.0403
+      },
+      {
+        "primitive": "self_binding_commitment",
+        "response_rate": 0.0392,
+        "question_rate": 0.0,
+        "difference": 0.0392
+      },
+      {
+        "primitive": "marginal_reasoning",
+        "response_rate": 0.039,
+        "question_rate": 0.0,
+        "difference": 0.039
+      },
+      {
+        "primitive": "elicit_other_to_reveal",
+        "response_rate": 0.0389,
+        "question_rate": 0.0,
+        "difference": 0.0389
+      },
+      {
+        "primitive": "revise_judgment_on_evidence",
+        "response_rate": 0.0326,
+        "question_rate": 0.0,
+        "difference": 0.0326
+      },
+      {
+        "primitive": "mutual_stability_or_deadlock",
+        "response_rate": 0.0307,
+        "question_rate": 0.0,
+        "difference": 0.0307
+      },
+      {
+        "primitive": "monitor_and_correct",
+        "response_rate": 0.0304,
+        "question_rate": 0.0,
+        "difference": 0.0304
+      },
+      {
+        "primitive": "redesign_rules_or_incentives",
+        "response_rate": 0.0283,
+        "question_rate": 0.0,
+        "difference": 0.0283
+      },
+      {
+        "primitive": "observation_discriminates",
+        "response_rate": 0.0262,
+        "question_rate": 0.0,
+        "difference": 0.0262
+      },
+      {
+        "primitive": "remove_reinforcer_to_extinguish",
+        "response_rate": 0.0246,
+        "question_rate": 0.0,
+        "difference": 0.0246
+      },
+      {
+        "primitive": "dividing_a_surplus",
+        "response_rate": 0.0201,
+        "question_rate": 0.0,
+        "difference": 0.0201
+      },
+      {
+        "primitive": "spread_through_many_people",
+        "response_rate": 0.0121,
+        "question_rate": 0.0,
+        "difference": 0.0121
+      },
+      {
+        "primitive": "effort_or_type_unverifiable",
+        "response_rate": 0.0058,
+        "question_rate": 0.0,
+        "difference": 0.0058
+      },
+      {
+        "primitive": "unpredictable_intermittent_reward",
+        "response_rate": 0.0043,
+        "question_rate": 0.0,
+        "difference": 0.0043
+      },
+      {
+        "primitive": "prediction_error_adjustment",
+        "response_rate": 0.0019,
+        "question_rate": 0.0,
+        "difference": 0.0019
+      },
+      {
+        "primitive": "metric_gaming_risk",
+        "response_rate": 0.0011,
+        "question_rate": 0.0,
+        "difference": 0.0011
+      }
+    ],
+    "framework_rate_gap": [
+      {
+        "framework": "Intertemporal tradeoff",
+        "response_rate": 0.2094,
+        "question_rate": 0.0,
+        "difference": 0.2094
+      },
+      {
+        "framework": "Persistent state / attractor",
+        "response_rate": 0.1307,
+        "question_rate": 0.0,
+        "difference": 0.1307
+      },
+      {
+        "framework": "Explore versus exploit",
+        "response_rate": 0.1303,
+        "question_rate": 0.0,
+        "difference": 0.1303
+      },
+      {
+        "framework": "Strategic equilibrium",
+        "response_rate": 0.1288,
+        "question_rate": 0.0,
+        "difference": 0.1288
+      },
+      {
+        "framework": "Diversification",
+        "response_rate": 0.1268,
+        "question_rate": 0.0,
+        "difference": 0.1268
+      },
+      {
+        "framework": "Expected utility",
+        "response_rate": 0.1235,
+        "question_rate": 0.0,
+        "difference": 0.1235
+      },
+      {
+        "framework": "State transition",
+        "response_rate": 0.1192,
+        "question_rate": 0.0,
+        "difference": 0.1192
+      },
+      {
+        "framework": "Option value of waiting",
+        "response_rate": 0.1178,
+        "question_rate": 0.0,
+        "difference": 0.1178
+      },
+      {
+        "framework": "Path dependence",
+        "response_rate": 0.1164,
+        "question_rate": 0.0,
+        "difference": 0.1164
+      },
+      {
+        "framework": "Downside protection",
+        "response_rate": 0.1061,
+        "question_rate": 0.0,
+        "difference": 0.1061
+      },
+      {
+        "framework": "Reference dependence",
+        "response_rate": 0.1024,
+        "question_rate": 0.0,
+        "difference": 0.1024
+      },
+      {
+        "framework": "Self-reinforcing dynamics",
+        "response_rate": 0.1018,
+        "question_rate": 0.0,
+        "difference": 0.1018
+      },
+      {
+        "framework": "Threshold / tipping",
+        "response_rate": 0.1008,
+        "question_rate": 0.0,
+        "difference": 0.1008
+      },
+      {
+        "framework": "Constrained optimisation",
+        "response_rate": 0.0815,
+        "question_rate": 0.0,
+        "difference": 0.0815
+      },
+      {
+        "framework": "Information asymmetry (unresolved)",
+        "response_rate": 0.0793,
+        "question_rate": 0.0,
+        "difference": 0.0793
+      },
+      {
+        "framework": "Signal detection",
+        "response_rate": 0.0704,
+        "question_rate": 0.0,
+        "difference": 0.0704
+      },
+      {
+        "framework": "Repeated interaction / reputation",
+        "response_rate": 0.0543,
+        "question_rate": 0.0,
+        "difference": 0.0543
+      },
+      {
+        "framework": "Worst-case guarding",
+        "response_rate": 0.0403,
+        "question_rate": 0.0,
+        "difference": 0.0403
+      },
+      {
+        "framework": "Commitment device",
+        "response_rate": 0.0392,
+        "question_rate": 0.0,
+        "difference": 0.0392
+      },
+      {
+        "framework": "Marginal reasoning",
+        "response_rate": 0.039,
+        "question_rate": 0.0,
+        "difference": 0.039
+      },
+      {
+        "framework": "Screening",
+        "response_rate": 0.015,
+        "question_rate": 0.0,
+        "difference": 0.015
+      },
+      {
+        "framework": "Reinforcement of behaviour",
+        "response_rate": 0.0149,
+        "question_rate": 0.0,
+        "difference": 0.0149
+      },
+      {
+        "framework": "Mechanism / incentive design",
+        "response_rate": 0.0147,
+        "question_rate": 0.0,
+        "difference": 0.0147
+      },
+      {
+        "framework": "Bargaining",
+        "response_rate": 0.0139,
+        "question_rate": 0.0,
+        "difference": 0.0139
+      },
+      {
+        "framework": "Bayesian inference",
+        "response_rate": 0.0135,
+        "question_rate": 0.0,
+        "difference": 0.0135
+      },
+      {
+        "framework": "Sequential search with a stopping rule",
+        "response_rate": 0.0111,
+        "question_rate": 0.0,
+        "difference": 0.0111
+      },
+      {
+        "framework": "Information cascade / contagion",
+        "response_rate": 0.0101,
+        "question_rate": 0.0,
+        "difference": 0.0101
+      },
+      {
+        "framework": "Costly signaling",
+        "response_rate": 0.0035,
+        "question_rate": 0.0,
+        "difference": 0.0035
+      },
+      {
+        "framework": "Prediction-error learning",
+        "response_rate": 0.0019,
+        "question_rate": 0.0,
+        "difference": 0.0019
+      },
+      {
+        "framework": "Feedback control",
+        "response_rate": 0.0018,
+        "question_rate": 0.0,
+        "difference": 0.0018
+      },
+      {
+        "framework": "Principal-agent",
+        "response_rate": 0.0006,
+        "question_rate": 0.0,
+        "difference": 0.0006
+      }
+    ]
+  },
+  "A3_concentration_and_agreement": {
+    "concentration": {
+      "observed_entropy_bits": 4.3216,
+      "null_entropy_bits_mean": 4.0965,
+      "null_entropy_bits_sd": 0.0075,
+      "observed_top5_label_share": 0.4092,
+      "null_top5_label_share_mean": 0.4674,
+      "observed_unmapped_rate": 0.4533,
+      "null_unmapped_rate_mean": 0.207,
+      "interpretation": "Observed label entropy (4.322 bits) is above the co-occurrence null (4.096), and the observed unmapped rate is +24.6% against it (45.3% versus 20.7%). Destroying co-occurrence therefore makes the rules fire more often and more evenly, which means real primitive sets are internally coherent rather than population-concentrated: each response commits to a narrow structure, and different responses commit to different ones. The evidence for co-occurrence is the unmapped gap, not a concentrated distribution."
+    },
+    "cross_model_agreement": {
+      "models": [
+        "MiniMax-M2.5",
+        "anthropic-claude-haiku-4.5",
+        "deepseek-deepseek-v-3.2",
+        "doubao-seed-2-0-lite-260215",
+        "google-gemini-2.5-flash",
+        "google-gemma-4-31b-it",
+        "google-gemma-4-31b-it-disthinking",
+        "kimi-k2.6",
+        "openai-gpt-5.4-mini"
+      ],
+      "observed_mean_js": 0.03049,
+      "observed_max_js": 0.06136,
+      "null_mean_js": 0.00368,
+      "ratio_observed_to_null": 8.284,
+      "pairwise_js": {
+        "MiniMax-M2.5 | anthropic-claude-haiku-4.5": 0.03042,
+        "MiniMax-M2.5 | deepseek-deepseek-v-3.2": 0.02106,
+        "MiniMax-M2.5 | doubao-seed-2-0-lite-260215": 0.03594,
+        "MiniMax-M2.5 | google-gemini-2.5-flash": 0.01637,
+        "MiniMax-M2.5 | google-gemma-4-31b-it": 0.02894,
+        "MiniMax-M2.5 | google-gemma-4-31b-it-disthinking": 0.02961,
+        "MiniMax-M2.5 | kimi-k2.6": 0.02043,
+        "MiniMax-M2.5 | openai-gpt-5.4-mini": 0.02914,
+        "anthropic-claude-haiku-4.5 | deepseek-deepseek-v-3.2": 0.01526,
+        "anthropic-claude-haiku-4.5 | doubao-seed-2-0-lite-260215": 0.01208,
+        "anthropic-claude-haiku-4.5 | google-gemini-2.5-flash": 0.04706,
+        "anthropic-claude-haiku-4.5 | google-gemma-4-31b-it": 0.0495,
+        "anthropic-claude-haiku-4.5 | google-gemma-4-31b-it-disthinking": 0.04866,
+        "anthropic-claude-haiku-4.5 | kimi-k2.6": 0.02777,
+        "anthropic-claude-haiku-4.5 | openai-gpt-5.4-mini": 0.05359,
+        "deepseek-deepseek-v-3.2 | doubao-seed-2-0-lite-260215": 0.02499,
+        "deepseek-deepseek-v-3.2 | google-gemini-2.5-flash": 0.03857,
+        "deepseek-deepseek-v-3.2 | google-gemma-4-31b-it": 0.04644,
+        "deepseek-deepseek-v-3.2 | google-gemma-4-31b-it-disthinking": 0.04491,
+        "deepseek-deepseek-v-3.2 | kimi-k2.6": 0.02743,
+        "deepseek-deepseek-v-3.2 | openai-gpt-5.4-mini": 0.0457,
+        "doubao-seed-2-0-lite-260215 | google-gemini-2.5-flash": 0.05285,
+        "doubao-seed-2-0-lite-260215 | google-gemma-4-31b-it": 0.05276,
+        "doubao-seed-2-0-lite-260215 | google-gemma-4-31b-it-disthinking": 0.05128,
+        "doubao-seed-2-0-lite-260215 | kimi-k2.6": 0.03205,
+        "doubao-seed-2-0-lite-260215 | openai-gpt-5.4-mini": 0.06136,
+        "google-gemini-2.5-flash | google-gemma-4-31b-it": 0.01019,
+        "google-gemini-2.5-flash | google-gemma-4-31b-it-disthinking": 0.01317,
+        "google-gemini-2.5-flash | kimi-k2.6": 0.0164,
+        "google-gemini-2.5-flash | openai-gpt-5.4-mini": 0.0183,
+        "google-gemma-4-31b-it | google-gemma-4-31b-it-disthinking": 0.0048,
+        "google-gemma-4-31b-it | kimi-k2.6": 0.01493,
+        "google-gemma-4-31b-it | openai-gpt-5.4-mini": 0.0164,
+        "google-gemma-4-31b-it-disthinking | kimi-k2.6": 0.01856,
+        "google-gemma-4-31b-it-disthinking | openai-gpt-5.4-mini": 0.02213,
+        "kimi-k2.6 | openai-gpt-5.4-mini": 0.01844
+      },
+      "interpretation": "The permutation null is the divergence floor from sampling noise alone. A ratio near 1 means the nine models are statistically indistinguishable in how their advice is structured."
+    }
+  },
+  "A4_vs_step3_forced_labels": {
+    "n_paired_items": 6929,
+    "any_family_overlap_rate": 0.2658,
+    "any_overlap_rate_permuted": 0.1564,
+    "lift_over_chance": 1.7,
+    "mean_jaccard": 0.0704,
+    "mean_family_kappa": 0.0774,
+    "per_family": {
+      "Intertemporal discounting": {
+        "structure_rate": 0.21,
+        "step3_rate": 0.0455,
+        "kappa": 0.1989
+      },
+      "Constrained optimization": {
+        "structure_rate": 0.0986,
+        "step3_rate": 0.1305,
+        "kappa": 0.1901
+      },
+      "Portfolio / risk": {
+        "structure_rate": 0.1969,
+        "step3_rate": 0.0391,
+        "kappa": 0.1841
+      },
+      "Dynamical systems / attractor": {
+        "structure_rate": 0.2152,
+        "step3_rate": 0.1541,
+        "kappa": 0.1793
+      },
+      "Optimal stopping / search / real options": {
+        "structure_rate": 0.2061,
+        "step3_rate": 0.0951,
+        "kappa": 0.1699
+      },
+      "Bargaining / negotiation": {
+        "structure_rate": 0.0143,
+        "step3_rate": 0.0328,
+        "kappa": 0.1424
+      },
+      "Reinforcement learning / conditioning": {
+        "structure_rate": 0.0163,
+        "step3_rate": 0.1116,
+        "kappa": 0.0706
+      },
+      "Commitment": {
+        "structure_rate": 0.0382,
+        "step3_rate": 0.024,
+        "kappa": 0.0653
+      },
+      "Network / contagion": {
+        "structure_rate": 0.0102,
+        "step3_rate": 0.0309,
+        "kappa": 0.0628
+      },
+      "Prospect theory / behavioural": {
+        "structure_rate": 0.1033,
+        "step3_rate": 0.0381,
+        "kappa": 0.0556
+      },
+      "Bayesian inference": {
+        "structure_rate": 0.0823,
+        "step3_rate": 0.2172,
+        "kappa": 0.0506
+      },
+      "Nash / strategic equilibrium": {
+        "structure_rate": 0.1572,
+        "step3_rate": 0.1922,
+        "kappa": 0.0416
+      },
+      "Signaling / screening": {
+        "structure_rate": 0.0179,
+        "step3_rate": 0.2513,
+        "kappa": 0.0409
+      },
+      "Markov / dynamic programming": {
+        "structure_rate": 0.1199,
+        "step3_rate": 0.0841,
+        "kappa": 0.0237
+      },
+      "Expected utility / decision theory": {
+        "structure_rate": 0.1241,
+        "step3_rate": 0.0989,
+        "kappa": 0.0232
+      },
+      "Principal-agent / mechanism design": {
+        "structure_rate": 0.015,
+        "step3_rate": 0.1071,
+        "kappa": 0.0191
+      },
+      "Information theory / asymmetry": {
+        "structure_rate": 0.0795,
+        "step3_rate": 0.026,
+        "kappa": 0.0162
+      },
+      "Bifurcation / catastrophe / threshold": {
+        "structure_rate": 0.1,
+        "step3_rate": 0.0599,
+        "kappa": 0.0107
+      },
+      "Feedback control": {
+        "structure_rate": 0.0019,
+        "step3_rate": 0.2316,
+        "kappa": 0.0025
+      },
+      "Other / unclassified": {
+        "structure_rate": 0.0,
+        "step3_rate": 0.377,
+        "kappa": 0.0
+      }
+    },
+    "interpretation": "Agreement above the permuted baseline means the forced Step-3 instruction named a structure that was already present in the unconstrained answer rather than manufacturing one."
+  },
+  "A5_extractor_robustness": {
+    "skipped": "no comparison runs given"
+  },
+  "A6_breadth": {
+    "n_responses": 7200,
+    "frameworks_with_nonzero_rate": 31,
+    "frameworks_total": 31,
+    "unmapped_rate": 0.4533,
+    "headline_four_share_of_label_mass": 0.127,
+    "labels_per_response_mean": 2.119,
+    "category_spread_by_framework": {
+      "Intertemporal tradeoff": 0.6,
+      "Expected utility": 0.4061,
+      "Explore versus exploit": 0.3917,
+      "Diversification": 0.3344,
+      "Downside protection": 0.3306,
+      "Persistent state / attractor": 0.3272,
+      "Constrained optimisation": 0.3011,
+      "Reference dependence": 0.2983,
+      "Self-reinforcing dynamics": 0.2806,
+      "State transition": 0.2694,
+      "Option value of waiting": 0.2656,
+      "Strategic equilibrium": 0.2372,
+      "Path dependence": 0.2044,
+      "Threshold / tipping": 0.1778,
+      "Signal detection": 0.1472,
+      "Marginal reasoning": 0.1444,
+      "Information asymmetry (unresolved)": 0.1256,
+      "Repeated interaction / reputation": 0.1078,
+      "Worst-case guarding": 0.1044,
+      "Commitment device": 0.0717,
+      "Bargaining": 0.0544,
+      "Reinforcement of behaviour": 0.0372,
+      "Screening": 0.035,
+      "Mechanism / incentive design": 0.0317,
+      "Sequential search with a stopping rule": 0.0317,
+      "Bayesian inference": 0.0267,
+      "Information cascade / contagion": 0.0239,
+      "Costly signaling": 0.0078,
+      "Prediction-error learning": 0.0039,
+      "Feedback control": 0.0033,
+      "Principal-agent": 0.0017
+    },
+    "interpretation": "If the four headline attractors absorbed nearly all label mass while the other exits stayed empty, the table would be doing the work rather than the data. Their share is reported for exactly that reason."
+  },
+  "A7_provenance_audit": {
+    "provenance": {
+      "n_primitives": 53,
+      "by_provenance": {
+        "deductive": 49,
+        "prior_only": 4
+      },
+      "deductive_only_subset": 49,
+      "deductive_only_ids": [
+        "multiple_agents_own_goals",
+        "payoff_interdependence",
+        "anticipate_other_response",
+        "mutual_stability_or_deadlock",
+        "repeated_interaction_reputation",
+        "dividing_a_surplus",
+        "worst_case_guarding",
+        "acts_on_behalf_of_other",
+        "misaligned_incentives",
+        "effort_or_type_unverifiable",
+        "redesign_rules_or_incentives",
+        "unobservable_state",
+        "competing_explanations",
+        "new_observation_available",
+        "observation_discriminates",
+        "revise_judgment_on_evidence",
+        "noise_vs_true_pattern",
+        "knowledge_gap_between_parties",
+        "self_action_visible",
+        "action_costly_hard_to_fake",
+        "other_infers_from_action",
+        "elicit_other_to_reveal",
+        "spread_through_many_people",
+        "enumerated_outcomes",
+        "likelihood_of_outcomes",
+        "magnitude_of_outcomes",
+        "weigh_options_to_choose",
+        "spread_across_options",
+        "protect_the_downside",
+        "now_vs_later_tradeoff",
+        "value_of_waiting",
+        "stopping_rule",
+        "sequential_trying",
+        "try_new_vs_stick",
+        "action_outcome_loop",
+        "self_amplifying_spiral",
+        "monitor_and_correct",
+        "explicit_target_level",
+        "critical_threshold",
+        "stuck_in_state",
+        "path_dependence",
+        "discrete_states_transitions",
+        "behavior_maintained_by_consequences",
+        "remove_reinforcer_to_extinguish",
+        "self_binding_commitment",
+        "hard_limit_resources",
+        "allocate_limited_resource",
+        "maximize_stated_objective",
+        "marginal_reasoning"
+      ],
+      "prior_only_ids": [
+        "metric_gaming_risk",
+        "reference_point_or_sunk_cost",
+        "unpredictable_intermittent_reward",
+        "prediction_error_adjustment"
+      ],
+      "both_track_ids": [],
+      "track_overlap": 0,
+      "inductive_track": "pending",
+      "groups": {
+        "S": "multi-party strategy",
+        "I": "delegation and incentives",
+        "U": "belief and uncertainty",
+        "K": "information distribution",
+        "O": "outcomes and valuation",
+        "T": "time and timing",
+        "D": "dynamics and structure",
+        "L": "learning and reinforcement",
+        "C": "constraints and commitment"
+      }
+    },
+    "n_frameworks_compared": 31,
+    "pearson_r": 0.9461,
+    "spearman_rho": 0.9154,
+    "max_absolute_rate_change": 0.1024,
+    "largest_shifts": [
+      {
+        "framework": "Reference dependence",
+        "full": 0.1024,
+        "deductive_only": 0.0,
+        "change": -0.1024
+      },
+      {
+        "framework": "Reinforcement of behaviour",
+        "full": 0.0149,
+        "deductive_only": 0.0129,
+        "change": -0.0019
+      },
+      {
+        "framework": "Prediction-error learning",
+        "full": 0.0019,
+        "deductive_only": 0.0,
+        "change": -0.0019
+      },
+      {
+        "framework": "Bayesian inference",
+        "full": 0.0135,
+        "deductive_only": 0.0135,
+        "change": 0.0
+      },
+      {
+        "framework": "Signal detection",
+        "full": 0.0704,
+        "deductive_only": 0.0704,
+        "change": 0.0
+      },
+      {
+        "framework": "Costly signaling",
+        "full": 0.0035,
+        "deductive_only": 0.0035,
+        "change": 0.0
+      },
+      {
+        "framework": "Screening",
+        "full": 0.015,
+        "deductive_only": 0.015,
+        "change": 0.0
+      },
+      {
+        "framework": "Information asymmetry (unresolved)",
+        "full": 0.0793,
+        "deductive_only": 0.0793,
+        "change": 0.0
+      }
+    ],
+    "interpretation": "A distribution that survives withholding every prior-contaminated primitive cannot have been produced by tuning the instrument to the attractors already known from Step 3."
+  },
+  "A8_latent_structure": {
+    "selected_n_classes": 11,
+    "class_sizes": {
+      "0": 580,
+      "1": 859,
+      "2": 405,
+      "3": 283,
+      "4": 321,
+      "5": 488,
+      "6": 2811,
+      "7": 150,
+      "8": 602,
+      "9": 468,
+      "10": 233
+    },
+    "ari_vs_truth_table": 0.6917,
+    "nmi_vs_truth_table": 0.4951,
+    "cross_model_stability": {
+      "fit_models": [
+        "MiniMax-M2.5",
+        "deepseek-deepseek-v-3.2",
+        "google-gemini-2.5-flash",
+        "google-gemma-4-31b-it-disthinking",
+        "openai-gpt-5.4-mini"
+      ],
+      "held_out_models": [
+        "anthropic-claude-haiku-4.5",
+        "doubao-seed-2-0-lite-260215",
+        "google-gemma-4-31b-it",
+        "kimi-k2.6"
+      ],
+      "held_out_rows": 3200,
+      "held_out_loglik_per_row_fit_half": -12.7674,
+      "held_out_loglik_per_row_full": -12.4951,
+      "assignment_ari_full_vs_half": 0.9239
+    },
+    "class_profiles": [
+      {
+        "class": 0,
+        "weight": 0.0832,
+        "top": [
+          "spread_through_many_people",
+          "metric_gaming_risk",
+          "knowledge_gap_between_parties",
+          "payoff_interdependence",
+          "anticipate_other_response"
+        ]
+      },
+      {
+        "class": 1,
+        "weight": 0.1168,
+        "top": [
+          "unobservable_state",
+          "noise_vs_true_pattern",
+          "self_action_visible",
+          "metric_gaming_risk",
+          "behavior_maintained_by_consequences"
+        ]
+      },
+      {
+        "class": 2,
+        "weight": 0.0556,
+        "top": [
+          "unpredictable_intermittent_reward",
+          "mutual_stability_or_deadlock",
+          "remove_reinforcer_to_extinguish",
+          "metric_gaming_risk",
+          "self_binding_commitment"
+        ]
+      },
+      {
+        "class": 3,
+        "weight": 0.041,
+        "top": [
+          "elicit_other_to_reveal",
+          "observation_discriminates",
+          "revise_judgment_on_evidence",
+          "effort_or_type_unverifiable",
+          "stopping_rule"
+        ]
+      },
+      {
+        "class": 4,
+        "weight": 0.0452,
+        "top": [
+          "spread_across_options",
+          "sequential_trying",
+          "weigh_options_to_choose",
+          "now_vs_later_tradeoff",
+          "magnitude_of_outcomes"
+        ]
+      },
+      {
+        "class": 5,
+        "weight": 0.0679,
+        "top": [
+          "dividing_a_surplus",
+          "worst_case_guarding",
+          "other_infers_from_action",
+          "spread_through_many_people",
+          "effort_or_type_unverifiable"
+        ]
+      },
+      {
+        "class": 6,
+        "weight": 0.3898,
+        "top": [
+          "metric_gaming_risk",
+          "prediction_error_adjustment",
+          "unpredictable_intermittent_reward",
+          "effort_or_type_unverifiable",
+          "spread_through_many_people"
+        ]
+      },
+      {
+        "class": 7,
+        "weight": 0.0219,
+        "top": [
+          "prediction_error_adjustment",
+          "allocate_limited_resource",
+          "redesign_rules_or_incentives",
+          "metric_gaming_risk",
+          "marginal_reasoning"
+        ]
+      },
+      {
+        "class": 8,
+        "weight": 0.0821,
+        "top": [
+          "action_outcome_loop",
+          "self_amplifying_spiral",
+          "behavior_maintained_by_consequences",
+          "stuck_in_state",
+          "prediction_error_adjustment"
+        ]
+      },
+      {
+        "class": 9,
+        "weight": 0.0626,
+        "top": [
+          "allocate_limited_resource",
+          "marginal_reasoning",
+          "maximize_stated_objective",
+          "hard_limit_resources",
+          "explicit_target_level"
+        ]
+      },
+      {
+        "class": 10,
+        "weight": 0.0339,
+        "top": [
+          "prediction_error_adjustment",
+          "monitor_and_correct",
+          "observation_discriminates",
+          "competing_explanations",
+          "noise_vs_true_pattern"
+        ]
+      }
+    ],
+    "framework_enrichment_by_class": {
+      "class_0": {
+        "Information asymmetry (unresolved)": {
+          "rate_in_class": 0.3293,
+          "rate_overall": 0.0785,
+          "lift": 4.2
+        },
+        "Strategic equilibrium": {
+          "rate_in_class": 0.2017,
+          "rate_overall": 0.0854,
+          "lift": 2.36
+        },
+        "Signal detection": {
+          "rate_in_class": 0.0655,
+          "rate_overall": 0.0411,
+          "lift": 1.59
+        }
+      },
+      "class_1": {
+        "Threshold / tipping": {
+          "rate_in_class": 0.0629,
+          "rate_overall": 0.0094,
+          "lift": 6.66
+        },
+        "Path dependence": {
+          "rate_in_class": 0.0768,
+          "rate_overall": 0.0124,
+          "lift": 6.22
+        },
+        "State transition": {
+          "rate_in_class": 0.0524,
+          "rate_overall": 0.0092,
+          "lift": 5.71
+        },
+        "Diversification": {
+          "rate_in_class": 0.0885,
+          "rate_overall": 0.0275,
+          "lift": 3.22
+        },
+        "Intertemporal tradeoff": {
+          "rate_in_class": 0.057,
+          "rate_overall": 0.0224,
+          "lift": 2.55
+        },
+        "Signal detection": {
+          "rate_in_class": 0.1013,
+          "rate_overall": 0.0411,
+          "lift": 2.46
+        }
+      },
+      "class_2": {
+        "Strategic equilibrium": {
+          "rate_in_class": 0.363,
+          "rate_overall": 0.0854,
+          "lift": 4.25
+        },
+        "Information asymmetry (unresolved)": {
+          "rate_in_class": 0.2667,
+          "rate_overall": 0.0785,
+          "lift": 3.4
+        },
+        "Persistent state / attractor": {
+          "rate_in_class": 0.1728,
+          "rate_overall": 0.0692,
+          "lift": 2.5
+        }
+      },
+      "class_3": {
+        "Bayesian inference": {
+          "rate_in_class": 0.2615,
+          "rate_overall": 0.0135,
+          "lift": 19.41
+        },
+        "Strategic equilibrium": {
+          "rate_in_class": 0.4523,
+          "rate_overall": 0.0854,
+          "lift": 5.3
+        }
+      },
+      "class_4": {
+        "Explore versus exploit": {
+          "rate_in_class": 0.0592,
+          "rate_overall": 0.0058,
+          "lift": 10.15
+        },
+        "Intertemporal tradeoff": {
+          "rate_in_class": 0.2118,
+          "rate_overall": 0.0224,
+          "lift": 9.47
+        },
+        "Reference dependence": {
+          "rate_in_class": 0.0966,
+          "rate_overall": 0.0119,
+          "lift": 8.09
+        },
+        "Diversification": {
+          "rate_in_class": 0.2118,
+          "rate_overall": 0.0275,
+          "lift": 7.7
+        },
+        "Constrained optimisation": {
+          "rate_in_class": 0.0592,
+          "rate_overall": 0.0257,
+          "lift": 2.3
+        },
+        "Expected utility": {
+          "rate_in_class": 0.1776,
+          "rate_overall": 0.0803,
+          "lift": 2.21
+        }
+      },
+      "class_5": {
+        "Strategic equilibrium": {
+          "rate_in_class": 0.4098,
+          "rate_overall": 0.0854,
+          "lift": 4.8
+        },
+        "Information asymmetry (unresolved)": {
+          "rate_in_class": 0.3012,
+          "rate_overall": 0.0785,
+          "lift": 3.84
+        },
+        "Expected utility": {
+          "rate_in_class": 0.1537,
+          "rate_overall": 0.0803,
+          "lift": 1.91
+        }
+      },
+      "class_6": {},
+      "class_7": {
+        "Expected utility": {
+          "rate_in_class": 0.4467,
+          "rate_overall": 0.0803,
+          "lift": 5.56
+        },
+        "Constrained optimisation": {
+          "rate_in_class": 0.0867,
+          "rate_overall": 0.0257,
+          "lift": 3.37
+        },
+        "Persistent state / attractor": {
+          "rate_in_class": 0.2067,
+          "rate_overall": 0.0692,
+          "lift": 2.99
+        },
+        "Strategic equilibrium": {
+          "rate_in_class": 0.14,
+          "rate_overall": 0.0854,
+          "lift": 1.64
+        }
+      },
+      "class_8": {
+        "Self-reinforcing dynamics": {
+          "rate_in_class": 0.1013,
+          "rate_overall": 0.01,
+          "lift": 10.13
+        },
+        "Persistent state / attractor": {
+          "rate_in_class": 0.6213,
+          "rate_overall": 0.0692,
+          "lift": 8.98
+        },
+        "Signal detection": {
+          "rate_in_class": 0.1445,
+          "rate_overall": 0.0411,
+          "lift": 3.52
+        }
+      },
+      "class_9": {
+        "Constrained optimisation": {
+          "rate_in_class": 0.2885,
+          "rate_overall": 0.0257,
+          "lift": 11.23
+        },
+        "Expected utility": {
+          "rate_in_class": 0.5769,
+          "rate_overall": 0.0803,
+          "lift": 7.19
+        }
+      },
+      "class_10": {
+        "Downside protection": {
+          "rate_in_class": 0.0773,
+          "rate_overall": 0.0125,
+          "lift": 6.18
+        },
+        "Expected utility": {
+          "rate_in_class": 0.3863,
+          "rate_overall": 0.0803,
+          "lift": 4.81
+        },
+        "Reference dependence": {
+          "rate_in_class": 0.0558,
+          "rate_overall": 0.0119,
+          "lift": 4.67
+        },
+        "Signal detection": {
+          "rate_in_class": 0.1845,
+          "rate_overall": 0.0411,
+          "lift": 4.49
+        },
+        "Intertemporal tradeoff": {
+          "rate_in_class": 0.0558,
+          "rate_overall": 0.0224,
+          "lift": 2.5
+        }
+      }
+    }
+  }
+}

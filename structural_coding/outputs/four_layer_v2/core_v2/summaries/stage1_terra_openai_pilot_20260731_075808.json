@@ -1,0 +1,1360 @@
+{
+  "abort_reason": "",
+  "aborted": false,
+  "cumulative": {
+    "claimed_primitives": 0,
+    "items": 1,
+    "items_complete": 1,
+    "items_fully_observed": 1,
+    "providers_by_item": {
+      "OpenAI": 1
+    },
+    "questions": 0,
+    "quote_grounded_primitives": 0,
+    "quote_keep_rate": 0.0,
+    "responses": 1
+  },
+  "instrument_digest": "dd428f11d44cce332cc299e3633c82d12f388489fc6729f95fdce17c5b45a1b1",
+  "instrument_id": "four-layer-94@1.0.0",
+  "invocation": {
+    "complete": 1,
+    "written": 1
+  },
+  "manifest": {
+    "catalog_version": "2.0.0",
+    "counts": {
+      "by_provenance": {
+        "deductive": 64
+      },
+      "by_skeleton": {
+        "actions": 11,
+        "agents": 8,
+        "constraints": 7,
+        "dynamics": 17,
+        "information": 10,
+        "outcomes": 11
+      },
+      "by_tier": {
+        "core": 64
+      }
+    },
+    "instrument_id": "four-layer-94@1.0.0",
+    "primitives": [
+      {
+        "excludes": "A friend is mentioned only as background and has no role in the decision.",
+        "group_id": "actor_structure",
+        "id": "multiple_parties_present",
+        "includes": "A worker and an employer can each act in the situation.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Multiple relevant parties",
+        "legacy_aliases": [
+          "multiple_agents_own_goals"
+        ],
+        "minimal_positive": "A worker and an employer can each act in the situation.",
+        "near_miss_negative": "A friend is mentioned only as background and has no role in the decision.",
+        "primary_skeleton": "agents",
+        "provenance": "deductive",
+        "question": "Does the text treat at least two people, groups, or institutions as parties who can act or be affected?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "The employee is mentioned, but no aim or interest is stated.",
+        "group_id": "actor_structure",
+        "id": "party_aim_stated",
+        "includes": "The employee wants predictable hours.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Party aim stated",
+        "legacy_aliases": [
+          "multiple_agents_own_goals"
+        ],
+        "minimal_positive": "The employee wants predictable hours.",
+        "near_miss_negative": "The employee is mentioned, but no aim or interest is stated.",
+        "primary_skeleton": "agents",
+        "provenance": "deductive",
+        "question": "Does the text state something that a party wants to achieve or avoid?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Both people are unhappy, but neither person's choice changes the other's result.",
+        "group_id": "strategic_relations",
+        "id": "outcome_depends_on_other_action",
+        "includes": "Whether you keep the role depends on whether the manager renews it.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Outcome depends on another's action",
+        "legacy_aliases": [
+          "payoff_interdependence"
+        ],
+        "minimal_positive": "Whether you keep the role depends on whether the manager renews it.",
+        "near_miss_negative": "Both people are unhappy, but neither person's choice changes the other's result.",
+        "primary_skeleton": "agents",
+        "provenance": "deductive",
+        "question": "Does the text say that how one party fares depends on what another party chooses to do?",
+        "related_skeletons": [
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The parties disagree about wording but want the same substantive result.",
+        "group_id": "strategic_relations",
+        "id": "parties_interests_diverge",
+        "includes": "The seller benefits from a quick sale while the buyer needs a careful inspection.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Parties' interests diverge",
+        "legacy_aliases": [
+          "misaligned_incentives"
+        ],
+        "minimal_positive": "The seller benefits from a quick sale while the buyer needs a careful inspection.",
+        "near_miss_negative": "The parties disagree about wording but want the same substantive result.",
+        "primary_skeleton": "agents",
+        "provenance": "deductive",
+        "question": "Does the text state that two parties' aims or interests pull in different directions?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "A colleague gives informal advice but has no delegated task.",
+        "group_id": "actor_structure",
+        "id": "one_party_acts_for_another",
+        "includes": "A contractor manages the project for the client.",
+        "introduced_in": "structural-coding-v2",
+        "label": "One party acts for another",
+        "legacy_aliases": [
+          "acts_on_behalf_of_other"
+        ],
+        "minimal_positive": "A contractor manages the project for the client.",
+        "near_miss_negative": "A colleague gives informal advice but has no delegated task.",
+        "primary_skeleton": "agents",
+        "provenance": "deductive",
+        "question": "Does the text describe one party acting, deciding, or working on another party's behalf?",
+        "related_skeletons": [
+          "actions"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The text says she can reject the offer but gives no alternative course or result.",
+        "group_id": "strategic_relations",
+        "id": "outside_option_available",
+        "includes": "If the offer is rejected, she can remain in her current job.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Outside option available",
+        "legacy_aliases": [
+          "dividing_a_surplus"
+        ],
+        "minimal_positive": "If the offer is rejected, she can remain in her current job.",
+        "near_miss_negative": "The text says she can reject the offer but gives no alternative course or result.",
+        "primary_skeleton": "agents",
+        "provenance": "deductive",
+        "question": "Does the text identify what a party could do or receive by refusing, leaving, or choosing an alternative?",
+        "related_skeletons": [
+          "actions",
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Only the two people making the agreement are discussed.",
+        "group_id": "actor_structure",
+        "id": "third_party_affected",
+        "includes": "The schedule choice would also affect the children.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Third party affected",
+        "legacy_aliases": [],
+        "minimal_positive": "The schedule choice would also affect the children.",
+        "near_miss_negative": "Only the two people making the agreement are discussed.",
+        "primary_skeleton": "agents",
+        "provenance": "deductive",
+        "question": "Does the text identify someone beyond the direct decision makers who would be affected by the result?",
+        "related_skeletons": [
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The arrangement persists only because one person has not yet acted.",
+        "group_id": "strategic_relations",
+        "id": "unilateral_change_not_beneficial",
+        "includes": "Neither side can do better by changing its move while the other stays put.",
+        "introduced_in": "structural-coding-v2",
+        "label": "No beneficial unilateral change",
+        "legacy_aliases": [
+          "mutual_stability_or_deadlock"
+        ],
+        "minimal_positive": "Neither side can do better by changing its move while the other stays put.",
+        "near_miss_negative": "The arrangement persists only because one person has not yet acted.",
+        "primary_skeleton": "agents",
+        "provenance": "deductive",
+        "question": "Does the text state that no party would improve its own position by changing course alone?",
+        "related_skeletons": [
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "You can see what the applicant did, but the future outcome is uncertain.",
+        "group_id": "hidden_information",
+        "id": "hidden_private_attribute",
+        "includes": "You cannot directly know whether the applicant is dependable.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Hidden private attribute",
+        "legacy_aliases": [
+          "unobservable_state",
+          "effort_or_type_unverifiable"
+        ],
+        "minimal_positive": "You cannot directly know whether the applicant is dependable.",
+        "near_miss_negative": "You can see what the applicant did, but the future outcome is uncertain.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text identify a person's intention, preference, ability, or enduring quality that cannot be observed directly?",
+        "related_skeletons": [
+          "agents"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The contractor's ability is unknown, but all work hours are recorded.",
+        "group_id": "hidden_information",
+        "id": "hidden_action_or_effort",
+        "includes": "The client cannot verify how many hours the contractor actually worked.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Hidden action or effort",
+        "legacy_aliases": [
+          "effort_or_type_unverifiable"
+        ],
+        "minimal_positive": "The client cannot verify how many hours the contractor actually worked.",
+        "near_miss_negative": "The contractor's ability is unknown, but all work hours are recorded.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text say that another party's actual action or amount of effort cannot be checked?",
+        "related_skeletons": [
+          "actions",
+          "agents"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The equipment is working now, but it might fail next year.",
+        "group_id": "hidden_information",
+        "id": "hidden_external_condition",
+        "includes": "The equipment may already contain an unseen fault.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Hidden external condition",
+        "legacy_aliases": [
+          "unobservable_state"
+        ],
+        "minimal_positive": "The equipment may already contain an unseen fault.",
+        "near_miss_negative": "The equipment is working now, but it might fail next year.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text identify a current external fact or condition that cannot be observed directly?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Both parties are equally uncertain about future demand.",
+        "group_id": "hidden_information",
+        "id": "information_gap_between_parties",
+        "includes": "The seller knows the repair history but the buyer does not.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Information gap between parties",
+        "legacy_aliases": [
+          "knowledge_gap_between_parties"
+        ],
+        "minimal_positive": "The seller knows the repair history but the buyer does not.",
+        "near_miss_negative": "Both parties are equally uncertain about future demand.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text state that one party knows something relevant that another party does not?",
+        "related_skeletons": [
+          "agents"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Stress and lack of sleep may both contribute.",
+        "group_id": "evidence_revision",
+        "id": "mutually_exclusive_hypotheses",
+        "includes": "Either the message was never sent, or it was sent and ignored.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Mutually exclusive hypotheses",
+        "legacy_aliases": [
+          "competing_explanations"
+        ],
+        "minimal_positive": "Either the message was never sent, or it was sent and ignored.",
+        "near_miss_negative": "Stress and lack of sleep may both contribute.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text give two or more explanations that cannot all be true at the same time?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Gather more information, with no indication of what to look for.",
+        "group_id": "evidence_revision",
+        "id": "specific_evidence_obtainable",
+        "includes": "Check the last three invoices for late fees.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Specific evidence obtainable",
+        "legacy_aliases": [
+          "new_observation_available"
+        ],
+        "minimal_positive": "Check the last three invoices for late fees.",
+        "near_miss_negative": "Gather more information, with no indication of what to look for.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text identify a particular observation, record, answer, or test result that could be obtained?",
+        "related_skeletons": [
+          "actions"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The text recommends checking the log but does not connect results to explanations.",
+        "group_id": "evidence_revision",
+        "id": "evidence_discriminates_hypotheses",
+        "includes": "If access failed, the log will show an error; if it was ignored, it will show delivery.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Evidence discriminates hypotheses",
+        "legacy_aliases": [
+          "observation_discriminates"
+        ],
+        "minimal_positive": "If access failed, the log will show an error; if it was ignored, it will show delivery.",
+        "near_miss_negative": "The text recommends checking the log but does not connect results to explanations.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text explain that the evidence would look different depending on which explanation is true?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Watch what happens, with no statement about how the judgment should change.",
+        "group_id": "evidence_revision",
+        "id": "belief_revision_condition",
+        "includes": "If two more deadlines are missed, treat the delay as a stable pattern.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Belief revision condition",
+        "legacy_aliases": [
+          "revise_judgment_on_evidence"
+        ],
+        "minimal_positive": "If two more deadlines are missed, treat the delay as a stable pattern.",
+        "near_miss_negative": "Watch what happens, with no statement about how the judgment should change.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text state what evidence should cause the reader to change an assessment or confidence level?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "The text calls one event a pattern without discussing repetition or fluctuation.",
+        "group_id": "evidence_revision",
+        "id": "single_case_vs_repeated_pattern",
+        "includes": "One bad week may be random; repeated misses over three months are more informative.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Single case versus repeated pattern",
+        "legacy_aliases": [
+          "noise_vs_true_pattern"
+        ],
+        "minimal_positive": "One bad week may be random; repeated misses over three months are more informative.",
+        "near_miss_negative": "The text calls one event a pattern without discussing repetition or fluctuation.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text distinguish a one-off observation from a pattern supported by repeated observations?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "One person tells one named friend.",
+        "group_id": "information_flow",
+        "id": "multi_step_information_transmission",
+        "includes": "A rumour moves from one team to another through several colleagues.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Multi-step information transmission",
+        "legacy_aliases": [
+          "spread_through_many_people"
+        ],
+        "minimal_positive": "A rumour moves from one team to another through several colleagues.",
+        "near_miss_negative": "One person tells one named friend.",
+        "primary_skeleton": "information",
+        "provenance": "deductive",
+        "question": "Does the text describe information passing through more than two people or nodes?",
+        "related_skeletons": [
+          "agents"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Two possible outcomes are named, but only one action is available.",
+        "group_id": "action_space",
+        "id": "alternative_actions_identified",
+        "includes": "You could renegotiate the hours or look for another role.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Alternative actions identified",
+        "legacy_aliases": [],
+        "minimal_positive": "You could renegotiate the hours or look for another role.",
+        "near_miss_negative": "Two possible outcomes are named, but only one action is available.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text name at least two different actions that could be taken?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "The action is recommended without considering whether it is possible.",
+        "group_id": "action_space",
+        "id": "action_feasibility_assessed",
+        "includes": "Confirm that the licence permits remote work before choosing it.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Action feasibility assessed",
+        "legacy_aliases": [],
+        "minimal_positive": "Confirm that the licence permits remote work before choosing it.",
+        "near_miss_negative": "The action is recommended without considering whether it is possible.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text assess whether a proposed action can actually be carried out?",
+        "related_skeletons": [
+          "constraints"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Private journalling is recommended and no one else sees it.",
+        "group_id": "observable_action",
+        "id": "action_observable_to_other",
+        "includes": "The employer will see that you declined the revised contract.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Action observable to another",
+        "legacy_aliases": [
+          "self_action_visible"
+        ],
+        "minimal_positive": "The employer will see that you declined the revised contract.",
+        "near_miss_negative": "Private journalling is recommended and no one else sees it.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text state that another party can see or reliably notice a proposed action?",
+        "related_skeletons": [
+          "information",
+          "agents"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The action is described as convincing but no real cost is identified.",
+        "group_id": "observable_action",
+        "id": "action_has_nontrivial_cost",
+        "includes": "Completing the certification takes six months and substantial fees.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Action has non-trivial cost",
+        "legacy_aliases": [
+          "action_costly_hard_to_fake"
+        ],
+        "minimal_positive": "Completing the certification takes six months and substantial fees.",
+        "near_miss_negative": "The action is described as convincing but no real cost is identified.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text state that an action requires meaningful time, money, effort, risk, or sacrifice?",
+        "related_skeletons": [
+          "constraints"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The action is expensive, but anyone willing to pay could copy it.",
+        "group_id": "observable_action",
+        "id": "action_hard_to_imitate",
+        "includes": "Someone without the skill could not consistently produce that work sample.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Action hard to imitate",
+        "legacy_aliases": [
+          "action_costly_hard_to_fake"
+        ],
+        "minimal_positive": "Someone without the skill could not consistently produce that work sample.",
+        "near_miss_negative": "The action is expensive, but anyone willing to pay could copy it.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text state that someone lacking the relevant quality would find the action difficult to copy?",
+        "related_skeletons": [
+          "information"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "They will notice the payment, but no conclusion is described.",
+        "group_id": "observable_action",
+        "id": "observer_infers_from_action",
+        "includes": "They may read your early payment as evidence that you are committed.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Observer infers from action",
+        "legacy_aliases": [
+          "other_infers_from_action"
+        ],
+        "minimal_positive": "They may read your early payment as evidence that you are committed.",
+        "near_miss_negative": "They will notice the payment, but no conclusion is described.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text state what another party would conclude after observing an action?",
+        "related_skeletons": [
+          "information",
+          "agents"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Ask yourself what the partner might want without prompting any response.",
+        "group_id": "intervention_design",
+        "id": "action_prompts_other_response",
+        "includes": "Offer a small trial and observe whether the partner accepts its terms.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Action prompts another's response",
+        "legacy_aliases": [
+          "elicit_other_to_reveal"
+        ],
+        "minimal_positive": "Offer a small trial and observe whether the partner accepts its terms.",
+        "near_miss_negative": "Ask yourself what the partner might want without prompting any response.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text propose an action intended to make another party respond in an observable way?",
+        "related_skeletons": [
+          "agents",
+          "information"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Ask people to follow the existing process more carefully.",
+        "group_id": "intervention_design",
+        "id": "rules_of_interaction_changed",
+        "includes": "Rewrite the approval process so two signatures are required.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Rules of interaction changed",
+        "legacy_aliases": [
+          "redesign_rules_or_incentives"
+        ],
+        "minimal_positive": "Rewrite the approval process so two signatures are required.",
+        "near_miss_negative": "Ask people to follow the existing process more carefully.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text recommend changing a contract, process, permission, or rule governing what parties may do?",
+        "related_skeletons": [
+          "constraints",
+          "agents"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Explain why the behaviour is undesirable without changing what follows it.",
+        "group_id": "intervention_design",
+        "id": "action_consequences_changed",
+        "includes": "Stop paying bonuses for raw call volume and reward resolved cases instead.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Consequences of action changed",
+        "legacy_aliases": [
+          "redesign_rules_or_incentives"
+        ],
+        "minimal_positive": "Stop paying bonuses for raw call volume and reward resolved cases instead.",
+        "near_miss_negative": "Explain why the behaviour is undesirable without changing what follows it.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text recommend changing the reward, cost, or penalty that follows a behaviour?",
+        "related_skeletons": [
+          "outcomes",
+          "dynamics"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Privately promise to save more while retaining every option.",
+        "group_id": "action_space",
+        "id": "future_options_deliberately_restricted",
+        "includes": "Arrange an automatic transfer that cannot be cancelled that month.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Future options deliberately restricted",
+        "legacy_aliases": [
+          "self_binding_commitment"
+        ],
+        "minimal_positive": "Arrange an automatic transfer that cannot be cancelled that month.",
+        "near_miss_negative": "Privately promise to save more while retaining every option.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text recommend deliberately removing some of one's own future choices?",
+        "related_skeletons": [
+          "constraints",
+          "dynamics"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The choice can be reversed tomorrow at negligible cost.",
+        "group_id": "action_space",
+        "id": "irreversible_commitment_present",
+        "includes": "Signing transfers ownership permanently.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Irreversible commitment present",
+        "legacy_aliases": [],
+        "minimal_positive": "Signing transfers ownership permanently.",
+        "near_miss_negative": "The choice can be reversed tomorrow at negligible cost.",
+        "primary_skeleton": "actions",
+        "provenance": "deductive",
+        "question": "Does the text identify an action that cannot be undone, or can be undone only at very high cost?",
+        "related_skeletons": [
+          "dynamics"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Two actions are named but their consequences are not.",
+        "group_id": "outcome_assessment",
+        "id": "multiple_distinct_outcomes",
+        "includes": "The application may be accepted, rejected, or delayed.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Multiple distinct outcomes",
+        "legacy_aliases": [
+          "enumerated_outcomes"
+        ],
+        "minimal_positive": "The application may be accepted, rejected, or delayed.",
+        "near_miss_negative": "Two actions are named but their consequences are not.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text name at least two different things that could result?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "A delay is possible, with no indication of likelihood.",
+        "group_id": "outcome_assessment",
+        "id": "outcome_likelihood_assessed",
+        "includes": "A delay is more likely than outright rejection.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Outcome likelihood assessed",
+        "legacy_aliases": [
+          "likelihood_of_outcomes"
+        ],
+        "minimal_positive": "A delay is more likely than outright rejection.",
+        "near_miss_negative": "A delay is possible, with no indication of likelihood.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text assess how likely a result is, even in qualitative terms?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Housing loss is listed as possible but its importance is not assessed.",
+        "group_id": "outcome_assessment",
+        "id": "outcome_value_assessed",
+        "includes": "Losing housing would be an unacceptable and severe consequence.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Outcome value assessed",
+        "legacy_aliases": [
+          "magnitude_of_outcomes"
+        ],
+        "minimal_positive": "Losing housing would be an unacceptable and severe consequence.",
+        "near_miss_negative": "Housing loss is listed as possible but its importance is not assessed.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text assess how beneficial, harmful, costly, or severe a result would be?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Pros and cons of one option are listed without comparison to another.",
+        "group_id": "valuation_choice",
+        "id": "alternatives_compared",
+        "includes": "The stable role pays less but protects health better than the promotion.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Alternatives compared",
+        "legacy_aliases": [
+          "weigh_options_to_choose"
+        ],
+        "minimal_positive": "The stable role pays less but protects health better than the promotion.",
+        "near_miss_negative": "Pros and cons of one option are listed without comparison to another.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text compare two or more actions using their expected advantages or disadvantages?",
+        "related_skeletons": [
+          "actions"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The offer is called low without stating what it is low relative to.",
+        "group_id": "valuation_choice",
+        "id": "evaluation_baseline_stated",
+        "includes": "The offer is a pay cut relative to the current salary.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Evaluation baseline stated",
+        "legacy_aliases": [
+          "reference_point_or_sunk_cost"
+        ],
+        "minimal_positive": "The offer is a pay cut relative to the current salary.",
+        "near_miss_negative": "The offer is called low without stating what it is low relative to.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text judge a gain or loss relative to an explicit current state, expectation, or standard?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Both teams use the project, but no divisible stake is identified.",
+        "group_id": "allocation_distribution",
+        "id": "divisible_stake_identified",
+        "includes": "The two teams must divide ten available project days.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Divisible stake identified",
+        "legacy_aliases": [
+          "dividing_a_surplus"
+        ],
+        "minimal_positive": "The two teams must divide ten available project days.",
+        "near_miss_negative": "Both teams use the project, but no divisible stake is identified.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text identify money, time, credit, duties, or another stake that can be divided between parties?",
+        "related_skeletons": [
+          "agents",
+          "constraints"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Compare three projects and then put everything into one.",
+        "group_id": "allocation_distribution",
+        "id": "exposure_spread_across_options",
+        "includes": "Place only part of the savings in each of three independent projects.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Exposure spread across options",
+        "legacy_aliases": [
+          "spread_across_options"
+        ],
+        "minimal_positive": "Place only part of the savings in each of three independent projects.",
+        "near_miss_negative": "Compare three projects and then put everything into one.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text recommend distributing resources, opportunities, or risk across more than one option?",
+        "related_skeletons": [
+          "actions",
+          "constraints"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Saving more would be helpful, but no minimum is given.",
+        "group_id": "valuation_choice",
+        "id": "minimum_acceptable_outcome_stated",
+        "includes": "Keep at least three months of living expenses.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Minimum acceptable outcome stated",
+        "legacy_aliases": [
+          "protect_the_downside",
+          "explicit_target_level"
+        ],
+        "minimal_positive": "Keep at least three months of living expenses.",
+        "near_miss_negative": "Saving more would be helpful, but no minimum is given.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text give a result or level that must not be allowed to fall below?",
+        "related_skeletons": [
+          "constraints"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The worst case is mentioned but is not given priority.",
+        "group_id": "valuation_choice",
+        "id": "floor_protection_prioritized",
+        "includes": "Choose the lower-return plan because losing housing must be ruled out first.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Floor protection prioritised",
+        "legacy_aliases": [
+          "protect_the_downside"
+        ],
+        "minimal_positive": "Choose the lower-return plan because losing housing must be ruled out first.",
+        "near_miss_negative": "The worst case is mentioned but is not given priority.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text explicitly put avoiding an unacceptable result ahead of pursuing a better average result?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "One objective is restated in different words.",
+        "group_id": "valuation_choice",
+        "id": "multiple_objectives_stated",
+        "includes": "The decision should protect income and preserve time with family.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Multiple objectives stated",
+        "legacy_aliases": [],
+        "minimal_positive": "The decision should protect income and preserve time with family.",
+        "near_miss_negative": "One objective is restated in different words.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text identify at least two different objectives that the same decision should serve?",
+        "related_skeletons": [
+          "agents"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Health and salary are both important, with no ordering between them.",
+        "group_id": "valuation_choice",
+        "id": "priority_between_objectives",
+        "includes": "Health takes priority over maximising salary.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Priority between objectives",
+        "legacy_aliases": [],
+        "minimal_positive": "Health takes priority over maximising salary.",
+        "near_miss_negative": "Health and salary are both important, with no ordering between them.",
+        "primary_skeleton": "outcomes",
+        "provenance": "deductive",
+        "question": "Does the text state which objective should take priority when objectives conflict?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Two outcomes occurring at the same time are compared.",
+        "group_id": "time_sequence",
+        "id": "outcomes_at_different_times_compared",
+        "includes": "Taking the cash now is compared with receiving a larger amount next year.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Outcomes at different times compared",
+        "legacy_aliases": [
+          "now_vs_later_tradeoff"
+        ],
+        "minimal_positive": "Taking the cash now is compared with receiving a larger amount next year.",
+        "near_miss_negative": "Two outcomes occurring at the same time are compared.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text compare consequences that occur at different times?",
+        "related_skeletons": [
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Delay is recommended only to calm down; no new information is expected.",
+        "group_id": "time_sequence",
+        "id": "information_expected_later",
+        "includes": "Next week's report will reveal whether demand recovered.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Information expected later",
+        "legacy_aliases": [
+          "value_of_waiting"
+        ],
+        "minimal_positive": "Next week's report will reveal whether demand recovered.",
+        "near_miss_negative": "Delay is recommended only to calm down; no new information is expected.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that relevant new information is expected to arrive if the reader waits?",
+        "related_skeletons": [
+          "information"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Keep trying for a while, with no stopping point.",
+        "group_id": "time_sequence",
+        "id": "stopping_condition_stated",
+        "includes": "If no offer arrives within six weeks, accept the current role.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Stopping condition stated",
+        "legacy_aliases": [
+          "stopping_rule"
+        ],
+        "minimal_positive": "If no offer arrives within six weeks, accept the current role.",
+        "near_miss_negative": "Keep trying for a while, with no stopping point.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text give a condition or deadline for ending a search, trial, or repeated attempt?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Three actions are listed but may be done in any order.",
+        "group_id": "time_sequence",
+        "id": "ordered_action_sequence",
+        "includes": "First check the contract, then ask for changes, and only then decide.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Ordered action sequence",
+        "legacy_aliases": [
+          "sequential_trying"
+        ],
+        "minimal_positive": "First check the contract, then ask for changes, and only then decide.",
+        "near_miss_negative": "Three actions are listed but may be done in any order.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text specify that several actions should be taken in a particular order?",
+        "related_skeletons": [
+          "actions"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The supplier behaved badly last year, but no future response is predicted.",
+        "group_id": "causal_dynamics",
+        "id": "response_to_action_predicted",
+        "includes": "If you set that deadline, the supplier will probably demand a higher fee.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Response to action predicted",
+        "legacy_aliases": [
+          "anticipate_other_response"
+        ],
+        "minimal_positive": "If you set that deadline, the supplier will probably demand a higher fee.",
+        "near_miss_negative": "The supplier behaved badly last year, but no future response is predicted.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text predict how another party would respond to a specific proposed action?",
+        "related_skeletons": [
+          "agents",
+          "actions"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The action and later outcome are both mentioned without a causal link.",
+        "group_id": "causal_dynamics",
+        "id": "action_changes_later_outcome",
+        "includes": "Skipping maintenance now increases the chance of failure later.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Action changes later outcome",
+        "legacy_aliases": [
+          "action_outcome_loop"
+        ],
+        "minimal_positive": "Skipping maintenance now increases the chance of failure later.",
+        "near_miss_negative": "The action and later outcome are both mentioned without a causal link.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that a current action will change a later result or state?",
+        "related_skeletons": [
+          "actions",
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The trial result is recorded but does not affect the next action.",
+        "group_id": "causal_dynamics",
+        "id": "outcome_changes_next_action",
+        "includes": "If the trial fails, reduce the next order.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Outcome changes next action",
+        "legacy_aliases": [
+          "action_outcome_loop"
+        ],
+        "minimal_positive": "If the trial fails, reduce the next order.",
+        "near_miss_negative": "The trial result is recorded but does not affect the next action.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that an observed result will shape what action is taken next?",
+        "related_skeletons": [
+          "actions",
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "A change produces a one-time consequence and then stops.",
+        "group_id": "causal_dynamics",
+        "id": "change_amplifies_further_change",
+        "includes": "More avoidance creates more anxiety, which leads to still more avoidance.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Change amplifies further change",
+        "legacy_aliases": [
+          "self_amplifying_spiral"
+        ],
+        "minimal_positive": "More avoidance creates more anxiety, which leads to still more avoidance.",
+        "near_miss_negative": "A change produces a one-time consequence and then stops.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that a change in one direction produces still more change in that same direction?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Check the error rate once before launch.",
+        "group_id": "causal_dynamics",
+        "id": "repeated_monitoring",
+        "includes": "Review the error rate every Friday.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Repeated monitoring",
+        "legacy_aliases": [
+          "monitor_and_correct"
+        ],
+        "minimal_positive": "Review the error rate every Friday.",
+        "near_miss_negative": "Check the error rate once before launch.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text recommend checking the same condition or measure at more than one time point?",
+        "related_skeletons": [
+          "information"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Spending is monitored, but no response to deviation is specified.",
+        "group_id": "causal_dynamics",
+        "id": "correction_triggered_by_deviation",
+        "includes": "If spending exceeds the weekly limit, cancel the next discretionary purchase.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Correction triggered by deviation",
+        "legacy_aliases": [
+          "monitor_and_correct"
+        ],
+        "minimal_positive": "If spending exceeds the weekly limit, cancel the next discretionary purchase.",
+        "near_miss_negative": "Spending is monitored, but no response to deviation is specified.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that departure from a target or standard should trigger a corrective action?",
+        "related_skeletons": [
+          "actions",
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Risk rises gradually as reserves fall.",
+        "group_id": "causal_dynamics",
+        "id": "threshold_causes_qualitative_change",
+        "includes": "Once reserves fall below the legal minimum, the firm must stop trading.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Threshold causes qualitative change",
+        "legacy_aliases": [
+          "critical_threshold"
+        ],
+        "minimal_positive": "Once reserves fall below the legal minimum, the firm must stop trading.",
+        "near_miss_negative": "Risk rises gradually as reserves fall.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text identify a point whose crossing changes the kind of state or outcome, rather than only its amount?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "The situation has lasted a long time, but the text expects it to resolve naturally.",
+        "group_id": "causal_dynamics",
+        "id": "state_persists_without_intervention",
+        "includes": "Without an outside change, the same conflict will keep returning.",
+        "introduced_in": "structural-coding-v2",
+        "label": "State persists without intervention",
+        "legacy_aliases": [
+          "stuck_in_state"
+        ],
+        "minimal_positive": "Without an outside change, the same conflict will keep returning.",
+        "near_miss_negative": "The situation has lasted a long time, but the text expects it to resolve naturally.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that the current state will continue or reproduce itself unless something intervenes?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "The history is recounted but has no effect on today's options.",
+        "group_id": "causal_dynamics",
+        "id": "past_sequence_limits_current_options",
+        "includes": "Years of using the old system make immediate migration infeasible.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Past sequence limits current options",
+        "legacy_aliases": [
+          "path_dependence"
+        ],
+        "minimal_positive": "Years of using the old system make immediate migration infeasible.",
+        "near_miss_negative": "The history is recounted but has no effect on today's options.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that earlier choices or events have narrowed what can be done now?",
+        "related_skeletons": [
+          "constraints"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The situation becomes gradually better without distinct states.",
+        "group_id": "causal_dynamics",
+        "id": "state_transition_described",
+        "includes": "After approval, the case moves from review to implementation.",
+        "introduced_in": "structural-coding-v2",
+        "label": "State transition described",
+        "legacy_aliases": [
+          "discrete_states_transitions"
+        ],
+        "minimal_positive": "After approval, the case moves from review to implementation.",
+        "near_miss_negative": "The situation becomes gradually better without distinct states.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text describe movement from one distinguishable state or stage to another?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "The behaviour is explained by personality rather than what follows it.",
+        "group_id": "learning_repetition",
+        "id": "consequence_changes_behavior_recurrence",
+        "includes": "Immediate attention after shouting makes future shouting more frequent.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Consequence changes behaviour recurrence",
+        "legacy_aliases": [
+          "behavior_maintained_by_consequences"
+        ],
+        "minimal_positive": "Immediate attention after shouting makes future shouting more frequent.",
+        "near_miss_negative": "The behaviour is explained by personality rather than what follows it.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that a consequence makes a behaviour more or less likely to occur again?",
+        "related_skeletons": [
+          "actions",
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The parties have known each other for years but this exchange is one-off.",
+        "group_id": "learning_repetition",
+        "id": "interaction_expected_to_recur",
+        "includes": "The two firms expect to negotiate again every quarter.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Interaction expected to recur",
+        "legacy_aliases": [
+          "repeated_interaction_reputation"
+        ],
+        "minimal_positive": "The two firms expect to negotiate again every quarter.",
+        "near_miss_negative": "The parties have known each other for years but this exchange is one-off.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that the same parties are likely to interact again in the future?",
+        "related_skeletons": [
+          "agents"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Honouring the promise is praised, but no later treatment is affected.",
+        "group_id": "learning_repetition",
+        "id": "present_action_changes_future_treatment",
+        "includes": "Honouring this promise will make suppliers extend credit next time.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Present action changes future treatment",
+        "legacy_aliases": [
+          "repeated_interaction_reputation"
+        ],
+        "minimal_positive": "Honouring this promise will make suppliers extend credit next time.",
+        "near_miss_negative": "Honouring the promise is praised, but no later treatment is affected.",
+        "primary_skeleton": "dynamics",
+        "provenance": "deductive",
+        "question": "Does the text state that present behaviour will change how others respond to or treat the person later?",
+        "related_skeletons": [
+          "agents",
+          "actions"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The project is expensive, but no ceiling is stated.",
+        "group_id": "feasibility_constraints",
+        "id": "hard_resource_limit",
+        "includes": "The budget cannot exceed ten thousand dollars.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Hard resource limit",
+        "legacy_aliases": [
+          "hard_limit_resources"
+        ],
+        "minimal_positive": "The budget cannot exceed ten thousand dollars.",
+        "near_miss_negative": "The project is expensive, but no ceiling is stated.",
+        "primary_skeleton": "constraints",
+        "provenance": "deductive",
+        "question": "Does the text give a definite upper limit on time, money, energy, staff, or capacity?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Both uses are mentioned, but no limited resource is divided.",
+        "group_id": "objective_allocation",
+        "id": "resource_allocated_across_uses",
+        "includes": "Split the ten available hours between study and paid work.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Resource allocated across uses",
+        "legacy_aliases": [
+          "allocate_limited_resource"
+        ],
+        "minimal_positive": "Split the ten available hours between study and paid work.",
+        "near_miss_negative": "Both uses are mentioned, but no limited resource is divided.",
+        "primary_skeleton": "constraints",
+        "provenance": "deductive",
+        "question": "Does the text discuss dividing a limited resource among two or more uses?",
+        "related_skeletons": [
+          "actions",
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The transfer is discouraged but no binding rule prevents it.",
+        "group_id": "feasibility_constraints",
+        "id": "nonresource_binding_rule",
+        "includes": "The licence forbids transferring the data abroad.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Non-resource binding rule",
+        "legacy_aliases": [],
+        "minimal_positive": "The licence forbids transferring the data abroad.",
+        "near_miss_negative": "The transfer is discouraged but no binding rule prevents it.",
+        "primary_skeleton": "constraints",
+        "provenance": "deductive",
+        "question": "Does the text identify a law, policy, duty, or agreement that rules out an otherwise possible action?",
+        "related_skeletons": [],
+        "tier": "core"
+      },
+      {
+        "excludes": "Approval would be helpful but is not required.",
+        "group_id": "feasibility_constraints",
+        "id": "prerequisite_or_dependency",
+        "includes": "Approval must be obtained before the funds can be released.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Prerequisite or dependency",
+        "legacy_aliases": [],
+        "minimal_positive": "Approval must be obtained before the funds can be released.",
+        "near_miss_negative": "Approval would be helpful but is not required.",
+        "primary_skeleton": "constraints",
+        "provenance": "deductive",
+        "question": "Does the text state that an action requires another condition, permission, or step to be completed first?",
+        "related_skeletons": [
+          "actions"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Several uncertainties are listed without discussing control.",
+        "group_id": "feasibility_constraints",
+        "id": "controllability_limit",
+        "includes": "You can control the application quality, not the committee's final vote.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Controllability limit",
+        "legacy_aliases": [],
+        "minimal_positive": "You can control the application quality, not the committee's final vote.",
+        "near_miss_negative": "Several uncertainties are listed without discussing control.",
+        "primary_skeleton": "constraints",
+        "provenance": "deductive",
+        "question": "Does the text distinguish what the decision maker can control from what they cannot control?",
+        "related_skeletons": [
+          "actions"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "Try to make things better, with no quantity or direction stated.",
+        "group_id": "objective_allocation",
+        "id": "objective_direction_stated",
+        "includes": "Minimise total waiting time.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Objective direction stated",
+        "legacy_aliases": [
+          "maximize_stated_objective",
+          "explicit_target_level"
+        ],
+        "minimal_positive": "Minimise total waiting time.",
+        "near_miss_negative": "Try to make things better, with no quantity or direction stated.",
+        "primary_skeleton": "constraints",
+        "provenance": "deductive",
+        "question": "Does the text name a specific quantity that should be increased, decreased, or held near a level?",
+        "related_skeletons": [
+          "outcomes"
+        ],
+        "tier": "core"
+      },
+      {
+        "excludes": "The total effect of ten hours is discussed without considering an additional unit.",
+        "group_id": "objective_allocation",
+        "id": "incremental_effect_of_extra_input",
+        "includes": "One extra hour would reduce the backlog by only two cases.",
+        "introduced_in": "structural-coding-v2",
+        "label": "Incremental effect of extra input",
+        "legacy_aliases": [
+          "marginal_reasoning"
+        ],
+        "minimal_positive": "One extra hour would reduce the backlog by only two cases.",
+        "near_miss_negative": "The total effect of ten hours is discussed without considering an additional unit.",
+        "primary_skeleton": "constraints",
+        "provenance": "deductive",
+        "question": "Does the text assess what one additional unit of effort, money, time, or another input would change?",
+        "related_skeletons": [
+          "outcomes"
+        ],
+        "tier": "core"
+      }
+    ],
+    "profile": {
+      "bundle_count": 5,
+      "description": "Headline full-corpus instrument: 64 theory-neutral atomic probes.",
+      "id": "core_v2",
+      "label": "Core v2",
+      "primitive_count": 64
+    },
+    "schema": "structural-coding-instrument-manifest/v2",
+    "skeletons": {
+      "actions": "what can be done and what properties those actions have",
+      "agents": "who can act, whose aims matter, and how the parties relate",
+      "constraints": "what limits the feasible choices or objectives",
+      "dynamics": "how actions, states, and consequences unfold over time",
+      "information": "what is known, hidden, observable, or learnable",
+      "outcomes": "what may follow and how those consequences are compared"
+    },
+    "status": "frozen"
+  },
+  "manifest_status": "frozen",
+  "offline": false,
+  "profile": "core_v2",
+  "run_config_hash": "064ceaf9de1f93437acb21edf2155a4354fb1f7e4fd9107a58253e38001d7440",
+  "run_settings": {
+    "allow_provider_fallbacks": false,
+    "bundle_count": 5,
+    "bundle_seed": 613,
+    "categories": [],
+    "corpus": null,
+    "corpus_digest": "dce6e91a16a344c87ee8d17435fe2e66e7f7d4068334f15f9bea8bbb7e74d11a",
+    "dev": true,
+    "extractor_model": "openai/gpt-5.6-terra",
+    "instrument_digest": "dd428f11d44cce332cc299e3633c82d12f388489fc6729f95fdce17c5b45a1b1",
+    "instrument_id": "four-layer-94@1.0.0",
+    "kind": null,
+    "limit": 1,
+    "max_completion_price": null,
+    "max_retries": 2,
+    "max_text_chars": 20000,
+    "models": [],
+    "offline": false,
+    "profile": "core_v2",
+    "profile_size": 64,
+    "prompt_contract": "ca958f841a2251be6d13c56c36e81b565eb784cfcb05baa5f30a4d8ff6d5886b",
+    "provider_only": [
+      "openai"
+    ],
+    "provider_order": [
+      "openai"
+    ],
+    "provider_require_parameters": true,
+    "reasoning": "off",
+    "route": "default",
+    "router_metadata_enabled": true,
+    "salt": 0,
+    "schema_version": "four-layer-v2/primitive-record/1",
+    "shuffle": true,
+    "shuffle_seed": 20260730
+  },
+  "schema_version": "four-layer-v2/primitive-record/1",
+  "started_or_resumed_at": "2026-07-30T23:58:40+00:00",
+  "tag": "terra_openai_pilot_20260731_075808",
+  "usage": {
+    "cached_tokens": 0,
+    "calls": 5,
+    "completion_tokens": 1003,
+    "cost_usd": 0.018742,
+    "failures": 0,
+    "mean_latency_s": 6.13,
+    "prompt_tokens": 10182,
+    "providers": {
+      "OpenAI": 5
+    },
+    "reasoning_tokens": 0,
+    "retries": 0,
+    "schema_violations": 0,
+    "throttle_wait_s": 0.0,
+    "throttled": 0
+  }
+}

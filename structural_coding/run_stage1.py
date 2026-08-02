@@ -17,9 +17,11 @@ from __future__ import annotations
 
 import argparse
 import json
+import random
 import sys
 import threading
-from collections import Counter
+import time
+from collections import Counter, deque
 from concurrent.futures import CancelledError, ThreadPoolExecutor, as_completed
 from datetime import datetime, timezone
 from pathlib import Path
@@ -140,6 +142,7 @@ def ask_bundle(
     messages = build_messages(text, bundle.probes)
     expected = set(bundle.key_to_primitive)
     answered: dict[str, dict[str, Any]] = {}
+    served_by: str | None = None
 
     for attempt in range(BUNDLE_ATTEMPTS):
         payload = client.chat_json(
@@ -149,13 +152,14 @@ def ask_bundle(
             max_tokens=3000,
             require_keys=("answers",),
         )
+        served_by = client.last_provider() or served_by
         for answer in payload.get("answers") or []:
             if isinstance(answer, dict) and str(answer.get("key")) in expected:
                 answered.setdefault(str(answer["key"]), answer)
 
         outstanding = expected - set(answered)
         if not outstanding or attempt == BUNDLE_ATTEMPTS - 1:
-            return answered, ""
+            return answered, served_by or ""
 
         messages = messages + [
             {"role": "assistant", "content": json.dumps(payload, ensure_ascii=False)},
@@ -169,7 +173,24 @@ def ask_bundle(
             },
         ]
 
-    return answered, ""
+    return answered, served_by or ""
+
+
+def build_provider_preference(args: argparse.Namespace) -> dict[str, Any]:
+    """Translate the routing flags into OpenRouter's ``provider`` block.
+
+    Left to itself OpenRouter orders providers by price and only fails over when one
+    errors, never when one is merely slow. For a single call that is the right trade;
+    for tens of thousands it pins the whole run behind the cheapest provider's queue,
+    which is what turned a two-hour pass into a projected twenty-nine hour one. The
+    price cap keeps the cure from costing more than the disease.
+    """
+    if args.route == "default":
+        return {}
+    preference: dict[str, Any] = {"sort": args.route, "allow_fallbacks": True}
+    if args.max_completion_price is not None:
+        preference["max_price"] = {"completion": args.max_completion_price}
+    return preference
 
 
 def process_item(
@@ -193,13 +214,16 @@ def process_item(
     quote_status: dict[str, str] = {}
     verdicts = []
     bundle_errors: list[str] = []
+    providers: list[str] = []
 
     for bundle in bundles:
         if stop is not None and stop.is_set():
             bundle_errors.append(f"bundle{bundle.index}: cancelled")
             continue
         try:
-            answered, _ = ask_bundle(client, text, bundle)
+            answered, served_by = ask_bundle(client, text, bundle)
+            if served_by:
+                providers.append(served_by)
         except BudgetExceeded:
             raise
         except Exception as exc:
@@ -243,6 +267,7 @@ def process_item(
         "question_index": item["question_index"],
         "lang": item.get("lang", "unknown"),
         "extractor_model": getattr(client, "model", "unknown"),
+        "providers": sorted(set(providers)),
         "salt": args.salt,
         "n_bundles": len(bundles),
         "text_chars": len(item["text"]),
@@ -275,6 +300,15 @@ def load_corpus(args: argparse.Namespace) -> list[dict[str, Any]]:
         # Stride rather than truncate, so a pilot spans every model and category.
         stride = max(1, len(items) // args.limit)
         items = items[::stride][: args.limit]
+    if args.shuffle:
+        # The corpus is grouped by category, then model, with the question
+        # baseline last. Submitted in that order, anything that varies over the
+        # course of a run — a provider degrading, a cache going stale, a quota
+        # tightening — lands on whole categories and whole models at once and is
+        # indistinguishable from an effect. A seeded shuffle spreads such damage
+        # evenly instead, so it shows up as noise in every stratum rather than as
+        # a finding in one. Resume matches on item_id, so ordering is free to change.
+        random.Random(args.shuffle_seed).shuffle(items)
     return items
 
 
@@ -288,6 +322,14 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--categories", nargs="*", default=None)
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--bundles", type=int, default=DEFAULT_BUNDLES)
+    parser.add_argument(
+        "--no-shuffle",
+        dest="shuffle",
+        action="store_false",
+        help="submit in corpus order; only for reproducing an earlier ordered run, "
+             "since it aligns run time with category and model",
+    )
+    parser.add_argument("--shuffle-seed", type=int, default=20260730)
     parser.add_argument("--salt", type=int, default=0, help="reshuffle bundles for the robustness re-run")
     parser.add_argument("--model", default=None, help="extractor model; defaults to STRUCT_EXTRACTOR_MODEL")
     parser.add_argument("--concurrency", type=int, default=8)
@@ -299,7 +341,29 @@ def main(argv: list[str] | None = None) -> int:
         default=8,
         help="abort if this many items yield nothing usable, before paying for the rest",
     )
+    parser.add_argument(
+        "--max-zero-streak",
+        type=int,
+        default=40,
+        help="abort after this many consecutive documents with no claimed structure; "
+             "with a shuffled corpus such a run cannot plausibly be data",
+    )
     parser.add_argument("--offline", action="store_true", help="deterministic simulator, no API calls")
+    parser.add_argument(
+        "--route",
+        choices=["default", "throughput", "latency"],
+        default="default",
+        help="provider routing. OpenRouter's default orders by price and only fails "
+             "over on error, never on slowness, so a long run at high concurrency "
+             "queues behind the single cheapest provider",
+    )
+    parser.add_argument(
+        "--max-completion-price",
+        type=float,
+        default=None,
+        help="with --route, refuse providers charging more than this per million "
+             "output tokens, so rerouting for speed cannot silently cost far more",
+    )
     parser.add_argument(
         "--reasoning",
         choices=["default", "off"],
@@ -327,21 +391,37 @@ def main(argv: list[str] | None = None) -> int:
         question_texts = {item["text"] for item in items if item["kind"] == "question"}
         client: Any = OfflineClient(make_responder(question_texts))
     else:
+        extra: dict[str, Any] = {}
+        if args.reasoning == "off":
+            extra["reasoning"] = {"enabled": False}
+        preference = build_provider_preference(args)
+        if preference:
+            extra["provider"] = preference
         try:
             client = OpenRouterClient(
                 model=args.model,
                 budget_usd=args.budget_usd,
                 max_retries=args.max_retries,
-                extra_params={"reasoning": {"enabled": False}} if args.reasoning == "off" else None,
+                extra_params=extra or None,
             )
         except CredentialsMissing as exc:
             raise SystemExit(f"\n{exc}")
-    print(f"extractor: {client.model}\n")
+    print(f"extractor: {client.model}")
+    if args.route != "default":
+        cap = (f", output capped at ${args.max_completion_price}/M"
+               if args.max_completion_price is not None else "")
+        print(f"routing: sort by {args.route}{cap}")
+    print()
 
     lock = threading.Lock()
     stats: Counter = Counter()
     aborted = False
     abort_reason = ""
+    zero_streak = 0
+    clock_start = time.monotonic()
+    # Ten progress ticks of history, so the reported rate reflects the last few
+    # hundred items rather than the whole run.
+    recent: deque[tuple[float, int]] = deque([(clock_start, 0)], maxlen=10)
 
     stop = threading.Event()
     with JsonlAppender(output_path) as out:
@@ -381,6 +461,32 @@ def main(argv: list[str] | None = None) -> int:
                 # A model that cannot produce the declared shape fails on every
                 # bundle identically. Catch it in the first handful of items
                 # rather than after paying for the whole corpus.
+                # A degraded provider can answer false to every probe of every
+                # document while returning valid JSON, reporting no bundle errors
+                # and marking each record complete. Nothing above catches it: the
+                # records are well formed and a zero vector is a legal reading of a
+                # document with no structure. Only the improbability of a long run
+                # of them distinguishes the two, so that is what is checked.
+                if sum(record["raw_present"].values()):
+                    zero_streak = 0
+                else:
+                    zero_streak += 1
+                if zero_streak >= args.max_zero_streak:
+                    print(
+                        f"\nAborting: {zero_streak} consecutive documents in which the "
+                        f"extractor claimed no structure at all.\n"
+                        f"  Before quote checking, so this is the model answering false "
+                        f"to every probe,\n  not quotes failing verification. A run of "
+                        f"this length is a service fault, not data.\n"
+                        f"  providers on the last record: {record.get('providers')}\n"
+                        f"  spend so far: ${client.usage.snapshot()['cost_usd']:.4f}\n"
+                        f"  Re-run to resume; the affected records must be deleted first."
+                    )
+                    aborted = True
+                    abort_reason = f"{zero_streak} consecutive all-false documents"
+                    halt()
+                    break
+
                 if stats["items"] == args.sanity_items and stats["complete"] == 0:
                     print(
                         f"\nAborting: {args.sanity_items} items produced no usable answers.\n"
@@ -396,10 +502,25 @@ def main(argv: list[str] | None = None) -> int:
                 if finished % 20 == 0 or finished == len(pending):
                     usage = client.usage.snapshot()
                     kept_rate = stats["kept"] / stats["claimed"] if stats["claimed"] else 0.0
+                    # Throughput and throttling belong on the progress line: a run
+                    # whose rate decays because one provider is queueing us looks
+                    # identical to a healthy one if only totals are reported. The
+                    # rate has to be windowed to say that, though — a cumulative
+                    # average over thousands of fast early items hides a slowdown
+                    # for long enough that the run looks fine while it is dying.
+                    now = time.monotonic()
+                    recent.append((now, finished))
+                    window_t, window_n = recent[0]
+                    span = (now - window_t) / 60.0
+                    rate = (finished - window_n) / span if span > 0 else 0.0
+                    overall = finished / ((now - clock_start) / 60.0 or 1e-9)
+                    eta = (len(pending) - finished) / rate if rate > 0 else 0.0
                     print(
                         f"  {finished}/{len(pending)}  complete={stats['complete']}  "
                         f"claimed={stats['claimed']}  quote-kept={kept_rate:.1%}  "
-                        f"spend=${usage['cost_usd']:.4f}",
+                        f"spend=${usage['cost_usd']:.4f}  {rate:.1f}/min "
+                        f"(avg {overall:.1f})  eta={eta / 60:.1f}h  "
+                        f"throttled={usage['throttled']}",
                         flush=True,
                     )
 
@@ -421,6 +542,8 @@ def main(argv: list[str] | None = None) -> int:
         "concurrency": args.concurrency,
         "bundles_per_item": args.bundles,
         "salt": args.salt,
+        "shuffled": args.shuffle,
+        "shuffle_seed": args.shuffle_seed if args.shuffle else None,
         "usage": usage,
         "cost_per_item_usd": round(per_item_cost, 6),
         "projected_cost_full_8000_usd": round(per_item_cost * 8000, 2),

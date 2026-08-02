@@ -135,6 +135,46 @@ def entropy(distribution: np.ndarray) -> float:
     return float(-np.sum(distribution[mask] * np.log2(distribution[mask])))
 
 
+def describe_concentration(
+    observed_entropy: float,
+    null_entropy: float | None,
+    observed_unmapped: float,
+    null_unmapped: float | None,
+) -> str:
+    """State what the co-occurrence null actually shows, in whichever direction.
+
+    The null shuffles each primitive column independently, so it preserves every
+    marginal rate and destroys only co-occurrence. Either direction of the entropy
+    comparison is evidence that co-occurrence matters; they just mean different
+    things, and the unmapped rate decides which. Real primitive sets that are
+    coherent trigger few specific rules and often none, while scattered synthetic
+    sets satisfy many rules by accident. A fixed sentence asserting one direction
+    would silently misreport the other, so the comparison is described here.
+    """
+    if null_entropy is None or null_unmapped is None:
+        return "No permutation null was computed, so concentration is uninterpreted."
+
+    unmapped_gap = observed_unmapped - null_unmapped
+    if observed_entropy < null_entropy:
+        return (
+            f"Observed label entropy ({observed_entropy:.3f} bits) is below the "
+            f"co-occurrence null ({null_entropy:.3f}), so the label distribution "
+            f"concentrates on fewer frameworks than the marginal rates alone imply: "
+            f"primitives arrive in recurring combinations."
+        )
+    return (
+        f"Observed label entropy ({observed_entropy:.3f} bits) is above the "
+        f"co-occurrence null ({null_entropy:.3f}), and the observed unmapped rate is "
+        f"{unmapped_gap:+.1%} against it ({observed_unmapped:.1%} versus "
+        f"{null_unmapped:.1%}). Destroying co-occurrence therefore makes the rules "
+        f"fire more often and more evenly, which means real primitive sets are "
+        f"internally coherent rather than population-concentrated: each response "
+        f"commits to a narrow structure, and different responses commit to "
+        f"different ones. The evidence for co-occurrence is the unmapped gap, not "
+        f"a concentrated distribution."
+    )
+
+
 # ── A1 ──
 
 
@@ -336,10 +376,11 @@ def analysis_a3(
                 float(np.mean([r["unmapped"] for r in observed_records])), 4
             ),
             "null_unmapped_rate_mean": round(float(np.mean(null_unmapped)), 4) if null_unmapped else None,
-            "interpretation": (
-                "Lower observed entropy than the column-shuffled null means the "
-                "concentration comes from primitives co-occurring, not from their "
-                "marginal rates."
+            "interpretation": describe_concentration(
+                observed_entropy,
+                float(np.mean(null_entropy)) if null_entropy else None,
+                float(np.mean([r["unmapped"] for r in observed_records])),
+                float(np.mean(null_unmapped)) if null_unmapped else None,
             ),
         },
         "cross_model_agreement": {

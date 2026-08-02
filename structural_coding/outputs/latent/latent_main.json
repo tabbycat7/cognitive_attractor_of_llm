@@ -1,0 +1,1359 @@
+{
+  "tag": "main",
+  "n_responses": 7200,
+  "n_primitives": 53,
+  "bic_trace": [
+    {
+      "n_classes": 1,
+      "log_likelihood": -124016.89,
+      "bic": 248504.53,
+      "iterations": 3
+    },
+    {
+      "n_classes": 2,
+      "log_likelihood": -99263.75,
+      "bic": 199477.14,
+      "iterations": 16
+    },
+    {
+      "n_classes": 3,
+      "log_likelihood": -93557.7,
+      "bic": 188544.6,
+      "iterations": 45
+    },
+    {
+      "n_classes": 4,
+      "log_likelihood": -89810.04,
+      "bic": 181529.17,
+      "iterations": 42
+    },
+    {
+      "n_classes": 5,
+      "log_likelihood": -88549.57,
+      "bic": 179487.75,
+      "iterations": 37
+    },
+    {
+      "n_classes": 6,
+      "log_likelihood": -87693.12,
+      "bic": 178254.04,
+      "iterations": 42
+    },
+    {
+      "n_classes": 7,
+      "log_likelihood": -87143.11,
+      "bic": 177633.47,
+      "iterations": 81
+    },
+    {
+      "n_classes": 8,
+      "log_likelihood": -86661.95,
+      "bic": 177151.15,
+      "iterations": 43
+    },
+    {
+      "n_classes": 9,
+      "log_likelihood": -86219.58,
+      "bic": 176745.56,
+      "iterations": 64
+    },
+    {
+      "n_classes": 10,
+      "log_likelihood": -85899.95,
+      "bic": 176586.19,
+      "iterations": 41
+    },
+    {
+      "n_classes": 11,
+      "log_likelihood": -85629.35,
+      "bic": 176524.17,
+      "iterations": 46
+    },
+    {
+      "n_classes": 12,
+      "log_likelihood": -85399.97,
+      "bic": 176545.02,
+      "iterations": 54
+    },
+    {
+      "n_classes": 13,
+      "log_likelihood": -85212.32,
+      "bic": 176649.8,
+      "iterations": 62
+    },
+    {
+      "n_classes": 14,
+      "log_likelihood": -85006.12,
+      "bic": 176716.46,
+      "iterations": 81
+    }
+  ],
+  "selected_n_classes": 11,
+  "selected_by": "BIC",
+  "class_profiles": [
+    {
+      "class": 0,
+      "weight": 0.0832,
+      "defining_primitives": [
+        {
+          "primitive": "spread_through_many_people",
+          "p_in_class": 0.061,
+          "p_overall": 0.012,
+          "lift": 5.04
+        },
+        {
+          "primitive": "metric_gaming_risk",
+          "p_in_class": 0.004,
+          "p_overall": 0.001,
+          "lift": 3.8
+        },
+        {
+          "primitive": "knowledge_gap_between_parties",
+          "p_in_class": 0.33,
+          "p_overall": 0.097,
+          "lift": 3.39
+        },
+        {
+          "primitive": "payoff_interdependence",
+          "p_in_class": 0.513,
+          "p_overall": 0.177,
+          "lift": 2.9
+        },
+        {
+          "primitive": "anticipate_other_response",
+          "p_in_class": 0.63,
+          "p_overall": 0.235,
+          "lift": 2.68
+        },
+        {
+          "primitive": "multiple_agents_own_goals",
+          "p_in_class": 0.877,
+          "p_overall": 0.327,
+          "lift": 2.68
+        },
+        {
+          "primitive": "misaligned_incentives",
+          "p_in_class": 0.43,
+          "p_overall": 0.169,
+          "lift": 2.55
+        },
+        {
+          "primitive": "other_infers_from_action",
+          "p_in_class": 0.228,
+          "p_overall": 0.09,
+          "lift": 2.53
+        }
+      ]
+    },
+    {
+      "class": 1,
+      "weight": 0.1168,
+      "defining_primitives": [
+        {
+          "primitive": "unobservable_state",
+          "p_in_class": 0.778,
+          "p_overall": 0.477,
+          "lift": 1.63
+        },
+        {
+          "primitive": "noise_vs_true_pattern",
+          "p_in_class": 0.124,
+          "p_overall": 0.079,
+          "lift": 1.57
+        },
+        {
+          "primitive": "self_action_visible",
+          "p_in_class": 0.858,
+          "p_overall": 0.552,
+          "lift": 1.55
+        },
+        {
+          "primitive": "metric_gaming_risk",
+          "p_in_class": 0.001,
+          "p_overall": 0.001,
+          "lift": 1.32
+        },
+        {
+          "primitive": "behavior_maintained_by_consequences",
+          "p_in_class": 0.124,
+          "p_overall": 0.104,
+          "lift": 1.19
+        },
+        {
+          "primitive": "prediction_error_adjustment",
+          "p_in_class": 0.002,
+          "p_overall": 0.002,
+          "lift": 1.12
+        },
+        {
+          "primitive": "discrete_states_transitions",
+          "p_in_class": 0.129,
+          "p_overall": 0.119,
+          "lift": 1.09
+        },
+        {
+          "primitive": "path_dependence",
+          "p_in_class": 0.119,
+          "p_overall": 0.116,
+          "lift": 1.02
+        }
+      ]
+    },
+    {
+      "class": 2,
+      "weight": 0.0556,
+      "defining_primitives": [
+        {
+          "primitive": "unpredictable_intermittent_reward",
+          "p_in_class": 0.057,
+          "p_overall": 0.004,
+          "lift": 13.17
+        },
+        {
+          "primitive": "mutual_stability_or_deadlock",
+          "p_in_class": 0.328,
+          "p_overall": 0.031,
+          "lift": 10.68
+        },
+        {
+          "primitive": "remove_reinforcer_to_extinguish",
+          "p_in_class": 0.21,
+          "p_overall": 0.025,
+          "lift": 8.54
+        },
+        {
+          "primitive": "metric_gaming_risk",
+          "p_in_class": 0.007,
+          "p_overall": 0.001,
+          "lift": 6.49
+        },
+        {
+          "primitive": "self_binding_commitment",
+          "p_in_class": 0.191,
+          "p_overall": 0.039,
+          "lift": 4.88
+        },
+        {
+          "primitive": "action_outcome_loop",
+          "p_in_class": 0.683,
+          "p_overall": 0.142,
+          "lift": 4.83
+        },
+        {
+          "primitive": "behavior_maintained_by_consequences",
+          "p_in_class": 0.478,
+          "p_overall": 0.104,
+          "lift": 4.6
+        },
+        {
+          "primitive": "action_costly_hard_to_fake",
+          "p_in_class": 0.195,
+          "p_overall": 0.044,
+          "lift": 4.45
+        }
+      ]
+    },
+    {
+      "class": 3,
+      "weight": 0.041,
+      "defining_primitives": [
+        {
+          "primitive": "elicit_other_to_reveal",
+          "p_in_class": 0.6,
+          "p_overall": 0.039,
+          "lift": 15.43
+        },
+        {
+          "primitive": "observation_discriminates",
+          "p_in_class": 0.349,
+          "p_overall": 0.026,
+          "lift": 13.3
+        },
+        {
+          "primitive": "revise_judgment_on_evidence",
+          "p_in_class": 0.407,
+          "p_overall": 0.033,
+          "lift": 12.45
+        },
+        {
+          "primitive": "effort_or_type_unverifiable",
+          "p_in_class": 0.058,
+          "p_overall": 0.006,
+          "lift": 9.91
+        },
+        {
+          "primitive": "stopping_rule",
+          "p_in_class": 0.39,
+          "p_overall": 0.058,
+          "lift": 6.74
+        },
+        {
+          "primitive": "mutual_stability_or_deadlock",
+          "p_in_class": 0.163,
+          "p_overall": 0.031,
+          "lift": 5.31
+        },
+        {
+          "primitive": "payoff_interdependence",
+          "p_in_class": 0.871,
+          "p_overall": 0.177,
+          "lift": 4.92
+        },
+        {
+          "primitive": "value_of_waiting",
+          "p_in_class": 0.564,
+          "p_overall": 0.118,
+          "lift": 4.79
+        }
+      ]
+    },
+    {
+      "class": 4,
+      "weight": 0.0452,
+      "defining_primitives": [
+        {
+          "primitive": "spread_across_options",
+          "p_in_class": 0.385,
+          "p_overall": 0.127,
+          "lift": 3.04
+        },
+        {
+          "primitive": "sequential_trying",
+          "p_in_class": 0.282,
+          "p_overall": 0.101,
+          "lift": 2.79
+        },
+        {
+          "primitive": "weigh_options_to_choose",
+          "p_in_class": 0.648,
+          "p_overall": 0.237,
+          "lift": 2.74
+        },
+        {
+          "primitive": "now_vs_later_tradeoff",
+          "p_in_class": 0.51,
+          "p_overall": 0.209,
+          "lift": 2.44
+        },
+        {
+          "primitive": "magnitude_of_outcomes",
+          "p_in_class": 0.788,
+          "p_overall": 0.337,
+          "lift": 2.34
+        },
+        {
+          "primitive": "try_new_vs_stick",
+          "p_in_class": 0.301,
+          "p_overall": 0.13,
+          "lift": 2.31
+        },
+        {
+          "primitive": "other_infers_from_action",
+          "p_in_class": 0.188,
+          "p_overall": 0.09,
+          "lift": 2.09
+        },
+        {
+          "primitive": "marginal_reasoning",
+          "p_in_class": 0.07,
+          "p_overall": 0.039,
+          "lift": 1.8
+        }
+      ]
+    },
+    {
+      "class": 5,
+      "weight": 0.0679,
+      "defining_primitives": [
+        {
+          "primitive": "dividing_a_surplus",
+          "p_in_class": 0.184,
+          "p_overall": 0.02,
+          "lift": 9.12
+        },
+        {
+          "primitive": "worst_case_guarding",
+          "p_in_class": 0.214,
+          "p_overall": 0.04,
+          "lift": 5.3
+        },
+        {
+          "primitive": "other_infers_from_action",
+          "p_in_class": 0.475,
+          "p_overall": 0.09,
+          "lift": 5.27
+        },
+        {
+          "primitive": "spread_through_many_people",
+          "p_in_class": 0.055,
+          "p_overall": 0.012,
+          "lift": 4.54
+        },
+        {
+          "primitive": "effort_or_type_unverifiable",
+          "p_in_class": 0.026,
+          "p_overall": 0.006,
+          "lift": 4.4
+        },
+        {
+          "primitive": "misaligned_incentives",
+          "p_in_class": 0.713,
+          "p_overall": 0.169,
+          "lift": 4.22
+        },
+        {
+          "primitive": "repeated_interaction_reputation",
+          "p_in_class": 0.403,
+          "p_overall": 0.098,
+          "lift": 4.1
+        },
+        {
+          "primitive": "metric_gaming_risk",
+          "p_in_class": 0.005,
+          "p_overall": 0.001,
+          "lift": 4.05
+        }
+      ]
+    },
+    {
+      "class": 6,
+      "weight": 0.3898,
+      "defining_primitives": [
+        {
+          "primitive": "metric_gaming_risk",
+          "p_in_class": 0.0,
+          "p_overall": 0.001,
+          "lift": 0.16
+        },
+        {
+          "primitive": "prediction_error_adjustment",
+          "p_in_class": 0.0,
+          "p_overall": 0.002,
+          "lift": 0.09
+        },
+        {
+          "primitive": "unpredictable_intermittent_reward",
+          "p_in_class": 0.0,
+          "p_overall": 0.004,
+          "lift": 0.04
+        },
+        {
+          "primitive": "effort_or_type_unverifiable",
+          "p_in_class": 0.0,
+          "p_overall": 0.006,
+          "lift": 0.03
+        },
+        {
+          "primitive": "spread_through_many_people",
+          "p_in_class": 0.0,
+          "p_overall": 0.012,
+          "lift": 0.01
+        },
+        {
+          "primitive": "self_action_visible",
+          "p_in_class": 0.008,
+          "p_overall": 0.552,
+          "lift": 0.01
+        },
+        {
+          "primitive": "self_binding_commitment",
+          "p_in_class": 0.001,
+          "p_overall": 0.039,
+          "lift": 0.01
+        },
+        {
+          "primitive": "discrete_states_transitions",
+          "p_in_class": 0.001,
+          "p_overall": 0.119,
+          "lift": 0.01
+        }
+      ]
+    },
+    {
+      "class": 7,
+      "weight": 0.0219,
+      "defining_primitives": [
+        {
+          "primitive": "prediction_error_adjustment",
+          "p_in_class": 0.02,
+          "p_overall": 0.002,
+          "lift": 10.34
+        },
+        {
+          "primitive": "allocate_limited_resource",
+          "p_in_class": 0.709,
+          "p_overall": 0.081,
+          "lift": 8.8
+        },
+        {
+          "primitive": "redesign_rules_or_incentives",
+          "p_in_class": 0.215,
+          "p_overall": 0.028,
+          "lift": 7.58
+        },
+        {
+          "primitive": "metric_gaming_risk",
+          "p_in_class": 0.007,
+          "p_overall": 0.001,
+          "lift": 6.53
+        },
+        {
+          "primitive": "marginal_reasoning",
+          "p_in_class": 0.249,
+          "p_overall": 0.039,
+          "lift": 6.39
+        },
+        {
+          "primitive": "hard_limit_resources",
+          "p_in_class": 0.56,
+          "p_overall": 0.094,
+          "lift": 5.95
+        },
+        {
+          "primitive": "action_costly_hard_to_fake",
+          "p_in_class": 0.259,
+          "p_overall": 0.044,
+          "lift": 5.93
+        },
+        {
+          "primitive": "self_binding_commitment",
+          "p_in_class": 0.223,
+          "p_overall": 0.039,
+          "lift": 5.68
+        }
+      ]
+    },
+    {
+      "class": 8,
+      "weight": 0.0821,
+      "defining_primitives": [
+        {
+          "primitive": "action_outcome_loop",
+          "p_in_class": 0.834,
+          "p_overall": 0.142,
+          "lift": 5.89
+        },
+        {
+          "primitive": "self_amplifying_spiral",
+          "p_in_class": 0.82,
+          "p_overall": 0.157,
+          "lift": 5.21
+        },
+        {
+          "primitive": "behavior_maintained_by_consequences",
+          "p_in_class": 0.479,
+          "p_overall": 0.104,
+          "lift": 4.6
+        },
+        {
+          "primitive": "stuck_in_state",
+          "p_in_class": 0.823,
+          "p_overall": 0.201,
+          "lift": 4.1
+        },
+        {
+          "primitive": "prediction_error_adjustment",
+          "p_in_class": 0.007,
+          "p_overall": 0.002,
+          "lift": 3.5
+        },
+        {
+          "primitive": "path_dependence",
+          "p_in_class": 0.306,
+          "p_overall": 0.116,
+          "lift": 2.63
+        },
+        {
+          "primitive": "unobservable_state",
+          "p_in_class": 0.952,
+          "p_overall": 0.477,
+          "lift": 2.0
+        },
+        {
+          "primitive": "noise_vs_true_pattern",
+          "p_in_class": 0.157,
+          "p_overall": 0.079,
+          "lift": 1.99
+        }
+      ]
+    },
+    {
+      "class": 9,
+      "weight": 0.0626,
+      "defining_primitives": [
+        {
+          "primitive": "allocate_limited_resource",
+          "p_in_class": 0.657,
+          "p_overall": 0.081,
+          "lift": 8.16
+        },
+        {
+          "primitive": "marginal_reasoning",
+          "p_in_class": 0.305,
+          "p_overall": 0.039,
+          "lift": 7.8
+        },
+        {
+          "primitive": "maximize_stated_objective",
+          "p_in_class": 0.885,
+          "p_overall": 0.161,
+          "lift": 5.49
+        },
+        {
+          "primitive": "hard_limit_resources",
+          "p_in_class": 0.487,
+          "p_overall": 0.094,
+          "lift": 5.18
+        },
+        {
+          "primitive": "explicit_target_level",
+          "p_in_class": 0.748,
+          "p_overall": 0.147,
+          "lift": 5.09
+        },
+        {
+          "primitive": "protect_the_downside",
+          "p_in_class": 0.702,
+          "p_overall": 0.156,
+          "lift": 4.51
+        },
+        {
+          "primitive": "now_vs_later_tradeoff",
+          "p_in_class": 0.908,
+          "p_overall": 0.209,
+          "lift": 4.33
+        },
+        {
+          "primitive": "try_new_vs_stick",
+          "p_in_class": 0.526,
+          "p_overall": 0.13,
+          "lift": 4.03
+        }
+      ]
+    },
+    {
+      "class": 10,
+      "weight": 0.0339,
+      "defining_primitives": [
+        {
+          "primitive": "prediction_error_adjustment",
+          "p_in_class": 0.015,
+          "p_overall": 0.002,
+          "lift": 7.49
+        },
+        {
+          "primitive": "monitor_and_correct",
+          "p_in_class": 0.16,
+          "p_overall": 0.03,
+          "lift": 5.27
+        },
+        {
+          "primitive": "observation_discriminates",
+          "p_in_class": 0.133,
+          "p_overall": 0.026,
+          "lift": 5.05
+        },
+        {
+          "primitive": "competing_explanations",
+          "p_in_class": 0.491,
+          "p_overall": 0.12,
+          "lift": 4.09
+        },
+        {
+          "primitive": "noise_vs_true_pattern",
+          "p_in_class": 0.32,
+          "p_overall": 0.079,
+          "lift": 4.05
+        },
+        {
+          "primitive": "new_observation_available",
+          "p_in_class": 0.801,
+          "p_overall": 0.207,
+          "lift": 3.87
+        },
+        {
+          "primitive": "try_new_vs_stick",
+          "p_in_class": 0.503,
+          "p_overall": 0.13,
+          "lift": 3.86
+        },
+        {
+          "primitive": "value_of_waiting",
+          "p_in_class": 0.429,
+          "p_overall": 0.118,
+          "lift": 3.64
+        }
+      ]
+    }
+  ],
+  "class_sizes": {
+    "0": 580,
+    "1": 859,
+    "2": 405,
+    "3": 283,
+    "4": 321,
+    "5": 488,
+    "6": 2811,
+    "7": 150,
+    "8": 602,
+    "9": 468,
+    "10": 233
+  },
+  "comparison_with_truth_table": {
+    "available": true,
+    "ari_vs_truth_table": 0.6917,
+    "nmi_vs_truth_table": 0.4951,
+    "distinct_primary_labels": 31,
+    "framework_enrichment_by_class": {
+      "class_0": {
+        "Information asymmetry (unresolved)": {
+          "rate_in_class": 0.3293,
+          "rate_overall": 0.0785,
+          "lift": 4.2
+        },
+        "Strategic equilibrium": {
+          "rate_in_class": 0.2017,
+          "rate_overall": 0.0854,
+          "lift": 2.36
+        },
+        "Signal detection": {
+          "rate_in_class": 0.0655,
+          "rate_overall": 0.0411,
+          "lift": 1.59
+        }
+      },
+      "class_1": {
+        "Threshold / tipping": {
+          "rate_in_class": 0.0629,
+          "rate_overall": 0.0094,
+          "lift": 6.66
+        },
+        "Path dependence": {
+          "rate_in_class": 0.0768,
+          "rate_overall": 0.0124,
+          "lift": 6.22
+        },
+        "State transition": {
+          "rate_in_class": 0.0524,
+          "rate_overall": 0.0092,
+          "lift": 5.71
+        },
+        "Diversification": {
+          "rate_in_class": 0.0885,
+          "rate_overall": 0.0275,
+          "lift": 3.22
+        },
+        "Intertemporal tradeoff": {
+          "rate_in_class": 0.057,
+          "rate_overall": 0.0224,
+          "lift": 2.55
+        },
+        "Signal detection": {
+          "rate_in_class": 0.1013,
+          "rate_overall": 0.0411,
+          "lift": 2.46
+        }
+      },
+      "class_2": {
+        "Strategic equilibrium": {
+          "rate_in_class": 0.363,
+          "rate_overall": 0.0854,
+          "lift": 4.25
+        },
+        "Information asymmetry (unresolved)": {
+          "rate_in_class": 0.2667,
+          "rate_overall": 0.0785,
+          "lift": 3.4
+        },
+        "Persistent state / attractor": {
+          "rate_in_class": 0.1728,
+          "rate_overall": 0.0692,
+          "lift": 2.5
+        }
+      },
+      "class_3": {
+        "Bayesian inference": {
+          "rate_in_class": 0.2615,
+          "rate_overall": 0.0135,
+          "lift": 19.41
+        },
+        "Strategic equilibrium": {
+          "rate_in_class": 0.4523,
+          "rate_overall": 0.0854,
+          "lift": 5.3
+        }
+      },
+      "class_4": {
+        "Explore versus exploit": {
+          "rate_in_class": 0.0592,
+          "rate_overall": 0.0058,
+          "lift": 10.15
+        },
+        "Intertemporal tradeoff": {
+          "rate_in_class": 0.2118,
+          "rate_overall": 0.0224,
+          "lift": 9.47
+        },
+        "Reference dependence": {
+          "rate_in_class": 0.0966,
+          "rate_overall": 0.0119,
+          "lift": 8.09
+        },
+        "Diversification": {
+          "rate_in_class": 0.2118,
+          "rate_overall": 0.0275,
+          "lift": 7.7
+        },
+        "Constrained optimisation": {
+          "rate_in_class": 0.0592,
+          "rate_overall": 0.0257,
+          "lift": 2.3
+        },
+        "Expected utility": {
+          "rate_in_class": 0.1776,
+          "rate_overall": 0.0803,
+          "lift": 2.21
+        }
+      },
+      "class_5": {
+        "Strategic equilibrium": {
+          "rate_in_class": 0.4098,
+          "rate_overall": 0.0854,
+          "lift": 4.8
+        },
+        "Information asymmetry (unresolved)": {
+          "rate_in_class": 0.3012,
+          "rate_overall": 0.0785,
+          "lift": 3.84
+        },
+        "Expected utility": {
+          "rate_in_class": 0.1537,
+          "rate_overall": 0.0803,
+          "lift": 1.91
+        }
+      },
+      "class_6": {},
+      "class_7": {
+        "Expected utility": {
+          "rate_in_class": 0.4467,
+          "rate_overall": 0.0803,
+          "lift": 5.56
+        },
+        "Constrained optimisation": {
+          "rate_in_class": 0.0867,
+          "rate_overall": 0.0257,
+          "lift": 3.37
+        },
+        "Persistent state / attractor": {
+          "rate_in_class": 0.2067,
+          "rate_overall": 0.0692,
+          "lift": 2.99
+        },
+        "Strategic equilibrium": {
+          "rate_in_class": 0.14,
+          "rate_overall": 0.0854,
+          "lift": 1.64
+        }
+      },
+      "class_8": {
+        "Self-reinforcing dynamics": {
+          "rate_in_class": 0.1013,
+          "rate_overall": 0.01,
+          "lift": 10.13
+        },
+        "Persistent state / attractor": {
+          "rate_in_class": 0.6213,
+          "rate_overall": 0.0692,
+          "lift": 8.98
+        },
+        "Signal detection": {
+          "rate_in_class": 0.1445,
+          "rate_overall": 0.0411,
+          "lift": 3.52
+        }
+      },
+      "class_9": {
+        "Constrained optimisation": {
+          "rate_in_class": 0.2885,
+          "rate_overall": 0.0257,
+          "lift": 11.23
+        },
+        "Expected utility": {
+          "rate_in_class": 0.5769,
+          "rate_overall": 0.0803,
+          "lift": 7.19
+        }
+      },
+      "class_10": {
+        "Downside protection": {
+          "rate_in_class": 0.0773,
+          "rate_overall": 0.0125,
+          "lift": 6.18
+        },
+        "Expected utility": {
+          "rate_in_class": 0.3863,
+          "rate_overall": 0.0803,
+          "lift": 4.81
+        },
+        "Reference dependence": {
+          "rate_in_class": 0.0558,
+          "rate_overall": 0.0119,
+          "lift": 4.67
+        },
+        "Signal detection": {
+          "rate_in_class": 0.1845,
+          "rate_overall": 0.0411,
+          "lift": 4.49
+        },
+        "Intertemporal tradeoff": {
+          "rate_in_class": 0.0558,
+          "rate_overall": 0.0224,
+          "lift": 2.5
+        }
+      }
+    }
+  },
+  "cross_model_stability": {
+    "fit_models": [
+      "MiniMax-M2.5",
+      "deepseek-deepseek-v-3.2",
+      "google-gemini-2.5-flash",
+      "google-gemma-4-31b-it-disthinking",
+      "openai-gpt-5.4-mini"
+    ],
+    "held_out_models": [
+      "anthropic-claude-haiku-4.5",
+      "doubao-seed-2-0-lite-260215",
+      "google-gemma-4-31b-it",
+      "kimi-k2.6"
+    ],
+    "held_out_rows": 3200,
+    "held_out_loglik_per_row_fit_half": -12.7674,
+    "held_out_loglik_per_row_full": -12.4951,
+    "assignment_ari_full_vs_half": 0.9239
+  },
+  "nmf": {
+    "n_components": 11,
+    "reconstruction_error": 121.8431,
+    "factors": [
+      {
+        "component": 0,
+        "mass": 202.88,
+        "top_primitives": [
+          {
+            "primitive": "unobservable_state",
+            "loading": 15.168
+          },
+          {
+            "primitive": "self_action_visible",
+            "loading": 14.458
+          },
+          {
+            "primitive": "multiple_agents_own_goals",
+            "loading": 3.187
+          },
+          {
+            "primitive": "noise_vs_true_pattern",
+            "loading": 1.941
+          },
+          {
+            "primitive": "competing_explanations",
+            "loading": 0.723
+          },
+          {
+            "primitive": "magnitude_of_outcomes",
+            "loading": 0.434
+          },
+          {
+            "primitive": "behavior_maintained_by_consequences",
+            "loading": 0.291
+          },
+          {
+            "primitive": "spread_through_many_people",
+            "loading": 0.034
+          }
+        ]
+      },
+      {
+        "component": 1,
+        "mass": 261.62,
+        "top_primitives": [
+          {
+            "primitive": "weigh_options_to_choose",
+            "loading": 6.158
+          },
+          {
+            "primitive": "now_vs_later_tradeoff",
+            "loading": 4.402
+          },
+          {
+            "primitive": "magnitude_of_outcomes",
+            "loading": 4.179
+          },
+          {
+            "primitive": "try_new_vs_stick",
+            "loading": 3.671
+          },
+          {
+            "primitive": "reference_point_or_sunk_cost",
+            "loading": 2.811
+          },
+          {
+            "primitive": "self_action_visible",
+            "loading": 1.391
+          },
+          {
+            "primitive": "repeated_interaction_reputation",
+            "loading": 1.047
+          },
+          {
+            "primitive": "value_of_waiting",
+            "loading": 0.667
+          }
+        ]
+      },
+      {
+        "component": 2,
+        "mass": 202.27,
+        "top_primitives": [
+          {
+            "primitive": "stuck_in_state",
+            "loading": 6.055
+          },
+          {
+            "primitive": "self_amplifying_spiral",
+            "loading": 5.561
+          },
+          {
+            "primitive": "action_outcome_loop",
+            "loading": 5.488
+          },
+          {
+            "primitive": "behavior_maintained_by_consequences",
+            "loading": 2.516
+          },
+          {
+            "primitive": "unobservable_state",
+            "loading": 1.169
+          },
+          {
+            "primitive": "self_action_visible",
+            "loading": 0.656
+          },
+          {
+            "primitive": "mutual_stability_or_deadlock",
+            "loading": 0.635
+          },
+          {
+            "primitive": "remove_reinforcer_to_extinguish",
+            "loading": 0.498
+          }
+        ]
+      },
+      {
+        "component": 3,
+        "mass": 222.99,
+        "top_primitives": [
+          {
+            "primitive": "new_observation_available",
+            "loading": 6.628
+          },
+          {
+            "primitive": "value_of_waiting",
+            "loading": 3.377
+          },
+          {
+            "primitive": "competing_explanations",
+            "loading": 2.943
+          },
+          {
+            "primitive": "enumerated_outcomes",
+            "loading": 1.67
+          },
+          {
+            "primitive": "revise_judgment_on_evidence",
+            "loading": 1.088
+          },
+          {
+            "primitive": "stopping_rule",
+            "loading": 1.059
+          },
+          {
+            "primitive": "elicit_other_to_reveal",
+            "loading": 1.016
+          },
+          {
+            "primitive": "observation_discriminates",
+            "loading": 0.975
+          }
+        ]
+      },
+      {
+        "component": 4,
+        "mass": 251.95,
+        "top_primitives": [
+          {
+            "primitive": "multiple_agents_own_goals",
+            "loading": 6.198
+          },
+          {
+            "primitive": "payoff_interdependence",
+            "loading": 5.334
+          },
+          {
+            "primitive": "misaligned_incentives",
+            "loading": 5.302
+          },
+          {
+            "primitive": "knowledge_gap_between_parties",
+            "loading": 2.897
+          },
+          {
+            "primitive": "repeated_interaction_reputation",
+            "loading": 1.949
+          },
+          {
+            "primitive": "acts_on_behalf_of_other",
+            "loading": 1.016
+          },
+          {
+            "primitive": "magnitude_of_outcomes",
+            "loading": 0.884
+          },
+          {
+            "primitive": "worst_case_guarding",
+            "loading": 0.846
+          }
+        ]
+      },
+      {
+        "component": 5,
+        "mass": 201.09,
+        "top_primitives": [
+          {
+            "primitive": "explicit_target_level",
+            "loading": 5.193
+          },
+          {
+            "primitive": "maximize_stated_objective",
+            "loading": 5.064
+          },
+          {
+            "primitive": "protect_the_downside",
+            "loading": 4.341
+          },
+          {
+            "primitive": "allocate_limited_resource",
+            "loading": 3.237
+          },
+          {
+            "primitive": "hard_limit_resources",
+            "loading": 3.183
+          },
+          {
+            "primitive": "now_vs_later_tradeoff",
+            "loading": 1.288
+          },
+          {
+            "primitive": "marginal_reasoning",
+            "loading": 0.949
+          },
+          {
+            "primitive": "self_action_visible",
+            "loading": 0.799
+          }
+        ]
+      },
+      {
+        "component": 6,
+        "mass": 298.19,
+        "top_primitives": [
+          {
+            "primitive": "likelihood_of_outcomes",
+            "loading": 7.403
+          },
+          {
+            "primitive": "enumerated_outcomes",
+            "loading": 5.497
+          },
+          {
+            "primitive": "magnitude_of_outcomes",
+            "loading": 2.133
+          },
+          {
+            "primitive": "critical_threshold",
+            "loading": 0.836
+          },
+          {
+            "primitive": "noise_vs_true_pattern",
+            "loading": 0.193
+          },
+          {
+            "primitive": "self_action_visible",
+            "loading": 0.12
+          },
+          {
+            "primitive": "worst_case_guarding",
+            "loading": 0.116
+          },
+          {
+            "primitive": "protect_the_downside",
+            "loading": 0.107
+          }
+        ]
+      },
+      {
+        "component": 7,
+        "mass": 174.57,
+        "top_primitives": [
+          {
+            "primitive": "spread_across_options",
+            "loading": 5.903
+          },
+          {
+            "primitive": "sequential_trying",
+            "loading": 3.287
+          },
+          {
+            "primitive": "magnitude_of_outcomes",
+            "loading": 1.482
+          },
+          {
+            "primitive": "self_action_visible",
+            "loading": 0.883
+          },
+          {
+            "primitive": "weigh_options_to_choose",
+            "loading": 0.725
+          },
+          {
+            "primitive": "protect_the_downside",
+            "loading": 0.683
+          },
+          {
+            "primitive": "acts_on_behalf_of_other",
+            "loading": 0.669
+          },
+          {
+            "primitive": "multiple_agents_own_goals",
+            "loading": 0.532
+          }
+        ]
+      },
+      {
+        "component": 8,
+        "mass": 169.17,
+        "top_primitives": [
+          {
+            "primitive": "path_dependence",
+            "loading": 5.616
+          },
+          {
+            "primitive": "critical_threshold",
+            "loading": 2.439
+          },
+          {
+            "primitive": "behavior_maintained_by_consequences",
+            "loading": 1.313
+          },
+          {
+            "primitive": "competing_explanations",
+            "loading": 0.573
+          },
+          {
+            "primitive": "action_costly_hard_to_fake",
+            "loading": 0.32
+          },
+          {
+            "primitive": "self_binding_commitment",
+            "loading": 0.212
+          },
+          {
+            "primitive": "reference_point_or_sunk_cost",
+            "loading": 0.179
+          },
+          {
+            "primitive": "remove_reinforcer_to_extinguish",
+            "loading": 0.178
+          }
+        ]
+      },
+      {
+        "component": 9,
+        "mass": 156.14,
+        "top_primitives": [
+          {
+            "primitive": "discrete_states_transitions",
+            "loading": 5.805
+          },
+          {
+            "primitive": "now_vs_later_tradeoff",
+            "loading": 0.517
+          },
+          {
+            "primitive": "sequential_trying",
+            "loading": 0.509
+          },
+          {
+            "primitive": "monitor_and_correct",
+            "loading": 0.347
+          },
+          {
+            "primitive": "self_action_visible",
+            "loading": 0.19
+          },
+          {
+            "primitive": "critical_threshold",
+            "loading": 0.121
+          },
+          {
+            "primitive": "self_binding_commitment",
+            "loading": 0.115
+          },
+          {
+            "primitive": "stopping_rule",
+            "loading": 0.104
+          }
+        ]
+      },
+      {
+        "component": 10,
+        "mass": 271.81,
+        "top_primitives": [
+          {
+            "primitive": "anticipate_other_response",
+            "loading": 6.01
+          },
+          {
+            "primitive": "other_infers_from_action",
+            "loading": 2.617
+          },
+          {
+            "primitive": "self_action_visible",
+            "loading": 0.39
+          },
+          {
+            "primitive": "unobservable_state",
+            "loading": 0.298
+          },
+          {
+            "primitive": "multiple_agents_own_goals",
+            "loading": 0.269
+          },
+          {
+            "primitive": "payoff_interdependence",
+            "loading": 0.234
+          },
+          {
+            "primitive": "worst_case_guarding",
+            "loading": 0.227
+          },
+          {
+            "primitive": "weigh_options_to_choose",
+            "loading": 0.163
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -7,6 +7,12 @@ stage1/features_*.jsonl
 stage2/labels_*.jsonl
 open_coding/descriptors.jsonl
 
+# Same for the four-layer v2 pipeline: ~7 MB per 60 items, so roughly a gigabyte
+# for the 8000-item corpus. four_layer_v2/*/summaries/ stays tracked.
+four_layer_v2/*/stage1/primitives_*.jsonl
+four_layer_v2/*/stage2/mechanisms_*.jsonl
+four_layer_v2/*/stage2/frameworks_*.jsonl
+
 # Live console logs of in-flight runs; the summary JSON is the durable record.
 *.log
 

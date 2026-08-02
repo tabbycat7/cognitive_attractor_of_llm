@@ -20,6 +20,7 @@ import random
 import re
 import threading
 import time
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any, Callable, Iterable, Sequence
@@ -47,6 +48,16 @@ class CredentialsMissing(RuntimeError):
 
 class SchemaViolation(RuntimeError):
     """Valid JSON in the wrong shape; the model cannot do the job as specified."""
+
+
+class ProviderPolicyViolation(RuntimeError):
+    """A response was served by a provider outside the request's allow-list."""
+
+
+def _provider_slug(value: object) -> str:
+    """Normalise OpenRouter's display name (for example ``OpenAI``) to a slug."""
+
+    return re.sub(r"[^a-z0-9]+", "-", str(value or "").strip().lower()).strip("-")
 
 
 def load_env(path: str | Path | None = None) -> None:
@@ -79,6 +90,10 @@ class Usage:
     retries: int = 0
     failures: int = 0
     schema_violations: int = 0
+    schema_downgrades: int = 0
+    throttled: int = 0
+    throttle_wait_s: float = 0.0
+    providers: Counter = field(default_factory=Counter, repr=False)
     _lock: threading.Lock = field(default_factory=threading.Lock, repr=False)
 
     def add(self, usage: dict[str, Any] | None, elapsed_s: float = 0.0) -> None:
@@ -107,6 +122,22 @@ class Usage:
         with self._lock:
             self.schema_violations += 1
 
+    def note_schema_downgrade(self) -> None:
+        """The declared schema stopped being sent, so later replies are unconstrained."""
+        with self._lock:
+            self.schema_downgrades += 1
+
+    def note_throttle(self, waited_s: float) -> None:
+        """Record a 429 separately: it is queueing, not failure, and it is fixable."""
+        with self._lock:
+            self.throttled += 1
+            self.throttle_wait_s += waited_s
+
+    def note_provider(self, name: str | None) -> None:
+        if name:
+            with self._lock:
+                self.providers[name] += 1
+
     def snapshot(self) -> dict[str, Any]:
         with self._lock:
             return {
@@ -119,6 +150,10 @@ class Usage:
                 "retries": self.retries,
                 "failures": self.failures,
                 "schema_violations": self.schema_violations,
+                "schema_downgrades": self.schema_downgrades,
+                "throttled": self.throttled,
+                "throttle_wait_s": round(self.throttle_wait_s, 1),
+                "providers": dict(self.providers.most_common()),
                 "mean_latency_s": round(self.latency_s / self.calls, 2) if self.calls else 0.0,
             }
 
@@ -151,6 +186,8 @@ class OpenRouterClient:
         app_url: str | None = None,
         app_title: str | None = None,
         require_parameters: bool = True,
+        temperature: float | None = 0.0,
+        strict_schema: bool = False,
         extra_params: dict[str, Any] | None = None,
     ) -> None:
         load_env()
@@ -172,11 +209,28 @@ class OpenRouterClient:
         self.max_retries = max_retries
         self.budget_usd = budget_usd
         self.require_parameters = require_parameters
+        # `require_parameters` admits only endpoints declaring support for every
+        # parameter in the request, so an unnecessary one is not ignored: it empties
+        # the candidate list and OpenRouter answers 404. Newer reasoning models do
+        # not declare `temperature` at all, which is why it has to be omittable
+        # rather than merely set to zero.
+        self.temperature = temperature
+        self.strict_schema = strict_schema
         # Merged into every request. Used to switch off chain-of-thought: this
         # task is a reading checklist, and reasoning tokens on a thinking model
         # cost roughly 75% more output and several seconds per call for nothing.
         self.extra_params = dict(extra_params or {})
+        provider_policy = self.extra_params.get("provider") or {}
+        allowed = provider_policy.get("only") if isinstance(provider_policy, dict) else ()
+        self._allowed_provider_slugs = frozenset(
+            _provider_slug(provider) for provider in (allowed or ())
+        )
         self.usage = Usage()
+        # Routing for throughput spreads one run across several providers serving the
+        # same weights under possibly different quantisation. Recording who answered
+        # each call lets the analysis test for a provider effect instead of assuming
+        # none, so the identity is kept per worker thread rather than only in totals.
+        self._local = threading.local()
 
         headers = {"Authorization": f"Bearer {self.api_key}"}
         referer = app_url or os.getenv("OPENROUTER_APP_URL")
@@ -185,6 +239,7 @@ class OpenRouterClient:
             headers["HTTP-Referer"] = referer
         if title:
             headers["X-Title"] = title
+        headers["X-OpenRouter-Metadata"] = "enabled"
         self._client = httpx.Client(
             base_url=self.base_url,
             headers=headers,
@@ -211,20 +266,25 @@ class OpenRouterClient:
                 f"spend ${self.usage.cost_usd:.4f} reached the ${self.budget_usd:.2f} ceiling"
             )
 
+    def last_provider(self) -> str | None:
+        """Who served this thread's most recent successful call."""
+        return getattr(self._local, "provider", None)
+
     def _build_payload(
         self,
         messages: Sequence[dict[str, Any]],
         schema: dict[str, Any] | None,
         schema_name: str,
-        temperature: float,
+        temperature: float | None,
         max_tokens: int | None,
         use_schema: bool,
     ) -> dict[str, Any]:
         payload: dict[str, Any] = {
             "model": self.model,
             "messages": list(messages),
-            "temperature": temperature,
         }
+        if temperature is not None:
+            payload["temperature"] = temperature
         payload.update(self.extra_params)
         if max_tokens:
             payload["max_tokens"] = max_tokens
@@ -236,7 +296,9 @@ class OpenRouterClient:
                 "json_schema": {"name": schema_name, "strict": True, "schema": schema},
             }
             if self.require_parameters:
-                payload["provider"] = {"require_parameters": True}
+                provider = dict(payload.get("provider") or {})
+                provider["require_parameters"] = True
+                payload["provider"] = provider
         else:
             payload["response_format"] = {"type": "json_object"}
         return payload
@@ -247,7 +309,7 @@ class OpenRouterClient:
         *,
         schema: dict[str, Any] | None = None,
         schema_name: str = "response",
-        temperature: float = 0.0,
+        temperature: float | None = None,
         max_tokens: int | None = None,
         require_keys: Sequence[str] = (),
     ) -> dict[str, Any]:
@@ -267,12 +329,20 @@ class OpenRouterClient:
         self._check_budget()
         with self._schema_lock:
             use_schema = self._schema_ok and schema is not None
+        effective_temperature = (
+            self.temperature if temperature is None else temperature
+        )
 
         last_error: Exception | None = None
         shape_failures = 0
         for attempt in range(self.max_retries):
             payload = self._build_payload(
-                messages, schema, schema_name, temperature, max_tokens, use_schema
+                messages,
+                schema,
+                schema_name,
+                effective_temperature,
+                max_tokens,
+                use_schema,
             )
             started = time.monotonic()
             try:
@@ -287,11 +357,33 @@ class OpenRouterClient:
             if response.status_code in _RETRY_STATUS:
                 last_error = RuntimeError(f"HTTP {response.status_code}: {response.text[:400]}")
                 self.usage.note_retry()
-                self._sleep_backoff(attempt, response)
+                waited = self._sleep_backoff(attempt, response)
+                if response.status_code == 429:
+                    # Counted apart from other retries: sustained 429s mean the run
+                    # is queued behind one provider and needs rerouting, which no
+                    # amount of patience fixes but a provider preference does.
+                    self.usage.note_throttle(waited or 0.0)
                 continue
 
             if response.status_code == 404 and use_schema:
-                # OpenRouter answers 404 when require_parameters filters out every provider.
+                # A 404 here means require_parameters admitted no endpoint, which says
+                # nothing about which parameter was at fault. Reading it as "schemas
+                # are unsupported" and retrying without one is how an unsupported
+                # `temperature` became an unconstrained reply whose verdict key the
+                # parser did not recognise, recorded as absent on every probe.
+                if self.strict_schema:
+                    self.usage.note_failure()
+                    raise SchemaUnsupported(
+                        "OpenRouter admitted no endpoint for this request while "
+                        "provider.require_parameters was set, so the declared "
+                        "json_schema was never applied. Compare the payload against "
+                        f"the endpoint's supported_parameters before retrying.\n"
+                        f"  model: {self.model}\n"
+                        f"  temperature sent: {effective_temperature!r}\n"
+                        f"  extra params: {sorted(self.extra_params)}\n"
+                        f"  OpenRouter said: {response.text[:300]}"
+                    )
+                self.usage.note_schema_downgrade()
                 with self._schema_lock:
                     self._schema_ok = False
                 use_schema = False
@@ -306,6 +398,19 @@ class OpenRouterClient:
 
             body = response.json()
             self.usage.add(body.get("usage"), elapsed)
+            provider = str(body.get("provider") or "").strip()
+            self.usage.note_provider(provider)
+            self._local.provider = provider
+            if self._allowed_provider_slugs:
+                served_slug = _provider_slug(provider)
+                if not served_slug or served_slug not in self._allowed_provider_slugs:
+                    self.usage.note_failure()
+                    expected = ", ".join(sorted(self._allowed_provider_slugs))
+                    actual = provider or "<missing>"
+                    raise ProviderPolicyViolation(
+                        f"OpenRouter served provider {actual!r}; request allows only "
+                        f"{expected}"
+                    )
             self._check_budget()
 
             if body.get("error"):
@@ -336,8 +441,9 @@ class OpenRouterClient:
                 last_error = ValueError(f"unparseable content: {content[:300]}")
 
             self.usage.note_retry()
-            if use_schema:
+            if use_schema and not self.strict_schema:
                 # Schema was advertised but not honoured; drop to json_object.
+                self.usage.note_schema_downgrade()
                 with self._schema_lock:
                     self._schema_ok = False
                 use_schema = False
@@ -365,7 +471,7 @@ class OpenRouterClient:
                 return None
         return value if isinstance(value, dict) else None
 
-    def _sleep_backoff(self, attempt: int, response: httpx.Response | None = None) -> None:
+    def _sleep_backoff(self, attempt: int, response: httpx.Response | None = None) -> float:
         delay = min(2.0 ** attempt, 30.0) + random.uniform(0.0, 0.75)
         if response is not None:
             retry_after = response.headers.get("Retry-After")
@@ -375,6 +481,7 @@ class OpenRouterClient:
                 except ValueError:
                     pass
         time.sleep(delay)
+        return delay
 
 
 class OfflineClient:
@@ -393,6 +500,9 @@ class OfflineClient:
         self.responder = responder
         self.usage = Usage()
 
+    def last_provider(self) -> str | None:
+        return "offline"
+
     def chat_json(
         self,
         messages: Sequence[dict[str, Any]],
@@ -404,6 +514,7 @@ class OfflineClient:
         require_keys: Sequence[str] = (),
     ) -> dict[str, Any]:
         self.usage.add({"prompt_tokens": 0, "completion_tokens": 0, "cost": 0.0})
+        self.usage.note_provider("offline")
         payload = self.responder(messages, schema_name)
         missing = [key for key in require_keys if key not in payload]
         if missing:
