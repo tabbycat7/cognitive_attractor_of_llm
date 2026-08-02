@@ -20,3 +20,21 @@ four_layer_v2/*/stage2/frameworks_*.jsonl
 *dryrun*
 *smoke*
 *paired*
+
+# Trials from choosing an extractor model, superseded once the extractor was
+# fixed to GPT.
+stage1/summary_bo_*.json
+
+# The v1 full run was invalidated by a mid-run provider degradation that wrote
+# 3520 all-false records; four_layer_v2/ supersedes it. These stay on disk as
+# audit material but are untracked, because the *_main filenames otherwise read
+# as findings.
+stage1/summary_main.json
+stage1/summary_guardtest.json
+stage1/summary_plan_probe.json
+stage1/summary_recheck_*.json
+stage2/summary_main*.json
+analysis/report_main.json
+analysis/*_main.png
+latent/latent_main.json
+latent/class_profiles_main.png
